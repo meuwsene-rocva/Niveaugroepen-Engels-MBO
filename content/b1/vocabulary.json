@@ -1,0 +1,3178 @@
+{
+  "vocabulary_units": [
+    {
+      "id": "b1_v01",
+      "part": "P1",
+      "unit_number": 1,
+      "theme": "Workplace Basics & Professional Attitude",
+      "words": [
+        {
+          "word": "colleague",
+          "pos": "noun",
+          "definition_en": "a person whom you work with in the same organisation or team",
+          "translation_nl": "collega",
+          "example": "Sanne asked a senior colleague how to log customer orders in the new system."
+        },
+        {
+          "word": "supervisor",
+          "pos": "noun",
+          "definition_en": "a person who directs, checks, and supports the work of staff or trainees",
+          "translation_nl": "leidinggevende / stagebegeleider",
+          "example": "My workplace supervisor reviews my progress report every Friday afternoon."
+        },
+        {
+          "word": "deadline",
+          "pos": "noun",
+          "definition_en": "the latest date or time by which a task or project must be finished",
+          "translation_nl": "uiterste inleverdatum / deadline",
+          "example": "We stayed an extra half hour to make sure we met the Tuesday deadline."
+        },
+        {
+          "word": "punctual",
+          "pos": "adj",
+          "definition_en": "arriving or doing something at the exact arranged time, not late",
+          "translation_nl": "stipt / op tijd",
+          "example": "Employers value punctual trainees who are ready before the morning briefing starts."
+        },
+        {
+          "word": "reliable",
+          "pos": "adj",
+          "definition_en": "able to be trusted to do what is promised and work consistently well",
+          "translation_nl": "betrouwbaar",
+          "example": "Bram proved to be a reliable team member by double-checking every delivery list."
+        },
+        {
+          "word": "shift",
+          "pos": "noun",
+          "definition_en": "a set period of working hours shared across different groups of staff",
+          "translation_nl": "dienst / werkshift",
+          "example": "Noor starts her early shift at seven o'clock and finishes at half past three."
+        },
+        {
+          "word": "overtime",
+          "pos": "noun",
+          "definition_en": "extra hours worked beyond a person's normal contracted working time",
+          "translation_nl": "overwerk",
+          "example": "During the busy holiday season, warehouse staff can earn extra pay for overtime."
+        },
+        {
+          "word": "responsibility",
+          "pos": "noun",
+          "definition_en": "a duty to take care of a task and accept the results of your actions",
+          "translation_nl": "verantwoordelijkheid",
+          "example": "Updating the stock list became my main responsibility during the second month of placement."
+        },
+        {
+          "word": "procedure",
+          "pos": "noun",
+          "definition_en": "an official step-by-step way of carrying out a task safely and accurately",
+          "translation_nl": "procedure / werkwijze",
+          "example": "Every new intern learns the standard opening procedure on their first morning."
+        },
+        {
+          "word": "efficiency",
+          "pos": "noun",
+          "definition_en": "working in a well-organised way without wasting time, energy, or materials",
+          "translation_nl": "efficiëntie / doelmatigheid",
+          "example": "Labelling the storage boxes clearly improved the team's daily efficiency."
+        },
+        {
+          "word": "proactive",
+          "pos": "adj",
+          "definition_en": "taking action early to solve problems or help before being asked",
+          "translation_nl": "proactief / ondernemend",
+          "example": "A proactive apprentice notices when supplies are running low and informs the manager."
+        },
+        {
+          "word": "attend",
+          "pos": "verb",
+          "definition_en": "to be present at a meeting, workshop, course, or workplace event",
+          "translation_nl": "bijwonen / aanwezig zijn bij",
+          "example": "All interns must attend the weekly safety briefing on Monday morning."
+        },
+        {
+          "word": "assign",
+          "pos": "verb",
+          "definition_en": "to give a specific piece of work or role to a particular person",
+          "translation_nl": "toewijzen / opdragen",
+          "example": "The team leader will assign two practical tasks to each student before lunch."
+        },
+        {
+          "word": "comply",
+          "pos": "verb",
+          "definition_en": "to follow an official rule, standard, or instruction (usually used with 'with')",
+          "translation_nl": "naleven / voldoen aan",
+          "example": "All kitchen staff must comply with strict food hygiene rules at all times."
+        },
+        {
+          "word": "take the initiative",
+          "pos": "phrase",
+          "definition_en": "to decide to start a useful action yourself instead of waiting for instructions",
+          "translation_nl": "het initiatief nemen",
+          "example": "When the reception desk grew busy, Lotte decided to take the initiative and greet waiting visitors."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1_v01_q1",
+          "type": "mcq",
+          "prompt": "Choose the best word to complete the sentence: 'Daan is always ________; he arrives ten minutes before his morning shift begins.'",
+          "options": [
+            "A. punctual",
+            "B. overtime",
+            "C. procedure",
+            "D. efficiency"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "'Punctual' is an adjective describing someone who arrives on time."
+        },
+        {
+          "id": "b1_v01_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 1: 'Our team worked carefully all afternoon so we would not miss the Friday ________ (starts with 'd' — latest time to finish a task).'",
+          "points": 1,
+          "answer": "deadline",
+          "explanation": "A 'deadline' is the final date or time by which work must be completed."
+        },
+        {
+          "id": "b1_v01_q3",
+          "type": "mcq",
+          "prompt": "What does it mean if a manager decides to 'assign' a task to you?",
+          "options": [
+            "A. They cancel the task because it is not urgent.",
+            "B. They give that specific task to you as your job.",
+            "C. They ask you to arrive later than usual.",
+            "D. They complain that you worked too slowly."
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "To 'assign' means to allocate a specific task or duty to someone."
+        },
+        {
+          "id": "b1_v01_q4",
+          "type": "true_false",
+          "prompt": "True or False: If you 'take the initiative', you wait quietly until your supervisor tells you every single step to do.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "'Take the initiative' means acting independently and proactively without waiting to be told."
+        },
+        {
+          "id": "b1_v01_q5",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 1: 'Every apprentice must ________ (starts with 'c' — obey/follow) with the company dress code and safety standards.'",
+          "points": 1,
+          "answer": "comply",
+          "explanation": "'Comply' (used with 'with') means to follow official rules or standards."
+        }
+      ]
+    },
+    {
+      "id": "b1_v02",
+      "part": "P1",
+      "unit_number": 2,
+      "theme": "Communication & Teamwork",
+      "words": [
+        {
+          "word": "collaborate",
+          "pos": "verb",
+          "definition_en": "to work together with one or more people to achieve a shared goal",
+          "translation_nl": "samenwerken",
+          "example": "Design trainees often collaborate with IT students to build a working prototype."
+        },
+        {
+          "word": "clarify",
+          "pos": "verb",
+          "definition_en": "to make an idea or instruction clearer and easier to understand",
+          "translation_nl": "verduidelijken",
+          "example": "Could you clarify whether the client wants the summary in Dutch or in English?"
+        },
+        {
+          "word": "negotiate",
+          "pos": "verb",
+          "definition_en": "to discuss a topic carefully in order to reach a fair agreement",
+          "translation_nl": "onderhandelen",
+          "example": "The event organisers had to negotiate a lower price for the sound equipment."
+        },
+        {
+          "word": "persuade",
+          "pos": "verb",
+          "definition_en": "to convince someone to agree with an idea or take a certain action",
+          "translation_nl": "overtuigen",
+          "example": "Amir used clear survey data to persuade his team to extend the opening hours."
+        },
+        {
+          "word": "summarise",
+          "pos": "verb",
+          "definition_en": "to state only the main points of a longer text, meeting, or discussion",
+          "translation_nl": "samenvatten",
+          "example": "At the end of the meeting, Tessa will summarise our decisions in three bullet points."
+        },
+        {
+          "word": "feedback",
+          "pos": "noun",
+          "definition_en": "helpful comments or advice about how well someone has done a task",
+          "translation_nl": "feedback / terugkoppeling",
+          "example": "After her practice presentation, Yasmin received useful feedback on her speaking pace."
+        },
+        {
+          "word": "compromise",
+          "pos": "noun",
+          "definition_en": "an agreement in which each side gives up part of what they wanted",
+          "translation_nl": "compromis",
+          "example": "We reached a fair compromise: I work Saturday morning, and Koen covers Sunday afternoon."
+        },
+        {
+          "word": "misunderstanding",
+          "pos": "noun",
+          "definition_en": "a failure to understand something correctly, often causing confusion",
+          "translation_nl": "misverstand",
+          "example": "A quick phone call cleared up the misunderstanding about the delivery address."
+        },
+        {
+          "word": "agenda",
+          "pos": "noun",
+          "definition_en": "a written list of topics to be discussed during a meeting",
+          "translation_nl": "vergaderagenda",
+          "example": "Please read the agenda before tomorrow's team meeting so you can prepare questions."
+        },
+        {
+          "word": "fluent",
+          "pos": "adj",
+          "definition_en": "able to speak or write a language smoothly, naturally, and easily",
+          "translation_nl": "vloeiend",
+          "example": "Practising with international guests every day helped Floor become more fluent in English."
+        },
+        {
+          "word": "constructive",
+          "pos": "adj",
+          "definition_en": "intended to be helpful and lead to improvement rather than just criticising",
+          "translation_nl": "opbouwend / constructief",
+          "example": "Good teammates give constructive suggestions instead of simply pointing out errors."
+        },
+        {
+          "word": "briefly",
+          "pos": "adv",
+          "definition_en": "for a short time or using only a few words",
+          "translation_nl": "kort / beknopt",
+          "example": "Karim briefly introduced the new project schedule before handing out the folders."
+        },
+        {
+          "word": "whereas",
+          "pos": "conj",
+          "definition_en": "used to compare two contrasting facts or situations",
+          "translation_nl": "terwijl (tegenstelling)",
+          "example": "Anouk prefers face-to-face meetings, whereas Thijs likes written updates by email."
+        },
+        {
+          "word": "in touch",
+          "pos": "phrase",
+          "definition_en": "communicating regularly by speaking, messaging, or writing",
+          "translation_nl": "in contact",
+          "example": "Let's stay in touch after the internship finishes so we can share job tips."
+        },
+        {
+          "word": "reach an agreement",
+          "pos": "phrase",
+          "definition_en": "to arrive at a decision that all sides accept after discussion",
+          "translation_nl": "een akkoord bereiken",
+          "example": "After twenty minutes of discussion, both groups managed to reach an agreement on the budget."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1_v02_q1",
+          "type": "mcq",
+          "prompt": "Choose the best word to complete the sentence: 'Because of a ________ about the starting time, two students arrived an hour early.'",
+          "options": [
+            "A. compromise",
+            "B. feedback",
+            "C. agenda",
+            "D. misunderstanding"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "A 'misunderstanding' happens when people interpret information differently and get confused."
+        },
+        {
+          "id": "b1_v02_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 2: 'Please ________ (starts with 's' — state only the main points of) the two-page article in four clear sentences.'",
+          "points": 1,
+          "answer": "summarise",
+          "accepted_answers": [
+            "summarize"
+          ],
+          "explanation": "'Summarise' (British English spelling) means to present only the key points briefly."
+        },
+        {
+          "id": "b1_v02_q3",
+          "type": "mcq",
+          "prompt": "Which sentence uses 'constructive' accurately?",
+          "options": [
+            "A. Her constructive review pointed out two strengths and one clear tip for next time.",
+            "B. He gave constructive silence by refusing to answer any questions.",
+            "C. The constructive meeting lasted four hours without a single decision.",
+            "D. Our team had a constructive delay because the train broke down."
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "'Constructive' feedback is supportive, specific, and designed to help someone improve."
+        },
+        {
+          "id": "b1_v02_q4",
+          "type": "true_false",
+          "prompt": "True or False: 'Whereas' is a conjunction used to show a contrast between two facts or preferences.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "'Whereas' introduces a contrast, e.g. 'Team A finished early, whereas Team B needed extra time.'"
+        },
+        {
+          "id": "b1_v02_q5",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 2: 'If you are unsure about an instruction, politely ask your colleague to ________ (starts with 'c' — make clearer) it.'",
+          "points": 1,
+          "answer": "clarify",
+          "explanation": "'Clarify' means to explain something more clearly so there is no confusion."
+        }
+      ]
+    },
+    {
+      "id": "b1_v03",
+      "part": "P1",
+      "unit_number": 3,
+      "theme": "Everyday Technology & Digital Tools",
+      "words": [
+        {
+          "word": "software",
+          "pos": "noun",
+          "definition_en": "the programmes and operating applications that run on a computer or device",
+          "translation_nl": "software / programmatuur",
+          "example": "Our college installed free editing software on every classroom desktop."
+        },
+        {
+          "word": "attachment",
+          "pos": "noun",
+          "definition_en": "a digital file, such as a PDF or photo, sent together with an email",
+          "translation_nl": "bijlage (bij een e-mail)",
+          "example": "I forgot to add the CV as an attachment, so I had to send a second email."
+        },
+        {
+          "word": "backup",
+          "pos": "noun",
+          "definition_en": "an extra copy of important digital files stored safely in case the original is lost",
+          "translation_nl": "reservekopie / back-up",
+          "example": "Always save a backup of your portfolio project on a secure cloud drive."
+        },
+        {
+          "word": "password",
+          "pos": "noun",
+          "definition_en": "a secret series of letters, numbers, and symbols used to unlock an account",
+          "translation_nl": "wachtwoord",
+          "example": "For better security, choose a unique password for each school and work account."
+        },
+        {
+          "word": "privacy",
+          "pos": "noun",
+          "definition_en": "the right to keep personal information and private activities protected from others",
+          "translation_nl": "privacy / persoonlijke levenssfeer",
+          "example": "Review your social media privacy settings so strangers cannot view your home address."
+        },
+        {
+          "word": "notification",
+          "pos": "noun",
+          "definition_en": "an alert or short message shown on a screen to inform you of new activity",
+          "translation_nl": "melding / notificatie",
+          "example": "Milan turns off every phone notification while studying so he can concentrate properly."
+        },
+        {
+          "word": "install",
+          "pos": "verb",
+          "definition_en": "to set up a new programme, app, or piece of equipment so it is ready to use",
+          "translation_nl": "installeren",
+          "example": "The IT assistant helped us install the timetable app on our tablets."
+        },
+        {
+          "word": "update",
+          "pos": "verb",
+          "definition_en": "to bring software, a device, or information to its newest version",
+          "translation_nl": "bijwerken / updaten",
+          "example": "Remember to update your laptop regularly to fix security weaknesses."
+        },
+        {
+          "word": "upload",
+          "pos": "verb",
+          "definition_en": "to copy or transfer a file from your device onto a website or online platform",
+          "translation_nl": "uploaden",
+          "example": "Students must upload their presentation slides to the learning portal before nine o'clock."
+        },
+        {
+          "word": "troubleshoot",
+          "pos": "verb",
+          "definition_en": "to find the cause of a technical fault and repair or solve it step by step",
+          "translation_nl": "storingen opsporen en oplossen",
+          "example": "Sofia learnt how to troubleshoot common printer errors during her IT placement."
+        },
+        {
+          "word": "wireless",
+          "pos": "adj",
+          "definition_en": "connecting or transmitting signals without needing physical cables",
+          "translation_nl": "draadloos",
+          "example": "The study lounge offers fast wireless internet for all students and visitors."
+        },
+        {
+          "word": "compatible",
+          "pos": "adj",
+          "definition_en": "able to work together smoothly without technical errors or conflicts",
+          "translation_nl": "compatibel / onderling bruikbaar",
+          "example": "Check whether the new charging cable is compatible with your phone model before buying it."
+        },
+        {
+          "word": "automatically",
+          "pos": "adv",
+          "definition_en": "happening by itself through a programmed setting without human effort",
+          "translation_nl": "automatisch",
+          "example": "This online document editor saves your changes automatically every thirty seconds."
+        },
+        {
+          "word": "log out",
+          "pos": "phrase",
+          "definition_en": "to end a session on a computer or website so another user cannot access your account",
+          "translation_nl": "uitloggen",
+          "example": "Always log out of your student email when you finish using a shared library computer."
+        },
+        {
+          "word": "out of order",
+          "pos": "phrase",
+          "definition_en": "not working properly at the moment; broken or under repair",
+          "translation_nl": "buiten gebruik / defect",
+          "example": "The photocopier on the second floor is out of order, so we printed our handouts downstairs."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1_v03_q1",
+          "type": "mcq",
+          "prompt": "Choose the best word to complete the sentence: 'Before you buy that microphone, check if it is ________ with your laptop.'",
+          "options": [
+            "A. wireless",
+            "B. privacy",
+            "C. compatible",
+            "D. attachment"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "'Compatible' means two devices or programmes can work together without technical problems."
+        },
+        {
+          "id": "b1_v03_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 3: 'Ruben saved a ________ (starts with 'b' — spare copy of important digital files) of his assignment on an external drive.'",
+          "points": 1,
+          "answer": "backup",
+          "accepted_answers": [
+            "back-up"
+          ],
+          "explanation": "A 'backup' is an extra copy of files kept in case the original is damaged or lost."
+        },
+        {
+          "id": "b1_v03_q3",
+          "type": "mcq",
+          "prompt": "What should you do when you finish working on a public library computer?",
+          "options": [
+            "A. Log out of every account you opened.",
+            "B. Leave your password written on a sticky note.",
+            "C. Turn off the backup folder for other users.",
+            "D. Share your privacy settings with strangers."
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "To 'log out' ends your session so nobody else can access your personal accounts."
+        },
+        {
+          "id": "b1_v03_q4",
+          "type": "true_false",
+          "prompt": "True or False: If a ticket machine is 'out of order', it is working faster than normal.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "'Out of order' means a machine or device is broken and cannot be used."
+        },
+        {
+          "id": "b1_v03_q5",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 3: 'The IT helpdesk showed me how to ________ (starts with 't' — find and solve technical faults) the audio problem.'",
+          "points": 1,
+          "answer": "troubleshoot",
+          "explanation": "'Troubleshoot' means to systematically locate and solve a technical problem."
+        }
+      ]
+    },
+    {
+      "id": "b1_v04",
+      "part": "P1",
+      "unit_number": 4,
+      "theme": "Personal Finance & Smart Consumer Choices",
+      "words": [
+        {
+          "word": "budget",
+          "pos": "noun",
+          "definition_en": "a plan showing how much money you have and how you will spend it over a period",
+          "translation_nl": "budget / begroting",
+          "example": "Priya keeps a simple monthly budget in a spreadsheet so she never overspends on groceries."
+        },
+        {
+          "word": "expense",
+          "pos": "noun",
+          "definition_en": "an amount of money that you have to spend on a particular item or service",
+          "translation_nl": "uitgave / kostenpost",
+          "example": "Rent is usually the biggest monthly expense for students living away from home."
+        },
+        {
+          "word": "income",
+          "pos": "noun",
+          "definition_en": "the money a person earns regularly from work, allowances, or business",
+          "translation_nl": "inkomen",
+          "example": "Lucas tracks his part-time job income carefully before committing to any new monthly costs."
+        },
+        {
+          "word": "savings",
+          "pos": "noun",
+          "definition_en": "money that you have set aside in a bank account for future needs or emergencies",
+          "translation_nl": "spaargeld",
+          "example": "Setting aside twenty euros every week slowly builds reliable emergency savings."
+        },
+        {
+          "word": "receipt",
+          "pos": "noun",
+          "definition_en": "a printed or digital document proving that you have paid for goods or services",
+          "translation_nl": "kassabon / betalingsbewijs",
+          "example": "Keep the receipt in your wallet in case you need to return the jacket."
+        },
+        {
+          "word": "refund",
+          "pos": "noun",
+          "definition_en": "money paid back to a customer when an item is returned or a service is cancelled",
+          "translation_nl": "terugbetaling",
+          "example": "Because the headphones arrived damaged, the online shop offered a full refund."
+        },
+        {
+          "word": "discount",
+          "pos": "noun",
+          "definition_en": "a reduction in the usual price of a product or ticket",
+          "translation_nl": "korting",
+          "example": "Showing a valid student card gives you a fifteen per cent discount at the local bookshop."
+        },
+        {
+          "word": "subscription",
+          "pos": "noun",
+          "definition_en": "an arrangement to pay regularly for ongoing access to a service, app, or magazine",
+          "translation_nl": "abonnement",
+          "example": "Eva cancelled two streaming subscriptions she rarely used to save twenty-five euros a month."
+        },
+        {
+          "word": "guarantee",
+          "pos": "noun",
+          "definition_en": "a written promise from a seller or manufacturer to repair or replace a faulty product",
+          "translation_nl": "garantie",
+          "example": "This refurbished laptop comes with a two-year guarantee covering battery and screen faults."
+        },
+        {
+          "word": "bargain",
+          "pos": "noun",
+          "definition_en": "something bought for a much lower price than its normal value",
+          "translation_nl": "koopje",
+          "example": "Finding a nearly new winter coat at the charity shop for twelve euros was a real bargain."
+        },
+        {
+          "word": "afford",
+          "pos": "verb",
+          "definition_en": "to have enough money to buy or pay for something without financial trouble",
+          "translation_nl": "zich kunnen veroorloven",
+          "example": "With my current part-time wages, I cannot afford a brand-new electric bicycle yet."
+        },
+        {
+          "word": "compare",
+          "pos": "verb",
+          "definition_en": "to examine two or more products or prices to notice similarities and differences",
+          "translation_nl": "vergelijken",
+          "example": "Smart shoppers always compare energy contracts before signing up for a full year."
+        },
+        {
+          "word": "reasonable",
+          "pos": "adj",
+          "definition_en": "fair, sensible, and not too expensive for the quality offered",
+          "translation_nl": "redelijk / schappelijk",
+          "example": "Forty euros for a complete bicycle service and new brake pads is a very reasonable price."
+        },
+        {
+          "word": "in advance",
+          "pos": "phrase",
+          "definition_en": "before a particular time, deadline, or planned event happens",
+          "translation_nl": "vooraf / van tevoren",
+          "example": "Booking train tickets three weeks in advance is often much cheaper than paying on the day."
+        },
+        {
+          "word": "value for money",
+          "pos": "phrase",
+          "definition_en": "good quality or usefulness compared with the price you pay",
+          "translation_nl": "waar voor je geld",
+          "example": "The college canteen's hot lunch deal is great value for money for hungry students."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1_v04_q1",
+          "type": "mcq",
+          "prompt": "Choose the best word to complete the sentence: 'Samira returned the faulty toaster and received a full ________ within three days.'",
+          "options": [
+            "A. budget",
+            "B. bargain",
+            "C. subscription",
+            "D. refund"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "A 'refund' is money returned to a customer when goods are faulty or sent back."
+        },
+        {
+          "id": "b1_v04_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 4: 'You must show the paper or digital ________ (starts with 'r' — proof of payment) if you want to exchange these shoes.'",
+          "points": 1,
+          "answer": "receipt",
+          "explanation": "A 'receipt' is proof that you paid for an item (note the silent 'p' in spelling)."
+        },
+        {
+          "id": "b1_v04_q3",
+          "type": "mcq",
+          "prompt": "Which sentence uses 'afford' correctly?",
+          "options": [
+            "A. I cannot afford to eat out every evening while I am saving for my driving lessons.",
+            "B. The shop assistant afforded me a twenty per cent discount at the till.",
+            "C. We decided to afford two different phone plans on a comparison website.",
+            "D. Her monthly afford includes rent, food, and bus tickets."
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "'Afford' is a verb meaning to have enough money to pay for something."
+        },
+        {
+          "id": "b1_v04_q4",
+          "type": "true_false",
+          "prompt": "True or False: Paying 'in advance' means paying several weeks after you have already used a service.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "'In advance' means beforehand — before the event or service takes place."
+        },
+        {
+          "id": "b1_v04_q5",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 4: 'Omar cancelled his unused gym ________ (starts with 's' — regular paid membership/service) to cut his monthly expenses.'",
+          "points": 1,
+          "answer": "subscription",
+          "explanation": "A 'subscription' is a recurring payment arrangement for ongoing access to a service."
+        }
+      ]
+    },
+    {
+      "id": "b1_v05",
+      "part": "P1",
+      "unit_number": 5,
+      "theme": "Health, Fitness & Daily Routines",
+      "words": [
+        {
+          "word": "wellbeing",
+          "pos": "noun",
+          "definition_en": "the general state of feeling healthy, comfortable, and mentally balanced",
+          "translation_nl": "welzijn",
+          "example": "Getting enough sleep and taking short breaks are essential for student wellbeing."
+        },
+        {
+          "word": "stamina",
+          "pos": "noun",
+          "definition_en": "the physical or mental strength to keep doing an effortful activity for a long time",
+          "translation_nl": "uithoudingsvermogen",
+          "example": "Cycling twenty kilometres to college three times a week quickly improved Jonas's stamina."
+        },
+        {
+          "word": "posture",
+          "pos": "noun",
+          "definition_en": "the position in which you hold your back, shoulders, and neck when sitting or standing",
+          "translation_nl": "lichaamshouding",
+          "example": "Adjusting your chair height protects your back and encourages healthy posture."
+        },
+        {
+          "word": "symptom",
+          "pos": "noun",
+          "definition_en": "a physical or mental sign showing that someone may have an illness or health issue",
+          "translation_nl": "symptoom / ziekteverschijnsel",
+          "example": "A persistent dry cough and high temperature can be symptoms of seasonal flu."
+        },
+        {
+          "word": "prescription",
+          "pos": "noun",
+          "definition_en": "a written order from a doctor allowing a chemist to give you specific medicine",
+          "translation_nl": "doktersrecept",
+          "example": "You need a doctor's prescription to collect those allergy tablets from the pharmacy."
+        },
+        {
+          "word": "exhausted",
+          "pos": "adj",
+          "definition_en": "extremely tired after heavy physical or mental effort",
+          "translation_nl": "uitgeput / doodmoe",
+          "example": "After working a double shift at the sports centre, Maya felt completely exhausted."
+        },
+        {
+          "word": "balanced",
+          "pos": "adj",
+          "definition_en": "containing sensible proportions of different healthy elements, without extremes",
+          "translation_nl": "evenwichtig / uitgebalanceerd",
+          "example": "A balanced daily routine includes study time, movement, social contact, and rest."
+        },
+        {
+          "word": "energetic",
+          "pos": "adj",
+          "definition_en": "full of physical energy, enthusiasm, and readiness to be active",
+          "translation_nl": "energiek",
+          "example": "A brisk fifteen-minute walk at lunchtime makes me feel far more energetic in the afternoon."
+        },
+        {
+          "word": "recover",
+          "pos": "verb",
+          "definition_en": "to return to normal health and strength after an illness, injury, or tiring period",
+          "translation_nl": "herstellen",
+          "example": "It took Henrik almost two weeks to recover fully from his ankle sprain."
+        },
+        {
+          "word": "stretch",
+          "pos": "verb",
+          "definition_en": "to extend your muscles and limbs gently to improve flexibility and avoid stiffness",
+          "translation_nl": "rekken en strekken",
+          "example": "Warehouse trainees are advised to stretch their shoulders and legs before lifting crates."
+        },
+        {
+          "word": "prevent",
+          "pos": "verb",
+          "definition_en": "to stop something unwanted or harmful from happening in the first place",
+          "translation_nl": "voorkomen",
+          "example": "Drinking enough water throughout the day helps prevent afternoon headaches."
+        },
+        {
+          "word": "regularly",
+          "pos": "adv",
+          "definition_en": "often and at steady, repeated intervals such as every day or every week",
+          "translation_nl": "regelmatig",
+          "example": "Students who exercise regularly often report sleeping much more deeply at night."
+        },
+        {
+          "word": "gradually",
+          "pos": "adv",
+          "definition_en": "slowly and step by step over a period of time rather than all at once",
+          "translation_nl": "geleidelijk",
+          "example": "Beginners should increase their running distance gradually to avoid knee injuries."
+        },
+        {
+          "word": "cut down on",
+          "pos": "phrase",
+          "definition_en": "to reduce the amount of something unhealthy or excessive that you consume or do",
+          "translation_nl": "minderen met",
+          "example": "Chloe decided to cut down on sugary energy drinks during exam week."
+        },
+        {
+          "word": "keep fit",
+          "pos": "phrase",
+          "definition_en": "to stay physically healthy and strong through regular exercise",
+          "translation_nl": "fit blijven",
+          "example": "Playing indoor football on Thursday evenings is a fun way to keep fit with classmates."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1_v05_q1",
+          "type": "mcq",
+          "prompt": "Choose the best word to complete the sentence: 'Sitting hunched over a laptop all day can cause bad ________ and neck pain.'",
+          "options": [
+            "A. stamina",
+            "B. prescription",
+            "C. posture",
+            "D. symptom"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "'Posture' refers to how you hold your back, neck, and shoulders when sitting or standing."
+        },
+        {
+          "id": "b1_v05_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 5: 'The physiotherapist told Liam to build up his training speed ________ (starts with 'g' — slowly, step by step) over four weeks.'",
+          "points": 1,
+          "answer": "gradually",
+          "explanation": "'Gradually' means slowly and in small stages rather than suddenly."
+        },
+        {
+          "id": "b1_v05_q3",
+          "type": "mcq",
+          "prompt": "What does 'cut down on' mean in the sentence: 'My doctor advised me to cut down on caffeine after four o'clock'?",
+          "options": [
+            "A. Buy a more expensive brand of coffee.",
+            "B. Mix caffeine with extra sugar.",
+            "C. Start drinking caffeine every morning.",
+            "D. Reduce the amount of caffeine you drink."
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "The phrasal verb 'cut down on' means to reduce your intake or use of something."
+        },
+        {
+          "id": "b1_v05_q4",
+          "type": "true_false",
+          "prompt": "True or False: Someone who feels 'exhausted' has plenty of extra energy and wants to run a marathon.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "'Exhausted' means extremely tired — the opposite of 'energetic'."
+        },
+        {
+          "id": "b1_v05_q5",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 5: 'Good handwashing habits help ________ (starts with 'p' — stop from happening) the spread of colds in winter.'",
+          "points": 1,
+          "answer": "prevent",
+          "explanation": "'Prevent' means to stop something negative from occurring."
+        }
+      ]
+    },
+    {
+      "id": "b1_v06",
+      "part": "P2",
+      "unit_number": 6,
+      "theme": "Travel, Transport & Booking Arrangements",
+      "words": [
+        {
+          "word": "itinerary",
+          "pos": "noun",
+          "definition_en": "a detailed written plan of a journey, including routes, dates, and stops",
+          "translation_nl": "reisschema / reisplan",
+          "example": "Our college trip leader emailed the full four-day itinerary before we left for London."
+        },
+        {
+          "word": "departure",
+          "pos": "noun",
+          "definition_en": "the act or scheduled time of leaving a station, airport, or port to begin a journey",
+          "translation_nl": "vertrek",
+          "example": "Passengers are advised to arrive at the terminal at least two hours before departure."
+        },
+        {
+          "word": "destination",
+          "pos": "noun",
+          "definition_en": "the place to which a person, vehicle, or parcel is travelling",
+          "translation_nl": "bestemming",
+          "example": "Ghent has become a popular weekend destination for Dutch students travelling by train."
+        },
+        {
+          "word": "luggage",
+          "pos": "noun",
+          "definition_en": "suitcases, backpacks, and bags that you carry with you while travelling",
+          "translation_nl": "bagage",
+          "example": "Please label all pieces of luggage clearly with your name and mobile number."
+        },
+        {
+          "word": "accommodation",
+          "pos": "noun",
+          "definition_en": "a place such as a hotel, hostel, or flat where travellers can stay temporarily",
+          "translation_nl": "accommodatie / verblijfplaats",
+          "example": "Finding affordable student accommodation near the city centre takes careful planning."
+        },
+        {
+          "word": "commute",
+          "pos": "verb",
+          "definition_en": "to travel regularly between your home and your place of work or study",
+          "translation_nl": "forenzen / dagelijks reizen naar werk of school",
+          "example": "Owen commutes forty minutes by regional train from Zwolle to his placement company."
+        },
+        {
+          "word": "delay",
+          "pos": "noun",
+          "definition_en": "a period of waiting when a train, flight, or service starts later than planned",
+          "translation_nl": "vertraging",
+          "example": "Heavy autumn storms caused a twenty-minute delay on the intercity line to Utrecht."
+        },
+        {
+          "word": "platform",
+          "pos": "noun",
+          "definition_en": "the raised area beside railway tracks where passengers get on and off trains",
+          "translation_nl": "perron",
+          "example": "Check the digital departure board because our train has moved to platform six."
+        },
+        {
+          "word": "reserve",
+          "pos": "verb",
+          "definition_en": "to arrange in advance for a seat, room, or ticket to be kept specially for you",
+          "translation_nl": "reserveren",
+          "example": "We should reserve seats on the Eurostar early if we want to sit together."
+        },
+        {
+          "word": "cancel",
+          "pos": "verb",
+          "definition_en": "to decide officially that a booked trip, ticket, or appointment will not take place",
+          "translation_nl": "annuleren",
+          "example": "Freya had to cancel her hostel booking when her work placement dates changed."
+        },
+        {
+          "word": "confirm",
+          "pos": "verb",
+          "definition_en": "to state officially that a booking, time, or arrangement is definite",
+          "translation_nl": "bevestigen",
+          "example": "The guesthouse sent an email to confirm our check-in time and breakfast preference."
+        },
+        {
+          "word": "convenient",
+          "pos": "adj",
+          "definition_en": "easy to use, well located, or suitable for your plans and schedule",
+          "translation_nl": "handig / gunstig gelegen",
+          "example": "Staying five minutes from the main station was extremely convenient for our day trips."
+        },
+        {
+          "word": "direct",
+          "pos": "adj",
+          "definition_en": "going straight to a destination without stopping to change trains or planes",
+          "translation_nl": "rechtstreeks",
+          "example": "There is a direct coach from Rotterdam to Antwerp every hour on weekdays."
+        },
+        {
+          "word": "on board",
+          "pos": "phrase",
+          "definition_en": "inside or travelling on a train, ship, coach, or aircraft",
+          "translation_nl": "aan boord",
+          "example": "Hot drinks and light snacks are available on board the ferry to Harwich."
+        },
+        {
+          "word": "check in",
+          "pos": "phrase",
+          "definition_en": "to register your arrival at a hotel reception desk or airport counter",
+          "translation_nl": "inchecken / zich aanmelden",
+          "example": "Guests can check in from three o'clock, or leave their bags in the storage room earlier."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1_v06_q1",
+          "type": "mcq",
+          "prompt": "Choose the best word to complete the sentence: 'The hotel asked us to ________ our reservation by email before Friday evening.'",
+          "options": [
+            "A. commute",
+            "B. confirm",
+            "C. delay",
+            "D. platform"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "'Confirm' means to officially verify that a booking or arrangement is definite."
+        },
+        {
+          "id": "b1_v06_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 6: 'Tom has to ________ (starts with 'c' — travel regularly between home and work or college) for forty minutes each morning.'",
+          "points": 1,
+          "answer": "commute",
+          "explanation": "'Commute' is a verb meaning to travel regularly between home and school or work."
+        },
+        {
+          "id": "b1_v06_q3",
+          "type": "mcq",
+          "prompt": "What is an 'itinerary'?",
+          "options": [
+            "A. A fine you pay if you forget to buy a bus ticket.",
+            "B. The weight limit for hand luggage on an aircraft.",
+            "C. A quiet carriage reserved for business passengers.",
+            "D. A detailed plan showing the schedule and stops of a trip."
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "An 'itinerary' is a structured schedule of routes, times, and visits during a journey."
+        },
+        {
+          "id": "b1_v06_q4",
+          "type": "true_false",
+          "prompt": "True or False: A 'direct' train requires you to change trains at least twice before reaching your destination.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "A 'direct' service travels straight to your destination with no transfers."
+        },
+        {
+          "id": "b1_v06_q5",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 6: 'We booked clean, budget-friendly ________ (starts with 'a' — a place to stay while travelling) just ten minutes from the museum district.'",
+          "points": 1,
+          "answer": "accommodation",
+          "explanation": "'Accommodation' refers to hotels, hostels, flats, or rooms where travellers stay (note the double 'c' and double 'm')."
+        }
+      ]
+    },
+    {
+      "id": "b1_v07",
+      "part": "P2",
+      "unit_number": 7,
+      "theme": "Customer Service & Problem-Solving",
+      "words": [
+        {
+          "word": "complaint",
+          "pos": "noun",
+          "definition_en": "a spoken or written statement expressing unhappiness about a product or service",
+          "translation_nl": "klacht",
+          "example": "Hannah listened calmly while the guest explained his complaint about the noisy air conditioning."
+        },
+        {
+          "word": "enquiry",
+          "pos": "noun",
+          "definition_en": "a formal or polite question asking for information about a product or service",
+          "translation_nl": "vraag / informatieverzoek",
+          "example": "Our reception desk replies to every booking enquiry within one working day."
+        },
+        {
+          "word": "solution",
+          "pos": "noun",
+          "definition_en": "a practical answer or action that fixes a problem",
+          "translation_nl": "oplossing",
+          "example": "Instead of making excuses, good customer service focuses on finding a fair solution."
+        },
+        {
+          "word": "compensation",
+          "pos": "noun",
+          "definition_en": "money or a benefit offered to make up for inconvenience, loss, or poor service",
+          "translation_nl": "compensatie / schadevergoeding",
+          "example": "Passengers whose train was cancelled received partial compensation for their ticket."
+        },
+        {
+          "word": "voucher",
+          "pos": "noun",
+          "definition_en": "a printed or digital coupon that can be exchanged for goods, discounts, or services",
+          "translation_nl": "tegoedbon / waardebon",
+          "example": "The café manager offered a ten-euro voucher to apologise for the long waiting time."
+        },
+        {
+          "word": "apologise",
+          "pos": "verb",
+          "definition_en": "to say sorry politely for a mistake, delay, or inconvenience",
+          "translation_nl": "zijn excuses aanbieden",
+          "example": "Always apologise sincerely first before explaining how you will fix the order."
+        },
+        {
+          "word": "assist",
+          "pos": "verb",
+          "definition_en": "to help a customer, visitor, or colleague in a polite and professional way",
+          "translation_nl": "helpen / bijstaan",
+          "example": "Good morning — how may I assist you with your parcel delivery today?"
+        },
+        {
+          "word": "resolve",
+          "pos": "verb",
+          "definition_en": "to bring a problem, dispute, or issue to a satisfactory end",
+          "translation_nl": "oplossen (een probleem of conflict)",
+          "example": "The support advisor managed to resolve the billing error in less than ten minutes."
+        },
+        {
+          "word": "replace",
+          "pos": "verb",
+          "definition_en": "to provide a new, working item in place of one that is damaged or missing",
+          "translation_nl": "vervangen",
+          "example": "The electronics store promised to replace the cracked charger free of charge."
+        },
+        {
+          "word": "polite",
+          "pos": "adj",
+          "definition_en": "showing respect, good manners, and calm consideration towards others",
+          "translation_nl": "beleefd",
+          "example": "Staying polite even when a customer feels frustrated is a core hospitality skill."
+        },
+        {
+          "word": "patient",
+          "pos": "adj",
+          "definition_en": "able to stay calm and understanding without getting annoyed during delays or difficulties",
+          "translation_nl": "geduldig",
+          "example": "Thank you for being so patient while our team checked the warehouse stock."
+        },
+        {
+          "word": "dissatisfied",
+          "pos": "adj",
+          "definition_en": "not pleased or happy with the quality of a product, service, or outcome",
+          "translation_nl": "ontevreden",
+          "example": "If a client is dissatisfied with the repair, we inspect the bicycle again immediately."
+        },
+        {
+          "word": "promptly",
+          "pos": "adv",
+          "definition_en": "quickly and without unnecessary delay",
+          "translation_nl": "direct / zonder uitstel",
+          "example": "Answering emails promptly shows clients that their business matters to you."
+        },
+        {
+          "word": "deal with",
+          "pos": "phrase",
+          "definition_en": "to handle or take practical action regarding a task, customer, or problem",
+          "translation_nl": "afhandelen / omgaan met",
+          "example": "During my retail placement, I learnt how to deal with returns calmly and accurately."
+        },
+        {
+          "word": "look into",
+          "pos": "phrase",
+          "definition_en": "to investigate the facts of a situation in order to find out what happened",
+          "translation_nl": "onderzoeken / uitzoeken",
+          "example": "I will look into the missing invoice right away and call you back before noon."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1_v07_q1",
+          "type": "mcq",
+          "prompt": "Choose the best word to complete the sentence: 'A customer sent an ________ asking whether the workshop is open on Saturday afternoons.'",
+          "options": [
+            "A. voucher",
+            "B. enquiry",
+            "C. compensation",
+            "D. complaint"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "An 'enquiry' (British English spelling) is a polite request for information."
+        },
+        {
+          "id": "b1_v07_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 7: 'We are very sorry for the mistake; we will ________ (starts with 'r' — provide a new item in place of a faulty one) the broken lamp tomorrow.'",
+          "points": 1,
+          "answer": "replace",
+          "explanation": "'Replace' means to give a new, working item instead of a faulty or damaged one."
+        },
+        {
+          "id": "b1_v07_q3",
+          "type": "mcq",
+          "prompt": "What does an advisor mean when they say: 'I will look into this matter and email you this afternoon'?",
+          "options": [
+            "A. They will investigate the details to find out what happened.",
+            "B. They are refusing to answer the customer's question.",
+            "C. They are closing the customer's account immediately.",
+            "D. They want the customer to pay an extra service fee."
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "The phrasal verb 'look into' means to check or investigate a problem carefully."
+        },
+        {
+          "id": "b1_v07_q4",
+          "type": "true_false",
+          "prompt": "True or False: Replying 'promptly' means taking two or three weeks to answer a customer's message.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "'Promptly' means responding quickly and without unnecessary delay."
+        },
+        {
+          "id": "b1_v07_q5",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 7: 'When a delivery arrives late, staff should ________ (starts with 'a' — say sorry politely) to the customer straight away.'",
+          "points": 1,
+          "answer": "apologise",
+          "accepted_answers": [
+            "apologize"
+          ],
+          "explanation": "'Apologise' (British English spelling) means to express regret politely for an error or inconvenience."
+        }
+      ]
+    },
+    {
+      "id": "b1_v08",
+      "part": "P2",
+      "unit_number": 8,
+      "theme": "Housing, Living Independently & Neighbourhoods",
+      "words": [
+        {
+          "word": "tenant",
+          "pos": "noun",
+          "definition_en": "a person who pays rent to live in a room, flat, or house owned by someone else",
+          "translation_nl": "huurder",
+          "example": "Every tenant in the building receives a key to the shared bicycle shed."
+        },
+        {
+          "word": "landlord",
+          "pos": "noun",
+          "definition_en": "the person or housing company that owns a property and rents it out",
+          "translation_nl": "verhuurder / huisbaas",
+          "example": "When the kitchen tap began leaking, Sanne contacted her landlord immediately."
+        },
+        {
+          "word": "deposit",
+          "pos": "noun",
+          "definition_en": "a sum of money paid when renting a property, returned if it is left in good condition",
+          "translation_nl": "borg",
+          "example": "Before collecting the keys, we had to pay one month's rent plus a security deposit."
+        },
+        {
+          "word": "utilities",
+          "pos": "noun",
+          "definition_en": "essential home services such as electricity, gas, water, and heating",
+          "translation_nl": "nutsvoorzieningen (gas, water, licht)",
+          "example": "Check whether utilities are included in the monthly rent before signing a contract."
+        },
+        {
+          "word": "neighbourhood",
+          "pos": "noun",
+          "definition_en": "the local residential area and community around where someone lives",
+          "translation_nl": "buurt / wijk",
+          "example": "Our neighbourhood has a weekly street market, two parks, and safe cycle paths."
+        },
+        {
+          "word": "suburb",
+          "pos": "noun",
+          "definition_en": "a quieter residential district located on the outer edge of a large town or city",
+          "translation_nl": "buitenwijk / voorstad",
+          "example": "Renting a flat in a green suburb is often cheaper than living right in the city centre."
+        },
+        {
+          "word": "spacious",
+          "pos": "adj",
+          "definition_en": "having plenty of open room and comfortable space to move around",
+          "translation_nl": "ruim",
+          "example": "Although the bedroom is small, the shared kitchen is bright and surprisingly spacious."
+        },
+        {
+          "word": "furnished",
+          "pos": "adj",
+          "definition_en": "already provided with essential furniture such as a bed, table, and wardrobe",
+          "translation_nl": "gemeubileerd",
+          "example": "Exchange students usually prefer a furnished room so they do not have to buy sofas."
+        },
+        {
+          "word": "cosy",
+          "pos": "adj",
+          "definition_en": "warm, comfortable, and welcoming, especially in a smaller room or home",
+          "translation_nl": "gezellig / knus",
+          "example": "With warm lamps and a rug, Bram made his first student studio feel really cosy."
+        },
+        {
+          "word": "rent",
+          "pos": "verb",
+          "definition_en": "to pay a regular amount of money to live in or use a property owned by someone else",
+          "translation_nl": "huren",
+          "example": "Three classmates decided to rent a terraced house together near their college."
+        },
+        {
+          "word": "renovate",
+          "pos": "verb",
+          "definition_en": "to repair, modernise, and improve an older building or room",
+          "translation_nl": "renoveren / opknappen",
+          "example": "The housing association plans to renovate the insulation and windows next spring."
+        },
+        {
+          "word": "maintain",
+          "pos": "verb",
+          "definition_en": "to keep a home, garden, or piece of equipment in clean, good working condition",
+          "translation_nl": "onderhouden",
+          "example": "Housemates take turns each week to clean the hallway and maintain the small courtyard."
+        },
+        {
+          "word": "nearby",
+          "pos": "adv",
+          "definition_en": "a short distance away; close to where you are",
+          "translation_nl": "vlakbij / in de buurt",
+          "example": "There is a late-opening supermarket nearby, which is helpful after evening classes."
+        },
+        {
+          "word": "move in",
+          "pos": "phrase",
+          "definition_en": "to start living in a new house, flat, or room and bring your belongings there",
+          "translation_nl": "intrekken / de woning betrekken",
+          "example": "Daan's parents helped him carry his desk upstairs on the day he could move in."
+        },
+        {
+          "word": "get along with",
+          "pos": "phrase",
+          "definition_en": "to have a friendly, easy relationship with someone",
+          "translation_nl": "goed kunnen opschieten met",
+          "example": "Living in shared housing is much more enjoyable when you get along with your flatmates."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1_v08_q1",
+          "type": "mcq",
+          "prompt": "Choose the best word to complete the sentence: 'The monthly rent is five hundred euros, excluding ________ such as water, gas, and electricity.'",
+          "options": [
+            "A. tenants",
+            "B. suburbs",
+            "C. utilities",
+            "D. deposits"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "'Utilities' are essential household services like electricity, water, and gas."
+        },
+        {
+          "id": "b1_v08_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 8: 'When Lotte left the flat spotless at the end of her contract, the landlord returned her full ________ (starts with 'd' — security money paid at the start of a rental).'",
+          "points": 1,
+          "answer": "deposit",
+          "explanation": "A 'deposit' is the refundable security sum paid before moving into a rented property."
+        },
+        {
+          "id": "b1_v08_q3",
+          "type": "mcq",
+          "prompt": "What does a 'furnished' studio flat include?",
+          "options": [
+            "A. Only bare concrete floors and empty rooms.",
+            "B. A private swimming pool in the suburb.",
+            "C. Free train tickets to the nearest city centre.",
+            "D. Basic furniture like a bed, desk, chairs, and cupboard."
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "'Furnished' means the property already comes with essential furniture."
+        },
+        {
+          "id": "b1_v08_q4",
+          "type": "true_false",
+          "prompt": "True or False: A 'tenant' is the person who owns the apartment building and collects rent from residents.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "The 'landlord' owns the property and collects rent; the 'tenant' is the person who rents and lives in it."
+        },
+        {
+          "id": "b1_v08_q5",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 8: 'Our quiet ________ (starts with 'n' — local residential area; British spelling) has a friendly community garden and a bakery.'",
+          "points": 1,
+          "answer": "neighbourhood",
+          "accepted_answers": [
+            "neighborhood"
+          ],
+          "explanation": "'Neighbourhood' (British English spelling with '-our') is the local residential area where people live."
+        }
+      ]
+    },
+    {
+      "id": "b1_v09",
+      "part": "P2",
+      "unit_number": 9,
+      "theme": "Environment, Energy & Sustainable Living",
+      "words": [
+        {
+          "word": "renewable",
+          "pos": "adj",
+          "definition_en": "describing natural energy sources, like wind or sunlight, that do not run out",
+          "translation_nl": "hernieuwbaar",
+          "example": "Many new Dutch business parks run almost completely on renewable wind and solar power."
+        },
+        {
+          "word": "sustainable",
+          "pos": "adj",
+          "definition_en": "able to continue long term without harming the environment or exhausting natural resources",
+          "translation_nl": "duurzaam",
+          "example": "Choosing local seasonal produce is one simple step towards a more sustainable lifestyle."
+        },
+        {
+          "word": "emissions",
+          "pos": "noun",
+          "definition_en": "gases, especially carbon dioxide, released into the air by vehicles, factories, or heating",
+          "translation_nl": "uitstoot",
+          "example": "Switching delivery vans to electric models significantly lowers city-centre emissions."
+        },
+        {
+          "word": "pollution",
+          "pos": "noun",
+          "definition_en": "harmful waste or chemicals that damage air, rivers, seas, or soil",
+          "translation_nl": "vervuiling",
+          "example": "Volunteers spent Saturday morning clearing plastic pollution from the canal banks."
+        },
+        {
+          "word": "waste",
+          "pos": "noun",
+          "definition_en": "unwanted rubbish, leftover materials, or resources used carelessly without benefit",
+          "translation_nl": "afval / verspilling",
+          "example": "Our college canteen reduced food waste by offering smaller lunch portions on request."
+        },
+        {
+          "word": "packaging",
+          "pos": "noun",
+          "definition_en": "the cardboard, paper, or plastic wrapping used to protect goods for sale or transport",
+          "translation_nl": "verpakking / verpakkingsmateriaal",
+          "example": "Several supermarkets now sell loose vegetables to cut down on unnecessary plastic packaging."
+        },
+        {
+          "word": "climate",
+          "pos": "noun",
+          "definition_en": "the typical long-term weather pattern of a region or of the Earth as a whole",
+          "translation_nl": "klimaat",
+          "example": "Building greener roofs helps cities adapt to heavier rainfall caused by a changing climate."
+        },
+        {
+          "word": "recycle",
+          "pos": "verb",
+          "definition_en": "to sort and process used glass, paper, metal, or plastic so it can be made into new items",
+          "translation_nl": "recyclen / hergebruiken",
+          "example": "Every classroom has separate bins so students can easily recycle paper and plastic bottles."
+        },
+        {
+          "word": "reduce",
+          "pos": "verb",
+          "definition_en": "to make an amount, level, or size smaller than before",
+          "translation_nl": "verminderen",
+          "example": "Lowering the heating by just one degree can noticeably reduce winter energy bills."
+        },
+        {
+          "word": "conserve",
+          "pos": "verb",
+          "definition_en": "to protect and use water, energy, or natural habitats carefully without wasting them",
+          "translation_nl": "besparen / behouden",
+          "example": "Taking shorter showers is an easy daily habit to conserve clean drinking water."
+        },
+        {
+          "word": "generate",
+          "pos": "verb",
+          "definition_en": "to produce electricity, heat, or energy using a natural or mechanical process",
+          "translation_nl": "opwekken / produceren",
+          "example": "The solar panels on our sports hall roof generate enough electricity for all the lighting."
+        },
+        {
+          "word": "eco-friendly",
+          "pos": "adj",
+          "definition_en": "designed or made in a way that causes minimal harm to the natural environment",
+          "translation_nl": "milieuvriendelijk",
+          "example": "The cleaning team switched to eco-friendly detergents made from plant-based ingredients."
+        },
+        {
+          "word": "disposable",
+          "pos": "adj",
+          "definition_en": "intended to be used once or a few times and then thrown away",
+          "translation_nl": "wegwerp- / voor eenmalig gebruik",
+          "example": "Instead of disposable paper cups, our café now serves coffee in washable mugs."
+        },
+        {
+          "word": "instead of",
+          "pos": "prep",
+          "definition_en": "in place of another choice, person, or object",
+          "translation_nl": "in plaats van",
+          "example": "Amir cycles to work instead of driving whenever the weather is dry."
+        },
+        {
+          "word": "run out of",
+          "pos": "phrase",
+          "definition_en": "to finish all of a supply so that none is left",
+          "translation_nl": "opraken / door de voorraad heen raken",
+          "example": "If countries rely only on fossil fuels, they will eventually run out of affordable supplies."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1_v09_q1",
+          "type": "mcq",
+          "prompt": "Choose the best word to complete the sentence: 'Offshore wind turbines ________ clean electricity for hundreds of thousands of homes.'",
+          "options": [
+            "A. recycle",
+            "B. generate",
+            "C. conserve",
+            "D. reduce"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "'Generate' means to produce electrical power or energy."
+        },
+        {
+          "id": "b1_v09_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 9: 'Our workshop banned ________ (starts with 'd' — meant to be thrown away after one use) plastic stirrers and bought metal spoons.'",
+          "points": 1,
+          "answer": "disposable",
+          "explanation": "'Disposable' describes single-use items designed to be thrown away after use."
+        },
+        {
+          "id": "b1_v09_q3",
+          "type": "mcq",
+          "prompt": "Which sentence uses 'conserve' correctly?",
+          "options": [
+            "A. We turn off classroom screens at night to conserve electricity.",
+            "B. Heavy traffic conserves air pollution in busy shopping streets.",
+            "C. They conserved three bags of broken glass into the rubbish lorry.",
+            "D. Please conserve your plastic wrapper on the train seat."
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "'Conserve' means to save and protect valuable resources like energy or water."
+        },
+        {
+          "id": "b1_v09_q4",
+          "type": "true_false",
+          "prompt": "True or False: Solar and wind power are examples of 'renewable' energy sources.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "'Renewable' energy comes from natural sources that continuously replenish themselves."
+        },
+        {
+          "id": "b1_v09_q5",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 9: 'Bringing a reusable cloth bag helps cut down on plastic ________ (starts with 'p' — wrapping material around goods).'",
+          "points": 1,
+          "answer": "packaging",
+          "explanation": "'Packaging' is the material used to wrap or box products."
+        }
+      ]
+    },
+    {
+      "id": "b1_v10",
+      "part": "P2",
+      "unit_number": 10,
+      "theme": "Food, Hospitality & Nutrition",
+      "words": [
+        {
+          "word": "ingredient",
+          "pos": "noun",
+          "definition_en": "one of the individual food items combined to make a dish or recipe",
+          "translation_nl": "ingrediënt",
+          "example": "Fresh basil is the key ingredient that gives this tomato soup its bright flavour."
+        },
+        {
+          "word": "portion",
+          "pos": "noun",
+          "definition_en": "the amount of food served to one person as a meal or side dish",
+          "translation_nl": "portie",
+          "example": "Each lunch plate includes a generous portion of roasted seasonal vegetables."
+        },
+        {
+          "word": "cuisine",
+          "pos": "noun",
+          "definition_en": "a characteristic style of cooking from a particular country, region, or culture",
+          "translation_nl": "keuken / kookstijl",
+          "example": "Our hospitality class explored Mediterranean cuisine using olive oil, herbs, and pulses."
+        },
+        {
+          "word": "allergy",
+          "pos": "noun",
+          "definition_en": "a medical reaction in which eating or touching a certain food makes someone ill",
+          "translation_nl": "allergie",
+          "example": "Servers always ask guests if anyone at the table has a nut or gluten allergy."
+        },
+        {
+          "word": "nutritious",
+          "pos": "adj",
+          "definition_en": "full of vitamins, protein, and healthy substances that help your body stay strong",
+          "translation_nl": "voedzaam",
+          "example": "Oats topped with yoghurt and berries make a quick, nutritious breakfast before class."
+        },
+        {
+          "word": "freshly",
+          "pos": "adv",
+          "definition_en": "very recently prepared, baked, brewed, or picked",
+          "translation_nl": "vers / pas",
+          "example": "The bakery on the corner smells wonderful because its sourdough bread is freshly baked at dawn."
+        },
+        {
+          "word": "savoury",
+          "pos": "adj",
+          "definition_en": "having a salty, spicy, or herby flavour rather than being sweet",
+          "translation_nl": "hartig",
+          "example": "For the afternoon buffet, we prepared sweet fruit tarts as well as savoury spinach pastries."
+        },
+        {
+          "word": "vegetarian",
+          "pos": "adj",
+          "definition_en": "containing no meat or fish, prepared instead with plant foods, eggs, or dairy",
+          "translation_nl": "vegetarisch",
+          "example": "Over half of the catering menu consists of colourful vegetarian pasta and grain dishes."
+        },
+        {
+          "word": "beverages",
+          "pos": "noun",
+          "definition_en": "drinks of any kind, such as water, tea, coffee, or fruit juice (formal/hospitality term)",
+          "translation_nl": "dranken",
+          "example": "The conference price includes lunch and unlimited hot beverages throughout the day."
+        },
+        {
+          "word": "recommend",
+          "pos": "verb",
+          "definition_en": "to suggest a dish, drink, or place because you think someone will enjoy it",
+          "translation_nl": "aanbevelen",
+          "example": "Could you recommend a light starter that goes well with the grilled salmon?"
+        },
+        {
+          "word": "prepare",
+          "pos": "verb",
+          "definition_en": "to wash, chop, cook, and get food ready to be served",
+          "translation_nl": "bereiden",
+          "example": "Trainee chefs arrive early to prepare the sauces before the lunch rush begins."
+        },
+        {
+          "word": "serve",
+          "pos": "verb",
+          "definition_en": "to bring food or drinks to guests at a table or counter",
+          "translation_nl": "serveren / bedienen",
+          "example": "The training restaurant will serve a three-course autumn menu on Thursday evening."
+        },
+        {
+          "word": "garnish",
+          "pos": "verb",
+          "definition_en": "to decorate a finished dish with a small piece of herb, citrus, or sauce before serving",
+          "translation_nl": "garneren",
+          "example": "Tessa taught the first-year students to garnish the soup with toasted pumpkin seeds."
+        },
+        {
+          "word": "book a table",
+          "pos": "phrase",
+          "definition_en": "to reserve seating at a restaurant or café in advance",
+          "translation_nl": "een tafel reserveren",
+          "example": "The bistro is very popular on Friday nights, so we ought to book a table today."
+        },
+        {
+          "word": "dairy-free",
+          "pos": "adj",
+          "definition_en": "made without milk, butter, cream, yoghurt, or cheese",
+          "translation_nl": "zuivelvrij",
+          "example": "Our coffee bar keeps oat and soya milk on hand for guests who prefer dairy-free lattes."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1_v10_q1",
+          "type": "mcq",
+          "prompt": "Choose the best word to complete the sentence: 'Before ordering, please inform your waiter if you have any food ________.'",
+          "options": [
+            "A. cuisine",
+            "B. garnish",
+            "C. portion",
+            "D. allergy"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "An 'allergy' is a medical reaction to certain foods such as nuts, shellfish, or dairy."
+        },
+        {
+          "id": "b1_v10_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 10: 'Unlike sweet desserts, cheese scones and herb crackers are ________ (starts with 's' — salty/herby rather than sweet; British spelling) snacks.'",
+          "points": 1,
+          "answer": "savoury",
+          "accepted_answers": [
+            "savory"
+          ],
+          "explanation": "'Savoury' (British English spelling with '-our') describes salty, spicy, or herby flavours."
+        },
+        {
+          "id": "b1_v10_q3",
+          "type": "mcq",
+          "prompt": "Which word best replaces 'drinks' in a formal hotel brochure?",
+          "options": [
+            "A. ingredients",
+            "B. portions",
+            "C. beverages",
+            "D. cuisines"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "'Beverages' is the standard hospitality term for hot and cold drinks."
+        },
+        {
+          "id": "b1_v10_q4",
+          "type": "true_false",
+          "prompt": "True or False: A 'dairy-free' milkshake is made with cow's milk and whipped cream.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "'Dairy-free' means completely without milk, cream, cheese, or butter."
+        },
+        {
+          "id": "b1_v10_q5",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 10: 'A meal with whole grains, beans, and green vegetables is very ________ (starts with 'n' — rich in healthy vitamins and nutrients).'",
+          "points": 1,
+          "answer": "nutritious",
+          "explanation": "'Nutritious' describes food that provides strong health benefits and essential nutrients."
+        }
+      ]
+    },
+    {
+      "id": "b1_v11",
+      "part": "P3",
+      "unit_number": 11,
+      "theme": "Media, News Literacy & Advertising",
+      "words": [
+        {
+          "word": "headline",
+          "pos": "noun",
+          "definition_en": "the short, bold title printed at the top of a newspaper story or online news article",
+          "translation_nl": "krantenkop / nieuwsbericht-titel",
+          "example": "Always read the full article instead of judging a news story by its headline alone."
+        },
+        {
+          "word": "source",
+          "pos": "noun",
+          "definition_en": "the person, publication, or website where a piece of news or information originally comes from",
+          "translation_nl": "bron",
+          "example": "Before sharing a surprising statistic online, check whether the original source is trustworthy."
+        },
+        {
+          "word": "journalist",
+          "pos": "noun",
+          "definition_en": "a person whose job is to investigate events and write or report news stories",
+          "translation_nl": "journalist",
+          "example": "A local journalist interviewed three MBO apprentices about their solar boat project."
+        },
+        {
+          "word": "broadcast",
+          "pos": "noun",
+          "definition_en": "a radio, television, or live online programme sent out to the public",
+          "translation_nl": "uitzending",
+          "example": "We listened to a short evening radio broadcast discussing youth employment in the Netherlands."
+        },
+        {
+          "word": "campaign",
+          "pos": "noun",
+          "definition_en": "a planned series of adverts, posts, or events designed to promote an idea or product",
+          "translation_nl": "campagne",
+          "example": "The city council launched a bright poster campaign to encourage safer cycling at night."
+        },
+        {
+          "word": "audience",
+          "pos": "noun",
+          "definition_en": "the group of readers, viewers, or listeners that a media message is aimed at",
+          "translation_nl": "publiek / doelgroep",
+          "example": "Marketing students adapted their video script to appeal to a young adult audience."
+        },
+        {
+          "word": "commercial",
+          "pos": "noun",
+          "definition_en": "a short paid advertisement shown on television, radio, or online video platforms",
+          "translation_nl": "reclamespotje",
+          "example": "That thirty-second bicycle commercial uses humour instead of listing technical specifications."
+        },
+        {
+          "word": "credible",
+          "pos": "adj",
+          "definition_en": "able to be believed and trusted because it is backed by solid facts or expertise",
+          "translation_nl": "geloofwaardig",
+          "example": "Official research institutes and public broadcasters are generally considered credible news sources."
+        },
+        {
+          "word": "misleading",
+          "pos": "adj",
+          "definition_en": "giving a false or inaccurate impression, even if some details look true at first glance",
+          "translation_nl": "misleidend",
+          "example": "An advert that hides extra fees in tiny print can be misleading for young consumers."
+        },
+        {
+          "word": "biased",
+          "pos": "adj",
+          "definition_en": "unfairly favouring one side of an argument instead of showing a balanced view",
+          "translation_nl": "bevooroordeeld / gekleurd",
+          "example": "A product review paid for by the manufacturer may be biased rather than objective."
+        },
+        {
+          "word": "verify",
+          "pos": "verb",
+          "definition_en": "to check carefully that a claim, quote, or photograph is accurate and genuine",
+          "translation_nl": "controleren / verifiëren",
+          "example": "Noor always takes two minutes to verify breaking stories using a second independent news site."
+        },
+        {
+          "word": "publish",
+          "pos": "verb",
+          "definition_en": "to make an article, book, report, or post publicly available in print or online",
+          "translation_nl": "publiceren",
+          "example": "Our student magazine will publish a special edition about international internships in June."
+        },
+        {
+          "word": "influence",
+          "pos": "verb",
+          "definition_en": "to affect how people think, feel, or make buying and lifestyle decisions",
+          "translation_nl": "beïnvloeden",
+          "example": "Online reviews often influence which laptop or smartphone shoppers decide to buy."
+        },
+        {
+          "word": "according to",
+          "pos": "prep",
+          "definition_en": "as stated or reported by a particular person, study, or official document",
+          "translation_nl": "volgens",
+          "example": "According to a recent national survey, more young people follow news through short videos."
+        },
+        {
+          "word": "viral",
+          "pos": "adj",
+          "definition_en": "spreading extremely rapidly across the internet as thousands of users share it",
+          "translation_nl": "viraal",
+          "example": "A short clip showing trainees repairing a vintage moped went viral over the weekend."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1_v11_q1",
+          "type": "mcq",
+          "prompt": "Choose the best word to complete the sentence: 'Before reposting a dramatic claim on social media, take a moment to ________ the facts.'",
+          "options": [
+            "A. publish",
+            "B. broadcast",
+            "C. verify",
+            "D. influence"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "'Verify' means to check whether information is genuinely true and accurate."
+        },
+        {
+          "id": "b1_v11_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 11: 'The shop's discount banner was ________ (starts with 'm' — giving a false impression) because the lower price only applied to damaged stock.'",
+          "points": 1,
+          "answer": "misleading",
+          "explanation": "'Misleading' describes information or adverts that create an untrue or unfair impression."
+        },
+        {
+          "id": "b1_v11_q3",
+          "type": "mcq",
+          "prompt": "What does it mean if a newspaper article is 'biased'?",
+          "options": [
+            "A. It is written in clear British English with helpful photographs.",
+            "B. It has been checked by three independent fact-checkers.",
+            "C. It was printed early in the morning before the commuter rush.",
+            "D. It strongly favours one opinion without presenting the other side fairly."
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "'Biased' means showing an unfair preference for one side rather than staying neutral."
+        },
+        {
+          "id": "b1_v11_q4",
+          "type": "true_false",
+          "prompt": "True or False: A 'credible' news source is one that readers can trust because its facts are carefully checked.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "'Credible' means believable and trustworthy."
+        },
+        {
+          "id": "b1_v11_q5",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a preposition from Unit 11: '________ ________ (2 words, starts with 'a' — as stated by) the latest transport report, cycle commuting rose by twelve per cent.'",
+          "points": 1,
+          "answer": "According to",
+          "accepted_answers": [
+            "according to"
+          ],
+          "explanation": "'According to' introduces the person, report, or source that provided a piece of information."
+        }
+      ]
+    },
+    {
+      "id": "b1_v12",
+      "part": "P3",
+      "unit_number": 12,
+      "theme": "Education, Study Skills & Internships",
+      "words": [
+        {
+          "word": "placement",
+          "pos": "noun",
+          "definition_en": "a temporary period of supervised practical work in a real company as part of a course",
+          "translation_nl": "stage / stageplaats",
+          "example": "Yasmin completed a twenty-week work placement at a logistics company near Eindhoven."
+        },
+        {
+          "word": "qualification",
+          "pos": "noun",
+          "definition_en": "an official diploma, degree, or skill level earned by completing training or exams",
+          "translation_nl": "diploma / kwalificatie",
+          "example": "Earning a recognised level-four qualification opens the door to both work and higher study."
+        },
+        {
+          "word": "curriculum",
+          "pos": "noun",
+          "definition_en": "the full set of subjects, modules, and skills taught during an educational programme",
+          "translation_nl": "leerplan / lesprogramma",
+          "example": "Practical workplace English is an important part of the modern vocational curriculum."
+        },
+        {
+          "word": "assignment",
+          "pos": "noun",
+          "definition_en": "a piece of school or college work given to students to complete by a set date",
+          "translation_nl": "opdracht",
+          "example": "Our final photography assignment required a short written reflection in English."
+        },
+        {
+          "word": "mentor",
+          "pos": "noun",
+          "definition_en": "an experienced person who guides, advises, and supports a student or trainee",
+          "translation_nl": "mentor / begeleider",
+          "example": "Koen meets his study mentor once a month to check his portfolio progress and goals."
+        },
+        {
+          "word": "certificate",
+          "pos": "noun",
+          "definition_en": "an official printed or digital document confirming that you have passed a course or test",
+          "translation_nl": "certificaat",
+          "example": "Every student who completes the first-aid workshop receives an accredited safety certificate."
+        },
+        {
+          "word": "revise",
+          "pos": "verb",
+          "definition_en": "to study notes, vocabulary, and past exercises again in order to prepare for a test",
+          "translation_nl": "herhalen / leren voor een toets",
+          "example": "Floor starts to revise her vocabulary lists ten days before the assessment rather than the night before."
+        },
+        {
+          "word": "research",
+          "pos": "verb",
+          "definition_en": "to study a topic carefully using books, interviews, or reliable websites to gather facts",
+          "translation_nl": "onderzoeken / onderzoek doen naar",
+          "example": "For our sustainability project, we had to research how local cafés reduce coffee waste."
+        },
+        {
+          "word": "evaluate",
+          "pos": "verb",
+          "definition_en": "to judge the quality, strengths, and areas for improvement of a piece of work",
+          "translation_nl": "beoordelen / evalueren",
+          "example": "At the end of the term, trainees evaluate what they learnt and set two new learning goals."
+        },
+        {
+          "word": "submit",
+          "pos": "verb",
+          "definition_en": "to formally send or upload finished work for a teacher or assessor to mark",
+          "translation_nl": "inleveren / indienen",
+          "example": "Make sure you submit your signed internship logbook before the portal closes at five o'clock."
+        },
+        {
+          "word": "practical",
+          "pos": "adj",
+          "definition_en": "focused on real-world skills, hands-on tasks, and useful experience rather than theory alone",
+          "translation_nl": "praktisch / praktijkgericht",
+          "example": "Many learners choose vocational college because they enjoy practical workshop lessons."
+        },
+        {
+          "word": "compulsory",
+          "pos": "adj",
+          "definition_en": "required by the rules of a school, course, or law; not optional",
+          "translation_nl": "verplicht",
+          "example": "Attending the laboratory induction is compulsory before any student may handle the tools."
+        },
+        {
+          "word": "thoroughly",
+          "pos": "adv",
+          "definition_en": "completely, carefully, and with close attention to every important detail",
+          "translation_nl": "grondig",
+          "example": "Read the assessment criteria thoroughly so you know how every section will be marked."
+        },
+        {
+          "word": "hand in",
+          "pos": "phrase",
+          "definition_en": "to give completed homework, a form, or a test paper directly to a teacher",
+          "translation_nl": "inleveren (bij een docent)",
+          "example": "Please check your name is at the top of the sheet before you hand in your quiz."
+        },
+        {
+          "word": "take notes",
+          "pos": "phrase",
+          "definition_en": "to write down key words and main ideas while listening to a lesson or reading",
+          "translation_nl": "aantekeningen maken",
+          "example": "Learning to take notes using short headings makes revising for exams much easier."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1_v12_q1",
+          "type": "mcq",
+          "prompt": "Choose the best word to complete the sentence: 'Safety training is ________ for all engineering students; nobody can skip it.'",
+          "options": [
+            "A. practical",
+            "B. compulsory",
+            "C. thoroughly",
+            "D. certificate"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "'Compulsory' means strictly required by school or workplace rules."
+        },
+        {
+          "id": "b1_v12_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 12: 'Karim prefers to ________ (starts with 'r' — study material again before a test; British English) for twenty minutes every evening.'",
+          "points": 1,
+          "answer": "revise",
+          "explanation": "In British English, 'revise' means to review notes and practise again before an exam."
+        },
+        {
+          "id": "b1_v12_q3",
+          "type": "mcq",
+          "prompt": "Which sentence uses 'evaluate' accurately?",
+          "options": [
+            "A. After the group presentation, we will evaluate what went well and what we can improve.",
+            "B. Please evaluate your backpack under the desk during the writing test.",
+            "C. She evaluated the train timetable and missed her stop in Haarlem.",
+            "D. My mentor evaluated a brand-new laptop for the classroom."
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "'Evaluate' means to carefully review quality, results, strengths, and areas to improve."
+        },
+        {
+          "id": "b1_v12_q4",
+          "type": "true_false",
+          "prompt": "True or False: Checking your work 'thoroughly' means giving it a quick two-second glance and ignoring small mistakes.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "'Thoroughly' means carefully and completely, paying attention to every detail."
+        },
+        {
+          "id": "b1_v12_q5",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 12: 'Anouk found an exciting six-month work ________ (starts with 'p' — internship period at a real company) at a design studio in Rotterdam.'",
+          "points": 1,
+          "answer": "placement",
+          "explanation": "A 'placement' (or 'work placement') is an internship arranged as part of a vocational programme."
+        }
+      ]
+    },
+    {
+      "id": "b1_v13",
+      "part": "P3",
+      "unit_number": 13,
+      "theme": "Creativity, Culture & Free-Time Events",
+      "words": [
+        {
+          "word": "exhibition",
+          "pos": "noun",
+          "definition_en": "a public display of artwork, photographs, crafts, or historical objects in a museum or gallery",
+          "translation_nl": "tentoonstelling",
+          "example": "Our class visited a free photography exhibition about Dutch street architecture."
+        },
+        {
+          "word": "performance",
+          "pos": "noun",
+          "definition_en": "a live show in which musicians, dancers, or actors entertain an audience on stage",
+          "translation_nl": "voorstelling / optreden",
+          "example": "The acoustic band gave an unforgettable evening performance in the courtyard."
+        },
+        {
+          "word": "venue",
+          "pos": "noun",
+          "definition_en": "the building, hall, or outdoor space where a concert, match, or event is held",
+          "translation_nl": "locatie / zaal (voor een evenement)",
+          "example": "The old railway warehouse was converted into a modern venue for live music and talks."
+        },
+        {
+          "word": "festival",
+          "pos": "noun",
+          "definition_en": "an organised celebration featuring music, films, food, or arts over one or more days",
+          "translation_nl": "festival",
+          "example": "Every summer, thousands of visitors attend the open-air film festival by the harbour."
+        },
+        {
+          "word": "rehearsal",
+          "pos": "noun",
+          "definition_en": "a practice session for a play, concert, or speech before the real audience arrives",
+          "translation_nl": "repetitie",
+          "example": "The theatre crew held a final lighting rehearsal on Friday afternoon before opening night."
+        },
+        {
+          "word": "atmosphere",
+          "pos": "noun",
+          "definition_en": "the general mood, feeling, or character of a place or social gathering",
+          "translation_nl": "sfeer",
+          "example": "Warm fairy lights and friendly volunteers gave the winter market a welcoming atmosphere."
+        },
+        {
+          "word": "admission",
+          "pos": "noun",
+          "definition_en": "permission to enter a venue, or the ticket price charged to go inside",
+          "translation_nl": "toegang / entree",
+          "example": "Admission to the city museum is free for all visitors under eighteen on Sundays."
+        },
+        {
+          "word": "original",
+          "pos": "adj",
+          "definition_en": "creative, fresh, and invented by someone rather than copied from existing work",
+          "translation_nl": "origineel / oorspronkelijk",
+          "example": "The judges praised Thijs for his original stage design made from recycled cardboard."
+        },
+        {
+          "word": "lively",
+          "pos": "adj",
+          "definition_en": "full of energy, colour, conversation, and enthusiastic activity",
+          "translation_nl": "levendig",
+          "example": "After the match, the square outside the stadium was lively with music and laughter."
+        },
+        {
+          "word": "inspiring",
+          "pos": "adj",
+          "definition_en": "making people feel excited, motivated, and keen to create or try something new",
+          "translation_nl": "inspirerend",
+          "example": "Hearing a young furniture maker explain how she started her studio was truly inspiring."
+        },
+        {
+          "word": "organise",
+          "pos": "verb",
+          "definition_en": "to plan, coordinate, and arrange the practical details of an event or activity",
+          "translation_nl": "organiseren",
+          "example": "Second-year event students helped organise the college's annual charity talent night."
+        },
+        {
+          "word": "participate",
+          "pos": "verb",
+          "definition_en": "to take an active part in an event, workshop, competition, or group activity",
+          "translation_nl": "deelnemen",
+          "example": "More than forty learners signed up to participate in the weekend filmmaking challenge."
+        },
+        {
+          "word": "appreciate",
+          "pos": "verb",
+          "definition_en": "to recognise and enjoy the skill, value, or beauty of someone's work or effort",
+          "translation_nl": "waarderen",
+          "example": "Seeing how long pottery takes made me appreciate handmade ceramics far more."
+        },
+        {
+          "word": "sold out",
+          "pos": "phrase",
+          "definition_en": "having no remaining tickets or items left to buy because all have been purchased",
+          "translation_nl": "uitverkocht",
+          "example": "Tickets for the Saturday comedy show were completely sold out within two hours."
+        },
+        {
+          "word": "take place",
+          "pos": "phrase",
+          "definition_en": "to happen or be held at a particular scheduled time and location",
+          "translation_nl": "plaatsvinden",
+          "example": "The regional craft fair will take place in the central park on the first Saturday of May."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1_v13_q1",
+          "type": "mcq",
+          "prompt": "Choose the best word to complete the sentence: 'We tried to buy concert tickets online, but the show was already ________.'",
+          "options": [
+            "A. taken place",
+            "B. lively",
+            "C. original",
+            "D. sold out"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "'Sold out' means all available tickets or items have already been bought."
+        },
+        {
+          "id": "b1_v13_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 13: 'Before the live play opened to the public, the cast met for one last full ________ (starts with 'r' — practice session).'",
+          "points": 1,
+          "answer": "rehearsal",
+          "explanation": "A 'rehearsal' is a full practice run before a live performance."
+        },
+        {
+          "id": "b1_v13_q3",
+          "type": "mcq",
+          "prompt": "What is a 'venue'?",
+          "options": [
+            "A. The price printed on a cinema voucher.",
+            "B. The hall, theatre, or space where an event is hosted.",
+            "C. A short song played at the end of a film.",
+            "D. A brochure explaining how to join a museum."
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "A 'venue' is the specific place or building where an event takes place."
+        },
+        {
+          "id": "b1_v13_q4",
+          "type": "true_false",
+          "prompt": "True or False: If a talk is 'inspiring', it makes the audience feel bored and sleepy.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "'Inspiring' means motivating and encouraging people with fresh enthusiasm."
+        },
+        {
+          "id": "b1_v13_q5",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 13: 'Students from six different courses helped ________ (starts with 'o' — plan and arrange; British spelling) the autumn design market.'",
+          "points": 1,
+          "answer": "organise",
+          "accepted_answers": [
+            "organize"
+          ],
+          "explanation": "'Organise' (British English spelling) means to arrange and coordinate an event or activity."
+        }
+      ]
+    },
+    {
+      "id": "b1_v14",
+      "part": "P3",
+      "unit_number": 14,
+      "theme": "Rules, Safety & Civic Responsibility",
+      "words": [
+        {
+          "word": "regulation",
+          "pos": "noun",
+          "definition_en": "an official rule created by an authority or workplace to keep operations safe and fair",
+          "translation_nl": "voorschrift / regelgeving",
+          "example": "Every workshop must display fire safety regulations clearly beside the main exit."
+        },
+        {
+          "word": "hazard",
+          "pos": "noun",
+          "definition_en": "a source of potential danger or risk that could cause an accident or injury",
+          "translation_nl": "gevaar / veiligheidsrisico",
+          "example": "A loose power cable stretched across a busy corridor is a serious tripping hazard."
+        },
+        {
+          "word": "helmet",
+          "pos": "noun",
+          "definition_en": "a strong protective hat worn to guard the head on building sites or while cycling",
+          "translation_nl": "veiligheidshelm / helm",
+          "example": "All visitors entering the construction zone must wear a hard helmet and safety boots."
+        },
+        {
+          "word": "emergency",
+          "pos": "noun",
+          "definition_en": "a sudden, serious situation requiring fast action to prevent harm or injury",
+          "translation_nl": "noodgeval",
+          "example": "In an emergency, call 112 immediately and give your exact street name and building entrance."
+        },
+        {
+          "word": "evacuate",
+          "pos": "verb",
+          "definition_en": "to leave a building or area quickly and calmly because of danger such as fire or gas",
+          "translation_nl": "evacueren / ontruimen",
+          "example": "When the alarm sounded during the drill, every class managed to evacuate within three minutes."
+        },
+        {
+          "word": "report",
+          "pos": "verb",
+          "definition_en": "to officially inform a supervisor, guard, or authority about an incident or unsafe fault",
+          "translation_nl": "melden / rapporteren",
+          "example": "If you spot a broken handrail on the stairs, report it to reception right away."
+        },
+        {
+          "word": "prohibit",
+          "pos": "verb",
+          "definition_en": "to officially forbid an action by law or workplace rule",
+          "translation_nl": "verbieden",
+          "example": "Hospital guidelines prohibit smoking anywhere on the grounds, including outside the main doors."
+        },
+        {
+          "word": "volunteer",
+          "pos": "verb",
+          "definition_en": "to offer your time and help freely without expecting payment",
+          "translation_nl": "vrijwilligerswerk doen / zich vrijwillig aanmelden",
+          "example": "Several students volunteer at the neighbourhood repair café on Saturday mornings."
+        },
+        {
+          "word": "mandatory",
+          "pos": "adj",
+          "definition_en": "strictly required by safety rules or official policy, with no exceptions",
+          "translation_nl": "verplicht / dwingend voorgeschreven",
+          "example": "Wearing protective goggles is mandatory whenever the metal-cutting saw is switched on."
+        },
+        {
+          "word": "cautious",
+          "pos": "adj",
+          "definition_en": "careful and alert in order to avoid mistakes, accidents, or unnecessary risks",
+          "translation_nl": "voorzichtig / behoedzaam",
+          "example": "Cyclists need to be extra cautious on wet tram tracks during autumn rain."
+        },
+        {
+          "word": "fair",
+          "pos": "adj",
+          "definition_en": "treating everyone equally and honestly according to clear, reasonable rules",
+          "translation_nl": "eerlijk / rechtvaardig",
+          "example": "Publishing the assessment criteria beforehand ensures a transparent and fair grading process."
+        },
+        {
+          "word": "community",
+          "pos": "noun",
+          "definition_en": "a group of people who live in the same area or share a common interest or institution",
+          "translation_nl": "gemeenschap / samenleving",
+          "example": "Clean public parks and mutual respect make a local community pleasant for everyone."
+        },
+        {
+          "word": "safely",
+          "pos": "adv",
+          "definition_en": "in a careful way that protects people from injury, loss, or harm",
+          "translation_nl": "veilig / op een veilige manier",
+          "example": "Store cleaning chemicals safely in a locked cupboard away from food supplies."
+        },
+        {
+          "word": "although",
+          "pos": "conj",
+          "definition_en": "used to introduce a contrasting fact that makes the main clause surprising or balanced",
+          "translation_nl": "hoewel",
+          "example": "Although the morning fire drill interrupted our class, everyone understood why practice matters."
+        },
+        {
+          "word": "in case of",
+          "pos": "prep",
+          "definition_en": "if a particular event, problem, or emergency should happen",
+          "translation_nl": "in geval van",
+          "example": "In case of fire, use the marked stairwells and never take the lift."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1_v14_q1",
+          "type": "mcq",
+          "prompt": "Choose the best word to complete the sentence: 'Spilled oil on the garage floor is a serious slipping ________ and must be cleaned immediately.'",
+          "options": [
+            "A. hazard",
+            "B. community",
+            "C. helmet",
+            "D. regulation"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "A 'hazard' is anything that creates a risk of injury or an accident."
+        },
+        {
+          "id": "b1_v14_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 14: 'When the smoke detector rings, all staff must ________ (starts with 'e' — leave a building quickly for safety) to the assembly point outside.'",
+          "points": 1,
+          "answer": "evacuate",
+          "explanation": "'Evacuate' means to exit a building or area promptly because of danger."
+        },
+        {
+          "id": "b1_v14_q3",
+          "type": "mcq",
+          "prompt": "What does 'prohibit' mean on a sign reading 'Safety rules prohibit mobile phones near operating machinery'?",
+          "options": [
+            "A. Mobile phones are encouraged in that area.",
+            "B. Mobile phones may only be used on Friday mornings.",
+            "C. Mobile phones are repaired free of charge there.",
+            "D. Mobile phones are strictly forbidden in that area."
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "'Prohibit' is a formal verb meaning to officially forbid something."
+        },
+        {
+          "id": "b1_v14_q4",
+          "type": "true_false",
+          "prompt": "True or False: If someone is 'cautious' when handling sharp tools, they work carefully to prevent accidents.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "'Cautious' means acting carefully and attentively to avoid danger."
+        },
+        {
+          "id": "b1_v14_q5",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a conjunction from Unit 14: '________ (starts with 'a' — contrasting conjunction meaning 'hoewel') the safety rules seem strict at first, they prevent serious injuries.'",
+          "points": 1,
+          "answer": "Although",
+          "accepted_answers": [
+            "although"
+          ],
+          "explanation": "'Although' introduces a contrasting clause (e.g. 'Although the rules seem strict, they protect everyone')."
+        }
+      ]
+    },
+    {
+      "id": "b1_v15",
+      "part": "P3",
+      "unit_number": 15,
+      "theme": "Career Planning, Ambitions & Opinions",
+      "words": [
+        {
+          "word": "ambition",
+          "pos": "noun",
+          "definition_en": "a strong desire and personal goal to achieve something meaningful in your career or life",
+          "translation_nl": "ambitie / streven",
+          "example": "Sofia's long-term ambition is to manage her own sustainable interior design workshop."
+        },
+        {
+          "word": "vacancy",
+          "pos": "noun",
+          "definition_en": "an open job position that an employer wants to fill",
+          "translation_nl": "vacature",
+          "example": "Ruben spotted a junior technician vacancy on the regional job board and applied immediately."
+        },
+        {
+          "word": "applicant",
+          "pos": "noun",
+          "definition_en": "a person who formally requests to be considered for a job, internship, or course",
+          "translation_nl": "sollicitant",
+          "example": "Each applicant was asked to send a short motivation letter and an up-to-date CV."
+        },
+        {
+          "word": "interview",
+          "pos": "noun",
+          "definition_en": "a formal meeting where an employer asks questions to decide if a candidate suits a role",
+          "translation_nl": "sollicitatiegesprek",
+          "example": "Before her job interview, Priya practised answering questions about her teamwork skills."
+        },
+        {
+          "word": "salary",
+          "pos": "noun",
+          "definition_en": "a fixed amount of money paid regularly, usually every month, to an employee for their work",
+          "translation_nl": "salaris",
+          "example": "The job advert listed the starting salary, travel allowance, and annual holiday days clearly."
+        },
+        {
+          "word": "promotion",
+          "pos": "noun",
+          "definition_en": "a move to a more senior job with greater responsibility and usually higher pay",
+          "translation_nl": "promotie / bevordering",
+          "example": "After two years of dependable work, Lucas earned a promotion to assistant shift leader."
+        },
+        {
+          "word": "strength",
+          "pos": "noun",
+          "definition_en": "a personal quality, skill, or talent that you are particularly good at",
+          "translation_nl": "sterk punt / kracht",
+          "example": "Staying calm under pressure is Eva's greatest strength during busy weekend events."
+        },
+        {
+          "word": "apply",
+          "pos": "verb",
+          "definition_en": "to make a formal written or online request for a job, placement, or study programme",
+          "translation_nl": "solliciteren / aanvragen",
+          "example": "Samira plans to apply for a hospitality apprenticeship in Ireland after graduation."
+        },
+        {
+          "word": "achieve",
+          "pos": "verb",
+          "definition_en": "to succeed in reaching a target or goal through steady effort and planning",
+          "translation_nl": "bereiken / behalen",
+          "example": "Breaking big study projects into weekly steps helps students achieve better results."
+        },
+        {
+          "word": "motivate",
+          "pos": "verb",
+          "definition_en": "to give someone a clear reason, encouragement, or enthusiasm to work hard",
+          "translation_nl": "motiveren",
+          "example": "Supportive managers know how to motivate new trainees by celebrating real progress."
+        },
+        {
+          "word": "confident",
+          "pos": "adj",
+          "definition_en": "feeling sure about your own abilities and prepared to handle a challenge calmly",
+          "translation_nl": "zelfverzekerd",
+          "example": "Rehearsing his pitch aloud twice made Omar feel far more confident in front of the panel."
+        },
+        {
+          "word": "determined",
+          "pos": "adj",
+          "definition_en": "having made a firm decision to succeed and refusing to give up easily",
+          "translation_nl": "vastberaden",
+          "example": "Jonas is determined to reach CEFR B2 English before he applies for international logistics work."
+        },
+        {
+          "word": "furthermore",
+          "pos": "adv",
+          "definition_en": "in addition; used to introduce a second strong point supporting an argument",
+          "translation_nl": "bovendien",
+          "example": "Learning English expands your career choices; furthermore, it makes travelling across Europe easier."
+        },
+        {
+          "word": "in my view",
+          "pos": "phrase",
+          "definition_en": "used to introduce your personal opinion clearly and politely in discussion or writing",
+          "translation_nl": "naar mijn mening",
+          "example": "In my view, practical internships prepare young people for work far better than textbooks alone."
+        },
+        {
+          "word": "look forward to",
+          "pos": "phrase",
+          "definition_en": "to feel happy and excited about something pleasant that is going to happen soon",
+          "translation_nl": "uitkijken naar",
+          "example": "I look forward to meeting your team next Tuesday to discuss the apprentice position."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1_v15_q1",
+          "type": "mcq",
+          "prompt": "Choose the best word to complete the sentence: 'Over thirty people replied to the ________ for a junior graphic designer.'",
+          "options": [
+            "A. salary",
+            "B. vacancy",
+            "C. promotion",
+            "D. strength"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "A 'vacancy' is an unfilled job opening advertised by an employer."
+        },
+        {
+          "id": "b1_v15_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 15: 'Maya is ________ (starts with 'd' — firmly resolved not to give up) to pass all her B1 portfolio assessments this year.'",
+          "points": 1,
+          "answer": "determined",
+          "explanation": "'Determined' describes someone who stays focused and committed to reaching a goal."
+        },
+        {
+          "id": "b1_v15_q3",
+          "type": "mcq",
+          "prompt": "Which sentence uses 'furthermore' naturally?",
+          "options": [
+            "A. The placement offers hands-on training; furthermore, trainees receive a monthly travel allowance.",
+            "B. He arrived furthermore at eight o'clock for his job interview.",
+            "C. Furthermore my view, practical projects are very useful.",
+            "D. We decided to furthermore the contract before signing."
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "'Furthermore' is a linking adverb meaning 'in addition', connecting two supporting ideas."
+        },
+        {
+          "id": "b1_v15_q4",
+          "type": "true_false",
+          "prompt": "True or False: An 'applicant' is the hiring manager who conducts the job interview.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "An 'applicant' is the candidate applying for the job, not the employer."
+        },
+        {
+          "id": "b1_v15_q5",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 15: 'With consistent weekly practice, any learner can ________ (starts with 'a' — reach/succeed in attaining) a higher English level.'",
+          "points": 1,
+          "answer": "achieve",
+          "explanation": "'Achieve' means to successfully reach a target or goal through effort."
+        }
+      ]
+    }
+  ],
+  "vocabulary_tests": [
+    {
+      "id": "b1_vocab_test_p1",
+      "part": "P1",
+      "title": "Vocabulary Test P1 (Units 1–5)",
+      "duration_minutes": 20,
+      "pass_pct": 70,
+      "ai_policy": "Supervised classroom or secured digital assessment without dictionaries, wordlists, notes, mobile phones, or AI tools (minimum score 70% to pass; eligible after at least 10 weeks on level B1).",
+      "questions": [
+        {
+          "id": "b1_vt_p1_q01",
+          "type": "mcq",
+          "section_label": "Unit 1 — Workplace Basics & Professional Attitude",
+          "prompt": "During her first week, Yasmin impressed her ________ by learning the stockroom rules quickly and asking clear questions.",
+          "options": [
+            "A. procedure",
+            "B. overtime",
+            "C. supervisor",
+            "D. efficiency"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "A 'supervisor' is the manager or placement coach who guides and oversees a trainee's work."
+        },
+        {
+          "id": "b1_vt_p1_q02",
+          "type": "fill_blank",
+          "section_label": "Unit 1 — Workplace Basics & Professional Attitude",
+          "prompt": "Because Liam always finishes his tasks carefully and never lets the team down, everyone knows he is a ________ (starts with 'r' — trustworthy and dependable) worker.",
+          "points": 1,
+          "answer": "reliable",
+          "explanation": "'Reliable' describes a person you can trust to perform consistently and keep promises."
+        },
+        {
+          "id": "b1_vt_p1_q03",
+          "type": "true_false",
+          "section_label": "Unit 1 — Workplace Basics & Professional Attitude",
+          "prompt": "True or False: Working 'overtime' means going home earlier than your normal finishing time.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "'Overtime' refers to extra hours worked beyond your regular contracted schedule."
+        },
+        {
+          "id": "b1_vt_p1_q04",
+          "type": "mcq",
+          "section_label": "Unit 2 — Communication & Teamwork",
+          "prompt": "Before the client meeting starts, make sure every team member has received the ________ so they know which topics we will cover.",
+          "options": [
+            "A. agenda",
+            "B. compromise",
+            "C. misunderstanding",
+            "D. fluent"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "An 'agenda' is the structured list of topics planned for a meeting."
+        },
+        {
+          "id": "b1_vt_p1_q05",
+          "type": "fill_blank",
+          "section_label": "Unit 2 — Communication & Teamwork",
+          "prompt": "Our graphic design group will ________ (starts with 'c' — work closely together) with the marketing trainees to launch the student open day.",
+          "points": 1,
+          "answer": "collaborate",
+          "explanation": "'Collaborate' means to work jointly with others towards a shared objective."
+        },
+        {
+          "id": "b1_vt_p1_q06",
+          "type": "mcq",
+          "section_label": "Unit 2 — Communication & Teamwork",
+          "prompt": "Which verb means 'to convince someone to accept your proposal or take action'?",
+          "options": [
+            "A. attend",
+            "B. compare",
+            "C. update",
+            "D. persuade"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "'Persuade' means to win someone over with clear arguments or reasons."
+        },
+        {
+          "id": "b1_vt_p1_q07",
+          "type": "mcq",
+          "section_label": "Unit 3 — Everyday Technology & Digital Tools",
+          "prompt": "I emailed my placement report to my tutor, with the signed hours sheet included as a PDF ________.",
+          "options": [
+            "A. notification",
+            "B. password",
+            "C. software",
+            "D. attachment"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "An 'attachment' is a file sent together with an email message."
+        },
+        {
+          "id": "b1_vt_p1_q08",
+          "type": "fill_blank",
+          "section_label": "Unit 3 — Everyday Technology & Digital Tools",
+          "prompt": "Remember to ________ (starts with 'u' — transfer a file from your device onto a website) your finished assignment to the student portal before midnight.",
+          "points": 1,
+          "answer": "upload",
+          "explanation": "'Upload' means sending a local file onto an online platform or server."
+        },
+        {
+          "id": "b1_vt_p1_q09",
+          "type": "true_false",
+          "section_label": "Unit 3 — Everyday Technology & Digital Tools",
+          "prompt": "True or False: A 'wireless' keyboard connects to a computer without using a physical cable.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "'Wireless' technology transmits data via radio signals or Bluetooth rather than wires."
+        },
+        {
+          "id": "b1_vt_p1_q10",
+          "type": "mcq",
+          "section_label": "Unit 4 — Personal Finance & Smart Consumer Choices",
+          "prompt": "Because the secondhand camera worked like new and cost half the shop price, Henrik knew he had found a real ________.",
+          "options": [
+            "A. income",
+            "B. expense",
+            "C. bargain",
+            "D. receipt"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "A 'bargain' is an item bought for much less than its typical market price."
+        },
+        {
+          "id": "b1_vt_p1_q11",
+          "type": "fill_blank",
+          "section_label": "Unit 4 — Personal Finance & Smart Consumer Choices",
+          "prompt": "All brand-new kitchen appliances sold in that shop include a two-year ________ (starts with 'g' — written promise to repair or replace a faulty product).",
+          "points": 1,
+          "answer": "guarantee",
+          "explanation": "A 'guarantee' is a formal promise from a seller or maker to fix or exchange faulty goods."
+        },
+        {
+          "id": "b1_vt_p1_q12",
+          "type": "fill_blank",
+          "section_label": "Unit 4 — Personal Finance & Smart Consumer Choices",
+          "prompt": "Before choosing a mobile phone contract, always ________ (starts with 'c' — examine side by side to see differences) at least three providers.",
+          "points": 1,
+          "answer": "compare",
+          "explanation": "'Compare' means evaluating two or more options to check which offers better terms."
+        },
+        {
+          "id": "b1_vt_p1_q13",
+          "type": "mcq",
+          "section_label": "Unit 5 — Health, Fitness & Daily Routines",
+          "prompt": "You cannot buy those strong antibiotics over the counter; you must bring a doctor's ________ to the pharmacy.",
+          "options": [
+            "A. prescription",
+            "B. posture",
+            "C. stamina",
+            "D. wellbeing"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "A 'prescription' is an official medical note authorising a chemist to dispense specific medication."
+        },
+        {
+          "id": "b1_vt_p1_q14",
+          "type": "fill_blank",
+          "section_label": "Unit 5 — Health, Fitness & Daily Routines",
+          "prompt": "After catching a bad cold during placement week, Freya needed five quiet days at home to ________ (starts with 'r' — return to normal health and energy).",
+          "points": 1,
+          "answer": "recover",
+          "explanation": "'Recover' means getting well again after an illness, injury, or exhausting period."
+        },
+        {
+          "id": "b1_vt_p1_q15",
+          "type": "true_false",
+          "section_label": "Unit 5 — Health, Fitness & Daily Routines",
+          "prompt": "True or False: Long-distance runners train for months to build 'stamina' so they can keep going without tiring too quickly.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "'Stamina' is the physical or mental endurance needed to sustain prolonged effort."
+        }
+      ]
+    },
+    {
+      "id": "b1_vocab_test_p2",
+      "part": "P2",
+      "title": "Vocabulary Test P2 (Units 6–10)",
+      "duration_minutes": 20,
+      "pass_pct": 70,
+      "ai_policy": "Supervised classroom or secured digital assessment without dictionaries, wordlists, notes, mobile phones, or AI tools (minimum score 70% to pass; eligible after at least 10 weeks on level B1).",
+      "questions": [
+        {
+          "id": "b1_vt_p2_q01",
+          "type": "mcq",
+          "section_label": "Unit 6 — Travel, Transport & Booking Arrangements",
+          "prompt": "The announcement told travellers that the express train to Brussels would leave from ________ four instead of two.",
+          "options": [
+            "A. luggage",
+            "B. itinerary",
+            "C. destination",
+            "D. platform"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "A 'platform' is the boarding area alongside a railway track."
+        },
+        {
+          "id": "b1_vt_p2_q02",
+          "type": "fill_blank",
+          "section_label": "Unit 6 — Travel, Transport & Booking Arrangements",
+          "prompt": "Because of dense fog at the harbour, our ferry suffered a forty-five-minute ________ (starts with 'd' — period of waiting caused by lateness).",
+          "points": 1,
+          "answer": "delay",
+          "explanation": "A 'delay' occurs when a journey or service starts or arrives later than scheduled."
+        },
+        {
+          "id": "b1_vt_p2_q03",
+          "type": "true_false",
+          "section_label": "Unit 6 — Travel, Transport & Booking Arrangements",
+          "prompt": "True or False: When you 'cancel' a train ticket or hotel booking, you officially call it off so you will not use it.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "'Cancel' means deciding that a previously booked arrangement will no longer go ahead."
+        },
+        {
+          "id": "b1_vt_p2_q04",
+          "type": "mcq",
+          "section_label": "Unit 7 — Customer Service & Problem-Solving",
+          "prompt": "A guest was clearly ________ with the noisy room, so the receptionist immediately moved her to a quieter floor.",
+          "options": [
+            "A. polite",
+            "B. patient",
+            "C. dissatisfied",
+            "D. convenient"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "'Dissatisfied' means unhappy or displeased with the standard of service received."
+        },
+        {
+          "id": "b1_vt_p2_q05",
+          "type": "fill_blank",
+          "section_label": "Unit 7 — Customer Service & Problem-Solving",
+          "prompt": "The customer service team worked quickly to ________ (starts with 'r' — settle or bring a problem to a good end) the delivery mistake before the weekend.",
+          "points": 1,
+          "answer": "resolve",
+          "explanation": "'Resolve' means solving a complaint, dispute, or issue satisfactorily."
+        },
+        {
+          "id": "b1_vt_p2_q06",
+          "type": "mcq",
+          "section_label": "Unit 7 — Customer Service & Problem-Solving",
+          "prompt": "The airline offered every delayed passenger a fifteen-euro meal ________ to spend at the airport cafés.",
+          "options": [
+            "A. voucher",
+            "B. complaint",
+            "C. enquiry",
+            "D. solution"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "A 'voucher' is a ticket or coupon that can be redeemed for goods or meals."
+        },
+        {
+          "id": "b1_vt_p2_q07",
+          "type": "mcq",
+          "section_label": "Unit 8 — Housing, Living Independently & Neighbourhoods",
+          "prompt": "Instead of buying new flats, the housing cooperative plans to ________ the 1960s apartments with modern kitchens and better insulation.",
+          "options": [
+            "A. rent",
+            "B. assist",
+            "C. renovate",
+            "D. reserve"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "'Renovate' means repairing and modernising an older building or interior."
+        },
+        {
+          "id": "b1_vt_p2_q08",
+          "type": "fill_blank",
+          "section_label": "Unit 8 — Housing, Living Independently & Neighbourhoods",
+          "prompt": "Although the flat is in a quiet ________ (starts with 's' — residential district on the edge of a city), the tram reaches the city centre in fifteen minutes.",
+          "points": 1,
+          "answer": "suburb",
+          "explanation": "A 'suburb' is an outer residential district situated near a larger city."
+        },
+        {
+          "id": "b1_vt_p2_q09",
+          "type": "true_false",
+          "section_label": "Unit 8 — Housing, Living Independently & Neighbourhoods",
+          "prompt": "True or False: A 'spacious' living room feels extremely cramped with barely enough space for one chair.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "'Spacious' means large and roomy with plenty of open space."
+        },
+        {
+          "id": "b1_vt_p2_q10",
+          "type": "mcq",
+          "section_label": "Unit 9 — Environment, Energy & Sustainable Living",
+          "prompt": "Replacing older diesel buses with electric models is a major step towards cutting urban carbon ________.",
+          "options": [
+            "A. climate",
+            "B. packaging",
+            "C. waste",
+            "D. emissions"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "'Emissions' are gases released into the atmosphere by vehicles, industry, or heating."
+        },
+        {
+          "id": "b1_vt_p2_q11",
+          "type": "fill_blank",
+          "section_label": "Unit 9 — Environment, Energy & Sustainable Living",
+          "prompt": "Every student in the residence separates glass jars and cardboard boxes so the municipality can ________ (starts with 'r' — process used materials into new products) them.",
+          "points": 1,
+          "answer": "recycle",
+          "explanation": "'Recycle' means sorting and reprocessing used materials so they can be reused."
+        },
+        {
+          "id": "b1_vt_p2_q12",
+          "type": "fill_blank",
+          "section_label": "Unit 9 — Environment, Energy & Sustainable Living",
+          "prompt": "The hotel switched to ________ (starts with 'e' — hyphenated adjective meaning causing minimal harm to nature) soap refills in all guest bathrooms.",
+          "points": 1,
+          "answer": "eco-friendly",
+          "accepted_answers": [
+            "eco friendly"
+          ],
+          "explanation": "'Eco-friendly' describes products or practices designed to protect the environment."
+        },
+        {
+          "id": "b1_vt_p2_q13",
+          "type": "mcq",
+          "section_label": "Unit 10 — Food, Hospitality & Nutrition",
+          "prompt": "Before serving the risotto, the chef asked the apprentice to ________ each plate with chopped parsley and lemon zest.",
+          "options": [
+            "A. recommend",
+            "B. garnish",
+            "C. commute",
+            "D. maintain"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "'Garnish' means adding a small decorative herb, spice, or finishing touch to a plated dish."
+        },
+        {
+          "id": "b1_vt_p2_q14",
+          "type": "fill_blank",
+          "section_label": "Unit 10 — Food, Hospitality & Nutrition",
+          "prompt": "Could you ________ (starts with 'r' — suggest something good to try) a vegetarian main course from tonight's menu?",
+          "points": 1,
+          "answer": "recommend",
+          "explanation": "'Recommend' means suggesting an option you think the guest will enjoy."
+        },
+        {
+          "id": "b1_vt_p2_q15",
+          "type": "true_false",
+          "section_label": "Unit 10 — Food, Hospitality & Nutrition",
+          "prompt": "True or False: In a restaurant, a 'portion' is the serving size of food given to one guest.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "A 'portion' is the quantity of food served for a single meal or side dish."
+        }
+      ]
+    },
+    {
+      "id": "b1_vocab_test_p3",
+      "part": "P3",
+      "title": "Vocabulary Test P3 (Units 11–15)",
+      "duration_minutes": 20,
+      "pass_pct": 70,
+      "ai_policy": "Supervised classroom or secured digital assessment without dictionaries, wordlists, notes, mobile phones, or AI tools (minimum score 70% to pass; eligible after at least 10 weeks on level B1).",
+      "questions": [
+        {
+          "id": "b1_vt_p3_q01",
+          "type": "mcq",
+          "section_label": "Unit 11 — Media, News Literacy & Advertising",
+          "prompt": "Only read the bold ________ and you might miss the most important facts explained in the rest of the article.",
+          "options": [
+            "A. headline",
+            "B. audience",
+            "C. campaign",
+            "D. commercial"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "A 'headline' is the brief title printed at the top of a news story."
+        },
+        {
+          "id": "b1_vt_p3_q02",
+          "type": "fill_blank",
+          "section_label": "Unit 11 — Media, News Literacy & Advertising",
+          "prompt": "Within six hours, the trainee's thirty-second woodworking clip went ________ (starts with 'v' — spreading rapidly across social media) and reached half a million views.",
+          "points": 1,
+          "answer": "viral",
+          "explanation": "'Viral' describes digital content shared extremely fast by huge numbers of people."
+        },
+        {
+          "id": "b1_vt_p3_q03",
+          "type": "true_false",
+          "section_label": "Unit 11 — Media, News Literacy & Advertising",
+          "prompt": "True or False: A 'journalist' is someone whose job is to investigate and report news stories for the public.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "A 'journalist' researches, interviews witnesses, and writes or broadcasts news reports."
+        },
+        {
+          "id": "b1_vt_p3_q04",
+          "type": "mcq",
+          "section_label": "Unit 12 — Education, Study Skills & Internships",
+          "prompt": "Remember to ________ your written reflection through the college portal before Friday at four o'clock.",
+          "options": [
+            "A. participate",
+            "B. submit",
+            "C. evacuate",
+            "D. appreciate"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "'Submit' means formally handing in or uploading finished work for assessment."
+        },
+        {
+          "id": "b1_vt_p3_q05",
+          "type": "fill_blank",
+          "section_label": "Unit 12 — Education, Study Skills & Internships",
+          "prompt": "After completing the three-day barista course, every student received an official printed ________ (starts with 'c' — document confirming you passed a course).",
+          "points": 1,
+          "answer": "certificate",
+          "explanation": "A 'certificate' is a formal document proving successful completion of a course or training."
+        },
+        {
+          "id": "b1_vt_p3_q06",
+          "type": "mcq",
+          "section_label": "Unit 12 — Education, Study Skills & Internships",
+          "prompt": "Who helps guide a student through study planning, portfolio goals, and placement choices?",
+          "options": [
+            "A. a curriculum",
+            "B. a vacancy",
+            "C. a mentor",
+            "D. an admission"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "A 'mentor' is an experienced teacher or advisor who provides ongoing support and guidance."
+        },
+        {
+          "id": "b1_vt_p3_q07",
+          "type": "mcq",
+          "section_label": "Unit 13 — Creativity, Culture & Free-Time Events",
+          "prompt": "Students with a college pass get half-price ________ to the contemporary design museum on weekdays.",
+          "options": [
+            "A. rehearsal",
+            "B. atmosphere",
+            "C. festival",
+            "D. admission"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "'Admission' is the entry fee or permission required to enter a museum, gallery, or event."
+        },
+        {
+          "id": "b1_vt_p3_q08",
+          "type": "fill_blank",
+          "section_label": "Unit 13 — Creativity, Culture & Free-Time Events",
+          "prompt": "The museum's new photography ________ (starts with 'e' — public display of art or objects) highlights young makers from across Europe.",
+          "points": 1,
+          "answer": "exhibition",
+          "explanation": "An 'exhibition' is an organised public display of artworks, photography, or crafts."
+        },
+        {
+          "id": "b1_vt_p3_q09",
+          "type": "true_false",
+          "section_label": "Unit 13 — Creativity, Culture & Free-Time Events",
+          "prompt": "True or False: If an annual street fair will 'take place' on 12 May, that means it has been permanently cancelled.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "'Take place' means to happen or be held at a scheduled date and venue."
+        },
+        {
+          "id": "b1_vt_p3_q10",
+          "type": "mcq",
+          "section_label": "Unit 14 — Rules, Safety & Civic Responsibility",
+          "prompt": "Wearing steel-toed boots is ________ inside the heavy engineering workshop; no exceptions are allowed.",
+          "options": [
+            "A. original",
+            "B. lively",
+            "C. viral",
+            "D. mandatory"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "'Mandatory' means strictly required by official safety rules or regulations."
+        },
+        {
+          "id": "b1_vt_p3_q11",
+          "type": "fill_blank",
+          "section_label": "Unit 14 — Rules, Safety & Civic Responsibility",
+          "prompt": "Every Saturday morning, three classmates ________ (starts with 'v' — offer help freely without pay) at the local food bank.",
+          "points": 1,
+          "answer": "volunteer",
+          "explanation": "'Volunteer' means giving your time and skills unpaid to help others or a community project."
+        },
+        {
+          "id": "b1_vt_p3_q12",
+          "type": "fill_blank",
+          "section_label": "Unit 14 — Rules, Safety & Civic Responsibility",
+          "prompt": "If a guest slips on the wet floor, assist them first and immediately ________ (starts with 'r' — officially inform a supervisor) the incident at reception.",
+          "points": 1,
+          "answer": "report",
+          "explanation": "'Report' means formally notifying a manager or authority about an accident or hazard."
+        },
+        {
+          "id": "b1_vt_p3_q13",
+          "type": "mcq",
+          "section_label": "Unit 15 — Career Planning, Ambitions & Opinions",
+          "prompt": "After leading two successful trade fairs, Daan earned a well-deserved ________ to senior event coordinator.",
+          "options": [
+            "A. promotion",
+            "B. applicant",
+            "C. salary",
+            "D. ambition"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "A 'promotion' is advancement to a higher job role with greater responsibility."
+        },
+        {
+          "id": "b1_vt_p3_q14",
+          "type": "fill_blank",
+          "section_label": "Unit 15 — Career Planning, Ambitions & Opinions",
+          "prompt": "Before graduating, Noor plans to ________ (starts with 'a' — formally request to be considered for a job) for three international hotel apprenticeships.",
+          "points": 1,
+          "answer": "apply",
+          "explanation": "'Apply' (usually used with 'for') means submitting an official application for a position or course."
+        },
+        {
+          "id": "b1_vt_p3_q15",
+          "type": "true_false",
+          "section_label": "Unit 15 — Career Planning, Ambitions & Opinions",
+          "prompt": "True or False: Using the phrase 'in my view' is a polite way to introduce your personal opinion during a discussion.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "'In my view' is a clear, natural B1 phrase for stating your own opinion."
+        }
+      ]
+    }
+  ],
+  "collocation_modules": []
+}

@@ -1,0 +1,360 @@
+{
+  "final_test": {
+    "pass_avg_pct": 70,
+    "min_skill_pct": 40,
+    "reading": {
+      "duration_minutes": 40,
+      "instructions_student": "Read both texts carefully and answer all 12 questions (6 questions per text). You may not use a dictionary, phone, laptop, or translation tool. Write your answers clearly in British English where required.",
+      "passages": [
+        {
+          "id": "b1_ft_p1",
+          "title": "Zero-Waste Kitchens: How Coastal Apprentices Are Rethinking Hotel Food",
+          "source_type": "Vocational magazine feature",
+          "text": "Every morning at six o'clock, four catering apprentices at Harbourfront Hotel in Ostend sort crates of imperfect local vegetables delivered from nearby farms. Bent carrots, oversized courgettes, and slightly bruised apples used to be rejected by commercial kitchens, yet head chef Sofie Bogaert estimates that nearly a quarter of restaurant food waste begins before a single dish reaches a guest.\n\nEighteen months ago, the hotel launched its Green Plate Programme in partnership with two regional vocational colleges. Instead of following fixed seasonal menus printed months in advance, kitchen teams design a daily lunch special using surplus produce and unsold bread from the morning breakfast buffet. Stale sourdough becomes crisp garlic croutons for soup, while herb stems are blended into savoury sauces rather than thrown into the bin.\n\nThe trainees quickly noticed practical benefits beyond protecting the environment. \"At first I worried that cooking with whatever arrived each morning would be chaotic,\" explains twenty-year-old trainee Kobe, who joined the brigade last September. \"Actually, it taught me to taste carefully, plan portions accurately, and stay calm under pressure. Guests love hearing the story behind their meal, and our monthly ingredient bill has dropped by 18%.\"\n\nRunning a low-waste kitchen still brings real challenges. Staff must weigh leftover food on every plate after service to spot which side dishes customers regularly leave untouched—a routine that initially felt time-consuming during busy Friday evenings. Even so, the programme's success has already inspired six neighbouring restaurants along the coast to introduce similar apprentice-led tracking sheets next autumn.",
+          "questions": [
+            {
+              "id": "b1_ft_r1_q01",
+              "type": "mcq",
+              "prompt": "According to paragraph 1, what happens to imperfect local vegetables at Harbourfront Hotel?",
+              "options": [
+                "A. They are sent back to nearby farms before breakfast service begins.",
+                "B. They are only accepted when standard supermarket supplies run out.",
+                "C. Catering apprentices sort and use them inside the hotel kitchen.",
+                "D. Guests choose them themselves from a special display at breakfast."
+              ],
+              "points": 1,
+              "answer": "C",
+              "explanation": "Paragraph 1 states that 'four catering apprentices at Harbourfront Hotel in Ostend sort crates of imperfect local vegetables delivered from nearby farms' instead of rejecting them."
+            },
+            {
+              "id": "b1_ft_r1_q02",
+              "type": "mcq",
+              "prompt": "How does the Green Plate Programme differ from traditional hotel kitchens in paragraph 2?",
+              "options": [
+                "A. Kitchen teams create a daily lunch special from surplus produce instead of fixed menus.",
+                "B. The hotel stopped offering a morning breakfast buffet to cut down on bread waste.",
+                "C. Apprentices buy pre-packaged sauces so they can serve guests more quickly.",
+                "D. Menus are printed six months in advance to guarantee lower farm prices."
+              ],
+              "points": 1,
+              "answer": "A",
+              "explanation": "Paragraph 2 explains: 'Instead of following fixed seasonal menus printed months in advance, kitchen teams design a daily lunch special using surplus produce and unsold bread from the morning breakfast buffet.'"
+            },
+            {
+              "id": "b1_ft_r1_q03",
+              "type": "true_false",
+              "prompt": "True or False: When Kobe started at Harbourfront Hotel, he immediately felt sure that cooking with surprise morning deliveries would be calm and organised.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "False",
+              "explanation": "Paragraph 3 quotes Kobe saying: 'At first I worried that cooking with whatever arrived each morning would be chaotic'."
+            },
+            {
+              "id": "b1_ft_r1_q04",
+              "type": "short_answer",
+              "prompt": "By what percentage has Harbourfront Hotel's monthly ingredient bill dropped since introducing the programme?",
+              "points": 1,
+              "answer": "18% (or: eighteen per cent / eighteen percent)",
+              "explanation": "Paragraph 3 states: 'our monthly ingredient bill has dropped by 18%.'"
+            },
+            {
+              "id": "b1_ft_r1_q05",
+              "type": "mcq",
+              "prompt": "Why do kitchen staff weigh leftover food on guests' plates after service?",
+              "options": [
+                "A. To calculate an extra service fee for tables that order too much food.",
+                "B. To decide which apprentices should be scheduled on busy Friday evenings.",
+                "C. To compare the weight of leftover bread with the weight of fresh fruit.",
+                "D. To identify which side dishes customers regularly leave uneaten."
+              ],
+              "points": 1,
+              "answer": "D",
+              "explanation": "Paragraph 4 explains: 'Staff must weigh leftover food on every plate after service to spot which side dishes customers regularly leave untouched'."
+            },
+            {
+              "id": "b1_ft_r1_q06",
+              "type": "mcq",
+              "prompt": "What evidence in paragraph 4 shows that the programme has influenced other businesses?",
+              "options": [
+                "A. Two regional colleges are opening their own training hotel next spring.",
+                "B. Six neighbouring coastal restaurants plan to adopt similar apprentice-led tracking sheets next autumn.",
+                "C. Nearby farms have lowered their vegetable prices across the entire coast.",
+                "D. Local authorities made weighing leftover plate waste compulsory for all hotels."
+              ],
+              "points": 1,
+              "answer": "B",
+              "explanation": "Paragraph 4 concludes: 'the programme's success has already inspired six neighbouring restaurants along the coast to introduce similar apprentice-led tracking sheets next autumn.'"
+            }
+          ]
+        },
+        {
+          "id": "b1_ft_p2",
+          "title": "Renting Your First Studio: Four Essential Checks Before Signing",
+          "source_type": "Consumer advisory guide",
+          "text": "Moving into your first rented room or studio is an exciting step towards independence, whether you are starting an apprenticeship in another city or leaving your parents' home. Because affordable housing is scarce, first-time tenants often feel pressured to sign a rental contract within minutes of a viewing. Taking half an hour to check four key details can prevent expensive disputes later.\n\n1. Check Service Charges Separately\nAlways ask whether the advertised monthly rent includes gas, water, electricity, and internet, or whether these are billed as extra service charges. In the Netherlands, landlords must provide an annual overview showing your actual energy consumption, so keep digital copies of every monthly transfer.\n\n2. Photograph Every Room on Handover Day\nBefore unpacking a single box, walk through the studio with the landlord or letting agent and note any existing scratches, loose tiles, or damp patches on the inspection form. Taking date-stamped photographs gives you clear proof and protects your security deposit when you eventually move out.\n\n3. Verify Registration and Notice Periods\nConfirm in writing that you are legally permitted to register at the municipal address; unregistered sublets can cause serious trouble with student grants and health insurance. Also check the notice period—usually one calendar month—and whether the contract sets a minimum stay of twelve months.\n\n4. Never Transfer Money Before Viewing\nScammers frequently post attractive photos of studios at suspiciously low rents and demand a wire transfer or cash deposit before arranging a viewing. Never send money until you have visited the property in person, verified the landlord's identity, and received a signed written contract.",
+          "questions": [
+            {
+              "id": "b1_ft_r2_q01",
+              "type": "mcq",
+              "prompt": "According to the introduction, why do first-time tenants often sign a rental contract too quickly?",
+              "options": [
+                "A. Letting agents offer a cash discount for signing within ten minutes.",
+                "B. Affordable rooms are scarce, so newcomers feel under pressure.",
+                "C. Most landlords refuse to let tenants read the contract before handover.",
+                "D. Colleges require new apprentices to find a studio within one week."
+              ],
+              "points": 1,
+              "answer": "B",
+              "explanation": "The introduction states: 'Because affordable housing is scarce, first-time tenants often feel pressured to sign a rental contract within minutes of a viewing.'"
+            },
+            {
+              "id": "b1_ft_r2_q02",
+              "type": "mcq",
+              "prompt": "According to section 1, what must landlords in the Netherlands provide to tenants?",
+              "options": [
+                "A. Free high-speed internet during the first twelve months of a stay.",
+                "B. A fixed discount whenever winter energy prices increase.",
+                "C. A printed reminder before each monthly bank transfer is due.",
+                "D. A yearly overview showing the tenant's actual energy consumption."
+              ],
+              "points": 1,
+              "answer": "D",
+              "explanation": "Section 1 specifies: 'In the Netherlands, landlords must provide an annual overview showing your actual energy consumption'."
+            },
+            {
+              "id": "b1_ft_r2_q03",
+              "type": "mcq",
+              "prompt": "Why does section 2 recommend taking date-stamped photographs before unpacking?",
+              "options": [
+                "A. To prove existing damage was already present and protect your security deposit.",
+                "B. To advertise the studio online if you search for a flatmate later.",
+                "C. To show the local municipality that you have finished painting.",
+                "D. To measure how much furniture will fit inside the studio."
+              ],
+              "points": 1,
+              "answer": "A",
+              "explanation": "Section 2 explains that noting existing damage and 'Taking date-stamped photographs gives you clear proof and protects your security deposit when you eventually move out.'"
+            },
+            {
+              "id": "b1_ft_r2_q04",
+              "type": "true_false",
+              "prompt": "True or False: Living in an unregistered sublet can create problems for your student grant and health insurance.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "True",
+              "explanation": "Section 3 warns: 'unregistered sublets can cause serious trouble with student grants and health insurance.'"
+            },
+            {
+              "id": "b1_ft_r2_q05",
+              "type": "short_answer",
+              "prompt": "According to section 3, how long is a typical notice period for ending a rental contract?",
+              "points": 1,
+              "answer": "One calendar month (or: 1 month / one month)",
+              "explanation": "Section 3 states: 'Also check the notice period—usually one calendar month'."
+            },
+            {
+              "id": "b1_ft_r2_q06",
+              "type": "mcq",
+              "prompt": "What warning sign of a rental scam is described in section 4?",
+              "options": [
+                "A. A landlord asks to verify your identity during the handover meeting.",
+                "B. A letting agent insists on signing a written contract after a viewing.",
+                "C. Someone asks for a wire transfer or deposit before letting you visit the studio.",
+                "D. An online listing clearly mentions small scratches on the floorboards."
+              ],
+              "points": 1,
+              "answer": "C",
+              "explanation": "Section 4 warns that scammers 'post attractive photos of studios at suspiciously low rents and demand a wire transfer or cash deposit before arranging a viewing.'"
+            }
+          ]
+        }
+      ]
+    },
+    "listening": {
+      "duration_minutes": 35,
+      "instructions_student": "You will hear two English audio recordings. Each recording will be played TWICE automatically. Read the questions carefully before each track begins and answer all 10 questions (5 questions per recording). No phones, dictionaries, or translation tools are allowed.",
+      "audio_track_ids": [
+        "b1_final_l1",
+        "b1_final_l2"
+      ],
+      "questions": [
+        {
+          "id": "b1_ft_l1_q01",
+          "type": "mcq",
+          "audio_track_id": "b1_final_l1",
+          "prompt": "Why was the Regional Skills Fair moved to the Central Innovation Pavilion?",
+          "options": [
+            "A. The Riverside Sports Hall could not fit all fifteen visiting colleges.",
+            "B. The original venue required emergency roof repairs.",
+            "C. The new pavilion sits directly inside Central Station.",
+            "D. The city transport office closed the road outside the sports hall."
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "Hannah states: 'Because of emergency roof repairs at the Riverside Sports Hall, we moved the fair to the Central Innovation Pavilion'."
+        },
+        {
+          "id": "b1_ft_l1_q02",
+          "type": "mcq",
+          "audio_track_id": "b1_final_l1",
+          "prompt": "What time do doors open for visiting students on Thursday?",
+          "options": [
+            "A. 08:00",
+            "B. 08:30",
+            "C. 09:00",
+            "D. 09:30"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "Hannah explains: 'Employers can set up from eight o'clock, doors open to visiting students at half past nine, and we close at four o'clock.'"
+        },
+        {
+          "id": "b1_ft_l1_q03",
+          "type": "true_false",
+          "audio_track_id": "b1_final_l1",
+          "prompt": "True or False: Visiting students have to pay an entry fee when they register online by Wednesday afternoon.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "Hannah says: 'Entry is completely free for all students and teachers, though everyone must register online by Wednesday afternoon so our welcome desk can print personal name badges and workshop passes in advance.'"
+        },
+        {
+          "id": "b1_ft_l1_q04",
+          "type": "mcq",
+          "audio_track_id": "b1_final_l1",
+          "prompt": "How did the organisers solve the coach-parking problem outside the pavilion?",
+          "options": [
+            "A. A free electric shuttle bus will run every fifteen minutes from Central Station.",
+            "B. School coaches will drop students off behind the upstairs gallery.",
+            "C. Organisers reduced the number of employer stands to thirty.",
+            "D. Colleges were told to arrive after the one o'clock headline panel."
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "Hannah says: 'Instead of squeezing twenty school coaches onto a narrow street, a free electric shuttle bus will run every fifteen minutes straight from Central Station to the pavilion entrance.'"
+        },
+        {
+          "id": "b1_ft_l1_q05",
+          "type": "short_answer",
+          "audio_track_id": "b1_final_l1",
+          "prompt": "How much does a visitor meal voucher cost at the lunch counter?",
+          "points": 1,
+          "answer": "5 euros (or: €5 / five euros)",
+          "explanation": "Hannah explains: 'Volunteers receive free sandwiches and fruit, while visitors can buy five-euro meal vouchers.'"
+        },
+        {
+          "id": "b1_ft_l2_q01",
+          "type": "mcq",
+          "audio_track_id": "b1_final_l2",
+          "prompt": "Where did Theo first start the ReCycle Hub workshop three years ago?",
+          "options": [
+            "A. Inside a municipal bicycle scrap depot.",
+            "B. On a regional vocational college campus.",
+            "C. Inside a rented railway arch.",
+            "D. Next to a certified battery testing lab in Eindhoven."
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "Theo states: 'It started three years ago inside a rented railway arch.'"
+        },
+        {
+          "id": "b1_ft_l2_q02",
+          "type": "true_false",
+          "audio_track_id": "b1_final_l2",
+          "prompt": "True or False: ReCycle Hub closes on Sundays and Mondays so the team can collect donated frames and sort spare parts.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "Theo says: 'We close Sundays and Mondays to collect donated frames and sort spare parts.'"
+        },
+        {
+          "id": "b1_ft_l2_q03",
+          "type": "mcq",
+          "audio_track_id": "b1_final_l2",
+          "prompt": "What is included in the sixty-five-euro monthly subscription for an electric cargo bike?",
+          "options": [
+            "A. Free home delivery and an extra recycled battery pack.",
+            "B. Free repairs and theft locks.",
+            "C. Six private wheel-building workshops with a mechanic.",
+            "D. Free parking inside the city centre depot."
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "Theo explains: 'an electric cargo bike costs sixty-five euros a month, including free repairs and theft locks.'"
+        },
+        {
+          "id": "b1_ft_l2_q04",
+          "type": "short_answer",
+          "audio_track_id": "b1_final_l2",
+          "prompt": "Roughly what percentage of the original steel frames and wheels did the workshop reuse last year?",
+          "points": 1,
+          "answer": "80% (or: eighty per cent / eighty percent)",
+          "explanation": "Theo says: 'Last year we rescued four hundred and eighty bikes from scrap metal, reusing roughly eighty percent of the original steel frames and wheels.'"
+        },
+        {
+          "id": "b1_ft_l2_q05",
+          "type": "mcq",
+          "audio_track_id": "b1_final_l2",
+          "prompt": "What is Theo's biggest goal for next spring?",
+          "options": [
+            "A. Opening a second permanent railway-arch workshop in Eindhoven.",
+            "B. Replacing all rescued steel frames with lightweight aluminium frames.",
+            "C. Expanding the workshop team from three to nine full-time mechanics.",
+            "D. Launching a mobile electric repair van that visits regional college campuses twice a month."
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "Theo states: 'Next spring we plan to launch a mobile electric repair van that visits regional college campuses twice a month to offer students quick, affordable safety tune-ups.'"
+        }
+      ]
+    },
+    "writing": {
+      "duration_minutes": 40,
+      "word_range": "120–160 words",
+      "ai_policy": "Written individually under direct supervision in class (on paper or in a locked exam environment). No phones, internet access, dictionaries, spellcheckers, translation apps, or AI tools are permitted.",
+      "prompt_title": "Semi-Formal Email: Applying for the European Youth Exchange Week in Antwerp",
+      "scenario": "Next spring, your college is sending ten vocational students to a five-day European Youth Exchange Week in Antwerp (Belgium), focused on teamwork, cross-cultural communication, and practical workplace visits. Write a semi-formal email (120–160 words) to the exchange organiser, Mr Pieter Maes (p.maes@eu-youthweek.example), explaining why you would like to take part.",
+      "requirements": [
+        "Greet Mr Maes appropriately and state clearly why you are writing.",
+        "Introduce your current study programme and describe one past project, internship, or teamwork experience that prepared you for this exchange.",
+        "Explain two specific things you hope to learn or contribute during the exchange week in Antwerp.",
+        "Ask one practical question about the programme (for example: accommodation, travel arrangements, or daily workshops) and close the email politely."
+      ],
+      "rubric_id": "rubric_b1_final_writing"
+    },
+    "speaking": {
+      "duration_minutes": 10,
+      "format": "Individual live conversation with an assessor (Part 1: 2–3 minute prepared pitch on a chosen interest area; Part 2: 5–6 minute spontaneous follow-up Q&A)",
+      "preparation_minutes": 5,
+      "part1_pitch": {
+        "instructions": "Choose ONE of the three interest-area cards below. You have 5 minutes to jot down a maximum of 10 English keywords on paper (no full sentences, phones, or dictionaries). Then deliver a clear, structured 2–3 minute pitch to your assessor, followed by spontaneous follow-up questions.",
+        "cards": [
+          "Card A — An Innovation That Interests Me: Present a recent product, app, gadget, or sustainable idea connected to your field of study or everyday life. Explain how it works, how you first heard about it, and how it might change the way people live or work over the next five years.",
+          "Card B — A Place or Community That Inspires Me: Describe a city, neighbourhood, sports club, or volunteer community that matters to you. Explain what makes it special, share one concrete memory from spending time there, and say why you would recommend visiting or joining it.",
+          "Card C — A Practical Project I Would Love to Launch: Pitch an event, small business, workshop, or creative project you would like to organise after graduation. Describe who it is for, outline the first practical steps you would take, and mention one realistic challenge you would need to solve."
+        ]
+      },
+      "part2_questions": [
+        "You mentioned an interesting point in your pitch—could you give another concrete example to explain why that matters so much to you?",
+        "If a classmate or colleague strongly disagreed with your view on this topic, how would you try to persuade them?",
+        "Thinking back over the past year, what experience at college or on a work placement taught you the most about working with other people?",
+        "Some young professionals say digital tools save them hours every week, while others feel constantly distracted. Where do you stand on that balance?",
+        "Looking ahead to next year, what is one specific English-language situation—at work, in class, or while travelling—that you want to feel completely confident handling?"
+      ],
+      "assessor_notes": "Conduct this summative speaking test individually in a quiet room (approx. 10 minutes after 5 minutes of supervised keyword preparation). Inspect the student's preparation paper beforehand to verify it contains at most 10 single keywords and zero full sentences. Allow the student to finish their 2–3 minute pitch without interruption unless they freeze for more than 10 seconds, in which case offer one brief encouraging prompt. In Part 2 (5–6 minutes), begin with 1–2 follow-up questions directly tied to what the student said in their pitch, then choose 2–3 questions from the confidential Part 2 list so the student demonstrates spontaneous interaction across past, present, and future tenses. Score immediately on all five 20-point criteria of rubric_b1_final_speaking (pass average across all four exam skills: ≥ 70%; minimum floor per skill: ≥ 40%).",
+      "rubric_id": "rubric_b1_final_speaking"
+    }
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "reading_list": [
+    {
+      "title": "Everything, Everything",
+      "author": "Nicola Yoon",
+      "approx_pages": 300,
+      "genre": "Young Adult contemporary fiction",
+      "public_domain_eu": false,
+      "public_domain_global": false,
+      "availability_note": "Borrow from your college media centre or local public library (also widely available as an e-book or audiobook via library apps), or purchase your own copy."
+    },
+    {
+      "title": "This Is Where It Ends",
+      "author": "Marieke Nijkamp",
+      "approx_pages": 285,
+      "genre": "Young Adult contemporary drama",
+      "public_domain_eu": false,
+      "public_domain_global": false,
+      "availability_note": "Borrow from your college media centre or local public library, or purchase a paperback or e-book copy. Note: deals with intense real-world themes; ask your teacher if you prefer a lighter title."
+    },
+    {
+      "title": "The Curious Incident of the Dog in the Night-Time",
+      "author": "Mark Haddon",
+      "approx_pages": 270,
+      "genre": "Contemporary mystery / coming-of-age fiction",
+      "public_domain_eu": false,
+      "public_domain_global": false,
+      "availability_note": "Borrow from your college media centre or local public library, or purchase a paperback or e-book edition."
+    },
+    {
+      "title": "The Giver",
+      "author": "Lois Lowry",
+      "approx_pages": 200,
+      "genre": "Young Adult dystopian fiction",
+      "public_domain_eu": false,
+      "public_domain_global": false,
+      "availability_note": "Borrow from your college media centre or local public library, or purchase a paperback or e-book edition."
+    },
+    {
+      "title": "The Strange Case of Dr Jekyll and Mr Hyde",
+      "author": "Robert Louis Stevenson",
+      "approx_pages": 120,
+      "genre": "Classic Gothic mystery novella",
+      "public_domain_eu": true,
+      "public_domain_global": true,
+      "availability_note": "Free and legal digital editions (EPUB, PDF, HTML) are available via Project Gutenberg and Standard Ebooks, alongside free audio recordings on LibriVox."
+    },
+    {
+      "title": "The Hound of the Baskervilles",
+      "author": "Arthur Conan Doyle",
+      "approx_pages": 190,
+      "genre": "Classic detective mystery",
+      "public_domain_eu": true,
+      "public_domain_global": true,
+      "availability_note": "Free and legal digital editions (EPUB, PDF, HTML) are available via Project Gutenberg and Standard Ebooks, alongside free audio recordings on LibriVox."
+    },
+    {
+      "title": "The Time Machine",
+      "author": "H.G. Wells",
+      "approx_pages": 120,
+      "genre": "Classic science-fiction novella",
+      "public_domain_eu": true,
+      "public_domain_global": true,
+      "availability_note": "Free and legal digital editions (EPUB, PDF, HTML) are available via Project Gutenberg and Standard Ebooks, alongside free audio recordings on LibriVox."
+    }
+  ],
+  "book_assignments": [
+    {
+      "id": "b1_book1",
+      "book_number": 1,
+      "title": "Book Assignment 1 — In-Class Open-Question Book Test (Boekopdracht 1)",
+      "assessment_type": "in_class_book_test",
+      "pass_pct": 70,
+      "ai_policy": "Supervised in-class written open-question test (45 minutes) with no phones, laptops, dictionaries, translation apps, or AI tools. You may bring a maximum of ONE single-sided A4 sheet of personal handwritten reading notes (keywords, character map, timeline, and up to three short quotes—no pre-written paragraphs), inspected by your teacher before the test begins.",
+      "requires_oral_defence": false,
+      "student_instructions_md": "#### Choosing & Reading Your First B1 Book\n\nFor **Book Assignment 1**, select one complete English-language book from the recommended B1 Reading List above—or propose another suitable B1 title (guideline: **150–300 pages**, or an approved classic novella) and ask your teacher to approve it before you begin. You may read a printed book, an e-book, or combine the text with an English audiobook, as long as you read the full original English edition yourself rather than relying on online summaries or film adaptations.\n\n#### Preparing Your Handwritten A4 Reading Notes\n\nWhile reading, create **one single-sided, handwritten A4 sheet** of personal reading notes to bring into the classroom test. Organise your sheet around keywords and short bullet points—**never full pre-written paragraphs or printed text**:\n\n- **Book basics:** Exact title, author, genre, and the main time and place where the story happens.\n- **Character map:** Main protagonist, supporting characters, relationships, and how key characters change.\n- **Plot timeline:** Beginning situation, main conflict, key turning point, climax, and ending.\n- **Themes & memorable moments:** Two central themes and up to **three short quotes** (with chapter or page numbers) that stood out to you.\n- **Personal reaction:** A few keywords explaining what you enjoyed, what surprised you, and what you found challenging.\n\nYour teacher will check and initial your A4 sheet at the start of the test session. Sheets containing copied summaries or full essays are not permitted.\n\n#### Exam Rules & Writing Strategy (45 Minutes)\n\n- The test takes place under direct supervision in class (**45 minutes**). Phones, smartwatches, laptops, dictionaries, and AI tools stay in your bag.\n- Your teacher will give you **four or five open questions** chosen for that session. Every question works for any book and invites you to back up your ideas with specific scenes, character actions, and chapter details from the entire novel (including the second half and the ending).\n- Aim for **4–6 clear, complete English sentences** per question. State your main point first, add a concrete scene or example from your book, and briefly explain *why* it matters.\n- Leave the final **5 minutes** to check verb tenses, capital letters (including `I` and character names), spelling, and punctuation.\n\n#### How You Are Assessed (Pass ≥ 70%)\n\nYour written responses are marked out of 100 points using the official 100-point B1 Book Assignment 1 rubric in your Assessment Booklet (*Beoordelingsboekje*):\n\n- **Reading Comprehension & Evidence (25 pts):** Accurate details, scenes, and characters showing you read the entire book independently.\n- **Analysis & Reflection (25 pts):** Clear explanation of character choices, turning points, main themes, and your own argued opinion.\n- **Grammar & Clarity (20 pts):** Complete B1 sentences with mostly accurate verb tenses and linking words.\n- **Vocabulary (15 pts):** Varied English vocabulary to describe feelings, motives, and events.\n- **Completeness & Mechanics (15 pts):** All question parts answered thoroughly with neat British English spelling and punctuation.",
+      "teacher_guide_md": "#### Afnameprotocol & AI-preventie — Boekopdracht 1 (45 min · Klassikaal)\n\n1. **Boekkeuze vooraf goedkeuren:** Controleer vooraf of de student een passend Engelstalig boek op B1-niveau leest (richtlijn 150–300 pagina's, of een goedgekeurde klassieke novelle van de leeslijst; geen Nederlandse vertaling en geen samenvatting).\n2. **Controle A4-leesblad (verplicht vóór start):** Iedere student mag maximaal **één enkelzijdig handgeschreven A4-vel** met persoonlijke leesnotities meenemen (steekwoorden, tijdlijn, personages en hooguit drie korte citaten). Geprinte samenvattingen, uitgeschreven alinea's en digitale hulpmiddelen (telefoon, laptop, woordenboek, vertaalapp, AI) zijn verboden. Parafeer elk goedgekeurd A4-blad vóór uitdeling van de vragen.\n3. **Anti-voorspelbaarheid & vraagselectie:** Selecteer per toetsmoment (en bij herkansingen poging 2–4) **4 of 5 verschillende vragen** uit de onderstaande universele vragenbank (`b1_bk1_uq01`–`b1_bk1_uq08`), zodat studenten geen vaste vragenset kunnen voorspellen of uit het hoofd leren. Kies een evenwichtige mix: bijvoorbeeld 1 vraag over plot/setting (`uq01` of `uq02`), 1–2 vragen over personages/conflict (`uq03` of `uq04`), 1 vraag over thema/scène (`uq05` of `uq06`) en 1 reflectie-/evaluatievraag (`uq07` of `uq08`).\n4. **Authenticiteitscheck bij twijfel:** Blijven antwoorden opvallend algemeen of lijken ze op een algemene boekflaptekst zonder concrete scènes uit het midden en slot van het boek? Stel direct na inlevering twee korte mondelinge verificatievragen over een specifiek bijpersonage of hoofdstuk voordat het cijfer wordt vastgesteld.\n\n#### Beoordeling & Kalibratie (`rubric_b1_book1` — 100p, cesuur ≥ 70p)\n\nDe punten bij de universele vragen (`5p` per vraag; 4 gekozen vragen = 20 inhoudelijke richtpunten) helpen om de inhoudelijke volledigheid per deelvraag snel te wegen. Het definitieve resultaat (0–100 punten, geslaagd bij **≥ 70p**) wordt altijd vastgesteld op de vijf criteria van `rubric_b1_book1`:\n\n- **Leesbegrip & Tekstbewijs (25p):** Beloon specifieke gebeurtenissen, personagenamen en details uit het gehele boek (ook tweede helft/einde). Onjuiste plotfeiten of uitsluitend algemene uitspraken leveren maximaal *Matig* (10p) op.\n- **Personage-, Thema- & Persoonlijke Reflectie (25p):** Let op onderbouwing van *waarom* personages keuzes maken en een eigen mening met concrete argumenten in plaats van kale samenvatting.\n- **Grammatica & Zinsbouw (20p):** Beoordeel op volledige, heldere B1-zinnen, correct gebruik van verleden/tegenwoordige tijd en voegwoorden (`because`, `although`, `however`).\n- **Woordenschat (15p):** Let op gevarieerde woordkeus voor emoties, motieven en gebeurtenissen zonder veelvuldige letterlijke Nederlandse vertalingen.\n- **Volledigheid, Spelling & Interpunctie (15p):** Alle gestelde vragen én deelvragen zijn uitgewerkt met verzorgde spelling, hoofdletters (`I`, eigennamen) en leestekens.",
+      "universal_questions": [
+        {
+          "id": "b1_bk1_uq01",
+          "prompt": "Choose the most decisive turning point in your book. Explain briefly what happened right before and right after this moment, and describe why it changed the direction of the story.",
+          "focus": "Plot & Turning Point",
+          "points": 5,
+          "assessor_guidance": "Controleer of de student een echt keerpunt aanwijst (niet slechts het begin van het boek), oorzaak en gevolg concreet benoemt en specifieke gebeurtenissen vóór en ná het moment accuraat beschrijft."
+        },
+        {
+          "id": "b1_bk1_uq02",
+          "prompt": "Describe two important locations or time settings in the story. How do these surroundings influence the atmosphere of the book and the way the characters behave?",
+          "focus": "Setting & Atmosphere",
+          "points": 5,
+          "assessor_guidance": "Student benoemt twee concrete plekken of tijdssettings met herkenbare details en legt een duidelijk verband met de sfeer (bijv. gespannen, geïsoleerd, hoopvol) en het gedrag van personages."
+        },
+        {
+          "id": "b1_bk1_uq03",
+          "prompt": "Compare the main character near the beginning of the book with the same character near the end. What major choice did they make, what motivated them, and how did they change?",
+          "focus": "Protagonist Motivation & Development",
+          "points": 5,
+          "assessor_guidance": "Vraagt om bewijs uit zowel het begin als de slotfase van het boek. Let op concrete karakterontwikkeling, een duidelijke motivatie achter de keuze en passend B1-vocabulaire voor eigenschappen en emoties."
+        },
+        {
+          "id": "b1_bk1_uq04",
+          "prompt": "Explain the central conflict in the novel (for example, between two characters, inside the main character, or against rules and society). Describe one specific scene where this conflict becomes clear and explain how it ends.",
+          "focus": "Key Conflict & Resolution",
+          "points": 5,
+          "assessor_guidance": "Beoordeel of het kernconflict treffend wordt samengevat, ondersteund door één specifieke, goed uitgewerkte scène uit het boek, en of de student accuraat aangeeft hoe het conflict wordt opgelost (of bewust openblijft)."
+        },
+        {
+          "id": "b1_bk1_uq05",
+          "prompt": "What do you see as the most important theme or message of this book (for instance: honesty, freedom, courage, identity, or loyalty)? Support your answer with two concrete examples from different parts of the story.",
+          "focus": "Central Theme & Textual Evidence",
+          "points": 5,
+          "assessor_guidance": "Student formuleert een helder hoofdthema en onderbouwt dit met twee verschillende concrete gebeurtenissen (bij voorkeur uit verschillende helften van het boek) in plaats van algemene clichés."
+        },
+        {
+          "id": "b1_bk1_uq06",
+          "prompt": "Select one meaningful scene or short quotation from your handwritten reading notes. Explain what is happening in the plot at that exact moment and why this scene or quotation is important for understanding the whole book.",
+          "focus": "Meaningful Scene / Quote Analysis",
+          "points": 5,
+          "assessor_guidance": "Controleer of het citaat of de scène nauwkeurig in de verhaallijn wordt geplaatst en of de student inhoudelijk uitlegt wat het onthult over een personage, relatie of hoofdthema."
+        },
+        {
+          "id": "b1_bk1_uq07",
+          "prompt": "Would you recommend this book to another MBO student working at B1 level? Give at least two specific strengths and one point of criticism or reading challenge, referring directly to the story, characters, or writing style.",
+          "focus": "Personal Evaluation & Argumentation",
+          "points": 5,
+          "assessor_guidance": "Beloon een evenwichtig, persoonlijk oordeel met minstens twee sterke punten én één onderbouwd kritiekpunt of leesuitdaging, telkens verankerd in concrete voorbeelden uit het gelezen boek."
+        },
+        {
+          "id": "b1_bk1_uq08",
+          "prompt": "Imagine the final chapters were told from the perspective of a supporting character, or that one crucial decision near the climax turned out differently. Describe what would change and argue whether it would make the ending stronger or weaker.",
+          "focus": "Alternative Perspective / Ending Reflection",
+          "points": 5,
+          "assessor_guidance": "Uitstekende AI-bestendige vraag: vereist echte kennis van bijpersonages en het slot. Student laat zien hoe gebeurtenissen logisch zouden verschuiven en geeft een overtuigend oordeel over het effect op het verhaal."
+        }
+      ],
+      "rubric_id": "rubric_b1_book1"
+    },
+    {
+      "id": "b1_book2",
+      "book_number": 2,
+      "title": "Book Assignment 2 — Structured Live Book Interview (Boekopdracht 2)",
+      "assessment_type": "interview_rubric",
+      "pass_pct": 70,
+      "ai_policy": "Live 8–10 minute structured book interview (one-to-one with your teacher or in a supervised student duo) without scripts, phones, laptops, or AI tools. You may bring ONE small A6 index card with a maximum of 15 single English keywords (no full sentences). Every interview includes mandatory unprepared probing follow-up questions to verify genuine reading.",
+      "requires_oral_defence": false,
+      "student_instructions_md": "#### Choosing Your Second B1 Book\n\nFor **Book Assignment 2**, read a **second** complete English-language book (different from Book 1). Pick a title from the B1 Reading List or ask your teacher to approve another appropriate B1 novel or non-fiction book (guideline: **150–300 pages**, or an approved classic novella) before you begin.\n\n#### Interview Format: Teacher or Duo Conversation (8–10 Minutes)\n\nRather than writing a report, you will have a **live spoken conversation in English** about your book:\n\n- **One-to-one teacher interview (8–10 minutes):** Your teacher leads a structured conversation about your book's plot, characters, themes, and your personal reaction, including spontaneous follow-up questions you have not seen beforehand.\n- **Supervised duo interview (15–18 minutes total for two students):** You and a classmate each present a different B1 book. You take turns asking each other open questions about your books while your teacher listens, keeps time, and jumps in with spontaneous follow-up questions for both speakers.\n\n#### Note-Card Rules (A6 Keyword Card Only)\n\n- You may bring **one A6 index card** with a maximum of **15 English keywords** (for instance: main character names, key places, and three theme words).\n- **Full sentences, written scripts, printed summaries, phones, and laptops are strictly forbidden.** Reading aloud from paper is not allowed—this is a natural conversation.\n- Prepare by practising aloud for two minutes with a friend or by recording short voice notes on your phone during self-study so you feel comfortable explaining scenes in your own words.\n\n#### Useful Spoken Phrases for Your Interview\n\n- *\"I chose this book because the blurb made me curious about...\"*\n- *\"The story takes place in..., which creates a tense / realistic atmosphere.\"*\n- *\"One scene that really stayed with me was the moment when...\"*\n- *\"In my opinion, the main character acted bravely—although I can also see why...\"*\n- *\"That is a good question; let me think for a second...\"*\n- *\"Sorry, could you rephrase that question, please?\"*\n- *\"What I mean is that...\"* (handy if you want to explain a word you cannot remember)\n\n#### How You Are Assessed (Pass ≥ 70%)\n\nYour teacher marks your individual performance out of 100 points using the official 100-point B1 Book Assignment 2 rubric in your Assessment Booklet (*Beoordelingsboekje*) (five equal criteria of 20 points each):\n\n- **Book Knowledge & Content (20 pts):** Confident knowledge of plot, characters, setting, and theme backed up with specific scenes.\n- **Interaction & Probing (20 pts):** Responding spontaneously and relevantly to unexpected follow-up questions.\n- **Fluency & Delivery (20 pts):** Speaking in connected sentences at a natural pace without long breakdowns.\n- **Grammar & Vocabulary (20 pts):** Mostly accurate past and present tenses plus fitting B1 vocabulary (or paraphrasing when stuck).\n- **Pronunciation & Intelligibility (20 pts):** Clear, easy-to-follow pronunciation and natural stress.",
+      "teacher_guide_md": "#### Afnameprotocol — Gestructureerd Live Boekinterview (Boekopdracht 2)\n\n1. **Kies de geschikte werkvorm:**\n   - **Individueel gesprek met docent (8–10 min):** 1 minuut opwarming (titel, auteur, boekkeuze) → ca. 4 minuten kernvragen (kies 2–3 vragen uit `b1_bk2_uq01`–`b1_bk2_uq04`) → ca. 3–4 minuten **verplichte onvoorbereide doorvragen** (minstens 2–3 vragen uit `b1_bk2_uq05`–`b1_bk2_uq08`, aangevuld met directe verdieping op wat de student zojuist zei).\n   - **Gesuperviseerd duo-interview (15–18 min voor 2 studenten):** Beide studenten hebben een ander B1-boek gelezen. Bewaak een eerlijke 50/50-verdeling van de spreektijd (ca. 6 minuten kerninterview per boek waarin studenten elkaar open vragen stellen, gevolgd door 2–3 minuten directe onvoorbereide docentdoorvragen per student). Beoordeel beide studenten strikt individueel.\n2. **Controle A6-steekwoordenkaart & AI-preventie:** Inspecteer vóór de start de A6-kaart: maximaal **15 losse Engelse steekwoorden**, geen volledige zinnen, geen voorleesblad en geen digitale apparaten. Het live karakter gecombineerd met onvoorbereide doorvragen maakt vooraf door AI gegenereerde scripts onbruikbaar.\n3. **Verplichte regel voor onvoorbereide doorvragen:** Iedere afname MOET minimaal twee onvoorbereide verdiepingsvragen bevatten (gemarkeerd als `Onvoorbereid` in de vragenbank). Blijft een student uitsluitend herhalen wat op een korte internet-samenvatting staat of kan hij/zij geen concreet detail uit de tweede helft van het boek benoemen? Vraag gericht door op een bijpersonage, een dialoog of het slot; zonder spontane reactie op doorvragen kan op criterium 2 maximaal *Matig* (8/20) worden gescoord.\n\n#### Beoordeling & Kalibratie (`rubric_b1_book2` — 100p, cesuur ≥ 70p)\n\nAlle vijf criteria van `rubric_b1_book2` wegen exact **20 punten** (*Goed* 20p / *Voldoende* 14p / *Matig* 8p / *Onvoldoende* 0p; 5 × 14p = precies 70p cesuur):\n\n- **Boekkennis & Inhoudelijke Diepgang (20p):** Specifieke scènes, personages, omgeving, thema en eigen onderbouwd oordeel.\n- **Interactie & Onvoorbereide Doorvragen (20p):** Luistert actief, schakelt soepel van voorbereide punten weg en breidt spontaan uit (mag één keer beleefd om verduidelijking vragen op niveau *Voldoende*).\n- **Vloeiendheid & Spreektempo (20p):** Natuurlijke denkpauzes zijn toegestaan; let op samenhangende zinnen zonder voortdurend aansporen.\n- **Grammatica & Woordenschat (20p):** Correcte afwisseling verleden/tegenwoordige tijd en vermogen om een ontbrekend woord in het Engels te omschrijven.\n- **Uitspraak & Verstaanbaarheid (20p):** Een licht Nederlands accent is op B1 geen bezwaar zolang de student vlot verstaanbaar blijft.",
+      "universal_questions": [
+        {
+          "id": "b1_bk2_uq01",
+          "prompt": "Why did you choose this particular book, and how would you pitch its main story in about one minute without giving away the ending?",
+          "focus": "Book Choice & Concise Premise",
+          "is_unprepared_probing": false,
+          "assessor_guidance": "Sterke openingsvraag om de student op gang te helpen. Let op een heldere samenvatting zonder voorlezen en een persoonlijke reden voor de boekkeuze."
+        },
+        {
+          "id": "b1_bk2_uq02",
+          "prompt": "Tell me about the main character and one other person in the story who strongly influences their choices. How does their relationship develop?",
+          "focus": "Characters & Relationships",
+          "is_unprepared_probing": false,
+          "assessor_guidance": "Controleer of de student beide personages concreet kan typeren met voorbeelden van gedrag of gesprekken uit het boek en verandering in hun relatie benoemt."
+        },
+        {
+          "id": "b1_bk2_uq03",
+          "prompt": "Describe one tense, surprising, or emotional scene that stayed with you after finishing the book. What happened, and why did it make such an impression?",
+          "focus": "Key Scene & Emotional Impact",
+          "is_unprepared_probing": false,
+          "assessor_guidance": "Student schetst een specifieke scène met levendige details (wie, waar, wat gebeurde er) en legt in begrijpelijk B1-Engels uit waarom juist dat moment raakte."
+        },
+        {
+          "id": "b1_bk2_uq04",
+          "prompt": "What central theme or message do you take away from this book, and how did you experience the language level while reading it?",
+          "focus": "Theme & Reading Experience",
+          "is_unprepared_probing": false,
+          "assessor_guidance": "Koppelt inhoudelijk thema aan metacognitieve leesreflectie (bijv. dialoog vs. beschrijvende taal, nieuwe woordenschat, leestempo)."
+        },
+        {
+          "id": "b1_bk2_uq05",
+          "prompt": "Think of a difficult decision the protagonist made that you did not completely agree with. What would you have done differently in that exact scene, and how might the plot have changed?",
+          "focus": "Character Dilemma & Hypothetical Reasoning",
+          "is_unprepared_probing": true,
+          "assessor_guidance": "Verplichte onvoorbereide doorvraag: test echt leesbegrip én spontane interactie. Let op of de student direct kan schakelen naar een eigen afweging zonder terug te vallen op steekwoorden."
+        },
+        {
+          "id": "b1_bk2_uq06",
+          "prompt": "Tell me about a supporting or minor character who appears in the second half of the book. What role do they play, and what happens to them before the story finishes?",
+          "focus": "Supporting Detail Verification (Second Half)",
+          "is_unprepared_probing": true,
+          "assessor_guidance": "Cruciale authenticiteitscheck tegen online samenvattingen. Een student die het boek echt heeft uitgelezen kan zonder lange hapering een bijpersonage en diens rol in de tweede helft noemen."
+        },
+        {
+          "id": "b1_bk2_uq07",
+          "prompt": "Were you genuinely satisfied with the final chapter, or did anything feel rushed, unfair, or predictable? Refer to a concrete moment near the ending to back up your opinion.",
+          "focus": "Ending Critique & Evidence",
+          "is_unprepared_probing": true,
+          "assessor_guidance": "Test kritische evaluatie én kennis van het exacte einde. Vraag eventueel één korte vervolgvraag ('Why did that detail bother/satisfy you?') om vloeiendheid te peilen."
+        },
+        {
+          "id": "b1_bk2_uq08",
+          "prompt": "If a streaming service adapted this book into a short series today, which single scene would you insist they keep unchanged, and what makes the story relevant to young adults in the Netherlands today?",
+          "focus": "Real-World Connection & Personal Defence",
+          "is_unprepared_probing": true,
+          "assessor_guidance": "Stimuleert spontaan B1/B1+-redeneren en het leggen van verbanden tussen literatuur en de eigen leefwereld of beroepscontext."
+        }
+      ],
+      "rubric_id": "rubric_b1_book2"
+    }
+  ]
+}

@@ -1,0 +1,1282 @@
+{
+  "grammar_units": [
+    {
+      "id": "b1_g01",
+      "portfolio_item_id": "b1_grammar",
+      "part": "Part 1",
+      "topic": "Present Simple",
+      "explanation_en_md": "#### When to use the Present Simple\n\nUse the **Present Simple** to talk about:\n\n- **Daily routines and workplace habits:** *Our morning briefing starts at half past eight.*\n- **Permanent facts and general truths:** *Water boils at one hundred degrees Celsius.*\n- **Fixed timetables and official schedules:** *The intercity train to Utrecht leaves from platform four at 08:12.*\n\n#### Form (Affirmative, Negative & Questions)\n\n| Subject | Affirmative | Negative | Question |\n|---|---|---|---|\n| I / you / we / they | work | do not (don't) work | Do you work? |\n| he / she / it | work**s** | does not (doesn't) work | Does she work? |\n\nFor short answers, repeat the auxiliary verb: *Yes, I do. / No, she doesn't.*\n\nWith the verb **to be** (*am / is / are*), do **not** use *do* or *does*: *Is the workshop open? — No, it isn't.*\n\n#### Third-Person Singular Spelling Rules (*he / she / it*)\n\n- Most verbs add **-s**: *work → works, read → reads, play → plays*.\n- Verbs ending in **-s, -sh, -ch, -x, -o** add **-es**: *pass → passes, finish → finishes, watch → watches, fix → fixes, go → goes*.\n- Verbs ending in **consonant + y** change **-y** to **-ies**: *study → studies, reply → replies, carry → carries*.\n- Note the irregular form of *have*: *he / she / it **has***.\n\n#### Common Signal Words\n\n*always, usually, often, sometimes, rarely, never, every day/week/Monday, on Fridays, twice a month*.",
+      "explanation_nl_md": "- **De *he/she/it*-regel (`-s`):** In het Nederlands krijgt het werkwoord bij *ik/jij/hij* vaak dezelfde of een duidelijke uitgang, maar in het Engels vergeten veel studenten de **-s** bij *he, she, it* (en bij enkelvoudige onderwerpen zoals *my manager*, *the company*, *every trainee*). Zeg dus: *My colleague **checks** the list*, niet *My colleague check*.\n- **Altijd `do` / `does` bij vragen en ontkenningen:** Het Nederlands zet het werkwoord gewoon vooraan (*\"Werk jij op zaterdag?\"*). In het Engels mag dat niet (behalve bij *to be* en *can*): je gebruikt altijd **Do / Does**: *\"**Do** you work on Saturdays?\"*, NOOIT *\"Work you on Saturdays?\"*.\n- **Geen dubbele `-s` na `does` / `doesn't`:** Zodra *does* of *doesn't* in de zin staat, vervalt de `-s` bij het hoofdwerkwoord: *\"She **doesn't live** in Haarlem\"* (NIET *\"She doesn't lives\"*).",
+      "examples": [
+        "Every weekday morning, Bram cycles twenty minutes to his work placement.",
+        "Our hotel reception desk opens at seven o'clock and closes at midnight.",
+        "Does your supervisor check the safety logbook on Friday afternoons?",
+        "Sanne doesn't drink coffee during her shift; she prefers herbal tea.",
+        "The direct train from Zwolle to Groningen departs every thirty minutes."
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "My supervisor check our schedules every Monday morning.",
+          "right": "My supervisor checks our schedules every Monday morning.",
+          "why": "'My supervisor' is third-person singular (he/she), so the Present Simple verb requires '-s'."
+        },
+        {
+          "wrong": "Work you at the sports centre on weekends?",
+          "right": "Do you work at the sports centre at weekends?",
+          "why": "Unlike Dutch ('Werk jij...?'), English Present Simple questions need the auxiliary 'Do' or 'Does'."
+        },
+        {
+          "wrong": "Daan doesn't likes working late evening shifts.",
+          "right": "Daan doesn't like working late evening shifts.",
+          "why": "After 'doesn't', always use the base infinitive ('like'), never add '-s' a second time."
+        },
+        {
+          "wrong": "She studys logistics and supply chain management.",
+          "right": "She studies logistics and supply chain management.",
+          "why": "Verbs ending in consonant + 'y' change 'y' to '-ies' in the third-person singular."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1_g01_q1",
+          "type": "mcq",
+          "prompt": "Choose the correct Present Simple form: 'The regional shuttle bus ________ outside the main entrance every twenty minutes.'",
+          "options": [
+            "A. stop",
+            "B. stops",
+            "C. stopping",
+            "D. is stop"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "'The regional shuttle bus' is singular (it), so the Present Simple verb takes '-s': 'stops'."
+        },
+        {
+          "id": "b1_g01_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the negative Present Simple sentence using the verb in brackets: 'Noor ________ (not / drive) to college because the train station is next to her flat.'",
+          "points": 1,
+          "answer": "doesn't drive",
+          "accepted_answers": [
+            "does not drive"
+          ],
+          "explanation": "For third-person singular ('Noor' = she), form the negative with 'doesn't / does not' + base verb 'drive'."
+        },
+        {
+          "id": "b1_g01_q3",
+          "type": "mcq",
+          "prompt": "Choose the grammatically correct question:",
+          "options": [
+            "A. Does Amir works on Thursday afternoons?",
+            "B. Works Amir on Thursday afternoons?",
+            "C. Does Amir work on Thursday afternoons?",
+            "D. Do Amir work on Thursday afternoons?"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "Present Simple questions for he/she/it use 'Does' + subject + base verb ('work')."
+        },
+        {
+          "id": "b1_g01_q4",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with the correct Present Simple form of the verb in brackets: 'Our receptionist always ________ (reply) to booking emails within two hours.'",
+          "points": 1,
+          "answer": "replies",
+          "explanation": "'Reply' ends in consonant + 'y', so third-person singular changes '-y' to '-ies' ('replies')."
+        },
+        {
+          "id": "b1_g01_q5",
+          "type": "true_false",
+          "prompt": "True or False: The sentence 'My classmates doesn't need extra paper for the drawing lesson' is grammatically correct.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "'My classmates' is plural (they), so it requires 'don't need' instead of 'doesn't need'."
+        },
+        {
+          "id": "b1_g01_q6",
+          "type": "fill_blank",
+          "prompt": "Complete the question using the words in brackets: 'What time ________ (the workshop / finish) on Fridays?'",
+          "points": 1,
+          "answer": "does the workshop finish",
+          "explanation": "Use 'does' + singular subject ('the workshop') + base verb ('finish')."
+        },
+        {
+          "id": "b1_g01_q7",
+          "type": "mcq",
+          "prompt": "Choose the correct short answer: 'Does your brother live in Delft?' — 'No, ________.'",
+          "options": [
+            "A. he don't",
+            "B. he isn't",
+            "C. he doesn't live",
+            "D. he doesn't"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "Questions starting with 'Does...' take the short answer 'Yes, he does' or 'No, he doesn't'."
+        }
+      ]
+    },
+    {
+      "id": "b1_g02",
+      "portfolio_item_id": "b1_grammar",
+      "part": "Part 1",
+      "topic": "Present Continuous",
+      "explanation_en_md": "#### When to use the Present Continuous\n\nUse the **Present Continuous** to talk about:\n\n- **Actions happening right now at the moment of speaking:** *Please wait a moment; Lotte is speaking to a guest.*\n- **Temporary projects or situations around the present period:** *This month, our class is designing a pop-up coffee stand.*\n- **Developing trends and gradual changes:** *More young commuters are switching to electric bicycles.*\n- **Confirmed personal arrangements in the near future:** *We are meeting our placement coach at two o'clock tomorrow.*\n\n#### Form (`am / is / are` + verb-`ing`)\n\n| Subject | Affirmative | Negative | Question |\n|---|---|---|---|\n| I | am ('m) working | am not ('m not) working | Am I working? |\n| he / she / it | is ('s) working | is not (isn't) working | Is she working? |\n| you / we / they | are ('re) working | are not (aren't) working | Are they working? |\n\n#### Spelling Rules for `-ing` (British English)\n\n- Drop a single silent **-e** before adding **-ing**: *write → writing, make → making, prepare → preparing*.\n- Double the final consonant in short one-syllable **CVC** (consonant-vowel-consonant) verbs: *plan → planning, sit → sitting, stop → stopping*.\n- In **British English**, double final **-l** after a single vowel even in unstressed syllables: *travel → travelling, cancel → cancelling*.\n- Keep **-y** before **-ing**: *study → studying, carry → carrying*.\n- Change **-ie** to **-y** before **-ing**: *lie → lying, tie → tying*.\n\n#### Common Signal Words\n\n*now, right now, at the moment, currently, today, this week/month, Look!, Listen!*",
+      "explanation_nl_md": "- **Geen vaste Nederlandse vertaling:** In het Nederlands zeg je vaak gewoon *\"Ik werk nu aan mijn verslag\"* (tegenwoordige tijd). In het Engels MOET je voor iets dat nu of tijdelijk bezig is de **Present Continuous** gebruiken (*\"I **am working** on my report right now\"*), vergelijkbaar met *\"aan het ... zijn\"*.\n- **Vergeet `am / is / are` niet:** Een veelgemaakte fout is om alleen het `-ing`-woord op te schrijven (*\"She waiting outside\"*). De Present Continuous bestaat ALTIJD uit **twee delen**: een vorm van *to be* (`am/is/are`) + `werkwoord-ing` (*\"She **is waiting** outside\"*).\n- **Spelling met dubbele medeklinker:** Let bij korte werkwoorden zoals *plan*, *run*, *sit*, *stop* op het verdubbelen van de laatste medeklinker (*planning, sitting*), én in Brits Engels ook bij *travel → travelling*.",
+      "examples": [
+        "Listen! The fire safety instructor is explaining the evacuation route.",
+        "Right now, I am updating the customer spreadsheet on the shared computer.",
+        "Our design group is working on a sustainable packaging prototype this week.",
+        "Why aren't the trainees wearing their safety goggles in the workshop?",
+        "More Dutch vocational colleges are offering international work placements."
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "Milan working on his portfolio presentation at the moment.",
+          "right": "Milan is working on his portfolio presentation at the moment.",
+          "why": "The Present Continuous always requires the auxiliary 'am/is/are' before the '-ing' verb."
+        },
+        {
+          "wrong": "We are writeing a polite reply to the customer's enquiry.",
+          "right": "We are writing a polite reply to the customer's enquiry.",
+          "why": "Drop the silent final '-e' before adding '-ing' ('write' -> 'writing')."
+        },
+        {
+          "wrong": "Are you planing to attend the evening career workshop?",
+          "right": "Are you planning to attend the evening career workshop?",
+          "why": "'Plan' is a one-syllable CVC verb, so double the final 'n' before '-ing' ('planning')."
+        },
+        {
+          "wrong": "They is waiting at platform six for the delayed train.",
+          "right": "They are waiting at platform six for the delayed train.",
+          "why": "Plural subjects ('we', 'you', 'they') take 'are', never 'is'."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1_g02_q1",
+          "type": "mcq",
+          "prompt": "Choose the correct Present Continuous form: 'Please keep your voice down; the second-year group ________ a listening test next door.'",
+          "options": [
+            "A. taking",
+            "B. are take",
+            "C. is taking",
+            "D. takes"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "'The second-year group' is treated as a singular unit here, taking 'is' + 'taking' (drop silent '-e')."
+        },
+        {
+          "id": "b1_g02_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence using the Present Continuous form of the verb in brackets: 'At the moment, Tessa ________ (prepare) fifty welcome packs for tomorrow's open day.'",
+          "points": 1,
+          "answer": "is preparing",
+          "accepted_answers": [
+            "'s preparing"
+          ],
+          "explanation": "Use 'is' + 'preparing' (drop the silent '-e' in 'prepare' before adding '-ing')."
+        },
+        {
+          "id": "b1_g02_q3",
+          "type": "mcq",
+          "prompt": "Which sentence has the correct British English '-ing' spelling?",
+          "options": [
+            "A. My colleagues are traveling by ferry to Hull tonight.",
+            "B. My colleagues is travelling by ferry to Hull tonight.",
+            "C. My colleagues are travelleing by ferry to Hull tonight.",
+            "D. My colleagues are travelling by ferry to Hull tonight."
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "In British English, 'travel' doubles the final '-l' before '-ing' ('travelling'), and 'my colleagues' takes 'are'."
+        },
+        {
+          "id": "b1_g02_q4",
+          "type": "fill_blank",
+          "prompt": "Complete the negative Present Continuous sentence using the verb in brackets: 'The ticket machines ________ (not / work) right now, so please pay at the desk.'",
+          "points": 1,
+          "answer": "aren't working",
+          "accepted_answers": [
+            "are not working"
+          ],
+          "explanation": "'The ticket machines' is plural, so form the negative with 'aren't / are not' + 'working'."
+        },
+        {
+          "id": "b1_g02_q5",
+          "type": "true_false",
+          "prompt": "True or False: In the Present Continuous, we keep the letter 'y' in 'study' and write 'studying'.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "Never drop '-y' before '-ing': 'study -> studying', 'carry -> carrying'."
+        },
+        {
+          "id": "b1_g02_q6",
+          "type": "fill_blank",
+          "prompt": "Complete the question using the words in brackets: 'Who ________ (sit) at the front reception desk this afternoon?'",
+          "points": 1,
+          "answer": "is sitting",
+          "explanation": "With subject question 'Who', use singular 'is' + 'sitting' (double the 't' in CVC verb 'sit')."
+        },
+        {
+          "id": "b1_g02_q7",
+          "type": "mcq",
+          "prompt": "Choose the correct Present Continuous question:",
+          "options": [
+            "A. What you are building for the craft exhibition?",
+            "B. What do you building for the craft exhibition?",
+            "C. What are you building for the craft exhibition?",
+            "D. What is you building for the craft exhibition?"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "Invert 'are' and 'you' after the question word: 'What are you building...?'"
+        }
+      ]
+    },
+    {
+      "id": "b1_g03",
+      "portfolio_item_id": "b1_grammar",
+      "part": "Part 1",
+      "topic": "Present Simple vs. Present Continuous",
+      "explanation_en_md": "#### Choosing Between Present Simple and Present Continuous\n\n| Feature | Present Simple | Present Continuous |\n|---|---|---|\n| **Main meaning** | Habits, routines, permanent facts, timetables | Actions happening right now or temporary situations |\n| **Typical time clues** | *always, usually, every week, on Mondays* | *now, right now, at the moment, this week, today* |\n| **Example** | *Floor **works** in a bakery on Saturdays.* | *Today she **is covering** an extra morning shift.* |\n\n#### Stative Verbs (Normally NOT Used in the Continuous)\n\nSome verbs describe states of mind, feelings, senses, or possession rather than physical actions. Even when a sentence refers to *right now*, these **stative verbs** normally stay in the **Present Simple**:\n\n- **Thoughts & opinions:** *know, understand, believe, remember, forget, agree, mean*\n- **Feelings & preferences:** *like, love, hate, prefer, want, need*\n- **Possession & measurement:** *have (own), belong, own, cost, contain*\n\n*Example:* *I **understand** this grammar rule now.* (NOT *I am understanding*.)\n\n#### Verbs With Two Meanings (State vs. Action)\n\n- **have (state = possession):** *Our college **has** three media studios.*\n- **have (action = experience/activity):** *The team **is having** lunch in the courtyard right now.*\n- **think (state = opinion):** *I **think** this layout looks clearer.*\n- **think (action = considering):** *She **is thinking** about applying for a placement in Dublin.*",
+      "explanation_nl_md": "- **Gewoonte vs. nu bezig:** Stel jezelf eerst één vraag: *Gebeurt dit regelmatig / altijd, of juist nu / tijdelijk deze week?* Bij gewoonte of feit kies je **Present Simple** (*I usually take the bus*). Bij nu of een tijdelijke uitzondering kies je **Present Continuous** (*Today I am cycling because the buses are on strike*).\n- **Valkuil: *stative verbs* (toestandswerkwoorden):** Ook als het woord *now* of *at the moment* in de zin staat, zet je werkwoorden als **know, understand, want, need, prefer, believe, remember, belong** NIET in de `-ing`-vorm. Dus: *\"I **need** your signature right now\"*, NOOIT *\"I am needing...\"*.\n- **Let op `have`:** Voor bezit gebruik je Present Simple (*I have a bike*), maar voor een activiteit (*ontbijten, pauze houden, vergaderen*) mag de Continuous wél (*We are having a break right now*).",
+      "examples": [
+        "Karim usually wears trainers to college, but today he is wearing formal shoes for his interview.",
+        "Our team meets every Tuesday at nine, although this week we are meeting on Wednesday instead.",
+        "Do you understand the safety instructions now, or should I explain them again?",
+        "This refurbishment package costs four hundred euros and includes a two-year guarantee.",
+        "Yasmin has a small flat near the canal, and right now she is having dinner with her flatmates."
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I am understanding the assignment much better now.",
+          "right": "I understand the assignment much better now.",
+          "why": "'Understand' is a stative verb and is not normally used in the Present Continuous, even with 'now'."
+        },
+        {
+          "wrong": "Look outside — it rains heavily, so take your waterproof coat.",
+          "right": "Look outside — it is raining heavily, so take your waterproof coat.",
+          "why": "An action happening right now ('Look!') requires the Present Continuous ('is raining')."
+        },
+        {
+          "wrong": "Every morning, Ruben is checking the warehouse deliveries before eight.",
+          "right": "Every morning, Ruben checks the warehouse deliveries before eight.",
+          "why": "A regular habit ('Every morning') requires the Present Simple ('checks')."
+        },
+        {
+          "wrong": "This helmet is belonging to the electrical engineering department.",
+          "right": "This helmet belongs to the electrical engineering department.",
+          "why": "'Belong' expresses possession (a stative verb) and uses the Present Simple."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1_g03_q1",
+          "type": "mcq",
+          "prompt": "Choose the best verb form: 'Anouk normally ________ in the kitchen, but this week she is helping at reception.'",
+          "options": [
+            "A. is working",
+            "B. works",
+            "C. working",
+            "D. work"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "'Normally' signals a regular routine, so use the Present Simple ('works')."
+        },
+        {
+          "id": "b1_g03_q2",
+          "type": "fill_blank",
+          "prompt": "Complete with Present Simple or Present Continuous: 'Please wait a second — I ________ (need) to find my student card before we enter.'",
+          "points": 1,
+          "answer": "need",
+          "explanation": "'Need' is a stative verb, so it stays in the Present Simple even when referring to right now."
+        },
+        {
+          "id": "b1_g03_q3",
+          "type": "mcq",
+          "prompt": "Choose the best verb form: 'Shh! Our mentor ________ a phone call with a placement company in Antwerp.'",
+          "options": [
+            "A. makes",
+            "B. make",
+            "C. is making",
+            "D. are making"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "'Shh!' shows the action is happening at this exact moment, requiring Present Continuous ('is making')."
+        },
+        {
+          "id": "b1_g03_q4",
+          "type": "fill_blank",
+          "prompt": "Complete with Present Simple or Present Continuous: 'Usually my brother catches the 07:45 bus, but today he ________ (walk) to work because the sun is shining.'",
+          "points": 1,
+          "answer": "is walking",
+          "accepted_answers": [
+            "'s walking"
+          ],
+          "explanation": "'Today' describes a temporary exception happening right now, so use Present Continuous ('is walking')."
+        },
+        {
+          "id": "b1_g03_q5",
+          "type": "true_false",
+          "prompt": "True or False: The sentence 'We are having a short team meeting in Room 204 right now' is grammatically correct.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "Here 'have' describes an activity (holding a meeting), not possession, so the Present Continuous is completely natural."
+        },
+        {
+          "id": "b1_g03_q6",
+          "type": "fill_blank",
+          "prompt": "Complete with Present Simple or Present Continuous: 'Excuse me, how much ________ (this refurbished monitor / cost)?'",
+          "points": 1,
+          "answer": "does this refurbished monitor cost",
+          "explanation": "'Cost' is a stative verb, so form the question in the Present Simple ('does ... cost')."
+        },
+        {
+          "id": "b1_g03_q7",
+          "type": "mcq",
+          "prompt": "Which sentence correctly contrasts a permanent routine with a temporary change?",
+          "options": [
+            "A. I am living in Tilburg, and this month I stay with my aunt in Breda.",
+            "B. I live in Tilburg, but this month I am staying with my aunt in Breda.",
+            "C. I live in Tilburg, and this month I stay with my aunt in Breda.",
+            "D. I am living in Tilburg, but this month I am stay with my aunt in Breda."
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "Permanent residence uses Present Simple ('I live'), while a temporary arrangement ('this month') uses Present Continuous ('I am staying')."
+        }
+      ]
+    },
+    {
+      "id": "b1_g04",
+      "portfolio_item_id": "b1_grammar",
+      "part": "Part 1",
+      "topic": "Adjectives (Comparative & Superlative)",
+      "explanation_en_md": "#### Comparing Two Things (Comparative) vs. Three or More (Superlative)\n\n- Use the **comparative + `than`** to compare two people, places, or options: *The express train is **faster than** the stopping train.*\n- Use **`the` + superlative** to identify the top or extreme item in a group of three or more: *This is **the quietest** study room on campus.*\n- Use **`as + adjective + as`** to say two things are equal, and **`not as + adjective + as`** to show a difference: *Cycling is **as quick as** taking the tram at rush hour.*\n\n#### Formation Rules\n\n| Adjective Type | Base Form | Comparative | Superlative |\n|---|---|---|---|\n| 1 syllable | fast / safe | fast**er** / saf**er** | the fast**est** / the saf**est** |\n| 1 syllable (CVC) | big / hot | big**ger** / hot**ter** | the big**gest** / the hot**test** |\n| 2 syllables ending in `-y` | busy / friendly | bus**ier** / friendl**ier** | the bus**iest** / the friendl**iest** |\n| 2+ syllables (most others) | reliable / expensive | **more** reliable / **more** expensive | **the most** reliable / **the most** expensive |\n\n#### Important Irregular Adjectives\n\n| Base Form | Comparative | Superlative |\n|---|---|---|\n| good | **better** | **the best** |\n| bad | **worse** | **the worst** |\n| far | **further** (or farther) | **the furthest** (or farthest) |\n\nNever combine **more** with **-er**, or **most** with **-est** (*more easier* and *most fastest* are always wrong).",
+      "explanation_nl_md": "- **`than` vs. `then` en `as`:** In het Nederlands zeggen we *\"groter **dan**\"* (of in spreektaal soms *\"groter als\"*). In het Engels gebruik je bij de vergrotende trap ALTIJD **than** (met een **a**!): *\"bigger **than**\"*, NOOIT *\"bigger as\"* en NOOIT *\"bigger then\"* (*then* betekent *toen/daarna*!). Voor *\"even groot als\"* gebruik je wel `as ... as` (*as big as*).\n- **Wanneer `-er/-est` en wanneer `more/most`?** Korte woorden van 1 lettergreep (zoals *cheap, fast, big*) en woorden van 2 lettergrepen op `-y` (*busy, easy, tidy*) krijgen **-er / -est**. Langere bijvoeglijke naamwoorden (*comfortable, practical, expensive, organised*) krijgen **more / the most**.\n- **Geen dubbelop!** Combineer nooit *more* én *-er* tegelijk (*\"more cheaper\"* of *\"the most busiest\"* zijn fout). En vergeet **the** niet vóór de overtreffende trap (*the best solution*, *the most efficient route*).",
+      "examples": [
+        "Booking a direct coach is cheaper than buying a last-minute train ticket.",
+        "Friday afternoon is usually the busiest shift of the week at our hospitality counter.",
+        "Our new ergonomic office chairs are much more comfortable than the old wooden ones.",
+        "That was the worst software crash we experienced during the entire internship.",
+        "In my view, regular ten-minute revision sessions are more effective than cramming overnight."
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "This new wireless printer is much faster then our old model.",
+          "right": "This new wireless printer is much faster than our old model.",
+          "why": "Use 'than' (with an 'a') for comparisons; 'then' refers to time ('toen/daarna')."
+        },
+        {
+          "wrong": "Renting a studio in the suburb is more cheaper than living in the city centre.",
+          "right": "Renting a studio in the suburb is cheaper than living in the city centre.",
+          "why": "One-syllable adjectives take '-er' alone — never combine 'more' with '-er'."
+        },
+        {
+          "wrong": "Lucas gave most clear presentation in our entire project group.",
+          "right": "Lucas gave the clearest presentation in our entire project group.",
+          "why": "Superlatives need 'the', and one-syllable 'clear' forms 'the clearest' (not 'most clear')."
+        },
+        {
+          "wrong": "Today's morning traffic was badder than yesterday's.",
+          "right": "Today's morning traffic was worse than yesterday's.",
+          "why": "'Bad' is irregular: 'bad -> worse -> the worst'."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1_g04_q1",
+          "type": "mcq",
+          "prompt": "Choose the correct comparative form: 'Our updated timetable app is far ________ to read than the paper handout.'",
+          "options": [
+            "A. easyer",
+            "B. more easy",
+            "C. easiest",
+            "D. easier"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "Two-syllable adjectives ending in '-y' change '-y' to '-ier': 'easy -> easier'."
+        },
+        {
+          "id": "b1_g04_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with the superlative form of the adjective in brackets: 'That internship in Rotterdam was ________ (good) learning experience of my college course.'",
+          "points": 1,
+          "answer": "the best",
+          "explanation": "'Good' is irregular; its superlative form is 'the best'."
+        },
+        {
+          "id": "b1_g04_q3",
+          "type": "mcq",
+          "prompt": "Choose the correct sentence:",
+          "options": [
+            "A. Electric vans are more quiet and more clean as diesel lorries.",
+            "B. Electric vans are quieter and cleaner than diesel lorries.",
+            "C. Electric vans are more quieter and cleaner then diesel lorries.",
+            "D. Electric vans are quietest and cleanest than diesel lorries."
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "Use 'quieter and cleaner than' for comparing two types of vehicles."
+        },
+        {
+          "id": "b1_g04_q4",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with the comparative form of the adjective in brackets: 'The storage room downstairs is much ________ (spacious) than our old cupboard.'",
+          "points": 1,
+          "answer": "more spacious",
+          "explanation": "'Spacious' is a two-syllable adjective not ending in '-y', so it uses 'more spacious'."
+        },
+        {
+          "id": "b1_g04_q5",
+          "type": "true_false",
+          "prompt": "True or False: The superlative form of 'bad' is 'the worst'.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "'Bad' is irregular: 'bad -> worse -> the worst'."
+        },
+        {
+          "id": "b1_g04_q6",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with the superlative form of the adjective in brackets: 'Saturday lunchtime is always ________ (busy) time of the week in the training restaurant.'",
+          "points": 1,
+          "answer": "the busiest",
+          "explanation": "Change '-y' to '-iest' and include 'the': 'the busiest'."
+        },
+        {
+          "id": "b1_g04_q7",
+          "type": "mcq",
+          "prompt": "Which sentence expresses that two routes take the exact same time?",
+          "options": [
+            "A. Cycling along the canal is as fast as taking the city bus.",
+            "B. Cycling along the canal is faster as taking the city bus.",
+            "C. Cycling along the canal is so fast than taking the city bus.",
+            "D. Cycling along the canal is the fastest as taking the city bus."
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "Use 'as + base adjective + as' to express equality between two options."
+        }
+      ]
+    },
+    {
+      "id": "b1_g05",
+      "portfolio_item_id": "b1_grammar",
+      "part": "Part 2",
+      "topic": "Past Simple",
+      "explanation_en_md": "#### When to use the Past Simple\n\nUse the **Past Simple** for completed actions, events, and habits at a **specific finished time in the past**:\n\n- **Finished past actions with a time reference:** *Yesterday we finalised the internship schedule.*\n- **A sequence of completed past events:** *Eva opened the laptop, uploaded her slides, and checked the microphone.*\n- **Past facts or states that are no longer true:** *My uncle worked as a mechanic in Arnhem for twelve years.*\n\n#### Form (Regular, Irregular, Negative & Questions)\n\n| Sentence Type | Regular Verb (*work*) | Irregular Verb (*go*) |\n|---|---|---|\n| Affirmative | I / she / they **worked** | I / she / they **went** |\n| Negative | I / she / they **did not (didn't) work** | I / she / they **did not (didn't) go** |\n| Question | **Did** you / she **work**? | **Did** you / she **go**? |\n\nWith **to be**, use **was / were** (never *did*): *I / he / she / it **was** (wasn't)*; *you / we / they **were** (weren't)*.\n\n#### Spelling Rules for Regular `-ed` Verbs (British English)\n\n- Most verbs add **-ed**: *finish → finished, check → checked*.\n- Verbs ending in **-e** add **-d**: *decide → decided, organise → organised*.\n- Verbs ending in **consonant + y** change **-y** to **-ied**: *study → studied, carry → carried, reply → replied*.\n- One-syllable **CVC** verbs double the final consonant: *plan → planned, stop → stopped*.\n- In **British English**, double final **-l** after a single vowel: *travel → travelled, cancel → cancelled*.\n\n#### Common Signal Words\n\n*yesterday, last night/week/month/year, two days ago, in 2023, earlier this morning, when I was younger*.",
+      "explanation_nl_md": "- **De grootste Nederlandse valkuil (`Past Simple` vs. voltooid tegenwoordige tijd):** In het Nederlands zeggen we bijna altijd *\"Gisteren **heb** ik mijn stagebegeleider **gebeld**\"* of *\"Vorige week **zijn** we naar Antwerpen **gegaan**\"*. In het Engels MOET je bij een afgesloten tijdstip in het verleden (*yesterday, last week, two days ago, in 2024*) de **Past Simple** gebruiken: *\"Yesterday I **called** my supervisor\"* (NOOIT *\"Yesterday I have called...\"*!).\n- **Na `did` en `didn't` komt ALTIJD het hele werkwoord (infinitief):** Veel studenten zetten het werkwoord per ongeluk twee keer in de verleden tijd (*\"Did you went?\"* of *\"He didn't saw\"*). Onthoud: *did/didn't* geeft de verleden tijd al aan, dus het hoofdwerkwoord blijft in de stamvorm: *\"**Did** you **go**?\"*, *\"He **didn't see** the notice.\"*\n- **Onregelmatige werkwoorden uit je hoofd kennen:** Veelgebruikte B1-werkwoorden zoals *buy–bought, catch–caught, choose–chose, feel–felt, find–found, keep–kept, leave–left, meet–met, pay–paid, send–sent, speak–spoke, take–took, teach–taught, write–wrote* volgen geen `-ed`-regel.",
+      "examples": [
+        "Yesterday afternoon, our project group visited a circular bike workshop in Utrecht.",
+        "Samira didn't receive the confirmation email until Monday morning.",
+        "Did your colleague send the updated delivery schedule to the warehouse?",
+        "Last autumn, three trainees travelled by train to Dublin for a four-week placement.",
+        "The hotel guests were pleased because reception resolved the room issue straight away."
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "Yesterday I have sent my CV and motivation letter to the company.",
+          "right": "Yesterday I sent my CV and motivation letter to the company.",
+          "why": "With a finished past time marker ('Yesterday'), English requires the Past Simple ('sent'), not Present Perfect ('have sent')."
+        },
+        {
+          "wrong": "Bram didn't went to the morning briefing because his train was cancelled.",
+          "right": "Bram didn't go to the morning briefing because his train was cancelled.",
+          "why": "After 'didn't', always use the base verb ('go'), never a second past tense form ('went')."
+        },
+        {
+          "wrong": "Did you saw the revised safety regulations on the noticeboard?",
+          "right": "Did you see the revised safety regulations on the noticeboard?",
+          "why": "In Past Simple questions, 'Did' already marks the past tense, so use the base infinitive ('see')."
+        },
+        {
+          "wrong": "We planed the open-evening stalls three weeks before the event.",
+          "right": "We planned the open-evening stalls three weeks before the event.",
+          "why": "'Plan' is a one-syllable CVC verb, so double the final 'n' before adding '-ed' ('planned')."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1_g05_q1",
+          "type": "mcq",
+          "prompt": "Choose the correct Past Simple sentence:",
+          "options": [
+            "A. Last Friday we have visited the regional trade fair in Zwolle.",
+            "B. Last Friday we visited the regional trade fair in Zwolle.",
+            "C. Last Friday we did visited the regional trade fair in Zwolle.",
+            "D. Last Friday we visiting the regional trade fair in Zwolle."
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "'Last Friday' is a finished past time, so use the Past Simple ('visited') without 'have' or 'did'."
+        },
+        {
+          "id": "b1_g05_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with the Past Simple form of the verb in brackets: 'Two days ago, Omar ________ (choose) a public-domain novel for his B1 book assignment.'",
+          "points": 1,
+          "answer": "chose",
+          "explanation": "'Choose' is irregular: 'choose -> chose -> chosen'."
+        },
+        {
+          "id": "b1_g05_q3",
+          "type": "mcq",
+          "prompt": "Choose the correct negative Past Simple form: 'The café ________ any plastic cups during the weekend festival.'",
+          "options": [
+            "A. didn't used",
+            "B. wasn't use",
+            "C. didn't use",
+            "D. don't used"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "Form Past Simple negatives with 'didn't' + base infinitive ('use')."
+        },
+        {
+          "id": "b1_g05_q4",
+          "type": "fill_blank",
+          "prompt": "Complete the question using the words in brackets: '________ (you / speak) to your study mentor about the internship logbook yesterday?'",
+          "points": 1,
+          "answer": "Did you speak",
+          "accepted_answers": [
+            "did you speak"
+          ],
+          "explanation": "Past Simple questions use 'Did' + subject + base verb ('speak')."
+        },
+        {
+          "id": "b1_g05_q5",
+          "type": "true_false",
+          "prompt": "True or False: In British English, the Past Simple of 'cancel' is spelt 'cancelled' with a double 'l'.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "British English doubles final '-l' after a single vowel before '-ed': 'cancelled', 'travelled'."
+        },
+        {
+          "id": "b1_g05_q6",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with the Past Simple form of the verb in brackets: 'Our class ________ (carry) twelve heavy boxes of leaflets up to the exhibition hall.'",
+          "points": 1,
+          "answer": "carried",
+          "explanation": "'Carry' ends in consonant + 'y', so change '-y' to '-ied' ('carried')."
+        },
+        {
+          "id": "b1_g05_q7",
+          "type": "mcq",
+          "prompt": "Choose the correct Past Simple form of 'to be': 'Where ________ you and Jonas when the fire alarm went off?'",
+          "options": [
+            "A. was",
+            "B. did",
+            "C. were",
+            "D. are"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "'You and Jonas' is plural (you/they), so the Past Simple of 'to be' is 'were'."
+        }
+      ]
+    },
+    {
+      "id": "b1_g06",
+      "portfolio_item_id": "b1_grammar",
+      "part": "Part 2",
+      "topic": "Past Continuous",
+      "explanation_en_md": "#### When to use the Past Continuous\n\nUse the **Past Continuous** (`was / were` + verb-`ing`) to describe:\n\n- **An action in progress at a specific moment in the past:** *At half past eight yesterday morning, I was cycling over the bridge.*\n- **Two longer actions happening at the same time in the past (often joined by `while`):** *While Priya was setting up the projector, Lucas was greeting the visitors.*\n- **Background atmosphere in a story or report:** *Rain was falling steadily and commuters were hurrying towards platform three.*\n\n#### Form (`was / were` + verb-`ing`)\n\n| Subject | Affirmative | Negative | Question |\n|---|---|---|---|\n| I / he / she / it | **was** working | **was not (wasn't)** working | **Was** she working? |\n| you / we / they | **were** working | **were not (weren't)** working | **Were** they working? |\n\nShort answers repeat `was` or `were`: *Yes, I was. / No, they weren't.*\n\n#### Important Note on Stative Verbs\n\nJust like in the Present Continuous, **stative verbs** (*know, want, need, believe, belong, understand*) are normally NOT used in the Past Continuous: *We **knew** the password* (NOT *We were knowing*).",
+      "explanation_nl_md": "- **Waarvoor gebruik je de Past Continuous?** Gebruik *was/were + werkwoord-ing* wanneer een handeling **op een specifiek tijdstip in het verleden aan de gang was** (*\"Om 10 uur was ik aan het bellen met een klant\"* → *\"At ten o'clock I **was phoning** a client\"*).\n- **Let goed op `was` vs. `were`:** Nederlandse studenten gebruiken bij *you*, *we* of *they* soms per ongeluk *was* (*\"We was waiting\"* of *\"Was you sleeping?\"*). Onthoud de vaste verdeling: **I / he / she / it → `was`**, maar **you / we / they → `were`** (ook als *you* enkelvoud is!).\n- **Twee gelijktijdige acties met `while`:** Als twee langere dingen tegelijk gebeurden in het verleden, staan beide delen vaak in de Past Continuous: *\"While I **was cooking**, my flatmate **was setting** the table.\"*.",
+      "examples": [
+        "At nine o'clock last night, Chloe was revising her B1 vocabulary flashcards.",
+        "While the technicians were testing the microphones, the guests were finding their seats.",
+        "I wasn't paying attention to the platform announcement because I was checking my itinerary.",
+        "Were you working at the reception desk at four o'clock yesterday afternoon?",
+        "Outside the bakery, cold wind was blowing and people were queuing for freshly baked bread."
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "We was preparing the lunch trays when the delivery van arrived.",
+          "right": "We were preparing the lunch trays when the delivery van arrived.",
+          "why": "'We' is plural and always takes 'were' in the Past Continuous, never 'was'."
+        },
+        {
+          "wrong": "Was you listening to the workplace safety briefing this morning?",
+          "right": "Were you listening to the workplace safety briefing this morning?",
+          "why": "'You' always takes 'were' (both singular and plural), never 'was'."
+        },
+        {
+          "wrong": "At three o'clock, Hannah studying for her theory test in the library.",
+          "right": "At three o'clock, Hannah was studying for her theory test in the library.",
+          "why": "Do not omit the auxiliary 'was/were' before the '-ing' verb."
+        },
+        {
+          "wrong": "Yesterday evening, I was wanting to finish the report before dinner.",
+          "right": "Yesterday evening, I wanted to finish the report before dinner.",
+          "why": "'Want' is a stative verb and stays in the Past Simple rather than Past Continuous."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1_g06_q1",
+          "type": "mcq",
+          "prompt": "Choose the correct Past Continuous form: 'At ten past eight yesterday, the apprentices ________ their safety helmets before entering the hall.'",
+          "options": [
+            "A. was putting on",
+            "B. are putting on",
+            "C. putted on",
+            "D. were putting on"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "'The apprentices' is plural (they), so use 'were' + 'putting on'."
+        },
+        {
+          "id": "b1_g06_q2",
+          "type": "fill_blank",
+          "prompt": "Complete with the Past Continuous form of the verb in brackets: 'At noon yesterday, Owen ________ (serve) hot soup to guests in the college bistro.'",
+          "points": 1,
+          "answer": "was serving",
+          "explanation": "'Owen' (he) takes 'was' + 'serving' (drop the silent '-e' in 'serve')."
+        },
+        {
+          "id": "b1_g06_q3",
+          "type": "mcq",
+          "prompt": "Choose the grammatically correct Past Continuous question:",
+          "options": [
+            "A. What were your classmates discussing during the break?",
+            "B. What was your classmates discussing during the break?",
+            "C. What did your classmates discussing during the break?",
+            "D. What your classmates were discussing during the break?"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "Plural subject 'your classmates' takes 'were', inverted before the subject in questions."
+        },
+        {
+          "id": "b1_g06_q4",
+          "type": "fill_blank",
+          "prompt": "Complete the negative Past Continuous sentence: 'Sorry I missed your call at five; I ________ (not / look) at my phone during the rehearsal.'",
+          "points": 1,
+          "answer": "wasn't looking",
+          "accepted_answers": [
+            "was not looking"
+          ],
+          "explanation": "With 'I', form the negative Past Continuous with 'wasn't / was not' + 'looking'."
+        },
+        {
+          "id": "b1_g06_q5",
+          "type": "true_false",
+          "prompt": "True or False: The sentence 'While Maya was updating the website, Henrik was answering customer enquiries' correctly describes two simultaneous past actions.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "Using Past Continuous in both clauses joined by 'while' accurately shows two parallel actions in progress."
+        },
+        {
+          "id": "b1_g06_q6",
+          "type": "fill_blank",
+          "prompt": "Complete with the Past Continuous form of the verb in brackets: 'Why ________ (you / run) towards the station entrance at half past seven?'",
+          "points": 1,
+          "answer": "were you running",
+          "explanation": "'You' always takes 'were', and 'run' doubles its final consonant to 'running'."
+        },
+        {
+          "id": "b1_g06_q7",
+          "type": "mcq",
+          "prompt": "Which sentence is grammatically INCORRECT?",
+          "options": [
+            "A. The rain was falling heavily when we left the stadium.",
+            "B. Were the trainees practising their presentation in Room 102?",
+            "C. At six o'clock, I was knowing the exact price of the ferry ticket.",
+            "D. They weren't wearing coats even though the wind was freezing."
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "'Know' is a stative verb and cannot be used in the Past Continuous ('I knew', not 'I was knowing')."
+        }
+      ]
+    },
+    {
+      "id": "b1_g07",
+      "portfolio_item_id": "b1_grammar",
+      "part": "Part 2",
+      "topic": "Past Simple vs. Past Continuous",
+      "explanation_en_md": "#### Combining Past Continuous and Past Simple in One Sentence\n\nWhen telling a story or reporting a workplace incident, we frequently combine both past tenses:\n\n| Role in the Sentence | Tense | Typical Linker | Example |\n|---|---|---|---|\n| **Longer background action in progress** | **Past Continuous** (`was/were + -ing`) | *while / as* | *While I **was checking** the invoice...* |\n| **Shorter interrupting event** | **Past Simple** (`-ed` / irregular) | *when* | *...the power suddenly **went** out.* |\n\n#### Contrast: Interruption vs. Sequence of Events\n\nCompare the meaning carefully:\n\n- **Interruption (Past Continuous + Past Simple):** *When the manager **walked** in, the students **were discussing** the budget.* (= The discussion was already in progress before the manager entered.)\n- **One action after another (Past Simple + Past Simple):** *When the manager **walked** in, the students **opened** their folders.* (= First the manager walked in, and then the students opened their folders.)\n\n#### Using `when` and `while`\n\n- **`while`** is usually followed by the **Past Continuous** (a longer action): *While we **were travelling** to Ghent, we reviewed our itinerary.*\n- **`when`** is most often followed by the **Past Simple** (the sudden or shorter event): *We were unloading the van when it **started** to pour with rain.*\n- Remember: if the `when` or `while` clause comes at the start of the sentence, put a **comma** before the main clause.",
+      "explanation_nl_md": "- **Lange actie onderbroken door korte actie:** Dit is het klassieke B1-patroon. De **achtergrondhandeling** die al aan de gang was, staat in de **Past Continuous** (*was/were + -ing*). De **plotselinge of korte gebeurtenis** die ertussendoor komt, staat in de **Past Simple** (*\"I **was cycling** home when my chain **broke**\"*).\n- **Handig ezelsbruggetje met `while` en `when`:** Na **while** (*terwijl*) volgt bijna altijd een langere handeling → **Past Continuous** (*While she **was reading**...*). Na **when** (*toen*) volgt bij een onderbreking meestal de korte actie → **Past Simple** (*...when the alarm **rang**.*).\n- **Acties ná elkaar = twee keer Past Simple:** Als het ene pas gebeurt nádat het andere is gebeurd, gebruik je géén `-ing`-vorm: *\"She **saved** the file, **logged** out, and **left** the office.\"* (drie afgeronde stappen achter elkaar).",
+      "examples": [
+        "I was uploading my final assignment when the college Wi-Fi suddenly disconnected.",
+        "While Daan was repairing a customer's brakes, another cyclist came in to ask for a pump.",
+        "When the fire drill started, our class was listening to a guest speaker in the auditorium.",
+        "First Sofia packed her suitcase, then she checked her train platform, and finally she locked the front door.",
+        "Were you carrying the glass trays when you slipped on the wet hallway floor?"
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I checked my emails when the office phone was ringing suddenly.",
+          "right": "I was checking my emails when the office phone rang suddenly.",
+          "why": "Checking emails was the longer background action (Past Continuous), and the phone ringing was the sudden interruption (Past Simple)."
+        },
+        {
+          "wrong": "While we drove to the exhibition venue, a warning light came on.",
+          "right": "While we were driving to the exhibition venue, a warning light came on.",
+          "why": "Use Past Continuous after 'While' for the ongoing background journey interrupted by the warning light."
+        },
+        {
+          "wrong": "When the shift ended, I was switching off the computer and was walking home.",
+          "right": "When the shift ended, I switched off the computer and walked home.",
+          "why": "Sequential completed actions happening one after another both take the Past Simple."
+        },
+        {
+          "wrong": "She was dropping her badge while she got off the tram.",
+          "right": "She dropped her badge while she was getting off the tram.",
+          "why": "Dropping the badge is an instant event (Past Simple); getting off the tram is the ongoing action (Past Continuous)."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1_g07_q1",
+          "type": "mcq",
+          "prompt": "Choose the correct pair of tenses: 'While Bram ________ the conference room, a colleague ________ with extra chairs.'",
+          "options": [
+            "A. arranged / was arriving",
+            "B. was arranging / arrived",
+            "C. was arranging / was arriving",
+            "D. arranged / arrived"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "Arranging the room was the background action in progress ('was arranging'); arriving was the shorter interrupting event ('arrived')."
+        },
+        {
+          "id": "b1_g07_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with the correct past tense of the verb in brackets: 'We were interviewing a candidate when the fire alarm unexpectedly ________ (ring).'",
+          "points": 1,
+          "answer": "rang",
+          "explanation": "The alarm ringing interrupted the ongoing interview, so use the irregular Past Simple of 'ring' ('rang')."
+        },
+        {
+          "id": "b1_g07_q3",
+          "type": "mcq",
+          "prompt": "What is the difference between (1) 'When I arrived, they ate dinner' and (2) 'When I arrived, they were eating dinner'?",
+          "options": [
+            "A. In (1) they had already started eating; in (2) they started eating after I arrived.",
+            "B. In (1) they started eating after I arrived; in (2) they were already in the middle of dinner when I arrived.",
+            "C. Both sentences have the exact same meaning.",
+            "D. Sentence (2) means they never had dinner at all."
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "Two Past Simples show sequential actions; Past Continuous ('were eating') shows dinner was already underway."
+        },
+        {
+          "id": "b1_g07_q4",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with the correct past tense of the verb in brackets: 'While Freya ________ (cycle) to her work placement, she noticed a new bakery on the corner.'",
+          "points": 1,
+          "answer": "was cycling",
+          "explanation": "Cycling was the longer background action after 'While', so use Past Continuous ('was cycling')."
+        },
+        {
+          "id": "b1_g07_q5",
+          "type": "true_false",
+          "prompt": "True or False: In the sentence 'Noor opened the parcel, checked the receipt, and put the stock on the shelf', all three verbs correctly use the Past Simple because the actions happened one after another.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "A series of finished consecutive steps uses the Past Simple throughout."
+        },
+        {
+          "id": "b1_g07_q6",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with the correct past tense of the verb in brackets: 'What ________ (you / do) when the power failed in the computer room?'",
+          "points": 1,
+          "answer": "were you doing",
+          "explanation": "This asks about the activity already in progress at the moment the power failed, so use Past Continuous ('were you doing')."
+        },
+        {
+          "id": "b1_g07_q7",
+          "type": "mcq",
+          "prompt": "Choose the best completion: 'I didn't hear the doorbell because I ________ to a podcast through my headphones.'",
+          "options": [
+            "A. listened",
+            "B. was listening",
+            "C. am listening",
+            "D. were listening"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "Listening to the podcast was the ongoing background activity explaining why I missed the doorbell."
+        }
+      ]
+    },
+    {
+      "id": "b1_g08",
+      "portfolio_item_id": "b1_grammar",
+      "part": "Part 2",
+      "topic": "Adverbs",
+      "explanation_en_md": "#### What Adverbs Do (Adverb vs. Adjective)\n\n- An **adjective** describes a **noun** (or follows linking verbs like *be, feel, look, sound, smell, taste*): *She is a **careful** driver. / That soup smells **delicious**.*\n- An **adverb** describes **how, when, where, or how often** an action happens (modifying a verb, an adjective, or another adverb): *She drives **carefully**. / The task was **extremely** practical.*\n\n#### Forming Adverbs of Manner (`-ly` Spelling Rules)\n\n| Adjective Ending | Rule | Adjective → Adverb |\n|---|---|---|\n| Most adjectives | add **-ly** | slow → **slowly**, careful → **carefully**, polite → **politely** |\n| Consonant + **-y** | change **-y** to **-ily** | easy → **easily**, happy → **happily**, tidy → **tidily** |\n| Ending in **-le** | drop **-e**, add **-y** | simple → **simply**, reasonable → **reasonably** |\n| Ending in **-ic** | add **-ally** | automatic → **automatically**, energetic → **energetically** |\n\n#### Crucial Irregular Adverbs\n\n- **good** (adj) → **well** (adv): *He is a **good** speaker. / He speaks English **well**.*\n- **fast** (adj) → **fast** (adv): *a **fast** train / The train moves **fast**.* (NEVER *fastly*!)\n- **hard** (adj) → **hard** (adv): *She works **hard**.* (Note: **hardly** is a different word meaning *almost not / nauwelijks*!)\n- **late** (adj) → **late** (adv): *The bus arrived **late**.* (Note: **lately** means *recently / de laatste tijd*!)\n\n#### Word Order With Adverbs of Frequency\n\nAdverbs of frequency (*always, usually, often, sometimes, rarely, never*) go:\n\n- **BEFORE** a main verb: *We **always check** the safety checklist.*\n- **AFTER** the verb **to be**: *Our mentor **is always** helpful.*\n- **BETWEEN** an auxiliary/modal verb and the main verb: *You **should never share** your password.*",
+      "explanation_nl_md": "- **Nederlands maakt géén vormverschil, Engels wél!** In het Nederlands gebruiken we hetzelfde woord: *\"een **snelle** fiets\"* én *\"hij fietst **snel**\"*; *\"een **goede** presentatie\"* én *\"zij presenteert **goed**\"*. In het Engels MOET je kiezen: zeg je iets over een zelfstandig naamwoord (of na *be/feel/look/taste/sound*), dan gebruik je een **adjective** (*good, careful, quick*). Zeg je iets over een werkwoord (*hoe* iemand iets doet), dan gebruik je een **adverb** (*well, carefully, quickly*): *\"She speaks English **well**\"*, NOOIT *\"She speaks English good\"*!\n- **Pas op met `hard` vs. `hardly` en `fast`:** *\"Hij werkt hard\"* = *\"He works **hard**\"*. Zeg NOOIT *\"He works hardly\"*, want *hardly* betekent **nauwelijks** (precies het tegenovergestelde!). En *fastly* bestaat helemaal niet — het bijwoord van *fast* is gewoon **fast**.\n- **Woordvolgorde bij frequentiebijwoorden (`always / often / never`):** In het Nederlands staat *altijd* vaak ná het werkwoord (*\"Ik **neem altijd** de trein\"*). In het Engels staat het bijwoord juist **VÓÓR** het hoofdwerkwoord: *\"I **always take** the train\"* (NOOIT *\"I take always the train\"*!). Alleen bij *to be* staat het erna: *\"I **am always** punctual.\"*.",
+      "examples": [
+        "Amir answered every customer enquiry politely and resolved the complaint quickly.",
+        "Although Tessa felt nervous at first, she delivered her pitch very well.",
+        "Our team always backs up project files before closing the studio on Friday.",
+        "You must work hard during the placement, because supervisors hardly ever ignore poor preparation.",
+        "This modern coffee machine cleans its milk pipe automatically after each shift."
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "Koen speaks English very good because he practises every day.",
+          "right": "Koen speaks English very well because he practises every day.",
+          "why": "'Speaks' is an action verb, so it needs the irregular adverb 'well' instead of the adjective 'good'."
+        },
+        {
+          "wrong": "I take always the early train so I am never late for my shift.",
+          "right": "I always take the early train so I am never late for my shift.",
+          "why": "Adverbs of frequency ('always') go BEFORE the main verb ('take'), unlike Dutch word order."
+        },
+        {
+          "wrong": "The courier cycled very fastly to deliver the urgent parcel on time.",
+          "right": "The courier cycled very fast to deliver the urgent parcel on time.",
+          "why": "'Fast' is an irregular adverb that does NOT take '-ly' ('fastly' does not exist)."
+        },
+        {
+          "wrong": "All second-year students work hardly before their practical exams.",
+          "right": "All second-year students work hard before their practical exams.",
+          "why": "'Hard' means with great effort; 'hardly' means 'almost not at all' ('nauwelijks')."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1_g08_q1",
+          "type": "mcq",
+          "prompt": "Choose the correct word to complete the sentence: 'Please handle the glass display cases ________ when moving them into the hall.'",
+          "options": [
+            "A. careful",
+            "B. care",
+            "C. carefull",
+            "D. carefully"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "The word modifies the verb 'handle' (telling us HOW to handle them), so use the adverb 'carefully'."
+        },
+        {
+          "id": "b1_g08_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with the correct adverb form of the word in brackets: 'Our new student portal saves every portfolio draft ________ (automatic) every minute.'",
+          "points": 1,
+          "answer": "automatically",
+          "explanation": "Adjectives ending in '-ic' add '-ally' to form the adverb: 'automatic -> automatically'."
+        },
+        {
+          "id": "b1_g08_q3",
+          "type": "mcq",
+          "prompt": "Which sentence has the correct English word order?",
+          "options": [
+            "A. Our supervisor checks usually the attendance register at nine.",
+            "B. Usually is our supervisor friendly and patient.",
+            "C. Our supervisor usually checks the attendance register at nine.",
+            "D. Our supervisor checks the attendance register usually at nine."
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "Adverbs of frequency like 'usually' go directly BEFORE the main verb ('usually checks')."
+        },
+        {
+          "id": "b1_g08_q4",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with the correct adverb form of the word in brackets: 'Even though the topic was unfamiliar, Lotte explained the safety steps remarkably ________ (good).'",
+          "points": 1,
+          "answer": "well",
+          "explanation": "The irregular adverb of 'good' is 'well' (describing how she explained)."
+        },
+        {
+          "id": "b1_g08_q5",
+          "type": "true_false",
+          "prompt": "True or False: In the sentence 'The vegetable curry smells delicious', the word 'delicious' is correctly used as an adjective rather than an adverb.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "Linking verbs of sense ('smell, taste, look, sound, feel') are followed by adjectives ('delicious'), not '-ly' adverbs."
+        },
+        {
+          "id": "b1_g08_q6",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with the correct adverb form of the word in brackets: 'Because the instructions were clear, every trainee finished the task ________ (easy).'",
+          "points": 1,
+          "answer": "easily",
+          "explanation": "Change consonant + '-y' to '-ily': 'easy -> easily'."
+        },
+        {
+          "id": "b1_g08_q7",
+          "type": "mcq",
+          "prompt": "Choose the sentence that means 'Ruben almost never misses a workshop':",
+          "options": [
+            "A. Ruben hard ever misses a workshop.",
+            "B. Ruben hardly ever misses a workshop.",
+            "C. Ruben misses hardly a workshop.",
+            "D. Ruben works hardly every workshop."
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "'Hardly ever' means 'almost never' and sits right before the main verb ('hardly ever misses')."
+        }
+      ]
+    }
+  ],
+  "grammar_tests": [
+    {
+      "id": "b1_grammar_final",
+      "portfolio_item_id": "b1_grammar",
+      "subtest_index": 1,
+      "title": "Grammar Apprentice — Controlled Final Test (Part 1 & Part 2)",
+      "topics_covered": [
+        "Present Simple",
+        "Present Continuous",
+        "Present Simple vs. Present Continuous",
+        "Adjectives (Comparative & Superlative)",
+        "Past Simple",
+        "Past Continuous",
+        "Past Simple vs. Past Continuous",
+        "Adverbs"
+      ],
+      "duration_minutes": 30,
+      "pass_pct": 70,
+      "ai_policy": "Controlled classroom or secured digital final grammar test without grammar notes, dictionaries, mobile phones, or AI tools (minimum score 70% to pass; eligible once all grammar practice exercises have been completed).",
+      "questions": [
+        {
+          "id": "b1_gt_q01",
+          "type": "mcq",
+          "section_label": "Part 1 — Present Simple",
+          "prompt": "Choose the correct Present Simple form: 'The regional ferry to Texel ________ on the hour every morning.'",
+          "options": [
+            "A. depart",
+            "B. departs",
+            "C. is depart",
+            "D. departing"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "Fixed timetables use the Present Simple, and singular 'the regional ferry' takes '-s' ('departs')."
+        },
+        {
+          "id": "b1_gt_q02",
+          "type": "fill_blank",
+          "section_label": "Part 1 — Present Simple",
+          "prompt": "Complete the negative Present Simple sentence using the verb in brackets: 'Our weekend courier ________ (not / deliver) parcels on public holidays.'",
+          "points": 1,
+          "answer": "doesn't deliver",
+          "accepted_answers": [
+            "does not deliver"
+          ],
+          "explanation": "Third-person singular ('Our weekend courier') forms negatives with 'doesn't / does not' + base verb 'deliver'."
+        },
+        {
+          "id": "b1_gt_q03",
+          "type": "true_false",
+          "section_label": "Part 1 — Present Simple",
+          "prompt": "True or False: The question 'Does your placement mentor checks your logbook every week?' is grammatically correct.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "After 'Does', use the base verb without '-s': 'Does your placement mentor check...?'"
+        },
+        {
+          "id": "b1_gt_q04",
+          "type": "mcq",
+          "section_label": "Part 1 — Present Continuous",
+          "prompt": "Choose the correct Present Continuous form: 'Please use the side door today; electricians ________ new lighting in the main lobby.'",
+          "options": [
+            "A. is installing",
+            "B. installing",
+            "C. installs",
+            "D. are installing"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "'Electricians' is plural, and the temporary work happening today takes 'are installing'."
+        },
+        {
+          "id": "b1_gt_q05",
+          "type": "fill_blank",
+          "section_label": "Part 1 — Present Continuous",
+          "prompt": "Complete with the Present Continuous form of the verb in brackets (British English spelling): 'This week, our hospitality students ________ (plan) a zero-waste lunch buffet.'",
+          "points": 1,
+          "answer": "are planning",
+          "accepted_answers": [
+            "'re planning"
+          ],
+          "explanation": "Plural subject takes 'are', and one-syllable CVC verb 'plan' doubles its final 'n' ('planning')."
+        },
+        {
+          "id": "b1_gt_q06",
+          "type": "fill_blank",
+          "section_label": "Part 1 — Present Continuous",
+          "prompt": "Complete the Present Continuous question using the words in brackets: 'Why ________ (that train / stop) outside the station?'",
+          "points": 1,
+          "answer": "is that train stopping",
+          "explanation": "Invert 'is' before the singular subject 'that train', and double the 'p' in 'stopping'."
+        },
+        {
+          "id": "b1_gt_q07",
+          "type": "mcq",
+          "section_label": "Part 1 — Present Simple vs. Present Continuous",
+          "prompt": "Choose the best verb forms: 'Sanne usually ________ from home on Wednesdays, but today she ________ an international client at the office.'",
+          "options": [
+            "A. works / is meeting",
+            "B. is working / meets",
+            "C. works / meets",
+            "D. is working / is meeting"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "'Usually' signals a regular habit (Present Simple: 'works'); 'today' signals a specific current arrangement (Present Continuous: 'is meeting')."
+        },
+        {
+          "id": "b1_gt_q08",
+          "type": "fill_blank",
+          "section_label": "Part 1 — Present Simple vs. Present Continuous",
+          "prompt": "Complete with Present Simple or Present Continuous: 'Right now I ________ (remember) the customer's exact postcode, so let me write it down.'",
+          "points": 1,
+          "answer": "remember",
+          "explanation": "'Remember' is a stative verb and stays in the Present Simple even with 'Right now'."
+        },
+        {
+          "id": "b1_gt_q09",
+          "type": "true_false",
+          "section_label": "Part 1 — Present Simple vs. Present Continuous",
+          "prompt": "True or False: The sentence 'I am believing that vocational education teaches strong practical skills' is grammatically correct in standard English.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "'Believe' is a stative verb expressing an opinion; use Present Simple ('I believe...'), not 'I am believing'."
+        },
+        {
+          "id": "b1_gt_q10",
+          "type": "mcq",
+          "section_label": "Part 1 — Adjectives (Comparative & Superlative)",
+          "prompt": "Which comparative sentence correctly compares repairing a bicycle with buying a new one?",
+          "options": [
+            "A. Repairing a bicycle is much more affordable than buying a new one.",
+            "B. Repairing a bicycle is much affordabler than buying a new one.",
+            "C. Repairing a bicycle is much more affordable then buying a new one.",
+            "D. Repairing a bicycle is most affordable than buying a new one."
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "'Affordable' is a three-syllable adjective taking 'more affordable than' (with 'than', not 'then')."
+        },
+        {
+          "id": "b1_gt_q11",
+          "type": "fill_blank",
+          "section_label": "Part 1 — Adjectives (Comparative & Superlative)",
+          "prompt": "Complete with the comparative form of the adjective in brackets: 'Today's heavy rain made the motorway delays even ________ (bad) than on Monday.'",
+          "points": 1,
+          "answer": "worse",
+          "explanation": "'Bad' is irregular; its comparative form is 'worse'."
+        },
+        {
+          "id": "b1_gt_q12",
+          "type": "mcq",
+          "section_label": "Part 1 — Adjectives (Comparative & Superlative)",
+          "prompt": "Choose the correct superlative form: 'Of all five exhibition halls, Hall C is ________ from the central train station.'",
+          "options": [
+            "A. further",
+            "B. the most far",
+            "C. the furthest",
+            "D. the farest"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "'Far' is irregular; its standard British English superlative is 'the furthest' (or 'the farthest')."
+        },
+        {
+          "id": "b1_gt_q13",
+          "type": "mcq",
+          "section_label": "Part 2 — Past Simple",
+          "prompt": "Which Past Simple sentence accurately describes a completed purchase made two weeks ago?",
+          "options": [
+            "A. Two weeks ago, our department has bought six wireless microphones.",
+            "B. Two weeks ago, our department bought six wireless microphones.",
+            "C. Two weeks ago, our department buyed six wireless microphones.",
+            "D. Two weeks ago, our department did bought six wireless microphones."
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "'Two weeks ago' is a finished past time requiring Past Simple; 'buy' is irregular ('bought')."
+        },
+        {
+          "id": "b1_gt_q14",
+          "type": "fill_blank",
+          "section_label": "Part 2 — Past Simple",
+          "prompt": "Complete the negative Past Simple sentence using the verb in brackets: 'Koen ________ (not / forget) to save a backup before closing the editing programme.'",
+          "points": 1,
+          "answer": "didn't forget",
+          "accepted_answers": [
+            "did not forget"
+          ],
+          "explanation": "Form the negative Past Simple with 'didn't / did not' + base infinitive ('forget')."
+        },
+        {
+          "id": "b1_gt_q15",
+          "type": "true_false",
+          "section_label": "Part 2 — Past Simple",
+          "prompt": "True or False: The question 'Did the trainees enjoy the guest lecture on renewable energy?' is grammatically correct.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "Past Simple questions correctly follow the pattern 'Did + subject + base verb ('enjoy')'."
+        },
+        {
+          "id": "b1_gt_q16",
+          "type": "mcq",
+          "section_label": "Part 2 — Past Continuous",
+          "prompt": "Choose the correct Past Continuous form: 'At quarter to nine yesterday morning, the volunteers ________ fresh fruit into crates.'",
+          "options": [
+            "A. was packing",
+            "B. are packing",
+            "C. packed",
+            "D. were packing"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "An action in progress at a specific past time with plural subject 'the volunteers' takes 'were packing'."
+        },
+        {
+          "id": "b1_gt_q17",
+          "type": "fill_blank",
+          "section_label": "Part 2 — Past Continuous",
+          "prompt": "Complete with the Past Continuous form of the verb in brackets: 'At seven o'clock last night, why ________ (you / sit) in the library by yourself?'",
+          "points": 1,
+          "answer": "were you sitting",
+          "explanation": "'You' always takes 'were', and one-syllable CVC verb 'sit' doubles its final 't' ('sitting')."
+        },
+        {
+          "id": "b1_gt_q18",
+          "type": "mcq",
+          "section_label": "Part 2 — Past Continuous",
+          "prompt": "Choose the correct negative Past Continuous sentence:",
+          "options": [
+            "A. Amir and Tessa wasn't wearing safety gloves during the demonstration.",
+            "B. Amir and Tessa didn't wearing safety gloves during the demonstration.",
+            "C. Amir and Tessa weren't wearing safety gloves during the demonstration.",
+            "D. Amir and Tessa aren't wearing safety gloves yesterday afternoon."
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "Plural compound subject 'Amir and Tessa' takes 'weren't' + 'wearing'."
+        },
+        {
+          "id": "b1_gt_q19",
+          "type": "mcq",
+          "section_label": "Part 2 — Past Simple vs. Past Continuous",
+          "prompt": "Choose the correct verb pair: 'While Sofia ________ a customer's boarding pass, the desk printer suddenly ________ out of paper.'",
+          "options": [
+            "A. printed / was running",
+            "B. was printing / ran",
+            "C. was printing / was running",
+            "D. printed / ran"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "Printing was the background action in progress ('was printing'); running out of paper was the sudden interrupting event ('ran')."
+        },
+        {
+          "id": "b1_gt_q20",
+          "type": "fill_blank",
+          "section_label": "Part 2 — Past Simple vs. Past Continuous",
+          "prompt": "Complete with Past Simple or Past Continuous: 'I ________ (walk) across the station square when I bumped into my former English teacher.'",
+          "points": 1,
+          "answer": "was walking",
+          "explanation": "Walking across the square was the ongoing background action interrupted by bumping into the teacher."
+        },
+        {
+          "id": "b1_gt_q21",
+          "type": "true_false",
+          "section_label": "Part 2 — Past Simple vs. Past Continuous",
+          "prompt": "True or False: In the sentence 'When the workshop bell rang, the students switched off the machines and tidied their benches', all three verbs correctly use the Past Simple to show a sequence of actions.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "Consecutive finished actions happening one after another all take the Past Simple."
+        },
+        {
+          "id": "b1_gt_q22",
+          "type": "mcq",
+          "section_label": "Part 2 — Adverbs",
+          "prompt": "Choose the grammatically correct sentence:",
+          "options": [
+            "A. Yasmin organises always her study notes very neat.",
+            "B. Yasmin organises her study notes always very neatly.",
+            "C. Yasmin always organises her study notes very neat.",
+            "D. Yasmin always organises her study notes very neatly."
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "'Always' goes BEFORE the main verb ('always organises'), and the adverb 'neatly' modifies the verb 'organises'."
+        },
+        {
+          "id": "b1_gt_q23",
+          "type": "fill_blank",
+          "section_label": "Part 2 — Adverbs",
+          "prompt": "Complete with the correct adverb form of the word in brackets: 'Our group rehearsed the dialogue twice, so the role-play went surprisingly ________ (good).'",
+          "points": 1,
+          "answer": "well",
+          "explanation": "'Well' is the irregular adverb form of 'good', describing how the role-play went."
+        },
+        {
+          "id": "b1_gt_q24",
+          "type": "fill_blank",
+          "section_label": "Part 2 — Adverbs",
+          "prompt": "Complete with the correct adverb form of the word in brackets: 'Before signing a tenancy contract, read every clause ________ (careful).'",
+          "points": 1,
+          "answer": "carefully",
+          "explanation": "Add '-ly' to 'careful' to form the adverb 'carefully' (note the double 'l')."
+        }
+      ]
+    }
+  ]
+}

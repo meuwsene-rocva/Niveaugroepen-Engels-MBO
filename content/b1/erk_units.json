@@ -1,0 +1,1766 @@
+{
+  "erk_units": [
+    {
+      "id": "b1_erk_01",
+      "unit_number": 1,
+      "title": "Work Placement & First Impressions",
+      "theme": "Workplace Onboarding & Professional Etiquette",
+      "can_do_goal": "I can understand practical workplace onboarding guides and briefings, ask polite clarifying questions during a first-day check-in, and write a clear introductory email to a placement supervisor.",
+      "reading": {
+        "title": "Making Your First Fortnight Count: A Trainee's Guide to Workplace Etiquette",
+        "source_type": "Workplace onboarding guide",
+        "text": "Starting a vocational work placement can feel exciting and overwhelming at the same time. Even when you already know the technical theory from college, every workplace has its own unwritten habits. Making a reliable impression during your first two weeks sets a positive tone for the rest of your placement.\n\nFirst, plan to arrive ten minutes before your shift begins, especially during week one. Those extra minutes let you store your coat, greet colleagues calmly, and check the day's schedule without rushing. If an unexpected train delay happens, inform your supervisor immediately by phone or agreed team chat rather than waiting until you walk through the door.\n\nSecond, carry a small pocket notebook and pen during every induction or task handover. Experienced staff rarely mind explaining a procedure once, yet repeatedly asking for the same door code or login step can slow the team down. Jotting down key steps, colleagues' names, and daily deadlines shows genuine initiative. Whenever an instruction sounds unclear, paraphrase it back in your own words before starting so small misunderstandings never turn into costly errors.\n\nFinally, invest a little energy in everyday workplace relationships. Join colleagues in the break room at lunchtime instead of scrolling silently on your phone in a corner. Asking genuine questions about how different departments cooperate helps you see the bigger picture. Near the end of your second week, ask your supervisor for a brief ten-minute feedback chat so you know what is already working well and where you can improve next.",
+        "questions": [
+          {
+            "id": "b1_erk01_r_q1",
+            "type": "mcq",
+            "prompt": "According to paragraph 2, why should trainees arrive ten minutes early during their first week?",
+            "options": [
+              "A. To settle in calmly, greet colleagues, and check the schedule.",
+              "B. To clean the break room before colleagues arrive.",
+              "C. Because supervisors deduct pay if interns arrive on time.",
+              "D. To finish extra technical theory exercises before work."
+            ],
+            "points": 1,
+            "answer": "A",
+            "explanation": "Paragraph 2 states that those extra ten minutes 'let you store your coat, greet colleagues calmly, and check the day's schedule without rushing'."
+          },
+          {
+            "id": "b1_erk01_r_q2",
+            "type": "mcq",
+            "prompt": "What does paragraph 3 advise you to do if a workplace instruction seems unclear?",
+            "options": [
+              "A. Guess the steps quietly so you do not bother your manager.",
+              "B. Ask another intern to complete the task for you.",
+              "C. Wait until your second-week review to mention the problem.",
+              "D. Repeat the instruction in your own words to confirm you understood."
+            ],
+            "points": 1,
+            "answer": "D",
+            "explanation": "Paragraph 3 recommends: 'Whenever an instruction sounds unclear, paraphrase it back in your own words before starting so small misunderstandings never turn into costly errors.'"
+          },
+          {
+            "id": "b1_erk01_r_q3",
+            "type": "true_false",
+            "prompt": "True or False: The guide recommends joining colleagues in the break room at lunchtime instead of sitting alone on your phone.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "True",
+            "explanation": "Paragraph 4 advises: 'Join colleagues in the break room at lunchtime instead of scrolling silently on your phone in a corner.'"
+          },
+          {
+            "id": "b1_erk01_r_q4",
+            "type": "mcq",
+            "prompt": "When does the guide suggest asking your supervisor for a short feedback conversation?",
+            "options": [
+              "A. On your very first morning before the induction starts.",
+              "B. Only on the final day of your entire placement.",
+              "C. Near the end of your second week.",
+              "D. Every evening right before leaving the building."
+            ],
+            "points": 1,
+            "answer": "C",
+            "explanation": "Paragraph 4 says: 'Near the end of your second week, ask your supervisor for a brief ten-minute feedback chat'."
+          },
+          {
+            "id": "b1_erk01_r_q5",
+            "type": "short_answer",
+            "prompt": "According to paragraph 3, name two things a trainee should jot down in a pocket notebook during an induction.",
+            "points": 1,
+            "answer": "Any two of: key steps / colleagues' names / daily deadlines / door codes / login steps.",
+            "explanation": "Paragraph 3 specifically mentions 'Jotting down key steps, colleagues' names, and daily deadlines' (as well as door codes or login steps)."
+          }
+        ]
+      },
+      "listening": {
+        "audio_track_id": "b1_erk_01_audio",
+        "instructions": "Listen to supervisor Claire welcoming trainee Bram on his first morning at Northbridge Logistics. Read questions 1 to 5 carefully before you listen, then answer each question.",
+        "questions": [
+          {
+            "id": "b1_erk01_l_q1",
+            "type": "mcq",
+            "audio_track_id": "b1_erk_01_audio",
+            "prompt": "What time does the daily team stand-up meeting begin?",
+            "options": [
+              "A. 08:00",
+              "B. 08:45",
+              "C. 09:15",
+              "D. 09:45"
+            ],
+            "points": 1,
+            "answer": "C",
+            "explanation": "Claire explains that trainees clock in at eight forty-five 'before our daily stand-up at nine fifteen'."
+          },
+          {
+            "id": "b1_erk01_l_q2",
+            "type": "mcq",
+            "audio_track_id": "b1_erk_01_audio",
+            "prompt": "Where must Bram go to collect his permanent security pass?",
+            "options": [
+              "A. The main lobby desk.",
+              "B. The west gate reception.",
+              "C. The third-floor canteen.",
+              "D. The railway footbridge kiosk."
+            ],
+            "points": 1,
+            "answer": "B",
+            "explanation": "Claire tells Bram to 'walk to the west gate reception rather than the main lobby and show your college card'."
+          },
+          {
+            "id": "b1_erk01_l_q3",
+            "type": "true_false",
+            "audio_track_id": "b1_erk_01_audio",
+            "prompt": "True or False: Trainees who bring lunch from home can store it in a shared fridge in the third-floor canteen.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "True",
+            "explanation": "Claire mentions 'a subsidised canteen on the third floor' and adds 'there is a shared fridge if you bring your own lunch'."
+          },
+          {
+            "id": "b1_erk01_l_q4",
+            "type": "mcq",
+            "audio_track_id": "b1_erk_01_audio",
+            "prompt": "What will Bram be doing tomorrow afternoon?",
+            "options": [
+              "A. Shadowing Owen while he updates customer delivery records.",
+              "B. Setting up new email accounts for interns.",
+              "C. Completing his fire-safety exam online.",
+              "D. Checking stock shelves in the main warehouse alone."
+            ],
+            "points": 1,
+            "answer": "A",
+            "explanation": "Claire states: 'Tomorrow afternoon you will shadow Owen while he updates customer delivery records.'"
+          },
+          {
+            "id": "b1_erk01_l_q5",
+            "type": "fill_blank",
+            "audio_track_id": "b1_erk_01_audio",
+            "prompt": "If Bram is ever ill or delayed on the train, he should message Claire on the team phone before ______ o'clock.",
+            "points": 1,
+            "answer": "eight",
+            "accepted_answers": [
+              "8",
+              "8:00",
+              "08:00"
+            ],
+            "explanation": "Claire says: 'Message me on the team phone before eight o'clock, and I will update the shift board.'"
+          }
+        ]
+      },
+      "speaking": {
+        "task_format": "Paired workplace roleplay (3–4 min)",
+        "prompt_md": "**Situation:** It is Monday morning on the first day of a vocational work placement at an international company.\n\n- **Role A (Trainee):** Greet your supervisor politely, introduce your college programme, and ask three practical questions (working hours, dress code or safety gear, and what your first task will be). Repeat one key detail back to confirm you understood.\n- **Role B (Workplace Supervisor):** Welcome the trainee warmly, answer each question clearly with realistic workplace details, and explain who to contact if the trainee is ever delayed.\n\n**Wrap-up:** Swap roles after two minutes and choose a different workplace sector (for example, hospitality, healthcare, retail, or technical support).",
+        "useful_phrases": [
+          "Good morning, thank you for welcoming me to the team.",
+          "Could I quickly double-check what time shifts usually start?",
+          "Just to make sure I have understood correctly, I should...",
+          "Who would be the best person to ask if I get stuck?",
+          "Would you prefer me to take notes during the handover?",
+          "Please let me know what I should prioritise first today.",
+          "That is really clear—I am looking forward to getting started."
+        ]
+      },
+      "writing": {
+        "prompt_md": "**Task:** You are starting a ten-week work placement next Monday at an English-speaking host company. Write a polite introductory email to your supervisor, **Ms Patel**.\n\nInclude all four points:\n- Say how pleased you are to join the team and briefly mention your vocational study programme.\n- Confirm your arrival time on Monday morning and ask where you should report at reception.\n- Ask one practical question about clothing, equipment, or lunch facilities.\n- Close politely and sign off appropriately.",
+        "word_range": "100–140 words",
+        "model_checklist": [
+          "Uses a clear subject line and a polite semi-formal greeting (e.g. Dear Ms Patel,).",
+          "Covers all four required points in logical short paragraphs.",
+          "Uses polite indirect questions (e.g. Could you let me know where I should report?).",
+          "Maintains consistent British English spelling and accurate present/future tenses.",
+          "Stays within 100–140 words and ends with an appropriate closing (e.g. Kind regards,)."
+        ]
+      }
+    },
+    {
+      "id": "b1_erk_02",
+      "unit_number": 2,
+      "title": "Smart Budgeting & Student Independence",
+      "theme": "Personal Finance, Rent & Everyday Savings",
+      "can_do_goal": "I can extract practical money-management strategies from consumer articles and everyday conversations, negotiate budget priorities with a partner, and write helpful financial advice for a peer.",
+      "reading": {
+        "title": "Living on a Student Budget Without Missing Out",
+        "source_type": "Consumer advice article",
+        "text": "Moving into your first shared flat or paying your own bills while studying is a huge step towards independence. Yet many vocational students discover within two months that small everyday habits drain their bank account far faster than rent alone. Fortunately, staying in control of your money does not mean giving up every social outing.\n\nA practical starting point is the three-pot method. On the day your student grant, allowance, or part-time wages arrive, immediately separate your fixed costs—rent, health insurance, transport, and mobile phone—from your spending money. Next, transfer a modest amount into an emergency buffer for unexpected costs like a bicycle tyre repair or a replaced charger. Whatever remains is your realistic weekly budget for food and leisure.\n\nHidden leaks often hide in automatic monthly payments. Take fifteen minutes every quarter to scroll through your banking app and cancel trial subscriptions, cloud storage plans, or streaming services you barely use. Even cancelling two forgotten services can free up twenty-five euros a month—three hundred euros over a full year.\n\nIn the kitchen, planning four simple dinners with flatmates saves both cash and food waste. Buying seasonal vegetables, dried pasta, and pulses in larger packs cuts grocery bills by almost a third compared with daily convenience-store trips. Finally, before buying furniture or kitchen appliances brand new, check neighbourhood thrift warehouses and local swap groups. Smart budgeting is not about feeling restricted; it is about choosing where your money works hardest for you.",
+        "questions": [
+          {
+            "id": "b1_erk02_r_q1",
+            "type": "mcq",
+            "prompt": "According to paragraph 2, what should students do as soon as their monthly income arrives?",
+            "options": [
+              "A. Withdraw all their money in cash for the month.",
+              "B. Spend their leisure budget first so they know what is left.",
+              "C. Pay off their whole year's rent in a single transfer.",
+              "D. Separate fixed bills and an emergency buffer from weekly spending money."
+            ],
+            "points": 1,
+            "answer": "D",
+            "explanation": "Paragraph 2 explains the three-pot method: immediately separate fixed costs, transfer an amount into an emergency buffer, and treat the remainder as weekly spending money."
+          },
+          {
+            "id": "b1_erk02_r_q2",
+            "type": "mcq",
+            "prompt": "How often does paragraph 3 recommend checking your banking app for unused subscriptions?",
+            "options": [
+              "A. Every single morning.",
+              "B. Once a week on Mondays.",
+              "C. Every three months (every quarter).",
+              "D. Only once a year in December."
+            ],
+            "points": 1,
+            "answer": "C",
+            "explanation": "Paragraph 3 states: 'Take fifteen minutes every quarter to scroll through your banking app and cancel trial subscriptions...'"
+          },
+          {
+            "id": "b1_erk02_r_q3",
+            "type": "true_false",
+            "prompt": "True or False: Cooking planned meals with flatmates can lower grocery spending by nearly one third compared with daily convenience-store shopping.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "True",
+            "explanation": "Paragraph 4 states that planning meals and buying staples in larger packs 'cuts grocery bills by almost a third compared with daily convenience-store trips'."
+          },
+          {
+            "id": "b1_erk02_r_q4",
+            "type": "mcq",
+            "prompt": "What is the writer's overall attitude towards budgeting in the final sentence?",
+            "options": [
+              "A. Budgeting forces students to stop going out with friends.",
+              "B. Budgeting helps you direct your money to what matters most.",
+              "C. Only students with full-time jobs can save an emergency buffer.",
+              "D. Buying brand-new appliances is always cheaper in the long run."
+            ],
+            "points": 1,
+            "answer": "B",
+            "explanation": "Paragraph 4 concludes: 'Smart budgeting is not about feeling restricted; it is about choosing where your money works hardest for you.'"
+          },
+          {
+            "id": "b1_erk02_r_q5",
+            "type": "fill_blank",
+            "prompt": "Cancelling two forgotten subscriptions worth twenty-five euros a month can save ______ euros over a full year.",
+            "points": 1,
+            "answer": "300",
+            "accepted_answers": [
+              "three hundred"
+            ],
+            "explanation": "Paragraph 3 explicitly calculates 'twenty-five euros a month—three hundred euros over a full year'."
+          }
+        ]
+      },
+      "listening": {
+        "audio_track_id": "b1_erk_02_audio",
+        "instructions": "Listen to student flatmates Noor and Dylan reviewing their monthly expenses. Read questions 1 to 5 before you play the recording, then answer each item.",
+        "questions": [
+          {
+            "id": "b1_erk02_l_q1",
+            "type": "mcq",
+            "audio_track_id": "b1_erk_02_audio",
+            "prompt": "Why was Noor and Dylan's electricity bill forty euros higher than normal?",
+            "options": [
+              "A. They left a borrowed portable heater running overnight for two weeks.",
+              "B. They ran the washing machine twice every evening.",
+              "C. Their energy supplier doubled its daytime rates.",
+              "D. Their smart meter broke and recorded the wrong reading."
+            ],
+            "points": 1,
+            "answer": "A",
+            "explanation": "Noor explains: 'Remember that old portable heater we borrowed? We left it running in the hallway overnight for two whole weeks.'"
+          },
+          {
+            "id": "b1_erk02_l_q2",
+            "type": "mcq",
+            "audio_track_id": "b1_erk_02_audio",
+            "prompt": "How much does each flatmate put into the shared grocery envelope every Monday?",
+            "options": [
+              "A. Twenty euros",
+              "B. Twenty-five euros",
+              "C. Thirty-five euros",
+              "D. Forty euros"
+            ],
+            "points": 1,
+            "answer": "C",
+            "explanation": "Noor says: 'putting thirty-five euros each into the grocery envelope every Monday really stopped us ordering expensive takeaways'."
+          },
+          {
+            "id": "b1_erk02_l_q3",
+            "type": "true_false",
+            "audio_track_id": "b1_erk_02_audio",
+            "prompt": "True or False: Dylan watches all three of his video streaming services regularly.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "False",
+            "explanation": "Dylan admits he has not opened two of his three video streaming subscriptions since November and is cancelling both tonight."
+          },
+          {
+            "id": "b1_erk02_l_q4",
+            "type": "mcq",
+            "audio_track_id": "b1_erk_02_audio",
+            "prompt": "Where did Noor buy the flat's wooden dining table?",
+            "options": [
+              "A. From an online furniture store.",
+              "B. At a Sunday market outside the railway station.",
+              "C. From a graduating student in their building.",
+              "D. At the neighbourhood thrift warehouse near the canal."
+            ],
+            "points": 1,
+            "answer": "D",
+            "explanation": "Noor says: 'I found it at the neighbourhood thrift warehouse near the canal for twenty-five euros, chairs included.'"
+          },
+          {
+            "id": "b1_erk02_l_q5",
+            "type": "short_answer",
+            "audio_track_id": "b1_erk_02_audio",
+            "prompt": "Why do Noor and Dylan decide to put twenty euros each per month into a shared buffer?",
+            "points": 1,
+            "answer": "To create an emergency repair fund in case household appliances like the kettle or washing machine break.",
+            "explanation": "Noor proposes putting twenty euros each per month 'into an emergency repair fund' to cover them 'if the kettle or washing machine breaks'."
+          }
+        ]
+      },
+      "speaking": {
+        "task_format": "Paired budget negotiation (4–5 min)",
+        "prompt_md": "**Situation:** You and your partner are moving into a shared student flat with a combined monthly spare budget of **€350** left after rent and fixed bills.\n\n**Task steps:**\n1. Compare the following priorities: weekly groceries, high-speed internet upgrade, second-hand furniture, gym or sports membership, emergency savings buffer, and eating out.\n2. Decide together how to divide the €350 fairly so both flatmates feel comfortable.\n3. Agree on **two practical habits** you will use to avoid overspending during the semester.\n\n**Tip:** Listen carefully to your partner's reasons, make compromises, and summarise your final budget split out loud.",
+        "useful_phrases": [
+          "From my point of view, we ought to put ... first.",
+          "That is a fair point, although what if an appliance breaks?",
+          "How much do you think is realistic for weekly groceries?",
+          "Couldn't we cut back on ... so we can afford ...?",
+          "I would rather buy second-hand furniture than pay full price.",
+          "Let us meet in the middle and set aside ... euros for emergencies.",
+          "So, to sum up our plan, we have agreed on..."
+        ]
+      },
+      "writing": {
+        "prompt_md": "**Task:** A friend has posted on a student forum saying they just moved into their first room and already ran out of money halfway through the month. Write a supportive, practical reply offering clear advice.\n\nInclude all four points:\n- Reassure your friend that budgeting takes practice at first.\n- Recommend **two concrete saving strategies** for food, bills, or subscriptions.\n- Explain why keeping even a small emergency fund is worth the effort.\n- End with an encouraging final sentence.",
+        "word_range": "110–145 words",
+        "model_checklist": [
+          "Opens with a friendly, empathetic tone suited to a peer forum reply.",
+          "Gives two specific, actionable money-saving tips rather than vague advice.",
+          "Includes clear linking words (e.g. First of all, On top of that, Even if).",
+          "Uses accurate British English spelling and natural B1 vocabulary.",
+          "Falls neatly within the 110–145 word target."
+        ]
+      }
+    },
+    {
+      "id": "b1_erk_03",
+      "unit_number": 3,
+      "title": "Digital Habits & Online Safety",
+      "theme": "Cybersecurity Awareness & Healthy Screen Time",
+      "can_do_goal": "I can identify key online security warnings in workplace bulletins and digital-wellbeing podcasts, debate smartphone rules clearly, and summarise practical cyber-safety rules for colleagues.",
+      "reading": {
+        "title": "Think Before You Tap: Spotting Modern Phishing Messages at Work and College",
+        "source_type": "College intranet security bulletin",
+        "text": "Digital scams no longer look like clumsy messages filled with obvious spelling mistakes. Today's attackers copy real logos, friendly greetings, and believable storylines to trick busy students and trainees into acting without thinking. Learning three calm verification habits protects both your personal data and your placement company's network.\n\nFirst, watch out for artificial urgency. Fake parcel-delivery texts, urgent requests supposedly from a finance manager, or warnings claiming your college mailbox will be deleted within two hours are all designed to trigger panic. Legitimate organisations almost never demand an immediate password entry or bank transfer through a surprise link.\n\nSecond, inspect the full sender address and website link before clicking anything. Criminals often register web addresses that differ by a single letter or end in an unusual extension. Instead of tapping a link inside an unexpected email, open your browser separately and type the official company address yourself. Equally important, never approve a two-step login notification on your phone if you did not just try to sign in.\n\nThird, protect every account with a unique passphrase—three unrelated words combined with a symbol and number—and store them safely in a trusted password manager rather than reusing one favourite password everywhere. Finally, if you ever click a suspicious link by mistake, report it to the IT helpdesk immediately. Fast reporting lets technicians block the threat within minutes and is always respected as responsible professional behaviour.",
+        "questions": [
+          {
+            "id": "b1_erk03_r_q1",
+            "type": "mcq",
+            "prompt": "Why are modern phishing messages harder to spot according to paragraph 1?",
+            "options": [
+              "A. They are only sent through paper letters now.",
+              "B. Antivirus tools have stopped checking college email accounts.",
+              "C. Attackers imitate real logos, natural greetings, and convincing scenarios.",
+              "D. Scammers only target senior company directors."
+            ],
+            "points": 1,
+            "answer": "C",
+            "explanation": "Paragraph 1 explains that modern attackers 'copy real logos, friendly greetings, and believable storylines' instead of sending clumsy, error-filled texts."
+          },
+          {
+            "id": "b1_erk03_r_q2",
+            "type": "mcq",
+            "prompt": "What should you do instead of clicking an unexpected link in an email?",
+            "options": [
+              "A. Forward the link to classmates to ask if it looks real.",
+              "B. Open your browser separately and type the official web address yourself.",
+              "C. Reply to the sender asking for their phone number.",
+              "D. Approve the login alert on your phone first to check the site."
+            ],
+            "points": 1,
+            "answer": "B",
+            "explanation": "Paragraph 3 instructs readers to 'open your browser separately and type the official company address yourself'."
+          },
+          {
+            "id": "b1_erk03_r_q3",
+            "type": "true_false",
+            "prompt": "True or False: If you accidentally tap a suspicious link at work, it is best to delete the email quietly so IT does not find out.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "False",
+            "explanation": "Paragraph 4 stresses: 'if you ever click a suspicious link by mistake, report it to the IT helpdesk immediately' so technicians can block the threat quickly."
+          },
+          {
+            "id": "b1_erk03_r_q4",
+            "type": "mcq",
+            "prompt": "How does paragraph 4 describe a strong passphrase?",
+            "options": [
+              "A. Three unrelated words combined with a symbol and number.",
+              "B. Your birth date followed by your college name.",
+              "C. One memorable word reused safely across every account.",
+              "D. Any six-character code written on a sticky note."
+            ],
+            "points": 1,
+            "answer": "A",
+            "explanation": "Paragraph 4 defines a unique passphrase as 'three unrelated words combined with a symbol and number'."
+          },
+          {
+            "id": "b1_erk03_r_q5",
+            "type": "short_answer",
+            "prompt": "Give one example of an urgent scam message mentioned in paragraph 2.",
+            "points": 1,
+            "answer": "Any one of: fake parcel-delivery texts / urgent requests supposedly from a finance manager / warnings that your college mailbox will be deleted within two hours.",
+            "explanation": "Paragraph 2 lists all three examples as tactics used to create artificial urgency."
+          }
+        ]
+      },
+      "listening": {
+        "audio_track_id": "b1_erk_03_audio",
+        "instructions": "Listen to campus podcast host Chloe interviewing digital coach Callum about phone habits during exam weeks. Read questions 1 to 5 first, then answer.",
+        "questions": [
+          {
+            "id": "b1_erk03_l_q1",
+            "type": "mcq",
+            "audio_track_id": "b1_erk_03_audio",
+            "prompt": "What surprised Callum during his workshop with twenty-five vocational students?",
+            "options": [
+              "A. Half the students did not own a smartphone.",
+              "B. Most students already switched off their phones at seven o'clock.",
+              "C. Students spent more time reading news than watching videos.",
+              "D. Nearly everyone underestimated their daily screen time by almost two hours."
+            ],
+            "points": 1,
+            "answer": "D",
+            "explanation": "Callum says: 'Nearly everyone underestimated their total by almost two hours.'"
+          },
+          {
+            "id": "b1_erk03_l_q2",
+            "type": "true_false",
+            "audio_track_id": "b1_erk_03_audio",
+            "prompt": "True or False: Callum advises students to delete all their social media accounts permanently before exam month.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "False",
+            "explanation": "Callum says 'Extreme bans rarely last past Sunday' and recommends silencing non-essential notifications and leaving the phone in another room while studying."
+          },
+          {
+            "id": "b1_erk03_l_q3",
+            "type": "mcq",
+            "audio_track_id": "b1_erk_03_audio",
+            "prompt": "Why does Callum recommend buying a simple bedside alarm clock?",
+            "options": [
+              "A. Phone alarms are too quiet to wake students up.",
+              "B. It saves battery life on older smartphones.",
+              "C. It lets you charge your phone outside the bedroom and stop late-night scrolling.",
+              "D. Alarm clocks automatically block incoming text messages."
+            ],
+            "points": 1,
+            "answer": "C",
+            "explanation": "Callum explains it 'lets you charge your phone outside the bedroom, so you stop scrolling through short videos before sleeping'."
+          },
+          {
+            "id": "b1_erk03_l_q4",
+            "type": "mcq",
+            "audio_track_id": "b1_erk_03_audio",
+            "prompt": "Which phone setting helped Chloe avoid video apps after nine o'clock in the evening?",
+            "options": [
+              "A. Turning her screen brightness up to maximum.",
+              "B. Switching her screen to black and white (grey-scale mode).",
+              "C. Uninstalling her college calendar app.",
+              "D. Turning on loud ringtones for every message."
+            ],
+            "points": 1,
+            "answer": "B",
+            "explanation": "Chloe mentions 'setting my screen to black and white after nine o'clock every evening', which Callum calls grey-scale mode."
+          },
+          {
+            "id": "b1_erk03_l_q5",
+            "type": "fill_blank",
+            "audio_track_id": "b1_erk_03_audio",
+            "prompt": "Callum advises studying for ______ minutes without checking messages, followed by a ten-minute break.",
+            "points": 1,
+            "answer": "forty-five",
+            "accepted_answers": [
+              "45",
+              "forty five"
+            ],
+            "explanation": "Callum states: 'Work for forty-five minutes without checking messages, then take a proper ten-minute break.'"
+          }
+        ]
+      },
+      "speaking": {
+        "task_format": "Structured mini-debate (4–5 min)",
+        "prompt_md": "**Statement:** *\"Vocational colleges should ban smartphones during all practical workshops and classroom lessons.\"*\n\n- **Speaker A (In favour):** Give **two clear arguments** supporting a classroom phone ban (focus, safety around tools/machinery, better face-to-face communication).\n- **Speaker B (Against / Nuanced):** Give **two clear arguments** against a complete ban (useful dictionaries, taking photos of practical work for portfolios, learning self-discipline for the workplace).\n\n**Wrap-up:** In the final minute, drop your assigned roles and agree on one balanced college policy you both consider fair.",
+        "useful_phrases": [
+          "I see why some people support a ban, however...",
+          "One major advantage of keeping phones out of sight is...",
+          "On the other hand, students genuinely need their devices to...",
+          "Could you give an example of how that works in practice?",
+          "I partly agree with your point about safety, yet...",
+          "Rather than banning phones completely, what if we...?",
+          "All things considered, a realistic compromise would be..."
+        ]
+      },
+      "writing": {
+        "prompt_md": "**Task:** Your placement team leader has asked you to write a brief internal guide titled **Three Smart Digital Safety Rules for New Interns** for the shared team handbook.\n\nInclude all four points:\n- Explain briefly why digital safety matters even for junior trainees.\n- Present **three clear, numbered rules** covering passwords, suspicious links, and public Wi-Fi or shared computers.\n- Give one short real-world reason or example for each rule.\n- Close with a friendly reminder of who to contact if someone makes a mistake.",
+        "word_range": "110–150 words",
+        "model_checklist": [
+          "Uses clear, concise workplace English suitable for an internal team guide.",
+          "Presents three distinct, practical cybersecurity rules with brief explanations.",
+          "Avoids overly technical jargon so every new trainee can follow easily.",
+          "Uses accurate imperatives and modal verbs (e.g. Always check..., Never share..., You should report...).",
+          "Fits comfortably within 110–150 words with accurate British English spelling."
+        ]
+      }
+    },
+    {
+      "id": "b1_erk_04",
+      "unit_number": 4,
+      "title": "Sustainable Cities & Green Transport",
+      "theme": "Urban Greening, Cycling Hubs & Climate-Resilient Streets",
+      "can_do_goal": "I can follow factual details in sustainability newsletters and local radio reports, propose practical environmental improvements with a partner, and write a structured proposal for a local council.",
+      "reading": {
+        "title": "Cooling the Concrete: How Pocket Parks Are Transforming City Neighbourhoods",
+        "source_type": "Municipal sustainability newsletter",
+        "text": "During recent European heatwaves, city residents have noticed a striking difference between tree-lined lanes and heavily paved shopping streets. Dark tarmac and concrete absorb heat all afternoon and release it slowly after sunset, making dense urban districts several degrees warmer than nearby countryside. At the same time, sudden summer cloudbursts frequently overwhelm city drains because rainwater has nowhere to soak into the ground.\n\nTo tackle both challenges without waiting decades for huge construction projects, several Dutch municipalities are creating pocket parks—compact green spaces no larger than three or four car parking bays. By lifting concrete slabs and replacing them with permeable bricks, shallow rain gardens, and native shade trees, planners turn hot corners into cool meeting spots.\n\nLocal vocational colleges play a surprisingly active role in these schemes. Landscaping and carpentry students help design rainwater planters, build wooden benches from reclaimed timber, and monitor soil moisture during their practical project weeks. Residents living on the street often adopt a planter box, watering young shrubs during dry spells and sharing herbs with neighbours.\n\nEarly measurements are encouraging. Streets fitted with pocket parks recorded surface temperatures up to four degrees cooler on July afternoons, while local sewer overflows dropped noticeably during heavy storms. Better still, small business owners report that shoppers stay longer on shaded benches. Transforming a city for a warmer climate, it turns out, often begins one street corner at a time.",
+        "questions": [
+          {
+            "id": "b1_erk04_r_q1",
+            "type": "mcq",
+            "prompt": "According to paragraph 1, why do sudden summer rainstorms often cause drainage problems in cities?",
+            "options": [
+              "A. Paved surfaces prevent rainwater from soaking into the soil.",
+              "B. City parks hold too much extra water.",
+              "C. Residents leave outdoor taps running during heatwaves.",
+              "D. Trees block underground rainwater pipes."
+            ],
+            "points": 1,
+            "answer": "A",
+            "explanation": "Paragraph 1 explains that cloudbursts overwhelm drains 'because rainwater has nowhere to soak into the ground' on heavily paved streets."
+          },
+          {
+            "id": "b1_erk04_r_q2",
+            "type": "mcq",
+            "prompt": "How large is a typical pocket park described in paragraph 2?",
+            "options": [
+              "A. The size of two football pitches.",
+              "B. Only a single balcony window box.",
+              "C. Half a kilometre along a riverbank.",
+              "D. About three or four car parking spaces."
+            ],
+            "points": 1,
+            "answer": "D",
+            "explanation": "Paragraph 2 defines pocket parks as 'compact green spaces no larger than three or four car parking bays'."
+          },
+          {
+            "id": "b1_erk04_r_q3",
+            "type": "true_false",
+            "prompt": "True or False: Local vocational students contribute to pocket parks by designing planters and building benches from reclaimed wood.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "True",
+            "explanation": "Paragraph 3 states that landscaping and carpentry students 'help design rainwater planters, build wooden benches from reclaimed timber, and monitor soil moisture'."
+          },
+          {
+            "id": "b1_erk04_r_q4",
+            "type": "mcq",
+            "prompt": "What unexpected benefit did local shopkeepers notice in paragraph 4?",
+            "options": [
+              "A. Delivery vans could drive faster down narrow streets.",
+              "B. Their electricity bills dropped by fifty percent.",
+              "C. Shoppers spent more time relaxing near the shaded benches.",
+              "D. Fewer cyclists parked outside their shops."
+            ],
+            "points": 1,
+            "answer": "C",
+            "explanation": "Paragraph 4 notes: 'small business owners report that shoppers stay longer on shaded benches'."
+          },
+          {
+            "id": "b1_erk04_r_q5",
+            "type": "fill_blank",
+            "prompt": "Measurements showed that streets with pocket parks had surface temperatures up to ______ degrees cooler on July afternoons.",
+            "points": 1,
+            "answer": "four",
+            "accepted_answers": [
+              "4"
+            ],
+            "explanation": "Paragraph 4 states: 'recorded surface temperatures up to four degrees cooler on July afternoons'."
+          }
+        ]
+      },
+      "listening": {
+        "audio_track_id": "b1_erk_04_audio",
+        "instructions": "Listen to radio reporter Owen interviewing mobility planner Lotte at the opening of a new underground bicycle hub. Read questions 1 to 5 carefully before listening.",
+        "questions": [
+          {
+            "id": "b1_erk04_l_q1",
+            "type": "mcq",
+            "audio_track_id": "b1_erk_04_audio",
+            "prompt": "How many secure bicycle spaces does the new underground hub offer?",
+            "options": [
+              "A. 400 spaces",
+              "B. 1,000 spaces",
+              "C. 1,400 spaces",
+              "D. 4,000 spaces"
+            ],
+            "points": 1,
+            "answer": "C",
+            "explanation": "Lotte states: 'Fourteen hundred secure spaces in total, including extra-wide bays on the lower level for family cargo bikes and adaptive cycles.'"
+          },
+          {
+            "id": "b1_erk04_l_q2",
+            "type": "mcq",
+            "audio_track_id": "b1_erk_04_audio",
+            "prompt": "What do the sixty solar panels on the entrance canopy power?",
+            "options": [
+              "A. The city tram lines outside the station.",
+              "B. Motion-sensor lighting and electric-bike charging lockers.",
+              "C. Air conditioning for the railway ticket office.",
+              "D. Electric shuttle buses waiting on the square."
+            ],
+            "points": 1,
+            "answer": "B",
+            "explanation": "Lotte explains the sixty solar panels generate electricity 'for our motion-sensor lighting and forty electric-bike charging lockers'."
+          },
+          {
+            "id": "b1_erk04_l_q3",
+            "type": "true_false",
+            "audio_track_id": "b1_erk_04_audio",
+            "prompt": "True or False: Commuters can park their bicycles in the underground hub free of charge for the first twenty-four hours.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "True",
+            "explanation": "Lotte confirms: 'the first twenty-four hours are completely free with a transport card. After that, it costs one euro twenty-five per day'."
+          },
+          {
+            "id": "b1_erk04_l_q4",
+            "type": "mcq",
+            "audio_track_id": "b1_erk_04_audio",
+            "prompt": "What service is available near the hub's northern exit from 07:30 on weekdays?",
+            "options": [
+              "A. A staffed repair desk where commuters can drop off bikes.",
+              "B. A free bicycle rental counter for tourists.",
+              "C. A coffee kiosk run by hospitality students.",
+              "D. A lost-property office for railway passengers."
+            ],
+            "points": 1,
+            "answer": "A",
+            "explanation": "Lotte says: 'That is our staffed repair desk, open from seven thirty on weekdays. If you get a puncture, drop your bike off before your train and collect it fixed that evening.'"
+          },
+          {
+            "id": "b1_erk04_l_q5",
+            "type": "short_answer",
+            "audio_track_id": "b1_erk_04_audio",
+            "prompt": "What problem on the main square did moving bicycle parking underground help solve?",
+            "points": 1,
+            "answer": "Overflowing bicycle racks blocking the pavement and slowing down emergency vehicles.",
+            "explanation": "Lotte explains: 'Overflowing bike racks on the square blocked the pavement and slowed emergency vehicles.'"
+          }
+        ]
+      },
+      "speaking": {
+        "task_format": "Collaborative problem-solving (4–5 min)",
+        "prompt_md": "**Situation:** Your college or neighbourhood council has a small sustainability grant of **€5,000** for one green upgrade near your campus.\n\n**Task steps:**\n1. Discuss **three possible ideas** (for example: covered solar bike racks with tyre pumps, a student pocket garden with rainwater barrels, a campus clothes-and-tech repair corner, or refillable water stations).\n2. Compare each option in terms of **cost, daily usefulness for students, and long-term maintenance**.\n3. Choose the **best single proposal** and prepare a 45-second summary explaining why the council should fund it.",
+        "useful_phrases": [
+          "What appeals to me about this idea is that...",
+          "In terms of maintenance, who would look after it during the holidays?",
+          "Compared with ..., this option would benefit far more students daily.",
+          "Could we start with a smaller trial version first?",
+          "One drawback might be the installation cost, so...",
+          "Let us weigh up the environmental impact before deciding.",
+          "Overall, we recommend funding ... because..."
+        ]
+      },
+      "writing": {
+        "prompt_md": "**Task:** Your town council has opened an online suggestion forum asking young residents how to make commuting or public spaces greener. Write a clear community forum post proposing **one realistic improvement**.\n\nInclude all four points:\n- Describe the current local problem (for example, unsafe cycling junctions, overflowing bike racks, or hot concrete squares).\n- Explain your practical solution in clear detail.\n- Mention **two benefits** for students, commuters, or local shops.\n- Suggest how college students or neighbourhood volunteers could help keep the project running.",
+        "word_range": "110–150 words",
+        "model_checklist": [
+          "Opens with a clear topic sentence identifying the local issue.",
+          "Presents one realistic, well-explained green improvement.",
+          "Highlights two concrete benefits using linking words (e.g. Not only..., Furthermore...).",
+          "Maintains constructive, polite civic tone and consistent British English spelling.",
+          "Stays within 110–150 words."
+        ]
+      }
+    },
+    {
+      "id": "b1_erk_05",
+      "unit_number": 5,
+      "title": "Health, Shift Work & Wellbeing",
+      "theme": "Sleep Hygiene, Nutrition & Workplace Energy",
+      "can_do_goal": "I can understand health advice for irregular working hours in articles and break-room conversations, coach a stressed classmate empathetically, and write a supportive advice email.",
+      "reading": {
+        "title": "Staying Sharp on Irregular Shifts: Practical Habits for Healthcare and Hospitality Staff",
+        "source_type": "Occupational health feature article",
+        "text": "Millions of vocational professionals in healthcare, hospitality, aviation, and logistics keep society running long before sunrise and well past midnight. While shift work can offer lively teamwork and quieter weekday mornings off, switching between early starts and late evenings challenges the body's internal clock. Ignoring early signs of fatigue quickly affects both concentration and mood.\n\nProtecting sleep comes first. Occupational nurses recommend treating daytime or early-evening rest with the same respect as night sleep: fit blackout curtains, keep the bedroom slightly cool, and put your phone on do-not-disturb mode. Just as important, avoid coffee, cola, and energy drinks during the final six hours before you plan to sleep. A late caffeine boost may hide tiredness for an hour, yet it prevents deep restorative rest later.\n\nSmart food choices matter almost as much as sleep. When a busy dinner service or ward handover finishes late, grabbing sugary biscuits from a vending machine causes a sharp energy crash soon afterwards. Packing simple balanced options—such as yoghurt with oats, wholemeal wraps, or a handful of unsalted nuts—keeps energy steady without heavy cooking after a shift.\n\nFinally, build tiny recovery pauses into work itself. Two minutes of slow shoulder rolls between rushes relieves stiffness from standing or lifting, while stepping outside for brief natural daylight helps reset your internal clock. If a shift pattern leaves you feeling constantly exhausted or unsafe, raise it calmly with your supervisor. Good employers know that healthy staff deliver far better care and service.",
+        "questions": [
+          {
+            "id": "b1_erk05_r_q1",
+            "type": "mcq",
+            "prompt": "According to paragraph 2, how many hours before bedtime should shift workers stop drinking caffeinated drinks?",
+            "options": [
+              "A. Two hours",
+              "B. Four hours",
+              "C. Six hours",
+              "D. Ten hours"
+            ],
+            "points": 1,
+            "answer": "C",
+            "explanation": "Paragraph 2 advises: 'avoid coffee, cola, and energy drinks during the final six hours before you plan to sleep'."
+          },
+          {
+            "id": "b1_erk05_r_q2",
+            "type": "mcq",
+            "prompt": "Why does paragraph 3 warn against buying sugary biscuits from a vending machine after a busy shift?",
+            "options": [
+              "A. Vending machines are usually switched off late at night.",
+              "B. Biscuits take too long to prepare before going home.",
+              "C. Colleagues dislike sharing snacks in the break room.",
+              "D. Sugary snacks trigger a quick drop in energy soon afterwards."
+            ],
+            "points": 1,
+            "answer": "D",
+            "explanation": "Paragraph 3 states that 'grabbing sugary biscuits from a vending machine causes a sharp energy crash soon afterwards'."
+          },
+          {
+            "id": "b1_erk05_r_q3",
+            "type": "true_false",
+            "prompt": "True or False: The article says employees should never mention roster exhaustion to their supervisor because it looks unprofessional.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "False",
+            "explanation": "Paragraph 4 advises the opposite: 'If a shift pattern leaves you feeling constantly exhausted or unsafe, raise it calmly with your supervisor.'"
+          },
+          {
+            "id": "b1_erk05_r_q4",
+            "type": "mcq",
+            "prompt": "What are two benefits of tiny recovery pauses mentioned in paragraph 4?",
+            "options": [
+              "A. Earning extra break pay and finishing shifts earlier.",
+              "B. Catching up on social media and ordering takeaway meals.",
+              "C. Relieving physical stiffness and helping reset the body clock with daylight.",
+              "D. Replacing the need for blackout curtains at home."
+            ],
+            "points": 1,
+            "answer": "C",
+            "explanation": "Paragraph 4 explains that shoulder rolls relieve stiffness while stepping outside for natural daylight helps reset your internal clock."
+          },
+          {
+            "id": "b1_erk05_r_q5",
+            "type": "short_answer",
+            "prompt": "Name two bedroom adjustments recommended in paragraph 2 for better daytime or early-evening sleep.",
+            "points": 1,
+            "answer": "Any two of: fitting blackout curtains / keeping the bedroom slightly cool / putting your phone on do-not-disturb mode.",
+            "explanation": "Paragraph 2 lists 'fit blackout curtains, keep the bedroom slightly cool, and put your phone on do-not-disturb mode'."
+          }
+        ]
+      },
+      "listening": {
+        "audio_track_id": "b1_erk_05_audio",
+        "instructions": "Listen to trainee care assistant Samira and ward nurse Kieran talking in the break room. Read questions 1 to 5 before you listen.",
+        "questions": [
+          {
+            "id": "b1_erk05_l_q1",
+            "type": "mcq",
+            "audio_track_id": "b1_erk_05_audio",
+            "prompt": "Why has Samira been feeling so exhausted this week?",
+            "options": [
+              "A. She worked twelve-hour night shifts all weekend.",
+              "B. She switched from late evening shifts to 07:00 starts and still sleeps after midnight.",
+              "C. The patients on her ward kept her awake during her lunch break.",
+              "D. She caught a heavy cold on her commute to the hospital."
+            ],
+            "points": 1,
+            "answer": "B",
+            "explanation": "Samira explains: 'I switched from late evening shifts to seven o'clock starts this week and still cannot sleep before midnight.'"
+          },
+          {
+            "id": "b1_erk05_l_q2",
+            "type": "mcq",
+            "audio_track_id": "b1_erk_05_audio",
+            "prompt": "What is Kieran's golden rule about caffeine?",
+            "options": [
+              "A. Zero coffee or energy drinks after two o'clock in the afternoon.",
+              "B. Drink only one espresso right after dinner.",
+              "C. Never drink coffee at all on working days.",
+              "D. Switch to iced lattes instead of hot coffee."
+            ],
+            "points": 1,
+            "answer": "A",
+            "explanation": "Kieran states: 'My rule is zero coffee or energy drinks after two o'clock. Switch to peppermint tea or water instead.'"
+          },
+          {
+            "id": "b1_erk05_l_q3",
+            "type": "true_false",
+            "audio_track_id": "b1_erk_05_audio",
+            "prompt": "True or False: Samira usually cooks a balanced hot meal when she gets home after a late shift.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "False",
+            "explanation": "Samira says: 'After a late shift, I am too tired to cook, so I skip dinner or grab biscuits.'"
+          },
+          {
+            "id": "b1_erk05_l_q4",
+            "type": "mcq",
+            "audio_track_id": "b1_erk_05_audio",
+            "prompt": "What does Kieran advise Samira to do during her fifteen-minute afternoon break?",
+            "options": [
+              "A. Take a quick nap in the break room.",
+              "B. Check her upcoming shifts on her smartphone.",
+              "C. Drink a large glass of cold milk.",
+              "D. Step outside into the courtyard for fresh air and daylight."
+            ],
+            "points": 1,
+            "answer": "D",
+            "explanation": "Kieran recommends leaving the windowless room and stepping 'into the courtyard for fresh air and daylight'."
+          },
+          {
+            "id": "b1_erk05_l_q5",
+            "type": "fill_blank",
+            "audio_track_id": "b1_erk_05_audio",
+            "prompt": "Kieran prepares overnight oats and chicken wraps every ______ evening so meals are ready for three shifts.",
+            "points": 1,
+            "answer": "Sunday",
+            "explanation": "Kieran says: 'Every Sunday evening I prep overnight oats and chicken wraps, so balanced meals are ready in the fridge for my next three shifts.'"
+          }
+        ]
+      },
+      "speaking": {
+        "task_format": "Empathetic peer coaching roleplay (4 min)",
+        "prompt_md": "**Situation:** Your classmate has just started working late weekend shifts at a busy restaurant alongside college classes and looks permanently exhausted.\n\n- **Role A (Tired Classmate):** Describe two real struggles (falling asleep late, drinking too many energy drinks, skipping proper meals, or feeling stressed before Monday lessons). Respond realistically to your partner's ideas.\n- **Role B (Supportive Peer):** Listen empathetically without lecturing, ask two follow-up questions, and suggest **three realistic habits** covering sleep, food, and breaks.\n\n**Wrap-up:** Agree on one small habit Role A will test this coming week, then swap roles.",
+        "useful_phrases": [
+          "You look pretty worn out—how are the new shifts going?",
+          "That sounds tough, especially when you have class the next morning.",
+          "Have you tried cutting back on caffeine after mid-afternoon?",
+          "What really helped me when I worked evenings was...",
+          "If cooking late feels impossible, you could always prep...",
+          "Even ten minutes of daylight on your break makes a difference.",
+          "Which of those ideas feels easiest to try first this week?"
+        ]
+      },
+      "writing": {
+        "prompt_md": "**Task:** Your friend Jamie recently started an internship with rotating early and late shifts and sent you a message saying they feel constantly tired and unfocused. Write a warm, practical informal email offering encouragement and tips.\n\nInclude all four points:\n- Show understanding and reassure Jamie that adjusting to shift work takes time.\n- Share **two practical tips** for better sleep or steadier energy during shifts.\n- Suggest one simple meal or break-time routine that works on busy days.\n- Invite Jamie to catch up for a walk or coffee on a quiet afternoon.",
+        "word_range": "105–145 words",
+        "model_checklist": [
+          "Uses a warm, natural informal email greeting and closing (e.g. Hi Jamie, / Take care,).",
+          "Responds empathetically before giving advice.",
+          "Uses varied advice structures (e.g. Why don't you..., Try..., It really helps if you...).",
+          "Covers all four content points clearly in neat short paragraphs.",
+          "Stays within 105–145 words with accurate British English spelling."
+        ]
+      }
+    },
+    {
+      "id": "b1_erk_06",
+      "unit_number": 6,
+      "title": "Hospitality, Events & Customer Care",
+      "theme": "Service Recovery, Event Logistics & Guest Communication",
+      "can_do_goal": "I can follow professional service-recovery steps and phone booking updates, resolve a guest complaint calmly in a roleplay, and write a polite response to an unhappy customer.",
+      "reading": {
+        "title": "Turning a Complaint into Loyalty: The Four-Step Service Recovery Method",
+        "source_type": "Hospitality training manual excerpt",
+        "text": "Even in the best-organised hotel, restaurant, or conference venue, mistakes occasionally happen. A room key stops working, an audio cable fails before a keynote talk, or a main course arrives twenty minutes late. Interestingly, hospitality research shows that guests whose problem is resolved smoothly often become more loyal than visitors who never experienced an issue at all.\n\nTo handle tense moments calmly, frontline teams follow a four-step recovery method. Step one is to listen without interrupting. Allow the guest to explain the full situation while keeping relaxed eye contact and open body language. Arguing over whose fault the delay was immediately escalates frustration.\n\nStep two is to apologise sincerely for the inconvenience—even when another department caused the mix-up. A simple phrase such as \"I am truly sorry this disrupted your evening\" shows ownership and reassures the guest that they are being taken seriously.\n\nStep three is to offer a clear, practical solution straight away. For instance, if a reserved dinner table for twelve guests is not yet ready, invite the group into the lounge for complimentary sparkling water or tea, give an honest ten-minute time estimate, and alert the kitchen so starters arrive promptly once they are seated.\n\nFinally, step four is to follow up personally. Checking back fifteen minutes later to verify that everything is now running smoothly proves that your apology was genuine. Professional customer care is never about pretending perfection; it is about restoring trust with warmth and speed.",
+        "questions": [
+          {
+            "id": "b1_erk06_r_q1",
+            "type": "mcq",
+            "prompt": "What surprising finding from hospitality research is mentioned in paragraph 1?",
+            "options": [
+              "A. Guests never return to a hotel after any small delay.",
+              "B. Technical problems only occur during large weekend conferences.",
+              "C. Guests whose issue is handled well often become more loyal than guests with no issues.",
+              "D. Written complaints are easier to resolve than face-to-face ones."
+            ],
+            "points": 1,
+            "answer": "C",
+            "explanation": "Paragraph 1 notes that 'guests whose problem is resolved smoothly often become more loyal than visitors who never experienced an issue at all'."
+          },
+          {
+            "id": "b1_erk06_r_q2",
+            "type": "mcq",
+            "prompt": "Why does paragraph 2 warn staff not to argue about whose fault a mistake was?",
+            "options": [
+              "A. Because guests usually forget the problem within five minutes.",
+              "B. Because arguing makes the guest's frustration grow worse immediately.",
+              "C. Because managers forbid staff from speaking during complaints.",
+              "D. Because only receptionists are allowed to explain company policy."
+            ],
+            "points": 1,
+            "answer": "B",
+            "explanation": "Paragraph 2 states: 'Arguing over whose fault the delay was immediately escalates frustration.'"
+          },
+          {
+            "id": "b1_erk06_r_q3",
+            "type": "true_false",
+            "prompt": "True or False: Staff should only apologise if they personally caused the mistake.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "False",
+            "explanation": "Paragraph 3 states: 'apologise sincerely for the inconvenience—even when another department caused the mix-up'."
+          },
+          {
+            "id": "b1_erk06_r_q4",
+            "type": "mcq",
+            "prompt": "In the example in paragraph 4, how should staff help a group of twelve guests waiting for their table?",
+            "options": [
+              "A. Offer complimentary drinks in the lounge, an honest wait time, and quick starter service.",
+              "B. Ask them to wait outside until the previous diners leave.",
+              "C. Cancel their booking and suggest another restaurant nearby.",
+              "D. Seat six guests now and ask the other six to come back later."
+            ],
+            "points": 1,
+            "answer": "A",
+            "explanation": "Paragraph 4 recommends inviting them into the lounge for complimentary sparkling water or tea, giving an honest ten-minute estimate, and alerting the kitchen."
+          },
+          {
+            "id": "b1_erk06_r_q5",
+            "type": "fill_blank",
+            "prompt": "Step four of the service recovery method is to ______ personally about fifteen minutes later to verify that everything is going smoothly.",
+            "points": 1,
+            "answer": "follow up",
+            "accepted_answers": [
+              "check back"
+            ],
+            "explanation": "Paragraph 5 states: 'step four is to follow up personally. Checking back fifteen minutes later...'"
+          }
+        ]
+      },
+      "listening": {
+        "audio_track_id": "b1_erk_06_audio",
+        "instructions": "Listen to the phone call between events coordinator Priya and charity organiser Gareth. Read questions 1 to 5 before you listen.",
+        "questions": [
+          {
+            "id": "b1_erk06_l_q1",
+            "type": "mcq",
+            "audio_track_id": "b1_erk_06_audio",
+            "prompt": "Why is Gareth calling the hotel three days before Friday's charity dinner?",
+            "options": [
+              "A. He needs to postpone the event until next month.",
+              "B. He wants a discount on the original room booking.",
+              "C. His guest speaker cancelled and needs a video link.",
+              "D. Twelve extra guests confirmed late and two have a severe nut allergy."
+            ],
+            "points": 1,
+            "answer": "D",
+            "explanation": "Gareth explains: 'Twelve extra guests confirmed late, bringing us from sixty to seventy-two. Also, two of them have a severe nut allergy.'"
+          },
+          {
+            "id": "b1_erk06_l_q2",
+            "type": "mcq",
+            "audio_track_id": "b1_erk_06_audio",
+            "prompt": "How does Priya solve the seating shortage?",
+            "options": [
+              "A. She adds two folding tables in the corridor outside the Maple Room.",
+              "B. She asks Gareth to cap the dinner at sixty guests.",
+              "C. She moves the dinner to the larger Waterfront Hall at no extra room-hire fee.",
+              "D. She transfers the event to a partner hotel across the harbour."
+            ],
+            "points": 1,
+            "answer": "C",
+            "explanation": "Priya says: 'our larger Waterfront Hall is free, so I can move your dinner there at no extra room-hire cost. You only pay for the twelve extra meals.'"
+          },
+          {
+            "id": "b1_erk06_l_q3",
+            "type": "true_false",
+            "audio_track_id": "b1_erk_06_audio",
+            "prompt": "True or False: The hotel's head chef can prepare separate nut-free starters and desserts for the two guests with allergies.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "True",
+            "explanation": "Priya reassures Gareth: 'Our head chef will prepare separate nut-free starters and desserts and label both plates clearly for our waiting staff.'"
+          },
+          {
+            "id": "b1_erk06_l_q4",
+            "type": "mcq",
+            "audio_track_id": "b1_erk_06_audio",
+            "prompt": "What is the earliest time Gareth's volunteers can arrive on Friday to set up?",
+            "options": [
+              "A. 14:30",
+              "B. 15:00",
+              "C. 15:30",
+              "D. 15:45"
+            ],
+            "points": 1,
+            "answer": "C",
+            "explanation": "Priya says volunteers can arrive 'From three thirty in the afternoon', and the technician will test microphones at quarter to four."
+          },
+          {
+            "id": "b1_erk06_l_q5",
+            "type": "short_answer",
+            "audio_track_id": "b1_erk_06_audio",
+            "prompt": "How and when will Priya confirm all the updated booking details with Gareth?",
+            "points": 1,
+            "answer": "She will email him a revised booking summary within the hour.",
+            "explanation": "In her final line, Priya promises: 'I will email your revised booking summary within the hour.'"
+          }
+        ]
+      },
+      "speaking": {
+        "task_format": "Customer-service roleplay (4 min)",
+        "prompt_md": "**Situation:** A guest arrives at a busy city hotel reception (or event desk) and discovers a frustrating mix-up: they booked a quiet twin room with breakfast included, yet the system shows a single room next to the lift with no breakfast.\n\n- **Role A (Guest):** Explain the problem clearly and show polite frustration without shouting. Ask what can be done tonight because you have an early business meeting tomorrow.\n- **Role B (Front-Desk Trainee):** Apply all four service-recovery steps—listen patiently, apologise sincerely, propose a realistic solution (e.g. upgrading or switching rooms, adding complimentary breakfast), and promise a quick follow-up.\n\n**Wrap-up:** Swap roles and try a conference AV or restaurant allergy scenario.",
+        "useful_phrases": [
+          "Good evening—thank you for bringing this to my attention straight away.",
+          "I am truly sorry for the frustration this mix-up has caused.",
+          "Let me check what options we have available for you right now.",
+          "To put this right immediately, I can move you to...",
+          "We will also include complimentary breakfast tomorrow morning.",
+          "Would that arrangement work comfortably for your early meeting?",
+          "I will personally check in ten minutes to make sure everything is settled.",
+          "Thank you very much for your patience."
+        ]
+      },
+      "writing": {
+        "prompt_md": "**Task:** You are doing your work placement at **Canal Bistro**, a popular lunch venue. A customer named **Mr De Vries** left a polite but disappointed email because his team of eight waited forty minutes for their warm sandwiches during yesterday's rush hour. Write a professional reply on behalf of the bistro.\n\nInclude all four points:\n- Thank Mr De Vries for sharing his feedback and apologise sincerely for the long wait.\n- Explain briefly what caused the delay (without sounding defensive) and what your kitchen team has improved.\n- Offer a fair goodwill gesture for his team's next visit (e.g. complimentary coffees or a discount voucher).\n- Close politely and invite him to contact you directly when booking again.",
+        "word_range": "115–150 words",
+        "model_checklist": [
+          "Uses a polite, professional greeting and sign-off (Dear Mr De Vries, / Kind regards,).",
+          "Apologises sincerely without blaming the customer or sounding defensive.",
+          "Explains one realistic improvement step and offers a concrete goodwill gesture.",
+          "Uses smooth formal/semi-formal vocabulary (e.g. inconvenience, sincerely apologise, ensure).",
+          "Fits cleanly within 115–150 words with consistent British English spelling."
+        ]
+      }
+    },
+    {
+      "id": "b1_erk_07",
+      "unit_number": 7,
+      "title": "Travel Across Europe & Cultural Etiquette",
+      "theme": "International Rail Travel & Cross-Cultural Manners",
+      "can_do_goal": "I can extract cultural etiquette advice and travel-desk instructions from guides and spoken dialogues, plan a European rail itinerary collaboratively, and write an informative travel review.",
+      "reading": {
+        "title": "Crossing Borders by Rail: Cultural Tips for First-Time European Travellers",
+        "source_type": "European travel guide",
+        "text": "Exploring Europe by train has surged in popularity among students and young professionals. Direct daytime routes and revived sleeper services let travellers step straight into historic city centres while cutting carbon emissions dramatically compared with short-haul flights. Still, crossing three borders in a single week means adapting smoothly to local rail systems and everyday manners.\n\nPreparation starts before you reach the platform. While regional trains across Germany, Belgium, and the Netherlands allow flexible hop-on travel, high-speed services in France, Spain, and Italy require compulsory seat reservations that frequently sell out in July and August. Downloading your ticket QR codes for offline access and packing a compact multi-plug adaptor prevents last-minute panic when station Wi-Fi drops.\n\nOn board, pay attention to carriage symbols. Quiet coaches—marked with a silent-zone icon—are strictly for reading, resting, or silent laptop work; even whispering on a phone call draws disapproving glances. When storing bulky rucksacks, place them on the overhead rack or end-of-carriage luggage shelf rather than occupying a neighbouring passenger seat.\n\nOnce you step outside the station, small local courtesies go a long way. In France and Austria, greeting a shopkeeper with a cheerful hello upon entering a small bakery or café is expected before you browse or order. Tipping norms also vary widely: rounding up by five to ten percent is appreciated in German and Czech cafés, whereas Italian restaurants often include a small cover charge on the bill. Observing locals politely turns you from a hurried tourist into a welcome guest.",
+        "questions": [
+          {
+            "id": "b1_erk07_r_q1",
+            "type": "mcq",
+            "prompt": "According to paragraph 2, where are advance seat reservations compulsory on high-speed trains?",
+            "options": [
+              "A. Only on regional routes in Belgium and the Netherlands.",
+              "B. In France, Spain, and Italy.",
+              "C. Exclusively on overnight sleeper trains across Germany.",
+              "D. Nowhere, provided you hold a youth travel pass."
+            ],
+            "points": 1,
+            "answer": "B",
+            "explanation": "Paragraph 2 notes that 'high-speed services in France, Spain, and Italy require compulsory seat reservations'."
+          },
+          {
+            "id": "b1_erk07_r_q2",
+            "type": "mcq",
+            "prompt": "What behaviour is unacceptable inside a quiet coach according to paragraph 3?",
+            "options": [
+              "A. Making even a whispered telephone call.",
+              "B. Doing silent work on a laptop.",
+              "C. Reading a printed travel guide.",
+              "D. Storing a rucksack on the overhead luggage rack."
+            ],
+            "points": 1,
+            "answer": "A",
+            "explanation": "Paragraph 3 states that inside quiet coaches 'even whispering on a phone call draws disapproving glances'."
+          },
+          {
+            "id": "b1_erk07_r_q3",
+            "type": "true_false",
+            "prompt": "True or False: In France and Austria, it is polite to greet a shopkeeper as soon as you enter a small bakery or café.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "True",
+            "explanation": "Paragraph 4 states: 'In France and Austria, greeting a shopkeeper with a cheerful hello upon entering a small bakery or café is expected before you browse or order.'"
+          },
+          {
+            "id": "b1_erk07_r_q4",
+            "type": "mcq",
+            "prompt": "How do tipping customs differ between Germany and Italy according to paragraph 4?",
+            "options": [
+              "A. Both countries ban tipping completely.",
+              "B. Customers in Germany only tip when paying with banknotes.",
+              "C. Italian cafés expect a twenty percent tip on coffee orders.",
+              "D. German cafés appreciate rounding up by 5–10%, while Italian restaurants often add a small cover charge."
+            ],
+            "points": 1,
+            "answer": "D",
+            "explanation": "Paragraph 4 contrasts 'rounding up by five to ten percent is appreciated in German and Czech cafés, whereas Italian restaurants often include a small cover charge on the bill'."
+          },
+          {
+            "id": "b1_erk07_r_q5",
+            "type": "short_answer",
+            "prompt": "Mention one practical item or digital step paragraph 2 advises preparing before reaching the station.",
+            "points": 1,
+            "answer": "Downloading ticket QR codes for offline access OR packing a compact multi-plug adaptor (OR booking compulsory seat reservations early).",
+            "explanation": "Paragraph 2 highlights downloading QR codes offline, packing a multi-plug adaptor, and booking compulsory high-speed reservations early."
+          }
+        ]
+      },
+      "listening": {
+        "audio_track_id": "b1_erk_07_audio",
+        "instructions": "Listen to student traveller Tessa speaking with international rail agent Liam after missing her connecting train. Read questions 1 to 5 before you listen.",
+        "questions": [
+          {
+            "id": "b1_erk07_l_q1",
+            "type": "mcq",
+            "audio_track_id": "b1_erk_07_audio",
+            "prompt": "Why did Tessa miss her direct train to Lyon?",
+            "options": [
+              "A. She went to the wrong station entrance.",
+              "B. Her earlier regional train was delayed forty minutes by signal repairs.",
+              "C. She forgot to download her digital rail pass.",
+              "D. Her direct train was cancelled due to a strike."
+            ],
+            "points": 1,
+            "answer": "B",
+            "explanation": "Tessa explains: 'My earlier regional train was delayed forty minutes by signal repairs, so I missed my direct train to Lyon.'"
+          },
+          {
+            "id": "b1_erk07_l_q2",
+            "type": "mcq",
+            "audio_track_id": "b1_erk_07_audio",
+            "prompt": "Which platform does Tessa's replacement train to Brussels depart from?",
+            "options": [
+              "A. Platform 7",
+              "B. Platform 9",
+              "C. Platform 11",
+              "D. Platform 15"
+            ],
+            "points": 1,
+            "answer": "C",
+            "explanation": "Liam says: 'It leaves in thirty-five minutes from platform eleven'."
+          },
+          {
+            "id": "b1_erk07_l_q3",
+            "type": "true_false",
+            "audio_track_id": "b1_erk_07_audio",
+            "prompt": "True or False: Tessa has to pay for a completely new full-price train ticket to Lyon.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "False",
+            "explanation": "Liam confirms her pass covers the next route free of charge with a stamped delay confirmation; she only pays a nine-euro seat reservation fee."
+          },
+          {
+            "id": "b1_erk07_l_q4",
+            "type": "mcq",
+            "audio_track_id": "b1_erk_07_audio",
+            "prompt": "How long will Tessa wait before the Brussels train departs?",
+            "options": [
+              "A. Fifteen minutes",
+              "B. Twenty-five minutes",
+              "C. Thirty-five minutes",
+              "D. Forty-five minutes"
+            ],
+            "points": 1,
+            "answer": "C",
+            "explanation": "Liam tells her: 'It leaves in thirty-five minutes from platform eleven, so you have plenty of time to grab a hot drink or sandwich.'"
+          },
+          {
+            "id": "b1_erk07_l_q5",
+            "type": "fill_blank",
+            "audio_track_id": "b1_erk_07_audio",
+            "prompt": "Liam reminds Tessa to keep her stamped ______ confirmation ready for the ticket inspector on board.",
+            "points": 1,
+            "answer": "delay",
+            "accepted_answers": [
+              "delay confirmation"
+            ],
+            "explanation": "Liam says: 'Just keep this stamped delay confirmation ready alongside your digital rail pass and your new paper seat ticket.'"
+          }
+        ]
+      },
+      "speaking": {
+        "task_format": "Paired itinerary planning (4–5 min)",
+        "prompt_md": "**Situation:** You and a friend have a **five-day budget rail pass** to visit **two European cities** during the spring break.\n\n**Task steps:**\n1. Propose two cities that are realistically reachable by train (e.g. Ghent & Lille, Cologne & Hamburg, Prague & Vienna, or Edinburgh & York).\n2. Decide together on **transport logistics** (quiet coach or standard, seat reservations, departure times) and **accommodation** (youth hostel vs shared apartment).\n3. Mention **two cultural etiquette rules** or local tips you should remember in the countries you chose.\n\n**Wrap-up:** Present your agreed five-day outline in thirty seconds.",
+        "useful_phrases": [
+          "How about starting in ... and taking the morning train to ...?",
+          "We should check whether that high-speed leg needs a seat reservation.",
+          "Staying near the central station would save us time and tram fares.",
+          "One local habit we should definitely keep in mind is...",
+          "Would you rather spend more on a museum pass or local street food?",
+          "Let us build in a thirty-minute buffer between connecting trains.",
+          "That sounds like a well-paced five-day route!"
+        ]
+      },
+      "writing": {
+        "prompt_md": "**Task:** You recently stayed at a youth hostel or travelled on an international train route during a short European trip. Write a balanced, helpful review for a student travel website.\n\nInclude all four points:\n- State where you stayed or which route you travelled, and why you chose it.\n- Highlight **two positive features** (e.g. helpful staff, clean kitchen, reliable punctuality, quiet carriages).\n- Mention **one minor drawback** constructively.\n- Give a clear recommendation and one practical tip for future student travellers.",
+        "word_range": "110–150 words",
+        "model_checklist": [
+          "Includes an informative, engaging review headline or opening sentence.",
+          "Balances two specific strengths with one fair, constructive point for improvement.",
+          "Uses descriptive B1 adjectives and contrast linkers (e.g. Although, However, Overall).",
+          "Ends with a clear recommendation and practical traveller tip.",
+          "Stays within 110–150 words with accurate British English spelling."
+        ]
+      }
+    },
+    {
+      "id": "b1_erk_08",
+      "unit_number": 8,
+      "title": "Innovation, Crafts & Future Careers",
+      "theme": "Modern Vocational Trades, Technology & Career Paths",
+      "can_do_goal": "I can understand how digital tools blend with practical craftsmanship in career articles and interviews, describe my career goals clearly, and write a convincing job-shadowing request.",
+      "reading": {
+        "title": "Hands-On Meets High-Tech: Why Modern Trades Are in Higher Demand Than Ever",
+        "source_type": "Vocational careers magazine article",
+        "text": "Not long ago, many people imagined a sharp divide between practical crafts and digital technology. Either you worked with timber, spanners, and electrical wiring, or you sat behind a laptop screen in an office all day. Walk onto any modern workshop floor or active building site today, and that outdated stereotype disappears within seconds.\n\nAcross Europe, skilled vocational trades are evolving rapidly. Carpenters measure historic staircases using laser scanners before cutting custom joints with computer-guided saws. Dental technicians combine careful hand-polishing with three-dimensional printers to craft precise crowns and retainers. Meanwhile, automotive mechanics spend as much time diagnosing electric-vehicle battery software on rugged tablets as they do replacing worn brake pads or testing suspension parts.\n\nThis blend of hands-on judgement and smart technology explains why employment prospects for vocational graduates are exceptionally strong right now. While software can automate repetitive spreadsheets, no algorithm can inspect an awkward roof space, reassure a nervous homeowner, or adapt a heat-pump installation to a century-old terraced house. Automation is supporting skilled craftspeople by removing tedious paperwork and routine stock ordering rather than replacing their practical expertise.\n\nFor today's MBO students, the message is encouraging: reliable technical skill opens the door, while curiosity and clear communication keep your career moving forward. Technicians who can read English equipment manuals, explain energy-saving choices clearly to everyday customers, and adapt comfortably to new digital tools every few years remain among the most sought-after professionals across the European labour market.",
+        "questions": [
+          {
+            "id": "b1_erk08_r_q1",
+            "type": "mcq",
+            "prompt": "What outdated stereotype does paragraph 1 say has disappeared?",
+            "options": [
+              "A. That practical trades and digital technology are completely separate worlds.",
+              "B. That young people dislike working in teams.",
+              "C. That carpenters earn less than office workers.",
+              "D. That vocational colleges only teach automotive repair."
+            ],
+            "points": 1,
+            "answer": "A",
+            "explanation": "Paragraph 1 describes the old idea of 'a sharp divide between practical crafts and digital technology' and states 'that old stereotype disappears within seconds'."
+          },
+          {
+            "id": "b1_erk08_r_q2",
+            "type": "mcq",
+            "prompt": "Which pair of modern tools do carpenters use in paragraph 2?",
+            "options": [
+              "A. 3D printers and battery testers.",
+              "B. Hand chisels and paper blueprints only.",
+              "C. Drones and smartphone spreadsheets.",
+              "D. Laser scanners and computer-guided saws."
+            ],
+            "points": 1,
+            "answer": "D",
+            "explanation": "Paragraph 2 states: 'Carpenters measure historic staircases using laser scanners before cutting custom joints with computer-guided saws.'"
+          },
+          {
+            "id": "b1_erk08_r_q3",
+            "type": "true_false",
+            "prompt": "True or False: According to paragraph 3, automation is rapidly replacing skilled craftspeople in building and energy trades.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "False",
+            "explanation": "Paragraph 3 states: 'Automation is supporting craftspeople by removing tedious paperwork rather than replacing their expertise.'"
+          },
+          {
+            "id": "b1_erk08_r_q4",
+            "type": "mcq",
+            "prompt": "According to paragraph 4, why is English useful for modern vocational technicians?",
+            "options": [
+              "A. Because every European homeowner refuses to speak Dutch.",
+              "B. Because technicians often need to read English equipment manuals.",
+              "C. Because all local building permits are written in English.",
+              "D. Because tablets do not display numbers in metric units."
+            ],
+            "points": 1,
+            "answer": "B",
+            "explanation": "Paragraph 4 highlights technicians 'who can read English equipment manuals, explain energy-saving choices clearly to customers, and learn new tools'."
+          },
+          {
+            "id": "b1_erk08_r_q5",
+            "type": "fill_blank",
+            "prompt": "In paragraph 2, automotive mechanics use rugged ______ to diagnose electric-vehicle battery software.",
+            "points": 1,
+            "answer": "tablets",
+            "accepted_answers": [
+              "tablet"
+            ],
+            "explanation": "Paragraph 2 says mechanics spend time 'diagnosing electric-vehicle battery software on rugged tablets'."
+          }
+        ]
+      },
+      "listening": {
+        "audio_track_id": "b1_erk_08_audio",
+        "instructions": "Listen to student reporter Anouk interviewing smart-building electrician Declan at a vocational careers fair. Read questions 1 to 5 first.",
+        "questions": [
+          {
+            "id": "b1_erk08_l_q1",
+            "type": "mcq",
+            "audio_track_id": "b1_erk_08_audio",
+            "prompt": "What equipment does Declan install on most working days?",
+            "options": [
+              "A. Industrial kitchen ovens and ventilation hoods.",
+              "B. Commercial lifts and automatic glass doors.",
+              "C. Street lighting and traffic camera systems.",
+              "D. Heat pumps, battery storage units, and solar panels."
+            ],
+            "points": 1,
+            "answer": "D",
+            "explanation": "Declan explains: 'Most days I fit heat pumps, battery storage units, and solar panels.'"
+          },
+          {
+            "id": "b1_erk08_l_q2",
+            "type": "mcq",
+            "audio_track_id": "b1_erk_08_audio",
+            "prompt": "How did Declan enter electrical engineering?",
+            "options": [
+              "A. After completing a four-year university physics degree.",
+              "B. Through a two-year work-study apprenticeship with four days a week on site.",
+              "C. By taking an online weekend course while working in retail.",
+              "D. By starting his own solar firm straight out of school."
+            ],
+            "points": 1,
+            "answer": "B",
+            "explanation": "Declan says: 'Through a two-year work-study apprenticeship straight after school. I spent four days a week on site and one day in college.'"
+          },
+          {
+            "id": "b1_erk08_l_q3",
+            "type": "true_false",
+            "audio_track_id": "b1_erk_08_audio",
+            "prompt": "True or False: Declan regularly reads manuals and watches training videos in English as part of his electrical work.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "True",
+            "explanation": "Declan explains: 'Inverter manuals, diagnostic alerts, and manufacturer training videos are nearly all written in English.'"
+          },
+          {
+            "id": "b1_erk08_l_q4",
+            "type": "mcq",
+            "audio_track_id": "b1_erk_08_audio",
+            "prompt": "Which workplace skill surprises new apprentices most according to Declan?",
+            "options": [
+              "A. Explaining technical choices clearly to homeowners in plain language.",
+              "B. Driving a heavy delivery van safely.",
+              "C. Climbing steep roofs in winter weather.",
+              "D. Writing long financial budgets for clients."
+            ],
+            "points": 1,
+            "answer": "A",
+            "explanation": "Declan identifies 'Communication! ... half the job is explaining technical options clearly to homeowners in plain language.'"
+          },
+          {
+            "id": "b1_erk08_l_q5",
+            "type": "short_answer",
+            "audio_track_id": "b1_erk_08_audio",
+            "prompt": "What does Declan advise students to do before picking a technical speciality?",
+            "points": 1,
+            "answer": "Visit local open workshops and shadow a qualified professional for a full day.",
+            "explanation": "Declan advises: 'Visit local open workshops and ask to shadow a qualified professional for one full day before choosing.'"
+          }
+        ]
+      },
+      "speaking": {
+        "task_format": "Careers fair interview roleplay (4 min)",
+        "prompt_md": "**Situation:** You are chatting with a friendly employer representative at your college's annual **Future Careers Fair**.\n\n- **Role A (Student):** Introduce your current vocational course, describe **one strength** you already have and **two skills** (technical or communication) you want to develop over the next two years, and ask the employer one question about how technology is changing their field.\n- **Role B (Employer Representative):** Ask follow-up questions about Role A's interests, explain how hands-on craft and digital tools combine in your organisation, and suggest a practical next step (such as an open workshop or shadowing day).\n\n**Wrap-up:** Swap roles after two minutes.",
+        "useful_phrases": [
+          "I am currently studying ... and I particularly enjoy the practical side.",
+          "One strength I bring to a team is...",
+          "Over the next two years, I am keen to improve my skills in...",
+          "How has new technology changed day-to-day work in your company?",
+          "What qualities do you look for most in a new apprentice?",
+          "Would it be possible to arrange a one-day shadowing visit?",
+          "Thank you—that gives me a much clearer picture of the role."
+        ]
+      },
+      "writing": {
+        "prompt_md": "**Task:** You heard about an innovative local business in your sector (for example, a circular repair workshop, a sustainable hotel, a smart-care clinic, or a modern studio) and would like to shadow a professional there for **one day**. Write a polite motivation email to the manager, **Mr Bakker**.\n\nInclude all four points:\n- Explain who you are, what vocational course you study, and why their company caught your interest.\n- Describe **two skills or interests** that make you enthusiastic about this field.\n- Propose two possible dates for a one-day shadowing visit and clarify that you simply want to observe and learn.\n- Thank Mr Bakker for his time and close professionally.",
+        "word_range": "110–150 words",
+        "model_checklist": [
+          "Uses a clear, specific subject line and formal/semi-formal salutation (Dear Mr Bakker,).",
+          "Explains a genuine reason for choosing that specific company.",
+          "States two concrete skills or interests relevant to the workplace.",
+          "Uses polite request structures (e.g. I would be very grateful if..., Would either ... suit your team?).",
+          "Stays within 110–150 words with accurate British English spelling."
+        ]
+      }
+    },
+    {
+      "id": "b1_erk_09",
+      "unit_number": 9,
+      "title": "Community Volunteering & Local Media",
+      "theme": "Civic Engagement, Intergenerational Projects & Fact-Checking",
+      "can_do_goal": "I can identify key community outcomes and media verification rules in blog posts and planning meetings, negotiate a group volunteer plan, and report on a local event clearly.",
+      "reading": {
+        "title": "Coffee, Code and Conversation: Inside Our Neighbourhood Digital Helpdesk",
+        "source_type": "Local community blog post",
+        "text": "Every Saturday morning from ten until twelve, the quiet reading corner of Oakwood Community Centre fills with warm coffee smells and lively laughter. Around six long tables, vocational IT and social-care students sit side by side with retired neighbours to tackle everyday digital headaches—completely free of charge.\n\nThe idea began eighteen months ago when two students noticed how frustrated their grandparents felt after local banks and libraries moved nearly every service online. Visitors bring genuine daily puzzles: setting up a municipal parking app, borrowing library e-books on a tablet, recognising convincing scam text messages, or making clearer video calls to relatives living abroad. Rather than grabbing the device and tapping quickly, student volunteers guide each visitor step by step so they feel confident trying alone at home.\n\nWhat started with seven guests on opening morning grew dramatically after a local community radio station aired a short five-minute interview with two volunteers. Attendance doubled the very next Saturday, and a neighbourhood bakery now donates fresh pastries for the welcome table.\n\nAsk the students why they keep giving up Saturday mornings, and none of them mention exam credits first. Explaining technical steps patiently without jargon sharpens communication skills that employers praise immediately. Meanwhile, older residents share stories, career advice, and genuine gratitude. In an era when generations easily live separate lives, two hours of shared problem-solving proves how strongly small local initiatives connect a neighbourhood.",
+        "questions": [
+          {
+            "id": "b1_erk09_r_q1",
+            "type": "mcq",
+            "prompt": "Why do student volunteers avoid taking the visitor's phone and fixing the problem quickly themselves?",
+            "options": [
+              "A. Community centre insurance forbids touching visitors' devices.",
+              "B. Guiding visitors step by step helps them feel confident doing it alone later.",
+              "C. The students are not allowed to solve banking questions.",
+              "D. Visitors prefer written manuals over spoken explanations."
+            ],
+            "points": 1,
+            "answer": "B",
+            "explanation": "Paragraph 2 states volunteers 'guide each visitor step by step so they feel confident trying alone at home'."
+          },
+          {
+            "id": "b1_erk09_r_q2",
+            "type": "mcq",
+            "prompt": "What caused visitor numbers at the digital helpdesk to double?",
+            "options": [
+              "A. A local community radio station broadcast a short interview about it.",
+              "B. Students started charging a small fee for laptop repairs.",
+              "C. The centre moved from Oakwood to the main shopping mall.",
+              "D. The council made attendance compulsory for pensioners."
+            ],
+            "points": 1,
+            "answer": "A",
+            "explanation": "Paragraph 3 reports that 'after a local community radio station aired a short five-minute interview with two volunteers. Attendance doubled the very next Saturday'."
+          },
+          {
+            "id": "b1_erk09_r_q3",
+            "type": "true_false",
+            "prompt": "True or False: The main reason students keep volunteering on Saturdays is to earn extra exam credits.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "False",
+            "explanation": "Paragraph 4 says 'none of them mention exam credits first'—they value sharpening clear communication skills and connecting with older residents."
+          },
+          {
+            "id": "b1_erk09_r_q4",
+            "type": "mcq",
+            "prompt": "How does a nearby bakery support the Saturday sessions according to paragraph 3?",
+            "options": [
+              "A. It lends spare chairs and tables.",
+              "B. It offers paid weekend jobs to the volunteers.",
+              "C. It prints free posters for the library window.",
+              "D. It donates fresh pastries for the welcome table."
+            ],
+            "points": 1,
+            "answer": "D",
+            "explanation": "Paragraph 3 notes: 'a neighbourhood bakery now donates fresh pastries for the welcome table'."
+          },
+          {
+            "id": "b1_erk09_r_q5",
+            "type": "short_answer",
+            "prompt": "Give two examples from paragraph 2 of digital tasks visitors ask for help with.",
+            "points": 1,
+            "answer": "Any two of: setting up a municipal parking app / borrowing library e-books on a tablet / recognising scam text messages / making clearer video calls to relatives abroad.",
+            "explanation": "Paragraph 2 lists all four practical everyday digital puzzles brought by visitors."
+          }
+        ]
+      },
+      "listening": {
+        "audio_track_id": "b1_erk_09_audio",
+        "instructions": "Listen to community radio coordinator Megan and media student Luca planning next week's neighbourhood podcast. Read questions 1 to 5 before you listen.",
+        "questions": [
+          {
+            "id": "b1_erk09_l_q1",
+            "type": "mcq",
+            "audio_track_id": "b1_erk_09_audio",
+            "prompt": "What is the main topic of Luca's Thursday podcast episode?",
+            "options": [
+              "A. Retired residents opening a neighbourhood bookshop.",
+              "B. Local shopkeepers launching a weekend night market.",
+              "C. Primary pupils cleaning litter from the railway station.",
+              "D. Teenagers restoring an abandoned riverside allotment garden."
+            ],
+            "points": 1,
+            "answer": "D",
+            "explanation": "Luca talks about 'The teenagers restoring that abandoned riverside allotment garden' who built six vegetable beds."
+          },
+          {
+            "id": "b1_erk09_l_q2",
+            "type": "mcq",
+            "audio_track_id": "b1_erk_09_audio",
+            "prompt": "Why does Megan ask Luca to re-record the opening interview?",
+            "options": [
+              "A. Wind noise near the bridge made the gardener hard to hear.",
+              "B. The audio file was accidentally deleted.",
+              "C. The garden coordinator forgot to mention the address.",
+              "D. Luca's own voice was far too quiet to edit."
+            ],
+            "points": 1,
+            "answer": "A",
+            "explanation": "Megan explains: 'Your voice was clear, but wind noise near the bridge made the gardener hard to hear. Try recording inside the tool shed tomorrow.'"
+          },
+          {
+            "id": "b1_erk09_l_q3",
+            "type": "true_false",
+            "audio_track_id": "b1_erk_09_audio",
+            "prompt": "True or False: Luca already verified the opening date of the new community kitchen with the town hall.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "False",
+            "explanation": "Luca admits he only saw it in a local social media group, and Megan reminds him to confirm facts with two reliable sources first."
+          },
+          {
+            "id": "b1_erk09_l_q4",
+            "type": "mcq",
+            "audio_track_id": "b1_erk_09_audio",
+            "prompt": "How long should the final edited podcast episode be?",
+            "options": [
+              "A. Fifteen minutes",
+              "B. Eighteen minutes",
+              "C. Twenty minutes",
+              "D. Twenty-five minutes"
+            ],
+            "points": 1,
+            "answer": "B",
+            "explanation": "Megan tells him: 'Aim for exactly eighteen minutes so it fits neatly into our twenty-minute evening radio slot alongside the local weather forecast and two community notices.'"
+          },
+          {
+            "id": "b1_erk09_l_q5",
+            "type": "fill_blank",
+            "audio_track_id": "b1_erk_09_audio",
+            "prompt": "Listeners should submit local event announcements through the station website before ______ at noon.",
+            "points": 1,
+            "answer": "Wednesday",
+            "explanation": "Megan specifies: 'submit announcements through our station website before Wednesday at noon'."
+          }
+        ]
+      },
+      "speaking": {
+        "task_format": "Team project pitch & discussion (4–5 min)",
+        "prompt_md": "**Situation:** Your vocational class is organising one half-day volunteering project for **College Community Day**.\n\n**Task steps:**\n1. Compare **three ideas**: a digital helpdesk for senior neighbours, a riverside park clean-up and bulb-planting morning, or a charity lunch cooked and hosted for local families.\n2. Discuss which project best matches your group's practical skills, what materials or local sponsors you would need, and how you will publicise it honestly through local media.\n3. Agree on your winning project and assign **two clear action tasks** to each partner.",
+        "useful_phrases": [
+          "Which project makes the best use of our class's practical skills?",
+          "One strength of the digital helpdesk is that we need almost no budget.",
+          "How could we spread the word so local residents actually hear about it?",
+          "Before we post the schedule online, we must verify every detail with...",
+          "If you coordinate the welcome table, I can contact the local radio desk.",
+          "Let us check whether the venue is accessible for older visitors.",
+          "Great, so our agreed Community Day plan is..."
+        ]
+      },
+      "writing": {
+        "prompt_md": "**Task:** Your class just completed a successful neighbourhood volunteering morning (choose a realistic event such as a digital helpdesk, bike-repair pop-up, or community garden build). Write a lively short article for your **college newsletter**.\n\nInclude all four points:\n- Give your article a catchy headline and explain when, where, and why the event took place.\n- Describe **two concrete highlights** from the day (including one short quote or reaction from a visitor or student).\n- Mention one small challenge your team handled smoothly.\n- Explain how other students can join the next edition.",
+        "word_range": "115–150 words",
+        "model_checklist": [
+          "Starts with an engaging headline and clear opening paragraph (who, what, where, when).",
+          "Uses accurate past tenses (Past Simple and Past Continuous) to describe what happened.",
+          "Includes two lively details plus one practical call to action for future volunteers.",
+          "Keeps an upbeat, informative journalistic tone suitable for a college newsletter.",
+          "Stays within 115–150 words with consistent British English spelling."
+        ]
+      }
+    },
+    {
+      "id": "b1_erk_10",
+      "unit_number": 10,
+      "title": "Lifelong Learning & Moving Towards B2",
+      "theme": "Independent Language Habits, Reflection & Upper-Intermediate Readiness",
+      "can_do_goal": "I can evaluate practical language-learning strategies in articles and mentor check-ins, reflect on my B1 progress orally, and write a realistic personal study plan towards B2.",
+      "reading": {
+        "title": "From Hesitating to Participating: How Five Small Habits Unlock Upper-Intermediate English",
+        "source_type": "Student magazine reflection feature",
+        "text": "Reaching solid B1 English is a major milestone: you can travel independently, follow workplace instructions, and hold real conversations without freezing. Yet many students notice a strange plateau right before moving towards B2 Mastery. Grammar rules start feeling familiar on paper, while speaking smoothly in lively discussions still takes extra effort. According to language coaches, breaking through that plateau rarely requires buying thicker textbooks—it comes down to five small daily habits.\n\nFirst, turn everyday routines into low-stress listening practice. Switching your phone settings to English and listening to one ten-minute podcast or news roundup during your commute trains your ear to natural rhythm and varied accents. Second, read one short English feature article each week purely for interest—about sport, gaming, design, or sustainable tech—without pausing at every unfamiliar word. Guessing meaning from context builds genuine B2 reading stamina.\n\nThird, swap single-word flashcards for a personal phrase log. Writing down useful combinations such as \"meet a deadline\" or \"raise a concern\" helps you sound far more natural than translating word by word from Dutch. Fourth, practise speaking aloud even when alone: recording a ninety-second voice note summarising an article or shift builds fluency without classroom pressure.\n\nFinally, treat teacher and peer feedback as a compass rather than criticism. Spot your two most frequent mistakes—perhaps past-tense endings or paragraph linking—and check specifically for those before handing in any assignment. Steady twenty-minute habits beat last-minute cramming every single time, turning English from a school subject into a lifelong professional asset.",
+        "questions": [
+          {
+            "id": "b1_erk10_r_q1",
+            "type": "mcq",
+            "prompt": "What common challenge do students often experience right before moving from B1 to B2 according to paragraph 1?",
+            "options": [
+              "A. They forget basic greetings and everyday vocabulary.",
+              "B. Grammar looks familiar on paper, yet speaking smoothly in discussions still feels challenging.",
+              "C. They cannot find any English podcasts online.",
+              "D. Textbooks stop explaining verb tenses altogether."
+            ],
+            "points": 1,
+            "answer": "B",
+            "explanation": "Paragraph 1 explains that 'Grammar rules start feeling familiar on paper, while speaking smoothly in lively discussions still takes extra effort.'"
+          },
+          {
+            "id": "b1_erk10_r_q2",
+            "type": "mcq",
+            "prompt": "How should you read a weekly English interest article according to paragraph 2?",
+            "options": [
+              "A. Read for interest without stopping at every unknown word and guess meaning from context.",
+              "B. Translate every paragraph into Dutch before moving on.",
+              "C. Look up every single unfamiliar word in a dictionary immediately.",
+              "D. Only read academic university research papers."
+            ],
+            "points": 1,
+            "answer": "A",
+            "explanation": "Paragraph 2 recommends reading purely for interest 'without pausing at every unfamiliar word. Guessing meaning from context builds genuine B2 reading stamina.'"
+          },
+          {
+            "id": "b1_erk10_r_q3",
+            "type": "true_false",
+            "prompt": "True or False: Keeping a personal phrase log of natural word combinations helps you avoid unnatural word-by-word translation from Dutch.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "True",
+            "explanation": "Paragraph 3 states that noting combinations like 'meet a deadline' or 'raise a concern' 'helps you sound far more natural than translating word by word from Dutch'."
+          },
+          {
+            "id": "b1_erk10_r_q4",
+            "type": "mcq",
+            "prompt": "How does paragraph 4 advise students to use teacher and peer feedback?",
+            "options": [
+              "A. Wait until the final exam week to read old comments.",
+              "B. Ignore small errors so you can write longer essays.",
+              "C. Memorise every corrected essay word for word.",
+              "D. Focus on your two most common mistakes and check for them before submitting work."
+            ],
+            "points": 1,
+            "answer": "D",
+            "explanation": "Paragraph 4 advises: 'Spot your two most frequent mistakes—perhaps past-tense endings or paragraph linking—and check specifically for those before handing in any assignment.'"
+          },
+          {
+            "id": "b1_erk10_r_q5",
+            "type": "fill_blank",
+            "prompt": "To build speaking fluency without classroom pressure, paragraph 3 suggests recording a ______ voice note summarising an article or work shift.",
+            "points": 1,
+            "answer": "ninety-second",
+            "accepted_answers": [
+              "90-second",
+              "ninety second",
+              "90 second"
+            ],
+            "explanation": "Paragraph 3 suggests 'recording a ninety-second voice note summarising an article or shift'."
+          }
+        ]
+      },
+      "listening": {
+        "audio_track_id": "b1_erk_10_audio",
+        "instructions": "Listen to the end-of-year check-in between English coach Sophie and student Ravi before his final B1 exam. Read questions 1 to 5 first.",
+        "questions": [
+          {
+            "id": "b1_erk10_l_q1",
+            "type": "mcq",
+            "audio_track_id": "b1_erk_10_audio",
+            "prompt": "Which English skill does Ravi feel improved most since September?",
+            "options": [
+              "A. Formal academic writing",
+              "B. Translating technical manuals",
+              "C. Memorising irregular spelling rules",
+              "D. Listening to faster speakers and varied accents"
+            ],
+            "points": 1,
+            "answer": "D",
+            "explanation": "Ravi states 'now listening is definitely the skill that improved most', and Sophie praises how smoothly he followed Irish and Australian accents."
+          },
+          {
+            "id": "b1_erk10_l_q2",
+            "type": "mcq",
+            "audio_track_id": "b1_erk_10_audio",
+            "prompt": "Which part of next week's final exam still makes Ravi slightly nervous?",
+            "options": [
+              "A. Answering questions about his free-choice novel.",
+              "B. The forty-minute writing task.",
+              "C. Reading two long newspaper articles.",
+              "D. Giving his speaking pitch in front of an assessor."
+            ],
+            "points": 1,
+            "answer": "B",
+            "explanation": "Ravi says: 'The forty-minute writing task. I sometimes start writing straight away and end up with messy paragraphs.'"
+          },
+          {
+            "id": "b1_erk10_l_q3",
+            "type": "true_false",
+            "audio_track_id": "b1_erk_10_audio",
+            "prompt": "True or False: Sophie recommends spending five minutes planning before writing and saving five minutes at the end to check tenses and spelling.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "True",
+            "explanation": "Sophie advises: 'spend five minutes sketching a four-bullet plan, write for thirty minutes, and leave five minutes to check tenses and spelling.'"
+          },
+          {
+            "id": "b1_erk10_l_q4",
+            "type": "mcq",
+            "audio_track_id": "b1_erk_10_audio",
+            "prompt": "What personal habit helped Ravi hesitate less when speaking English?",
+            "options": [
+              "A. Recording ninety-second voice notes summarising articles.",
+              "B. Writing ten new words on sticky notes.",
+              "C. Watching films with Dutch subtitles only.",
+              "D. Reading grammar tables aloud every morning."
+            ],
+            "points": 1,
+            "answer": "A",
+            "explanation": "Ravi says: 'for speaking, recording ninety-second voice notes summarising articles stopped me hesitating'."
+          },
+          {
+            "id": "b1_erk10_l_q5",
+            "type": "short_answer",
+            "audio_track_id": "b1_erk_10_audio",
+            "prompt": "What are Ravi's two goals after passing his B1 exam?",
+            "points": 1,
+            "answer": "Moving up to the B2 Mastery group next term and applying for an international internship in Ireland.",
+            "explanation": "Ravi states: 'Moving up to the B two Mastery group next term and applying for an international internship in Ireland.'"
+          }
+        ]
+      },
+      "speaking": {
+        "task_format": "Reflective mentor interview (4–5 min)",
+        "prompt_md": "**Situation:** You are preparing for your end-of-year **B1 Portfolio Reflection** and looking ahead to B2 or your next work placement.\n\n- **Role A (Student):** Answer three reflective questions clearly: (1) Which skill improved most this year and what real habit helped? (2) Which part of English still feels challenging? (3) What two concrete goals will you set for your next term or internship?\n- **Role B (Study Coach):** Ask open follow-up questions (*\"Can you give an example?\"*, *\"How will you fit that into a busy week?\"*) and give one specific compliment plus one practical tip.\n\n**Wrap-up:** Swap roles so both students practise reflecting fluently and naturally.",
+        "useful_phrases": [
+          "Looking back to September, I have definitely become more confident in...",
+          "What made the biggest difference for me was...",
+          "I still need to work on ... under exam time pressure.",
+          "My main priority for moving towards B2 is...",
+          "To make sure I stick with it, I plan to practise ... three times a week.",
+          "Could you give me an example of a situation where that helped you?",
+          "That is a very realistic target—how will you track your progress?",
+          "Overall, I feel much better prepared for real workplace English."
+        ]
+      },
+      "writing": {
+        "prompt_md": "**Task:** Write a reflective portfolio letter to your English teacher (or your future self six months from now) reviewing your **B1 Apprentice** journey and setting out your personal plan for moving towards **B2 Mastery**.\n\nInclude all four points:\n- Mention **one achievement** you are genuinely proud of this year (a book you read, a listening milestone, or a confident speaking moment).\n- Identify **one skill area** you still want to strengthen and explain why it matters for your future career.\n- Commit to **two realistic weekly English habits** you can maintain outside class.\n- Close with a motivating message looking forward to your next step.",
+        "word_range": "120–150 words",
+        "model_checklist": [
+          "Opens with a clear reflective greeting and positive, honest personal voice.",
+          "Combines accurate past tenses (looking back) with future forms (planning ahead).",
+          "Specifies two concrete, measurable weekly habits rather than vague promises.",
+          "Uses clear paragraphing and natural connectors (e.g. Looking back, On the other hand, Next term).",
+          "Stays within 120–150 words with consistent British English spelling."
+        ]
+      }
+    }
+  ],
+  "erk_subtests": []
+}

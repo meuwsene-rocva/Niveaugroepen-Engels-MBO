@@ -1,0 +1,72 @@
+{
+  "schema_version": "2.0.0",
+  "level_id": "b1",
+  "cefr_code": "B1",
+  "name": "Apprentice",
+  "title": "Niveau B1 — Apprentice",
+  "progression_label": "B1 → B2",
+  "instruction_language_mode": "en_with_nl_grammar",
+  "instruction_language_note": "Grotendeels Engels met Nederlandse ondersteuning bij complexe grammatica: studenten stellen vragen in het Engels en antwoorden zoveel mogelijk in het Engels.",
+  "lesson_structure": {
+    "total_minutes": 90,
+    "plenary_minutes": 40,
+    "independent_minutes": 50
+  },
+  "curriculum_overview": {
+    "intro_md": "### Visie & Positie van Niveau B1 (*Apprentice*)\n\nNiveau **B1 — Apprentice** vormt de brug van basisgebruiker (ERK A2) naar zelfstandig, onafhankelijk taalgebruiker (ERK B1) met een heldere doorstroomroute richting **B2 — Mastery**. Dit 100% eigen en rechtenvrije pakket (CC BY-SA 4.0) is ontworpen voor het gehele mbo — van niveau 2 en 3 (waaronder keuzedelen) tot regulier en tweetalig mbo-4 — en sluit naadloos aan op alledaagse, studie- en beroepsgerichte praktijksituaties.\n\n### Lesopbouw (40/50-model) & Instructietaal\n\nElke les van **90 minuten** volgt de vaste B1-verdeling: **40 minuten gezamenlijke instructie** (klassikale uitleg, spreek- en luisteroefeningen, uitspraak, feedback en groepsactiviteiten) gevolgd door **50 minuten zelfstandige portfoliowerktijd** waarin studenten op eigen tempo onder begeleiding aan hun taalportfolio werken. De voertaal in de klas is hoofdzakelijk Engels: studenten stellen hun vragen in het Engels en antwoorden zoveel mogelijk in het Engels, terwijl gerichte Nederlandse ondersteuning beschikbaar blijft bij complexere grammatica- en spelregels.\n\n### Taalportfolio, Cesuur & Doorstroomregels\n\nHet B1-taalportfolio bestaat uit **zeven verplichte onderdelen** die alle moeten worden afgerond met minimaal **70%** (met maximaal **4 pogingen** per toets of beoordeling):\n\n- **Spelling Apprentice:** 3 opbouwende lessen over meervouden, werkwoord- en bijvoeglijke achtervoegsels, stille letters en veelvoorkomende werkplekwoorden, afgesloten met een klassikaal MP3-dictee en een korte live mondelinge spelcheck.\n- **Informal Writing:** 4 schrijftrainingen (opbouw, beschrijven, alinea's/woordvolgorde/verbindingswoorden en register/zelfredactie), afgesloten met een informele e-mail (120–160 woorden) onder toezicht in de les.\n- **Vocabulary Apprentice:** 15 volledig eigen woordenschatunits verdeeld over drie modules van vijf units (**P1**, **P2** en **P3**; 225 kernwoorden), waarvan minimaal **2 van de 3 gecontroleerde woordenschattoetsen** met ≥ 70% moeten worden behaald.\n- **Grammar Apprentice:** 8 kernonderwerpen verdeeld over Part 1 (*Present Simple*, *Present Continuous*, contrast tussen beide en *Adjectives*) en Part 2 (*Past Simple*, *Past Continuous*, contrast tussen beide en *Adverbs*), afgesloten met één centrale grammaticatoets (≥ 70%).\n- **ERK Vaardigheidstraining B1:** 10 thematische vaardigheidsunits met eigen leesteksten, eigen meerstemmige MP3-luisterfragmenten, spreekopdrachten en schrijftaken.\n- **Boekopdracht 1 & Boekopdracht 2:** twee vrij te kiezen Engelstalige B1-boeken (uit de aanbevolen leeslijst of in overleg met de docent), getoetst via universele, titel-onafhankelijke en AI-proof toetsvormen: een klassikale open-vragen boektoets (Boek 1) en een live gestructureerd boekinterview (Boek 2).\n\n### AI-Proof Toetsbeleid & Afsluitende Toets B1\n\nGeneratieve AI kan bij zelfstudie als oefenmaatje worden ingezet, maar iedere beoordeling toetst wat de student zelfstandig beheerst. Daarom worden alle schrijf-, woordenschat-, grammatica- en boektoetsen onder direct toezicht in de les (of via live mondelinge beoordeling) afgenomen zonder AI, telefoon, vertaalapp of spellingchecker. Zodra een student minimaal **10 weken** onderwijs op niveau B1 heeft gevolgd én het volledige taalportfolio heeft behaald, kan de vierdelige **Afsluitende Toets B1** (*Lezen, Luisteren, Schrijven en Spreken*) worden aangevraagd. Voor doorstroom naar **B2 — Mastery** geldt een **gemiddelde van minimaal 70%** over alle vier de vaardigheden, met een harde **ondergrens van 40%** per deelvaardigheid (inclusief ≥ 40%). De onderstaande jaarplanning over vier periodes (**Modules A & B** t/m **Modules G & H**) biedt een realistisch richttempo; gemotiveerde studenten kunnen vanaf week 10 versneld doorstromen.",
+    "cefr_can_do": {
+      "listening": "Kan de hoofdpunten en specifieke details begrijpen uit duidelijke standaardtaal over vertrouwde onderwerpen op school, stage, werk en in de vrije tijd, inclusief korte interviews, instructies en aankondigingen.",
+      "reading": "Kan alledaagse en werkgerelateerde teksten op B1-niveau — zoals artikelen, e-mails, werkinstructies, blogs en toegankelijke Engelstalige romans — zelfstandig lezen, hoofdgedachten herkennen en gerichte informatie opzoeken.",
+      "writing": "Kan eenvoudige, samenhangende informele en semi-formele teksten (120–160 woorden) schrijven over vertrouwde onderwerpen, ervaringen, plannen en meningen, met heldere alinea-indeling, verbindingswoorden en correcte basisspelling.",
+      "speaking": "Kan een korte, goed opgebouwde presentatie of pitch geven over een eigen interessegebied, opleiding of stage-ervaring, en daarbij redenen, concrete voorbeelden en plannen begrijpelijk toelichten.",
+      "interaction": "Kan zonder uitgebreide voorbereiding deelnemen aan alledaagse en werkgerelateerde gesprekken (zoals een live boekinterview of nagesprek), spontane doorvragen beantwoorden en kort reageren op standpunten."
+    },
+    "period_planning": [
+      {
+        "period": 1,
+        "modules_label": "Modules A & B",
+        "weeks": "Weken 1–10",
+        "focus": "Opstart B1 Apprentice: spelregels afronden (dictee & mondelinge spelcheck), vocabulairemodule P1 (Units 1–5 + toets 1), grammatica Part 1 (tegenwoordige tijden & bijvoeglijke naamwoorden) en ERK Vaardigheidstraining Units 1–3.",
+        "portfolio_targets": [
+          "b1_spelling",
+          "b1_vocab",
+          "b1_grammar",
+          "b1_skills"
+        ]
+      },
+      {
+        "period": 2,
+        "modules_label": "Modules C & D",
+        "weeks": "Weken 11–20",
+        "focus": "Schrijfvaardigheid opbouwen via Informal Writing (4 lessen + afsluitende informele e-mail onder toezicht), vocabulairemodule P2 (Units 6–10 + toets 2), eerste B1-boek lezen en afronden met de klassikale boektoets, plus ERK Units 4–6.",
+        "portfolio_targets": [
+          "b1_informal_writing",
+          "b1_vocab",
+          "b1_book1",
+          "b1_skills"
+        ]
+      },
+      {
+        "period": 3,
+        "modules_label": "Modules E & F",
+        "weeks": "Weken 21–30",
+        "focus": "Grammatica Part 2 (verleden tijden & bijwoorden) afronden en de centrale grammaticatoets behalen, vocabulairemodule P3 (Units 11–15 + toets 3 voor min. 2/3 behaald) en ERK Vaardigheidstraining Units 7–8.",
+        "portfolio_targets": [
+          "b1_grammar",
+          "b1_vocab",
+          "b1_skills"
+        ]
+      },
+      {
+        "period": 4,
+        "modules_label": "Modules G & H",
+        "weeks": "Weken 31–40",
+        "focus": "Afronding ERK Units 9–10, tweede B1-boek afsluiten via het live gestructureerde boekinterview, eventuele herkansingen voltooien en deelname aan de vierdelige Afsluitende Toets B1 voor doorstroom naar B2.",
+        "portfolio_targets": [
+          "b1_skills",
+          "b1_book2"
+        ]
+      }
+    ]
+  }
+}

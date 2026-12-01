@@ -1,0 +1,778 @@
+{
+  "modules": [
+    {
+      "id": "b1_spelling",
+      "name": "Spelling Apprentice",
+      "category": "basis",
+      "period": 1,
+      "weeks": 4,
+      "ai_policy": "Supervised in-class audio dictation using the official MP3 recording plus a live 3-minute oral spelling check with the teacher; no phones, dictionaries, spellcheckers, translators, or AI tools are permitted.",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "title": "Singular & Plural Nouns",
+          "objectives": [
+            "Form regular and irregular English plural nouns accurately in everyday and workplace writing.",
+            "Apply the spelling rules for sibilants (-es), -f/-fe (-ves), -y (-ies vs. -s), and -o (-es vs. -s).",
+            "Recognise unchanged plurals and high-frequency Latin or Greek workplace plurals."
+          ],
+          "theory_md": "Accurate plural spelling makes your emails, reports, and stock lists immediately clear and professional. Most English nouns follow predictable spelling patterns once you check the final letter or two.\n\n| Pattern | Rule | Examples (Singular → Plural) | Key Exceptions |\n|---|---|---|---|\n| **Regular nouns** | Add **-s** | invoice → **invoices**, colleague → **colleagues**, shift → **shifts** | — |\n| **Sibilants** (`-s, -ss, -sh, -ch, -x, -z`) | Add **-es** (adds an extra syllable) | address → **addresses**, box → **boxes**, sandwich → **sandwiches**, branch → **branches** | quiz → **quizzes** (double `z`) |\n| **Ending in `-f` / `-fe`** | Change `-f/-fe` to **-ves** | shelf → **shelves**, knife → **knives**, half → **halves**, loaf → **loaves**, life → **lives** | roof → **roofs**, chef → **chefs**, chief → **chiefs**, safe → **safes**, belief → **beliefs** |\n| **Consonant + `-y`** | Drop `-y`, add **-ies** | company → **companies**, delivery → **deliveries**, factory → **factories**, diary → **diaries** | — |\n| **Vowel + `-y`** (`ay, ey, oy, uy`) | Keep `-y`, add **-s** | day → **days**, holiday → **holidays**, survey → **surveys**, trolley → **trolleys** | — |\n| **Consonant + `-o`** | Common words add **-es** | tomato → **tomatoes**, potato → **potatoes**, hero → **heroes**, echo → **echoes** | Abbreviations & loanwords take **-s**: photo → **photos**, kilo → **kilos**, memo → **memos**, piano → **pianos** |\n| **Vowel + `-o`** | Add **-s** | video → **videos**, radio → **radios**, studio → **studios**, portfolio → **portfolios** | — |\n\n#### Unchanged, Irregular & Workplace Plurals\n\n- **Unchanged plurals** (same singular and plural form): *aircraft*, *series*, *species*, *sheep*, *fish*, *headquarters*, *means*.\n- **Irregular plurals** (memorise these high-frequency forms): *child → children*, *person → people*, *man → men*, *woman → women*, *foot → feet*, *tooth → teeth*, *mouse → mice*.\n- **Common workplace Latin & Greek plurals**: *analysis → analyses*, *basis → bases*, *crisis → crises*, *criterion → criteria*, *medium → media*, *appendix → appendices*, *curriculum → curricula* (or *curriculums*). Note that *data* is usually treated as uncountable in everyday workplace English (*The data is up to date*).\n- **Golden Rule — No Apostrophe in Plurals:** English **never** uses `'s` to make a plural noun. Write *photos*, *companies*, and *tomatoes* — never *photo's* or *company's*.",
+          "theory_nl_support_md": "- **Grootste valkuil voor Nederlandstaligen — géén apostrof bij meervoud!** In het Nederlands schrijf je *foto's*, *collega's*, *baby's* en *euro's*, maar in het Engels gebruik je **nooit** `'s` voor een meervoud (*photos*, *colleagues*, *babies*, *euros*). Een apostrof geeft in het Engels bezit aan (*the company's logo*) of een samentrekking (*it's*).\n- Let op het verschil tussen *medeklinker + y* (*company → companies*) en *klinker + y* (*survey → surveys*, *holiday → holidays*).\n- Woorden zoals *people* (mensen) en *children* (kinderen) zijn al meervoud: gebruik dus altijd een meervoudswerkwoord (*The children are ready*, *Many people work here*).",
+          "model_example_md": "Rotterdam Catering Kitchen — Monday Morning Stock Check\n\nBefore opening at eight o'clock, our trainee chefs checked all four wooden shelves in the dry store. Two local companies had already delivered twenty cardboard boxes of fresh tomatoes, ten kilos of potatoes, and thirty loaves of wholemeal bread for today's sandwiches.\n\nAt the prep station, every intern sharpened two kitchen knives and washed the cutting boards. Later in the morning, the kitchen manager shared two cost analyses with the staff and reviewed our menus for visiting school children. Only two photos from the supplier catalogue were missing, so we updated our shared folders before lunch.",
+          "exercises": [
+            {
+              "id": "b1_sp_l1_q1",
+              "type": "mcq",
+              "prompt": "Choose the sentence in which BOTH plural nouns are spelt correctly.",
+              "options": [
+                "A. Both companys sent photo's of their new showroom.",
+                "B. Both companies sent photos of their new showroom.",
+                "C. Both company's sent photoes of their new showroom.",
+                "D. Both companies sent photo's of their new showroom."
+              ],
+              "points": 1,
+              "answer": "B",
+              "explanation": "'Company' ends in consonant + y, so it becomes 'companies'; 'photo' is an abbreviation of 'photograph' and takes -s ('photos') without an apostrophe."
+            },
+            {
+              "id": "b1_sp_l1_q2",
+              "type": "fill_blank",
+              "prompt": "Complete the sentence with the plural form of 'delivery': \"All morning ________ must be signed for at the loading bay.\"",
+              "points": 1,
+              "answer": "deliveries",
+              "explanation": "'Delivery' ends in consonant + y (r + y), so drop the -y and add -ies to form 'deliveries'."
+            },
+            {
+              "id": "b1_sp_l1_q3",
+              "type": "fill_blank",
+              "prompt": "Complete the sentence with the plural form of 'shelf': \"Please label the top two ________ clearly before the stocktake.\"",
+              "points": 1,
+              "answer": "shelves",
+              "explanation": "'Shelf' follows the -f → -ves rule, forming 'shelves'."
+            },
+            {
+              "id": "b1_sp_l1_q4",
+              "type": "mcq",
+              "prompt": "Which group contains ONLY correctly spelt English plural nouns?",
+              "options": [
+                "A. chefs, tomatoes, knives, surveys",
+                "B. cheves, tomatos, knifes, surveies",
+                "C. chefs, tomatos, knives, survey's",
+                "D. chiefs, tomatoes, shelfs, trolleys"
+              ],
+              "points": 1,
+              "answer": "A",
+              "explanation": "'Chefs' is an -f exception taking -s; 'tomatoes' adds -es; 'knives' changes -fe to -ves; 'surveys' keeps -y after a vowel (e + y) and adds -s."
+            },
+            {
+              "id": "b1_sp_l1_q5",
+              "type": "true_false",
+              "prompt": "In standard English, nouns ending in a vowel such as 'photo' or 'studio' take an apostrophe before the plural -s (for example: photo's, studio's).",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "False",
+              "explanation": "English never uses an apostrophe to form regular plural nouns. The correct plurals are 'photos' and 'studios'."
+            },
+            {
+              "id": "b1_sp_l1_q6",
+              "type": "fill_blank",
+              "prompt": "Write the standard workplace plural of 'analysis': \"Before the board meeting, our team compared three regional sales ________.\"",
+              "points": 1,
+              "answer": "analyses",
+              "explanation": "Greek-origin nouns ending in -is change to -es in the plural: analysis → analyses, basis → bases, crisis → crises."
+            }
+          ]
+        },
+        {
+          "lesson_number": 2,
+          "title": "Verb & Adjective Suffixes (-ed, -ing, -er, -est)",
+          "objectives": [
+            "Apply the CVC consonant-doubling rule accurately to one-syllable and stressed-final-syllable words.",
+            "Drop silent -e before vowel suffixes while keeping final -y before -ing.",
+            "Apply standard British English -l doubling (travelling, cancelled, labelled) consistently."
+          ],
+          "theory_md": "When you add a vowel suffix (**-ed**, **-ing**, **-er**, **-est**) to a verb or adjective, the spelling of the base word often changes slightly. Four reliable rules cover almost every word you need at B1.\n\n| Rule | When to Apply It | Examples | Watch Out! |\n|---|---|---|---|\n| **1. CVC Doubling (1 syllable)** | Short word ending in **Consonant–Vowel–Consonant** (1 vowel + 1 final consonant) | plan → **planned / planning**, stop → **stopped / stopping**, grab → **grabbed**, big → **bigger / biggest**, hot → **hotter / hottest** | Do **not** double with 2 vowels (*wait → waited*, *clean → cleaner*) or final `w, x, y` (*fixed*, *showing*, *played*). |\n| **2. CVC Doubling (2+ syllables)** | Double ONLY when the **final syllable is stressed** | pre-**FER** → **preferred / preferring**, be-**GIN** → **beginning**, ad-**MIT** → **admitted**, oc-**CUR** → **occurred** | First syllable stressed = **no doubling**: **O**-pen → *opened*, **VI**-sit → *visited*, **OF**-fer → *offered*, **HAP**-pen → *happened*. |\n| **3. Silent `-e` Drop** | Drop silent `-e` before a suffix starting with a vowel (`-ed, -ing, -er, -est`) | decide → **decided / deciding**, write → **writing**, prepare → **prepared**, safe → **safer / safest**, large → **largest** | Keep `-e` in `-ee` verbs before `-ing` (*agreeing*, *seeing*) and before consonant suffixes (*careful*, *safely*). Change `-ie` to `-y` before `-ing` (*lie → lying*, *tie → tying*). |\n| **4. Final `-y` Rules** | **Before `-ing`:** ALWAYS keep `-y`. **Before `-ed, -er, -est`:** Consonant + `-y` → **`-i-`**; Vowel + `-y` → keep **`-y`** | study → **studying / studied**, carry → **carrying / carried**, busy → **busier / busiest**, delay → **delayed** | Never write `-iing` (*studying*, never *studiing*). |\n| **5. British English `-l` Doubling** | Single vowel + final `-l` doubles `-l` before `-ed` and `-ing`, even when unstressed | travel → **travelled / travelling**, cancel → **cancelled / cancelling**, label → **labelled / labelling** | Consistent British English uses double `-ll-` (American English uses single `-l-`). |",
+          "theory_nl_support_md": "- **De 1-1-1-regel voor verdubbelen:** 1 lettergreep, 1 korte klinker, 1 eindmedeklinker → verdubbel de laatste medeklinker (*stop → stopping*, *plan → planned*, *hot → hotter*). Bij woorden met 2 lettergrepen luister je naar de **klemtoon**: ligt die achteraan (*pre-FER*, *be-GIN*), dan verdubbel je (*preferred*, *beginning*); ligt die vooraan (*VI-sit*, *OF-fer*, *O-pen*), dan verdubbel je **niet** (*visited*, *offered*, *opened*).\n- **Onthoud de `y`-regel scherp:** vóór `-ing` blijft de `y` **altijd** staan (*studying*, *carrying*, *replying*). Alleen bij medeklinker + `y` vóór `-ed`, `-er` of `-est` wordt de `y` een `i` (*studied*, *carried*, *busier*).\n- In dit pakket schrijven we consequent **Brits Engels**: verdubbel daarom de enkele `-l` na een klinker (*travelling*, *cancelled*, *labelled*).",
+          "model_example_md": "Utrecht Conference Centre — Shift Handover Note\n\nToday was much busier than yesterday because a group of forty technicians visited our main hall for a safety seminar. Earlier this week, we planned the room layout carefully and labelled every refreshment table in advance.\n\nAround half past eight, one shuttle bus was stopping outside the south entrance while two interns carried extra microphones upstairs. Unfortunately, the afternoon workshop was cancelled because the guest speaker was travelling back from Brussels in heavy rain. After replying to everyone by email, our team decided to use the spare hour for studying the new booking software.",
+          "exercises": [
+            {
+              "id": "b1_sp_l2_q1",
+              "type": "mcq",
+              "prompt": "Choose the sentence that contains ZERO suffix spelling mistakes.",
+              "options": [
+                "A. Our supervisor visitted the depot and prefered the earlier shift.",
+                "B. Our supervisor visited the depot and preferred the earlier shift.",
+                "C. Our supervisor visited the depot and prefered the earlier shift.",
+                "D. Our supervisor visitted the depot and preferred the earlier shift."
+              ],
+              "points": 1,
+              "answer": "B",
+              "explanation": "'VI-sit' is stressed on the first syllable (no doubling: 'visited'), whereas 'pre-FER' is stressed on the final syllable (double 'r': 'preferred')."
+            },
+            {
+              "id": "b1_sp_l2_q2",
+              "type": "fill_blank",
+              "prompt": "Complete the sentence with the -ing form of 'study': \"Jamal is ________ software development at his local college.\"",
+              "points": 1,
+              "answer": "studying",
+              "explanation": "Always keep the final -y before -ing ('studying', never 'studiing')."
+            },
+            {
+              "id": "b1_sp_l2_q3",
+              "type": "fill_blank",
+              "prompt": "Complete the sentence with the past simple (-ed) form of 'carry': \"Two warehouse trainees ________ the equipment crates into the lift.\"",
+              "points": 1,
+              "answer": "carried",
+              "explanation": "'Carry' ends in consonant + y (r + y), so change -y to -i before adding -ed ('carried')."
+            },
+            {
+              "id": "b1_sp_l2_q4",
+              "type": "fill_blank",
+              "prompt": "Complete the sentence using the standard British English past tense of 'cancel': \"The morning ferry was ________ due to thick fog.\"",
+              "points": 1,
+              "answer": "cancelled",
+              "explanation": "In British English, verbs ending in a single vowel + -l double the 'l' before -ed and -ing ('cancelled', 'travelling')."
+            },
+            {
+              "id": "b1_sp_l2_q5",
+              "type": "mcq",
+              "prompt": "Choose the correctly spelt comparative and superlative pairs for 'busy' and 'hot'.",
+              "options": [
+                "A. busyer / busyest and hoter / hotest",
+                "B. busier / busiest and hotter / hottest",
+                "C. busier / busiest and hoter / hottest",
+                "D. busyier / busyiest and hotter / hottest"
+              ],
+              "points": 1,
+              "answer": "B",
+              "explanation": "'Busy' ends in consonant + y → 'busier / busiest'. One-syllable CVC 'hot' doubles the final 't' → 'hotter / hottest'."
+            },
+            {
+              "id": "b1_sp_l2_q6",
+              "type": "true_false",
+              "prompt": "In the two-syllable verb 'offer', the final 'r' is doubled in the past tense ('offerred') because it ends in consonant-vowel-consonant.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "False",
+              "explanation": "'OF-fer' is stressed on the first syllable, not the final syllable, so the 'r' is NOT doubled: the correct spelling is 'offered'."
+            }
+          ]
+        },
+        {
+          "lesson_number": 3,
+          "title": "Silent Letters, ie/ei Patterns & Commonly Confused Workplace Words",
+          "objectives": [
+            "Spell high-frequency B1 workplace words with silent letters accurately (receipt, schedule, colleague, knife).",
+            "Apply the 'i before e except after c' guideline and recognise key everyday exceptions.",
+            "Distinguish commonly confused word pairs and British English noun/verb spellings (their/there/they're, advice/advise, practice/practise, quiet/quite)."
+          ],
+          "theory_md": "Some English words are not spelt the way they sound. Learning the most common silent-letter patterns, `ie`/`ei` rules, and workplace lookalikes prevents the mistakes assessors notice first.\n\n#### 1. High-Frequency Silent Letters\n\n| Silent Letter | Common Everyday & Workplace Words |\n|---|---|\n| **Silent `p`** | **receipt**, cupboard, psychology |\n| **Silent `k`** | **knife**, knowledge, knock, knee |\n| **Silent `w`** | **write**, wrote, wrong, answer, wrist |\n| **Silent `b`** | **doubt**, debt, climb, plumber |\n| **Silent `t` / `h` / `ue`** | **listen**, castle, **honest**, hour, **colleague**, dialogue, **schedule** *(note `sch-` + silent `-e`)* |\n\n#### 2. The `ie` / `ei` Pattern\n\n- **Long `/iː/` sound:** Usually **`i` before `e`** (*achieve, believe, brief, chief, field, piece*), **except after `c`** (*receive, receipt, ceiling, deceive*).\n- **Long `/eɪ/` sound (rhymes with *day*):** Use **`ei`** (*weight, neighbour, eight, freight*).\n- **Useful everyday exceptions to learn by heart:** *their, foreign, height, leisure, weird, seize*.\n\n#### 3. Commonly Confused Workplace Words & British English Pairs\n\n| Confused Words | Clear Distinction & Example |\n|---|---|\n| **their / there / they're** | **their** = belonging to them (*their bus*); **there** = place or existence (*over there, there are*); **they're** = *they are* (*They're arriving at nine*). |\n| **advice / advise** | **advice** = uncountable **noun** (*some helpful advice*); **advise** = **verb** (*I advise you to confirm the time*). |\n| **practice / practise** | In British English, **practice** = **noun** (*regular practice, in practice*) and **practise** = **verb** (*She is practising her pitch*). |\n| **quiet / quite** | **quiet** = calm, silent (*a quiet meeting room*); **quite** = fairly, completely (*quite busy today*). |\n| **Double-letter traps** | **accommodation** (double `c`, double `m`), **necessary** (one `c`, double `s`), **business** (`busi-ness`), **colleague** (`co-ll-ea-gue`), **recommend** (one `c`, double `m`), **separate** (`sep-a-rate`). |",
+          "theory_nl_support_md": "- **Handige ezelsbruggetjes voor werkplekwoorden:**\n  - **advice / advise** en **practice / practise**: denk aan **ice** (een ding → zelfstandig naamwoord: *advice*, *practice*) tegenover **is** (werkwoord: *advise*, *practise*). Let op: *advice* is ontelbaar in het Engels (*some good advice*, nooit *an advice* of *advices*).\n  - **necessary**: één `c`, twee `s`'en (*one Collar, two Sleeves*).\n  - **accommodation**: twee `c`'s en twee `m`'s (*twee kamers en twee bedden*).\n  - **quiet vs. quite**: *qui**et*** eindigt op *et* (stil, rustig); *qui**te*** eindigt op *te* (tamelijk, nogal).\n  - **their / there / they're**: *th**eir*** (hun), *t**here*** (daar — zie het woordje *here*!), *they'**re*** (*they are*).",
+          "model_example_md": "Eindhoven Business Hotel — Front Desk Internal Note\n\nDear team, please make sure every trainee at reception checks today's revised arrival schedule before two o'clock. Our colleague Samira is practising her welcome presentation in a quiet meeting room on the second floor, so please keep the corridor peaceful.\n\nTwo guests from a foreign engineering business requested separate invoices for their hotel accommodation. Always hand over the printed paper receipt immediately after card payment, because their finance office needs it to claim travel expenses. If you have any doubt about the necessary booking codes, I advise you to ask the duty manager for advice right away.",
+          "exercises": [
+            {
+              "id": "b1_sp_l3_q1",
+              "type": "mcq",
+              "prompt": "Choose the sentence that follows British English spelling for 'practice/practise' and 'advice/advise'.",
+              "options": [
+                "A. My mentor adviced me to practice my speech in a quiet room.",
+                "B. My mentor advised me to practise my speech in a quiet room.",
+                "C. My mentor advised me to practice my speech in a quite room.",
+                "D. My mentor advice me to practise my speech in a quiet room."
+              ],
+              "points": 1,
+              "answer": "B",
+              "explanation": "'Advise' is the verb ('advised'), 'practise' is the British English verb, and 'quiet' means calm/silent."
+            },
+            {
+              "id": "b1_sp_l3_q2",
+              "type": "fill_blank",
+              "prompt": "Fill in the blank with 'their', 'there', or 'they're': \"The electrical interns stored ________ safety helmets in the locker room.\"",
+              "points": 1,
+              "answer": "their",
+              "explanation": "'Their' is the possessive determiner showing that the safety helmets belong to the interns."
+            },
+            {
+              "id": "b1_sp_l3_q3",
+              "type": "fill_blank",
+              "prompt": "Complete the sentence with the correctly spelt word meaning 'written proof of payment': \"Please attach the original ________ when you submit your expense form.\"",
+              "points": 1,
+              "answer": "receipt",
+              "explanation": "'Receipt' follows the 'ei after c' pattern and contains a silent 'p'."
+            },
+            {
+              "id": "b1_sp_l3_q4",
+              "type": "mcq",
+              "prompt": "Which row contains FOUR correctly spelt high-frequency workplace words?",
+              "options": [
+                "A. accomodation, neccessary, buisness, collegue",
+                "B. accommodation, necessary, business, colleague",
+                "C. accommodation, necesary, business, collegue",
+                "D. accomodation, necessary, busines, colleague"
+              ],
+              "points": 1,
+              "answer": "B",
+              "explanation": "'Accommodation' has double c and double m; 'necessary' has one c and double s; 'business' is busi-ness; 'colleague' is co-ll-ea-gue."
+            },
+            {
+              "id": "b1_sp_l3_q5",
+              "type": "fill_blank",
+              "prompt": "Complete the sentence with 'quiet' or 'quite': \"We reserved a ________ study booth so she could rehearse without distractions.\"",
+              "points": 1,
+              "answer": "quiet",
+              "explanation": "'Quiet' (ending in -et) means calm and peaceful; 'quite' (ending in -te) means fairly or completely."
+            },
+            {
+              "id": "b1_sp_l3_q6",
+              "type": "true_false",
+              "prompt": "In British English, 'practise' (with -s-) is the verb and 'practice' (with -c-) is the noun.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "True",
+              "explanation": "In British English, 'practise' is the verb ('We practise daily') and 'practice' is the noun ('Daily practice helps')."
+            }
+          ]
+        }
+      ],
+      "assessment": {
+        "type": "dictation_and_speaking",
+        "title": "Spelling Apprentice Assessment (Dictation & Oral Spelling Check)",
+        "duration_minutes": 30,
+        "student_instructions_md": "#### What to Expect\n\nThis portfolio assessment tests how accurately you apply the B1 spelling rules from Lessons 1–3 in both written and spoken English. It consists of two supervised parts:\n\n- **Part 1 — Audio Dictation (approx. 20 minutes):** Listen carefully to the official classroom recording, which is played twice automatically with built-in writing pauses.\n  - **Part A (Items 1–10, 1 point each):** You will hear ten workplace and everyday context sentences with one target word repeated clearly. Write down the exact target word.\n  - **Part B (Items 11–15, 2 points each):** You will hear five complete sentences. Write out each full sentence accurately, paying attention to plural endings, verb suffixes, British English conventions, capitalisation, and punctuation.\n- **Part 2 — Live Oral Spelling Check (approx. 3 minutes):** Individually with your teacher, you will hear **8 B1 everyday and workplace words** (linked to Lessons 1–3) and spell each word aloud clearly using the English alphabet.\n\n#### Assessment Conditions & Pass Rule\n\n- Completed individually under teacher supervision without phones, dictionaries, spellcheckers, translators, or AI tools.\n- Assessed using the official 100-point **Spelling Apprentice** rubric in your Assessment Booklet (*Beoordelingsboekje*): you need at least **70 / 100 points (70%)** to pass (maximum **4 attempts**).",
+        "teacher_instructions_md": "#### Afnameprotocol — Spelling Apprentice (30 min · AI-proof)\n\n1. **Condities:** Klassikale afname onder direct toezicht zonder telefoon, woordenboek, spellingchecker, vertaalapp of AI-hulpmiddelen.\n2. **Deel 1 — Klassikaal MP3-dictee (~20 min):** Speel het officiële audiobestand `dist/audio/b1/b1_spelling_dictation.mp3` af. De opname speelt Part A (10 doelwoorden in context, 1 punt per item) en Part B (5 volledige dicteezinnen, 2 punten per item) automatisch tweemaal af met ingebouwde schrijfpauzes. Nakijken gebeurt met onderstaande antwoordsleutel.\n3. **Deel 2 — Live Mondelinge Spelcheck (3 minuten per student · 8 woorden):** Neem direct na het dictee of tijdens de zelfstandige werktijd een individuele mondelinge spelcheck van circa 3 minuten af. Lees elk woord éénmaal helder voor, geef desgewenst een korte contextzin en laat de student het woord hardop in het Engelse alfabet spellen. Een snelle, zelfstandige zelfcorrectie direct tijdens het spellen is toegestaan.\n   - **Woordenset A (Poging 1 — 8 woorden uit Les 1–3):** `deliveries`, `knives`, `potatoes`, `preferred`, `cancelled`, `colleague`, `necessary`, `accommodation`.\n   - **Woordenset B (Herkansing Poging 2–4 — 8 alternatieve woorden):** `factories`, `halves`, `replied`, `beginning`, `labelled`, `business`, `separate`, `recommend`.\n4. **Koppeling aan `rubric_b1_spelling` (100 punten, cesuur ≥ 70p):**\n   - *Criterium 1 — Woorddictee (30p):* Part A (Items 1–10): 9–10 goed = 30p; 7–8 goed = 21p; 4–6 goed = 12p; ≤3 goed = 0p.\n   - *Criterium 2 — Zinnendictee (30p):* Part B (Items 11–15): tel het totaal aantal spelfouten over alle vijf zinnen (0–2 fouten = 30p; 3–5 fouten = 21p; 6–10 fouten = 12p; >10 fouten = 0p).\n   - *Criterium 3 — Mondelinge Spelcheck (20p):* 7–8 van 8 goed = 20p; 5–6 goed = 14p; 3–4 goed = 8p; ≤2 goed = 0p.\n   - *Criterium 4 — Hoofdletters, Interpunctie & Regelbeheersing (20p):* beoordeel hoofdletters (zinsbegin, `I`), punten en consequente Britse spelling (`travelling`, `practising`).",
+        "audio_track_id": "b1_spelling_dictation",
+        "questions": [
+          {
+            "id": "b1_sp_dict_q01",
+            "type": "fill_blank",
+            "section_label": "Part A — Target Words (1 point each)",
+            "prompt": "Dictation Word 1: Listen to the recording and write the exact target word.",
+            "points": 1,
+            "answer": "companies",
+            "explanation": "Consonant + -y plural rule: 'company' drops -y and adds -ies ('companies'). Context sentence: \"Many Dutch companies welcome international interns every autumn.\""
+          },
+          {
+            "id": "b1_sp_dict_q02",
+            "type": "fill_blank",
+            "section_label": "Part A — Target Words (1 point each)",
+            "prompt": "Dictation Word 2: Listen to the recording and write the exact target word.",
+            "points": 1,
+            "answer": "shelves",
+            "explanation": "-f to -ves plural rule: 'shelf' changes -f to -ves ('shelves'). Context sentence: \"Please stack the spare towels on the wooden shelves.\""
+          },
+          {
+            "id": "b1_sp_dict_q03",
+            "type": "fill_blank",
+            "section_label": "Part A — Target Words (1 point each)",
+            "prompt": "Dictation Word 3: Listen to the recording and write the exact target word.",
+            "points": 1,
+            "answer": "tomatoes",
+            "explanation": "Consonant + -o plural rule: 'tomato' adds -es ('tomatoes'). Context sentence: \"The chef ordered two crates of fresh tomatoes for the soup.\""
+          },
+          {
+            "id": "b1_sp_dict_q04",
+            "type": "fill_blank",
+            "section_label": "Part A — Target Words (1 point each)",
+            "prompt": "Dictation Word 4: Listen to the recording and write the exact target word.",
+            "points": 1,
+            "answer": "children",
+            "explanation": "Irregular plural noun: 'child' becomes 'children' (never 'childs'). Context sentence: \"The museum hosts free weekend workshops for local children.\""
+          },
+          {
+            "id": "b1_sp_dict_q05",
+            "type": "fill_blank",
+            "section_label": "Part A — Target Words (1 point each)",
+            "prompt": "Dictation Word 5: Listen to the recording and write the exact target word.",
+            "points": 1,
+            "answer": "planned",
+            "explanation": "CVC consonant-doubling rule: one-syllable 'plan' doubles the final 'n' before -ed ('planned'). Context sentence: \"Our team planned the open evening three weeks in advance.\""
+          },
+          {
+            "id": "b1_sp_dict_q06",
+            "type": "fill_blank",
+            "section_label": "Part A — Target Words (1 point each)",
+            "prompt": "Dictation Word 6: Listen to the recording and write the exact target word.",
+            "points": 1,
+            "answer": "stopping",
+            "explanation": "CVC consonant-doubling rule: one-syllable 'stop' doubles the final 'p' before -ing ('stopping'). Context sentence: \"The shuttle bus is stopping right outside the main entrance.\""
+          },
+          {
+            "id": "b1_sp_dict_q07",
+            "type": "fill_blank",
+            "section_label": "Part A — Target Words (1 point each)",
+            "prompt": "Dictation Word 7: Listen to the recording and write the exact target word.",
+            "points": 1,
+            "answer": "decided",
+            "explanation": "Silent -e drop rule: 'decide' drops silent -e before -ed (forming 'decided'). Context sentence: \"Nadia decided to apply for a six-month placement in Dublin.\""
+          },
+          {
+            "id": "b1_sp_dict_q08",
+            "type": "fill_blank",
+            "section_label": "Part A — Target Words (1 point each)",
+            "prompt": "Dictation Word 8: Listen to the recording and write the exact target word.",
+            "points": 1,
+            "answer": "studying",
+            "explanation": "Final -y before -ing rule: always keep 'y' before -ing ('studying', never 'studiing'). Context sentence: \"He is studying logistics and transport management at college.\""
+          },
+          {
+            "id": "b1_sp_dict_q09",
+            "type": "fill_blank",
+            "section_label": "Part A — Target Words (1 point each)",
+            "prompt": "Dictation Word 9: Listen to the recording and write the exact target word.",
+            "points": 1,
+            "answer": "schedule",
+            "explanation": "High-frequency B1 workplace spelling: 'schedule' begins with 'sch-' and ends with silent '-e'. Context sentence: \"Check the revised shift schedule before Friday afternoon.\""
+          },
+          {
+            "id": "b1_sp_dict_q10",
+            "type": "fill_blank",
+            "section_label": "Part A — Target Words (1 point each)",
+            "prompt": "Dictation Word 10: Listen to the recording and write the exact target word.",
+            "points": 1,
+            "answer": "receipt",
+            "explanation": "Silent 'p' + 'i before e except after c' rule: 'receipt' uses 'ei' after 'c' and includes a silent 'p'. Context sentence: \"Always keep the paper receipt when you claim travel expenses.\""
+          },
+          {
+            "id": "b1_sp_dict_q11",
+            "type": "fill_blank",
+            "section_label": "Part B — Full Dictation Sentences (2 points each)",
+            "prompt": "Dictation Sentence 11: Listen carefully and write the complete sentence with correct spelling, capitalisation, and punctuation.",
+            "points": 2,
+            "answer": "The two trainees carried heavy boxes to the reception desk.",
+            "accepted_answers": [
+              "The two trainees carried heavy boxes to the reception desk"
+            ],
+            "explanation": "Tests consonant + -y → -ied ('carried'), sibilant -x → -es plural ('boxes'), and workplace vocabulary ('trainees', 'reception')."
+          },
+          {
+            "id": "b1_sp_dict_q12",
+            "type": "fill_blank",
+            "section_label": "Part B — Full Dictation Sentences (2 points each)",
+            "prompt": "Dictation Sentence 12: Listen carefully and write the complete sentence with correct spelling, capitalisation, and punctuation.",
+            "points": 2,
+            "answer": "We are travelling by train because their bus was delayed.",
+            "accepted_answers": [
+              "We are travelling by train because their bus was delayed"
+            ],
+            "explanation": "Tests British English -l doubling ('travelling'), possessive homophone ('their'), vowel + -y + -ed ('delayed'), and 'because'."
+          },
+          {
+            "id": "b1_sp_dict_q13",
+            "type": "fill_blank",
+            "section_label": "Part B — Full Dictation Sentences (2 points each)",
+            "prompt": "Dictation Sentence 13: Listen carefully and write the complete sentence with correct spelling, capitalisation, and punctuation.",
+            "points": 2,
+            "answer": "She wrote down three addresses and checked the delivery times.",
+            "accepted_answers": [
+              "She wrote down three addresses and checked the delivery times"
+            ],
+            "explanation": "Tests silent 'w' ('wrote'), sibilant -ss → -es plural with double 'd' and double 's' ('addresses'), regular -ed ('checked'), and 'delivery'."
+          },
+          {
+            "id": "b1_sp_dict_q14",
+            "type": "fill_blank",
+            "section_label": "Part B — Full Dictation Sentences (2 points each)",
+            "prompt": "Dictation Sentence 14: Listen carefully and write the complete sentence with correct spelling, capitalisation, and punctuation.",
+            "points": 2,
+            "answer": "My colleague is practising her presentation in a quiet room.",
+            "accepted_answers": [
+              "My colleague is practising her presentation in a quiet room"
+            ],
+            "explanation": "Tests silent-ending workplace noun ('colleague'), British English verb spelling with silent -e drop ('practising'), and confused word 'quiet' (not 'quite')."
+          },
+          {
+            "id": "b1_sp_dict_q15",
+            "type": "fill_blank",
+            "section_label": "Part B — Full Dictation Sentences (2 points each)",
+            "prompt": "Dictation Sentence 15: Listen carefully and write the complete sentence with correct spelling, capitalisation, and punctuation.",
+            "points": 2,
+            "answer": "They grabbed their knives and prepared fifty sandwiches before noon.",
+            "accepted_answers": [
+              "They grabbed their knives and prepared fifty sandwiches before noon"
+            ],
+            "explanation": "Tests CVC consonant doubling ('grabbed'), possessive 'their', silent 'k' + -fe → -ves ('knives'), silent -e drop ('prepared'), and sibilant -ch → -es ('sandwiches')."
+          }
+        ],
+        "rubric_id": "rubric_b1_spelling"
+      }
+    },
+    {
+      "id": "b1_informal_writing",
+      "name": "Informal Writing",
+      "category": "writing",
+      "period": 2,
+      "weeks": 4,
+      "ai_policy": "Final informal email (120–160 words) is written individually under in-class teacher supervision without AI tools, online translators, spellcheckers, phones, or pre-written notes.",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "title": "Informal Email Layout, Openings, Closings & Punctuation",
+          "objectives": [
+            "Lay out an informal email cleanly with an effective subject line, friendly greeting, paragraphs, and natural sign-off.",
+            "Apply English capitalisation rules accurately (pronoun 'I', days, months, nationalities, and languages).",
+            "Use contractions, apostrophes, commas, and full stops accurately in informal English."
+          ],
+          "theory_md": "Informal emails and messages are written to people you know well — such as friends, cousins, classmates, or teammates. They sound warm and personal, yet they still follow clear layout and punctuation conventions.\n\n#### 1. Standard Informal Email Layout\n\n| Email Part | Purpose | Natural B1 Examples |\n|---|---|---|\n| **Subject line** | Summarise your message in 3–6 words | *Finally settled in Zwolle!* · *Weekend plans in Ghent?* · *News from my placement!* |\n| **Greeting** | Address the reader warmly (+ comma) | *Hi Bram,* · *Hey Tessa,* · *Dear Samira,* |\n| **Opening line** | Connect with the reader before sharing news | *How have you been?* · *Thanks for your message last Tuesday!* · *It was great to hear from you.* |\n| **Body paragraphs** | Share news, details, or questions clearly | 2 short, focused paragraphs (one main idea per paragraph) |\n| **Closing line** | Invite a reply or wrap up warmly | *Let me know if you can make it!* · *Write back when you get a moment.* |\n| **Sign-off + Name** | Match the friendly tone (+ comma) | *Take care,* · *See you soon,* · *Best wishes,* · *Speak soon,* |\n\nAvoid formal closings such as *Yours faithfully,* or *Yours sincerely,* when writing to a close friend.\n\n#### 2. Capitalisation & Punctuation Essentials\n\n- **Always capitalise:** the first word of every sentence, the pronoun **`I`** (even in the middle of a sentence!), days of the week (*Monday, Friday*), months (*October*), countries and cities (*the Netherlands, Antwerp*), nationalities and languages (*Dutch, English*), and holidays (*King's Day*).\n- **Do NOT capitalise:** seasons (*spring, autumn*) or general college subjects unless they are languages (*logistics, maths*, but *English*).\n- **Contractions & Apostrophes:** Contractions make informal emails sound natural (*I'm, don't, we've, it's, can't*). Check the difference between **`it's`** (*it is* / *it has*) and **`its`** (possessive: *the bakery is famous for its apple pie*), and use commas after introductory time phrases (*Last Saturday, we cycled to the harbour.*) and in lists (*pizza, salads and board games*).",
+          "theory_nl_support_md": "- **Hoofdletters in het Engels vs. Nederlands:** In het Engels schrijf je **dagen, maanden, talen en nationaliteiten** altijd met een hoofdletter (*Tuesday*, *November*, *Dutch*, *English*), en het woordje **`I`** (*ik*) is **altijd** een hoofdletter — ook midden in een zin!\n- **Samentrekkingen (contractions):** In een informele e-mail zijn *I'm*, *we've*, *didn't* en *can't* juist heel natuurlijk. Zet de apostrof op de plek waar de letter is weggelaten.\n- Sluit een informele e-mail aan een vriend(in) niet te stijf af (*Yours faithfully* hoort bij formele zakelijke brieven); kies liever *Take care,*, *See you soon,* of *Best wishes,*.",
+          "model_example_md": "Subject: Finally settled into my Zwolle studio!\n\nHi Bram,\n\nHow are things going in Tilburg? Thanks for your message last Tuesday — it really cheered me up after a hectic week of unpacking!\n\nI've finally finished setting up my new shared studio near Zwolle station, and I'm really pleased with it. My housemate Noor is studying nursing, and we've already cooked dinner together twice. The kitchen is compact, yet it gets plenty of sunlight every morning.\n\nOn Friday evening, we're hosting a relaxed housewarming with homemade pizza, music and a few classmates from college. Would you like to come over for the weekend? You can easily stay on our sofa bed, and on Saturday we could cycle around the old city centre.\n\nLet me know by Wednesday if you can make it!\n\nTake care,\nSanne",
+          "exercises": [
+            {
+              "id": "b1_iw_l1_q1",
+              "type": "mcq",
+              "prompt": "Choose the most appropriate greeting and sign-off pair for an informal email to a close friend.",
+              "options": [
+                "A. Dear Sir or Madam, ... Yours faithfully,",
+                "B. Hi Noor, ... Take care,",
+                "C. To Whom It May Concern, ... Kind regards,",
+                "D. Dear Ms Janssen, ... Yours sincerely,"
+              ],
+              "points": 1,
+              "answer": "B",
+              "explanation": "'Hi Noor,' and 'Take care,' match a warm, friendly informal register; the other pairs belong to formal or semi-formal emails."
+            },
+            {
+              "id": "b1_iw_l1_q2",
+              "type": "mcq",
+              "prompt": "Which sentence follows ALL English capitalisation rules accurately?",
+              "options": [
+                "A. Last tuesday i passed my english speaking check.",
+                "B. Last Tuesday I passed my English speaking check in Autumn.",
+                "C. Last Tuesday I passed my English speaking check in autumn.",
+                "D. Last Tuesday i passed my English speaking check in autumn."
+              ],
+              "points": 1,
+              "answer": "C",
+              "explanation": "Capitalise days ('Tuesday'), the pronoun 'I', and languages ('English'), but keep seasons ('autumn') in lowercase."
+            },
+            {
+              "id": "b1_iw_l1_q3",
+              "type": "fill_blank",
+              "prompt": "Rewrite 'cannot' and 'it is' in \"I cannot believe it is already Friday!\" as natural informal contractions (write both contractions separated by a comma, e.g. word1, word2).",
+              "points": 1,
+              "answer": "can't, it's",
+              "accepted_answers": [
+                "can't,it's",
+                "can't / it's"
+              ],
+              "explanation": "'Cannot' contracts to 'can't' and 'it is' contracts to 'it's' (with an apostrophe replacing the missing letters)."
+            },
+            {
+              "id": "b1_iw_l1_q4",
+              "type": "true_false",
+              "prompt": "In an informal email to a close friend, contractions such as 'I'm', 'we've', and 'didn't' should be avoided because they are incorrect English.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "False",
+              "explanation": "Standard contractions are completely correct and help create a warm, natural informal tone."
+            },
+            {
+              "id": "b1_iw_l1_q5",
+              "type": "mcq",
+              "prompt": "Choose the sentence that uses 'it's' and 'its' accurately.",
+              "options": [
+                "A. Its a cosy café, and it's iced coffee is brilliant.",
+                "B. It's a cosy café, and its iced coffee is brilliant.",
+                "C. It's a cosy café, and it's iced coffee is brilliant.",
+                "D. Its a cosy café, and its iced coffee is brilliant."
+              ],
+              "points": 1,
+              "answer": "B",
+              "explanation": "'It's' means 'it is' ('It's a cosy café'), while 'its' (no apostrophe) is possessive ('its iced coffee')."
+            },
+            {
+              "id": "b1_iw_l1_q6",
+              "type": "short_answer",
+              "prompt": "Write a clear subject line, a friendly greeting, and a 2-sentence opening for an informal email to your friend Tessa thanking her for her holiday photos and asking how her new college course is going.",
+              "points": 2,
+              "answer": "Subject: Loved your holiday photos! | Hi Tessa, | Thanks so much for sending your holiday photos last Sunday — the mountain views looked amazing! How is your new hospitality course going so far?",
+              "explanation": "A strong B1 opening includes a concise subject line, a friendly greeting with a comma, a warm reaction to the friend's news, and a natural follow-up question using contractions and accurate capitalisation."
+            }
+          ]
+        },
+        {
+          "lesson_number": 2,
+          "title": "Describing People, Places & Work Placement Experiences",
+          "objectives": [
+            "Upgrade vague A2 adjectives (nice, good, bad, fun) to precise B1 descriptive vocabulary.",
+            "Support descriptions with concrete actions and sensory details rather than empty praise.",
+            "Vary sentence openings so emails read smoothly instead of repeating 'I...' or 'It is...'."
+          ],
+          "theory_md": "Readers picture your experiences vividly when you replace tired words like *nice*, *good*, *fun*, and *bad* with specific B1 adjectives and one concrete detail.\n\n#### 1. Upgrade Your B1 Adjectives\n\n| Overused A2 Word | Stronger B1 Alternatives (People, Places & Work Placements) |\n|---|---|\n| **nice** | *welcoming, patient, thoughtful, cosy, down-to-earth, cheerful* |\n| **good** | *rewarding, reliable, well-organised, practical, impressive, supportive* |\n| **bad** | *stressful, exhausting, disappointing, crowded, unreliable, chaotic* |\n| **fun / interesting** | *lively, engaging, hands-on, memorable, inspiring, worthwhile* |\n| **big / small** | *spacious, bright, open-plan, compact, narrow, peaceful* |\n\n#### 2. Show, Don't Just Tell (The Detail Formula)\n\nCompare these two sentences:\n- *Weak (A2):* \"My mentor is very nice and the work is good.\"\n- *Strong (B1):* \"My mentor, Bas, is really **patient** — whenever I get stuck on a wiring diagram, he walks me through it step by step instead of taking over.\"\n\nNotice how **one specific behaviour** proves the adjective!\n\n#### 3. Vary Your Sentence Openings\n\nIf four sentences in a row start with *\"I went... I saw... I met... I liked...\"*, your email feels robotic. Mix your openings:\n- **Time or place starter:** *Every morning at eight, our team gathers around the workbench.*\n- **Contrast starter:** *Even though the shifts start early, the hours fly by.*\n- **Focus starter:** *What I enjoy most about the placement is talking to international customers.*",
+          "theory_nl_support_md": "- **Vermijd letterlijke vertalingen (*Dutchisms*):**\n  - Niet *\"I follow a stage\"* → wel **\"I'm doing a work placement / an internship\"**.\n  - Niet *\"I make my homework\"* → wel **\"I do my assignments / homework\"**.\n  - Niet *\"The café was very gezellig\"* → wel **\"The café had a warm, welcoming atmosphere\"**.\n  - Niet *\"I learn very much\"* → wel **\"I'm learning a great deal / loads\"**.\n- Door één concreet voorbeeld toe te voegen achter een bijvoeglijk naamwoord (*patient*, *well-organised*, *exhausting*), laat je direct echt B1-niveau zien.",
+          "model_example_md": "Subject: My first fortnight at the Eindhoven workshop!\n\nHey Eva,\n\nI hope your theory exams went smoothly! I promised to tell you all about my work placement at Van Dijk Solar Systems in Eindhoven, and honestly, the first two weeks have flown by.\n\nThe workshop is spacious, bright and surprisingly well-organised. Every morning at eight, our team meets around a central workbench to plan installations for the day. My mentor, Bas, is incredibly patient and down-to-earth; whenever I'm unsure about a wiring diagram, he walks me through it calmly instead of taking over.\n\nYesterday was the most rewarding day so far. We installed twelve rooftop panels on a primary school, and the caretaker brought us hot chocolate during the break! My legs were aching afterwards, yet I felt genuinely proud seeing the energy meter go live.\n\nHow's your design course going? Tell me all the latest soon!\n\nAll the best,\nYoussef",
+          "exercises": [
+            {
+              "id": "b1_iw_l2_q1",
+              "type": "mcq",
+              "prompt": "Which sentence best upgrades the vague A2 line \"The hotel lobby was very bad and busy\" into natural B1 English?",
+              "options": [
+                "A. The hotel lobby was bad and had many people.",
+                "B. The hotel lobby felt chaotic and overcrowded during the morning check-out rush.",
+                "C. The hotel lobby was very not good and full of guests.",
+                "D. The hotel lobby was terrible bad and very busy all time."
+              ],
+              "points": 1,
+              "answer": "B",
+              "explanation": "'Chaotic' and 'overcrowded' replace vague A2 words, and 'during the morning check-out rush' adds a vivid situational detail."
+            },
+            {
+              "id": "b1_iw_l2_q2",
+              "type": "mcq",
+              "prompt": "Identify the sentence that uses natural English with NO Dutch-to-English literal translation error.",
+              "options": [
+                "A. Next month I will follow a stage at a bakery in Breda.",
+                "B. I always make my college homework on Sunday evening.",
+                "C. I'm doing a ten-week work placement at a welcoming hotel in Breda.",
+                "D. The restaurant was super gezellig and I learnt very much."
+              ],
+              "points": 1,
+              "answer": "C",
+              "explanation": "In natural English we 'do a work placement / internship' (not 'follow a stage'), 'do homework' (not 'make'), and translate 'gezellig' as 'welcoming/cosy'."
+            },
+            {
+              "id": "b1_iw_l2_q3",
+              "type": "fill_blank",
+              "prompt": "Choose the best B1 adjective from the list (patient, spacious, exhausting, crowded) to complete the sentence: \"Working a ten-hour weekend shift without a proper break was completely ________.\"",
+              "points": 1,
+              "answer": "exhausting",
+              "explanation": "'Exhausting' accurately describes an activity or shift that makes you extremely tired."
+            },
+            {
+              "id": "b1_iw_l2_q4",
+              "type": "true_false",
+              "prompt": "Adding one concrete example of what a colleague does makes a description stronger than listing three vague adjectives like 'nice, good, and fun'.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "True",
+              "explanation": "Concrete actions ('she walks me through new tasks step by step') make your B1 writing far more vivid and convincing."
+            },
+            {
+              "id": "b1_iw_l2_q5",
+              "type": "mcq",
+              "prompt": "Which rewrite best avoids repetitive 'I...' sentence openings?",
+              "options": [
+                "A. I arrived at nine. I met the manager. I toured the kitchen. I prepared lunch.",
+                "B. At nine o'clock, I arrived at the hotel and met the manager. After a quick tour of the kitchen, my first task was preparing lunch.",
+                "C. I arrived at nine and I met the manager and I toured the kitchen and I made lunch.",
+                "D. I arrived at nine. Then I met the manager. Then I toured the kitchen. Then I cooked."
+              ],
+              "points": 1,
+              "answer": "B",
+              "explanation": "Option B varies sentence starters ('At nine o'clock...', 'After a quick tour...') and combines short choppy clauses smoothly."
+            },
+            {
+              "id": "b1_iw_l2_q6",
+              "type": "short_answer",
+              "prompt": "Upgrade this plain A2 description into 2–3 vivid B1 sentences with specific details: \"My work placement is in a shop. The shop is nice. My boss is good and the work is fun.\"",
+              "points": 2,
+              "answer": "I'm currently doing my work placement at a bright, well-organised sports shop in the city centre. My supervisor is really supportive and always takes time to explain how the stock system works. What I enjoy most is advising customers on running shoes, which makes every shift lively and rewarding.",
+              "explanation": "Look for upgraded B1 adjectives ('bright', 'well-organised', 'supportive', 'lively', 'rewarding'), at least one concrete workplace detail, and varied sentence openings."
+            }
+          ]
+        },
+        {
+          "lesson_number": 3,
+          "title": "Paragraphing, Word Order (Place Before Time) & B1 Linking Words",
+          "objectives": [
+            "Divide a 120–160 word informal email into clear topic-based paragraphs.",
+            "Apply standard English SVO word order and the 'Place before Time' rule without Dutch inversion.",
+            "Connect ideas smoothly with natural B1 linking words (because, although, however, besides, as soon as)."
+          ],
+          "theory_md": "Even great vocabulary loses impact if your email is one solid block of text or follows Dutch word order. Three structural habits immediately make your writing clear and fluent.\n\n#### 1. Clear Paragraphing (One Idea = One Paragraph)\n\nFor a 120–160 word informal email, leave a blank line between **3 to 4 short paragraphs**:\n1. **Opening:** Warm greeting + 1–2 sentences responding to your friend.\n2. **Body Paragraph 1:** First main topic (for example, your recent experience or event).\n3. **Body Paragraph 2:** Second main topic (for example, a highlight, future plan, or invitation).\n4. **Closing:** Short final question/remark + friendly sign-off.\n\n#### 2. English Word Order — SVO & Place Before Time\n\nStandard English order is **Subject + Verb + Object + Manner + Place + Time**:\n- *We met our classmates **at the harbour** (place) **on Saturday afternoon** (time).*\n- **Never invert Subject and Verb after a time phrase!** Write: *Last Friday, **I visited** my cousin in Nijmegen.* (NOT *Last Friday visited I...*)\n- Time phrases may stand at the **start** (with a comma) or at the **end** (after the place), but never split Subject and Verb.\n\n#### 3. Natural B1 Linking Words\n\n| Function | Linking Words | Natural B1 Example |\n|---|---|---|\n| **Reason** | *because, since* | *I took the train **because** my bicycle had a flat tyre.* |\n| **Contrast** | *although, even though, however* | ***Although** it poured with rain, everyone stayed cheerful.* · *The shifts were tiring. **However,** we got free concert tickets!* |\n| **Addition** | *besides, also, on top of that* | ***Besides** scanning tickets, I guided musicians backstage.* |\n| **Time / Sequence** | *as soon as, while, afterwards* | ***As soon as** I sort my photos tomorrow, I'll send them to you.* |\n| **Result** | *so* | *The hostel was fully booked, **so** we stayed at my aunt's place.* |",
+          "theory_nl_support_md": "- **Twee typisch Nederlandse woordvolgorde-fouten om te vermijden:**\n  1. **Géén inversie na een tijdsbepaling!** In het Nederlands zeg je *\"Gisteren werkte ik in de winkel\"*, maar in het Engels blijft het onderwerp altijd vóór het werkwoord: *\"Yesterday, **I worked** in the shop.\"* (Nooit: *Yesterday worked I...*)\n  2. **Plaats vóór Tijd (Place before Time):** In het Nederlands komt tijd vaak eerst (*\"zaterdag in het park\"*), maar in het Engels staat de **plaats eerst**: *\"We played football **in the park** on Saturday.\"*\n- **Let op bij `however`:** begin een nieuwe zin met een hoofdletter en komma (*\"... . However, ...\"*) of gebruik een puntkomma ervoor (*\"... ; however, ...\"*).",
+          "model_example_md": "Subject: Back from the Nijmegen festival!\n\nHi Daan,\n\nHow was your week? Sorry I couldn't reply earlier, but I've just got back from volunteering at a local music festival in Nijmegen!\n\nOn Friday afternoon, I arrived at the main festival park with two classmates from my events course. Although the rain poured down during setup, everyone stayed cheerful because the organisers provided warm jackets and hot soup. Besides scanning tickets at the south gate, I helped guide bands to the backstage area.\n\nThe shifts were quite tiring on Saturday night. However, we got free access to the closing concert on Sunday evening, which made all the hard work worthwhile! As soon as I sort through my photos tomorrow, I'll send you the funniest ones.\n\nAre you free for a coffee in the city centre next Thursday?\n\nSee you soon,\nAnouk",
+          "exercises": [
+            {
+              "id": "b1_iw_l3_q1",
+              "type": "mcq",
+              "prompt": "Choose the sentence with 100% accurate English word order.",
+              "options": [
+                "A. Last Friday met we our supervisor at nine o'clock at the harbour.",
+                "B. Last Friday, we met our supervisor at the harbour at nine o'clock.",
+                "C. Last Friday, we met at nine o'clock our supervisor at the harbour.",
+                "D. We met last Friday at nine o'clock our supervisor at the harbour."
+              ],
+              "points": 1,
+              "answer": "B",
+              "explanation": "English uses Subject + Verb ('we met') after an introductory time phrase (no inversion) and puts Place ('at the harbour') before Time ('at nine o'clock')."
+            },
+            {
+              "id": "b1_iw_l3_q2",
+              "type": "fill_blank",
+              "prompt": "Complete the sentence with the best linking word (Although, Because, Besides, As soon as): \"________ the kitchen was extremely busy, the trainees delivered every order on time.\"",
+              "points": 1,
+              "answer": "Although",
+              "accepted_answers": [
+                "Even though"
+              ],
+              "explanation": "'Although' introduces a clear contrast between the busy kitchen and delivering every order on time."
+            },
+            {
+              "id": "b1_iw_l3_q3",
+              "type": "fill_blank",
+              "prompt": "Complete the sentence with 'as soon as', 'however', or 'because': \"I'll text you ________ my train arrives at Breda station.\"",
+              "points": 1,
+              "answer": "as soon as",
+              "explanation": "'As soon as' expresses an immediate sequence in time ('immediately when')."
+            },
+            {
+              "id": "b1_iw_l3_q4",
+              "type": "mcq",
+              "prompt": "Which sentence uses and punctuates 'however' accurately?",
+              "options": [
+                "A. The workshop was quite long, however I learnt a lot.",
+                "B. The workshop was quite long. However, I learnt a lot.",
+                "C. However the workshop was quite long, I learnt a lot.",
+                "D. The workshop was quite long however, I learnt a lot."
+              ],
+              "points": 1,
+              "answer": "B",
+              "explanation": "'However' is a sentence adverb (not a conjunction like 'but'): place a full stop (or semicolon) before it and a comma after it."
+            },
+            {
+              "id": "b1_iw_l3_q5",
+              "type": "true_false",
+              "prompt": "In standard English word order, a time expression at the end of a sentence normally comes BEFORE a place expression (for example: 'I studied yesterday in the library').",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "False",
+              "explanation": "English places location BEFORE time at the end of a clause: 'I studied in the library yesterday.'"
+            },
+            {
+              "id": "b1_iw_l3_q6",
+              "type": "short_answer",
+              "prompt": "Rewrite these two Dutch-influenced sentences in accurate English word order and join them with 'because': \"Yesterday worked I in the bakery from seven o'clock. Was my colleague ill.\"",
+              "points": 2,
+              "answer": "Yesterday, I worked in the bakery from seven o'clock because my colleague was ill.",
+              "explanation": "Removes both Dutch verb-subject inversions ('I worked', 'my colleague was ill'), keeps Place before Time ('in the bakery from seven o'clock'), and connects the cause with 'because'."
+            }
+          ]
+        },
+        {
+          "lesson_number": 4,
+          "title": "Informal vs. Semi-Formal Register, Answering All Four Points & Self-Editing",
+          "objectives": [
+            "Distinguish informal register (friends and family) from semi-formal register (supervisors, hosts, or coordinators).",
+            "Plan a 120–160 word informal email so that all four required prompt points are fully addressed.",
+            "Apply a structured 5-step self-editing checklist to correct spelling, word-order, and tone errors before submitting."
+          ],
+          "theory_md": "Before you sit the supervised writing assessment, you need two final skills: keeping your tone consistently right for your reader, and checking your draft systematically.\n\n#### 1. Informal vs. Semi-Formal Register\n\n| Feature | Informal (Friend / Classmate / Cousin) | Semi-Formal (Internship Supervisor / Club Coordinator) |\n|---|---|---|\n| **Greeting** | *Hi Samira,* / *Hey Lucas,* | *Dear Ms Bakker,* / *Hello Mark,* |\n| **Contractions & Tone** | Natural contractions (*I'm, can't, we've*), warm exclamation marks (used sparingly) | Clear, polite phrasing (*Could you let me know...?*, *I would really appreciate...*) |\n| **Vocabulary** | Friendly everyday English (*catch up, loads of, grab a coffee*) — **NO text-speak** (`u, plz, thx, idk`)! | Courteous everyday English without slang (*arrange a meeting, convenient, confirm*) |\n| **Sign-off** | *Take care,* / *See you soon,* / *Write back soon!* | *Kind regards,* / *Best regards,* |\n\n#### 2. Answering All Four Prompt Points (The 4-Minute Plan)\n\nEvery B1 writing task contains **four required content points**. Missing even one point heavily lowers your Content score. Spend the first **4 minutes** jotting down 3–4 English keywords for each point:\n- Greeting + warm opening (~20 words)\n- Point 1 + Point 2 (~55 words)\n- Point 3 + Point 4 (~55 words)\n- Friendly closing + sign-off (~15 words) → **Total: ~145 words (comfortably inside 120–160 words!)**\n\n#### 3. The 5-Step B1 Self-Editing Checklist (Final 5 Minutes)\n\n1. **Content & Word Count:** Did I fully answer all 4 prompt points with concrete details? Is my word count between 120 and 160 words?\n2. **Organisation & Register:** Are there 3–4 clear paragraphs, an appropriate greeting/sign-off, and consistent informal tone (no text-speak, no stiff formal clichés)?\n3. **Word Order & Tenses:** Subject before verb after time phrases? Place before Time? Consistent past, present, and future tenses?\n4. **Linking Words & Vocabulary:** Did I use B1 linkers (*because, although, however, besides, as soon as*) and upgrade vague words (*nice, good, fun*)?\n5. **Spelling & Punctuation:** Capital **`I`**, days/months, apostrophes (*I'm, it's, don't*), British English spelling (*travelling, practising, favourite, colour*), and clear full stops?",
+          "theory_nl_support_md": "- **Informele taal ≠ sms-taal!** In een B1-toets schrijven aan een vriend(in) klinkt *I'm*, *can't wait* en *See you soon* heel natuurlijk, maar schrijf **nooit** *u*, *plz*, *thx*, *gonna* of emoji's.\n- **Vergeet nooit een opdrachtpunt:** vink tijdens het nakijken elk van de vier verplichte inhoudspunten letterlijk af op je opdrachtblad en tel je woorden (aanhef t/m voornaam tellen mee).\n- Reserveer altijd **5 minuten aan het eind** voor de 5-stappen zelfcheck: daarmee haal je moeiteloos de meeste slordigheidsfouten in hoofdletters, tijden en woordvolgorde eruit.",
+          "model_example_md": "Subject: You have to join our charity run next month!\n\nHi Samira,\n\nHow's your week treating you? I'm writing to tell you about the five-kilometre charity run I did with my college football team in Haarlem last Sunday, because I think you'd really enjoy the next one!\n\nAlthough I was nervous at the starting line, the atmosphere was brilliant. Around three hundred local runners turned up to raise money for a youth sports club, and volunteers cheered us on at every corner.\n\nThe funniest moment happened halfway through when a sudden hailstorm hit us for three minutes. Everyone started laughing and sprinting faster just to reach the covered market square! Even though I got completely soaked, I finished in twenty-seven minutes and felt proud afterwards.\n\nAnother charity run is taking place in Utrecht on the third Sunday of next month. Would you like to train together and sign up as a pair?\n\nWrite back soon!\nLucas",
+          "exercises": [
+            {
+              "id": "b1_iw_l4_q1",
+              "type": "mcq",
+              "prompt": "Classify the register of this message: \"Dear Mr Vermeer, Could you please let me know what time my shift starts on Monday? Kind regards, Tessa\"",
+              "options": [
+                "A. Very informal (suitable only for close friends)",
+                "B. Semi-formal (polite and clear for a supervisor or coordinator)",
+                "C. Text-speak slang (unsuitable for assessments)",
+                "D. Academic essay style"
+              ],
+              "points": 1,
+              "answer": "B",
+              "explanation": "'Dear Mr Vermeer,', 'Could you please let me know...?', and 'Kind regards,' create a courteous semi-formal tone."
+            },
+            {
+              "id": "b1_iw_l4_q2",
+              "type": "mcq",
+              "prompt": "Which sentence strikes the RIGHT informal B1 tone for an email to a friend?",
+              "options": [
+                "A. hey bro thx 4 ur msg, u wanna hang out sat??",
+                "B. I hereby inform you that I would appreciate your attendance on Saturday.",
+                "C. Thanks so much for your message — would you like to meet up in the city centre on Saturday?",
+                "D. Dear Friend, I await your prompt confirmation regarding Saturday's engagement."
+              ],
+              "points": 1,
+              "answer": "C",
+              "explanation": "Option C is warm, natural, and accurate without slipping into unacceptable text-speak (A) or overly stiff formal wording (B, D)."
+            },
+            {
+              "id": "b1_iw_l4_q3",
+              "type": "true_false",
+              "prompt": "If you write an accurate 150-word email that answers only three of the four required prompt points, you can still receive full marks for Content.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "False",
+              "explanation": "All four prompt points must be clearly addressed to earn top marks for Content & Task Completion."
+            },
+            {
+              "id": "b1_iw_l4_q4",
+              "type": "mcq",
+              "prompt": "Identify the correction that fixes ALL errors in this draft: \"yesterday went i to a cosy cafe with my friend, u should visit it.\"",
+              "options": [
+                "A. Yesterday went I to a cosy café with my friend. You should visit it.",
+                "B. Yesterday, I went to a cosy café with my friend. You should definitely visit it!",
+                "C. Yesterday, I went to a cosy café with my friend, u should visit it.",
+                "D. yesterday, I went to a cosy café with my friend. You should visit it."
+              ],
+              "points": 1,
+              "answer": "B",
+              "explanation": "Option B fixes sentence capitalisation ('Yesterday'), pronoun 'I', Dutch inversion ('I went'), the comma splice (new sentence), and text-speak ('You')."
+            },
+            {
+              "id": "b1_iw_l4_q5",
+              "type": "fill_blank",
+              "prompt": "Replace the formal closing \"Yours faithfully,\" with one natural informal sign-off phrase suitable for a close friend (include the comma).",
+              "points": 1,
+              "answer": "Take care,",
+              "accepted_answers": [
+                "Take care",
+                "See you soon,",
+                "See you soon",
+                "Best wishes,",
+                "Best wishes",
+                "Speak soon,",
+                "Speak soon",
+                "All the best,",
+                "All the best",
+                "Write back soon,",
+                "Write back soon"
+              ],
+              "explanation": "Warm, friendly closings such as 'Take care,', 'See you soon,', 'Best wishes,', or 'Speak soon,' match an informal email."
+            },
+            {
+              "id": "b1_iw_l4_q6",
+              "type": "short_answer",
+              "prompt": "Self-edit and improve this weak draft paragraph (fix capitalisation, word order, spelling, register, and vague adjectives): \"last saturday went i with my collegue to a nice workshop in utrecht. it was fun and i learned alot. u would like it too.\"",
+              "points": 2,
+              "answer": "Last Saturday, I went to a hands-on workshop in Utrecht with my colleague. It was really engaging and I learnt a lot of practical tips — I'm sure you would enjoy it too!",
+              "explanation": "Fixes 'Last Saturday', 'I went' (no inversion), 'colleague' (spelling), 'Utrecht', 'a lot' (two words), 'you' (no 'u'), and upgrades 'nice/fun' to vivid B1 adjectives."
+            }
+          ]
+        }
+      ],
+      "assessment": {
+        "type": "writing_rubric",
+        "title": "Informal Writing Final Assessment",
+        "duration_minutes": 40,
+        "word_range": "120–160 words",
+        "student_instructions_md": "#### Assessment Overview\n\nTo complete the **Informal Writing** portfolio module, you will write one original **informal email (120–160 words)** in response to a scenario with **four required content points**. Your teacher will hand out the writing prompt at the start of the assessment session.\n\n#### Timing & Strategy (40 Minutes)\n\n- **5 minutes — Plan:** Read the scenario carefully and note 3–4 English keywords for each of the four required points.\n- **28 minutes — Write:** Organise your email into clear paragraphs (subject line, friendly greeting, two focused body paragraphs, warm closing, and sign-off).\n- **7 minutes — Self-Edit:** Count your words (aim for 120–160 words), tick off all four points, and check word order (Place before Time, no inversion), tenses, British English spelling, capitalisation (`I`), and punctuation.\n\n#### AI-Proof Assessment Conditions & Pass Rule\n\n- Written individually under in-class teacher supervision on paper or in a locked assessment environment.\n- **Strictly prohibited:** AI tools, online translators, spellcheckers, phones, dictionaries, and pre-written drafts.\n- Scored out of **100 points** using the official 100-point **Informal Writing** rubric in your Assessment Booklet (*Beoordelingsboekje*) (Content 25p, Grammar 25p, Vocabulary 20p, Organisation & Tone 15p, Spelling & Punctuation 15p). You need at least **70 / 100 points (70%)** to pass (maximum **4 attempts**).",
+        "teacher_instructions_md": "#### Afnameprotocol — Informal Writing Final Assessment (40 min · AI-proof)\n\n- **Condities:** Individueel en onder direct toezicht in de les (op papier of in een afgeschermde toetsomgeving zonder spellingchecker, vertaaltools, telefoon, woordenboek, eigen voorbeeldteksten of AI). Deel onderstaande schrijfopdracht pas bij aanvang van de toets uit.\n\n#### Officiële Schrijfopdracht (Poging 1 — 120–160 woorden)\n\n> **Task — Informal Email to a Friend (120–160 words)**  \n> You recently spent a lively Saturday helping out at a local event in your town or at your college (for example: a college open day, a neighbourhood repair café, a sports tournament, or a street food market). Write an informal email to your English-speaking friend, **Jamie**, to tell them all about your day.\n\n**Make sure you include all four points below:**\n\n- Greet Jamie warmly and explain what kind of event you helped at and why you decided to take part.\n- Describe the venue or atmosphere and mention one person you worked with, using concrete details.\n- Tell Jamie about one unexpected or memorable moment during the day and how you felt about it.\n- Invite Jamie to an upcoming weekend activity or event together and ask one friendly question before signing off.\n\n#### Alternatieve Herkansingsopdracht (Poging 2–4 — 120–160 woorden)\n\n> **Resit Task — Informal Email about a New Part-Time Job or Placement (120–160 words)**  \n> You have just finished your first week at a new part-time job or work placement. Write an informal email to your English-speaking friend, **Robin**, to share how it is going.\n\n**Required points (all four):**\n\n- Greet Robin and explain where you are working and what your main tasks are.\n- Describe the workplace and one colleague or mentor with concrete details.\n- Share one funny, surprising, or proud moment from your first week.\n- Suggest catching up soon and ask Robin a friendly question about their plans.\n\n#### Beoordelings- & Kalibratierichtlijnen (`rubric_b1_informal_writing` — 100p, cesuur ≥ 70p)\n\n- **Inhoud & Opdrachtvervulling (25p):** Tel het aantal woorden (aanhef t/m naam tellen mee; streefwaarde 120–160 woorden) en controleer of alle vier de inhoudspunten concreet zijn uitgewerkt. Ontbreekt één punt volledig, dan maximaal 10p (*Matig*).\n- **Grammatica & Zinsbouw (25p):** Let op correcte verleden tijd (*Past Simple*) voor het verslag, juiste woordvolgorde (geen inversie na tijdsbepaling, plaats vóór tijd) en samengestelde zinnen.\n- **Woordenschat (20p):** Beloon specifieke B1-bijvoeglijke naamwoorden voorbij *nice/good/fun* en signaleer eventuele *Dutchisms*.\n- **Opbouw & Informeel Register (15p):** Controleer op duidelijke alinea-indeling (min. 3 alinea's), B1-verbindingswoorden (`because`, `although`, `however`, `besides`) en warm, natuurlijk informeel register zonder sms-taal (`u`, `plz`) of formele afsluitingen (`Yours faithfully`).\n- **Spelling & Interpunctie (15p):** Controleer hoofdletter `I`, dagen/maanden, samentrekkingen (`I'm`, `don't`, `it's`) en consistente Britse spelling.",
+        "rubric_id": "rubric_b1_informal_writing"
+      }
+    }
+  ]
+}

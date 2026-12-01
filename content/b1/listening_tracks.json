@@ -1,0 +1,1191 @@
+{
+  "listening_tracks": [
+    {
+      "id": "b1_spelling_dictation",
+      "purpose": "practice_dictation",
+      "track_type": "dictation",
+      "student_self_study": false,
+      "title": "B1 Spelling Dictation — Target Words & Sentences",
+      "audio_filename": "b1_spelling_dictation.mp3",
+      "play_twice": true,
+      "speech_rate": "-10%",
+      "intro_pause_ms": 3000,
+      "intro_text": "Welcome to the B one spelling dictation. Listen carefully and write down each target word in Part A, numbers one to ten, followed by five complete sentences in Part B, sentences eleven to fifteen. Pay close attention to plural endings, verb forms, and silent letters. Let us begin with Part A.",
+      "speakers": {
+        "Narrator": "en-GB-LibbyNeural",
+        "Dictator": "en-GB-ThomasNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Dictator",
+          "text": "Number one. Companies. Many Dutch companies welcome international interns every autumn. Companies.",
+          "pause_after_ms": 4000,
+          "repeat_pause_after_ms": 2000
+        },
+        {
+          "speaker": "Dictator",
+          "text": "Number two. Shelves. Please stack the spare towels on the wooden shelves. Shelves.",
+          "pause_after_ms": 4000,
+          "repeat_pause_after_ms": 2000
+        },
+        {
+          "speaker": "Dictator",
+          "text": "Number three. Tomatoes. The chef ordered two crates of fresh tomatoes for the soup. Tomatoes.",
+          "pause_after_ms": 4000,
+          "repeat_pause_after_ms": 2000
+        },
+        {
+          "speaker": "Dictator",
+          "text": "Number four. Children. The museum hosts free weekend workshops for local children. Children.",
+          "pause_after_ms": 4000,
+          "repeat_pause_after_ms": 2000
+        },
+        {
+          "speaker": "Dictator",
+          "text": "Number five. Planned. Our team planned the open evening three weeks in advance. Planned.",
+          "pause_after_ms": 4000,
+          "repeat_pause_after_ms": 2000
+        },
+        {
+          "speaker": "Dictator",
+          "text": "Number six. Stopping. The shuttle bus is stopping right outside the main entrance. Stopping.",
+          "pause_after_ms": 4000,
+          "repeat_pause_after_ms": 2000
+        },
+        {
+          "speaker": "Dictator",
+          "text": "Number seven. Decided. Nadia decided to apply for a six-month placement in Dublin. Decided.",
+          "pause_after_ms": 4000,
+          "repeat_pause_after_ms": 2000
+        },
+        {
+          "speaker": "Dictator",
+          "text": "Number eight. Studying. He is studying logistics and transport management at college. Studying.",
+          "pause_after_ms": 4000,
+          "repeat_pause_after_ms": 2000
+        },
+        {
+          "speaker": "Dictator",
+          "text": "Number nine. Schedule. Check the revised shift schedule before Friday afternoon. Schedule.",
+          "pause_after_ms": 4000,
+          "repeat_pause_after_ms": 2000
+        },
+        {
+          "speaker": "Dictator",
+          "text": "Number ten. Receipt. Always keep the paper receipt when you claim travel expenses. Receipt.",
+          "pause_after_ms": 4000,
+          "repeat_pause_after_ms": 2000
+        },
+        {
+          "speaker": "Narrator",
+          "text": "Now listen to Part B. Write each complete sentence carefully, including capital letters and full stops.",
+          "pause_after_ms": 2500,
+          "repeat_pause_after_ms": 1500
+        },
+        {
+          "speaker": "Dictator",
+          "text": "Sentence eleven. The two trainees carried heavy boxes to the reception desk.",
+          "pause_after_ms": 5000,
+          "repeat_pause_after_ms": 2500
+        },
+        {
+          "speaker": "Dictator",
+          "text": "Sentence twelve. We are travelling by train because their bus was delayed.",
+          "pause_after_ms": 5000,
+          "repeat_pause_after_ms": 2500
+        },
+        {
+          "speaker": "Dictator",
+          "text": "Sentence thirteen. She wrote down three addresses and checked the delivery times.",
+          "pause_after_ms": 5000,
+          "repeat_pause_after_ms": 2500
+        },
+        {
+          "speaker": "Dictator",
+          "text": "Sentence fourteen. My colleague is practising her presentation in a quiet room.",
+          "pause_after_ms": 5000,
+          "repeat_pause_after_ms": 2500
+        },
+        {
+          "speaker": "Dictator",
+          "text": "Sentence fifteen. They grabbed their knives and prepared fifty sandwiches before noon.",
+          "pause_after_ms": 5000,
+          "repeat_pause_after_ms": 2500
+        }
+      ]
+    },
+    {
+      "id": "b1_erk_01_audio",
+      "purpose": "practice_erk",
+      "track_type": "practice_listening",
+      "student_self_study": true,
+      "title": "Unit 1 Listening: First Morning at Northbridge Logistics",
+      "audio_filename": "b1_erk_01.mp3",
+      "play_twice": false,
+      "speech_rate": "-2%",
+      "intro_pause_ms": 2500,
+      "intro_text": "Unit one listening practice. You will hear supervisor Claire welcoming a new trainee, Bram, on his first morning at Northbridge Logistics. Read questions one to five before you listen.",
+      "speakers": {
+        "Narrator": "en-GB-LibbyNeural",
+        "Claire": "en-GB-SoniaNeural",
+        "Bram": "en-GB-RyanNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Claire",
+          "text": "Morning, Bram! Welcome to Northbridge Logistics. Did you find us easily from the station?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Bram",
+          "text": "Morning, Claire! Yes, thanks. The footbridge over the ring road saved me ten minutes.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Claire",
+          "text": "Brilliant. Let me cover your first-week basics. Trainees clock in at eight forty-five so you can grab coffee before our daily stand-up at nine fifteen.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Bram",
+          "text": "Got it. Eight forty-five arrival, stand-up at nine fifteen. Do I need a temporary pass today?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Claire",
+          "text": "Your permanent pass is ready already. After this briefing, walk to the west gate reception rather than the main lobby and show your college card.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Bram",
+          "text": "Great, west gate reception. Also, I brought sandwiches today, though is there a canteen here?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Claire",
+          "text": "Yes, a subsidised canteen on the third floor. Hot meals cost four euros fifty, and there is a shared fridge if you bring your own lunch.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Bram",
+          "text": "Handy to know. What tasks will I start with this week?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Claire",
+          "text": "Today is safety training and email setup. Tomorrow afternoon you will shadow Owen while he updates customer delivery records.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Bram",
+          "text": "Sounds great. Should I bring a notebook during the handover?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Claire",
+          "text": "Definitely. Nobody expects you to memorise every warehouse code immediately, and taking notes makes a strong impression.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Bram",
+          "text": "One last thing—who should I contact if I am ill or delayed on the train?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Claire",
+          "text": "Message me on the team phone before eight o'clock, and I will update the shift board.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Bram",
+          "text": "Thanks, Claire. I feel much more relaxed already.",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "b1_erk_02_audio",
+      "purpose": "practice_erk",
+      "track_type": "practice_listening",
+      "student_self_study": true,
+      "title": "Unit 2 Listening: Sorting Out the Flat Budget",
+      "audio_filename": "b1_erk_02.mp3",
+      "play_twice": false,
+      "speech_rate": "-2%",
+      "intro_pause_ms": 2500,
+      "intro_text": "Unit two listening practice. You will hear two student flatmates, Noor and Dylan, reviewing their monthly household expenses. Read questions one to five before you listen.",
+      "speakers": {
+        "Narrator": "en-GB-LibbyNeural",
+        "Noor": "en-IE-EmilyNeural",
+        "Dylan": "en-GB-ThomasNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Noor",
+          "text": "Dylan, can we check this month's flat spreadsheet? Our electricity bill arrived and it is forty euros higher than usual.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Dylan",
+          "text": "Forty euros? We barely used the washing machine more. Why did it jump like that?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Noor",
+          "text": "I checked the smart meter app. Remember that old portable heater we borrowed? We left it running in the hallway overnight for two whole weeks.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Dylan",
+          "text": "Oh no! Let us unplug it right now and stick a reminder by the front door.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Noor",
+          "text": "Good plan. On the bright side, putting thirty-five euros each into the grocery envelope every Monday really stopped us ordering expensive takeaways.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Dylan",
+          "text": "True, and batch cooking lentil curry on Tuesdays lasted two nights. I did spot something embarrassing on my bank statement yesterday, though.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Noor",
+          "text": "Go on, what happened?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Dylan",
+          "text": "I am still paying for three video streaming subscriptions! I have not opened two of them since November, so I am cancelling both tonight.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Noor",
+          "text": "That will save you loads. By the way, do you like the wooden dining table I picked up yesterday?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Dylan",
+          "text": "It looks brand new! Did you buy it online?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Noor",
+          "text": "No, I found it at the neighbourhood thrift warehouse near the canal for twenty-five euros, chairs included.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Dylan",
+          "text": "What a bargain. Since we are saving money now, should we start a shared buffer?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Noor",
+          "text": "Yes! Twenty euros each per month into an emergency repair fund will cover us if the kettle or washing machine breaks.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Dylan",
+          "text": "Deal. I will set up the transfer after dinner.",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "b1_erk_03_audio",
+      "purpose": "practice_erk",
+      "track_type": "practice_listening",
+      "student_self_study": true,
+      "title": "Unit 3 Listening: Campus Podcast on Healthy Phone Habits",
+      "audio_filename": "b1_erk_03.mp3",
+      "play_twice": false,
+      "speech_rate": "-2%",
+      "intro_pause_ms": 2500,
+      "intro_text": "Unit three listening practice. You will hear a campus podcast interview in which host Chloe talks to digital coach Callum about phone habits during exam weeks. Read questions one to five before you listen.",
+      "speakers": {
+        "Narrator": "en-GB-LibbyNeural",
+        "Chloe": "en-CA-ClaraNeural",
+        "Callum": "en-GB-RyanNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Chloe",
+          "text": "Welcome back to Study Pulse! With exams approaching, many students check one message and lose an hour. Today digital coach Callum joins us. Callum, what surprised you in your recent workshop?",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Callum",
+          "text": "Thanks, Chloe. I asked twenty-five vocational students to estimate their daily phone use before opening their screen-time reports. Nearly everyone underestimated their total by almost two hours.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Chloe",
+          "text": "Two hours! Should students delete all social media accounts permanently before exams?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Callum",
+          "text": "Extreme bans rarely last past Sunday. Instead, switch off non-essential notifications and leave your phone in another room during study sessions.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Chloe",
+          "text": "How long should each study block last?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Callum",
+          "text": "Work for forty-five minutes without checking messages, then take a proper ten-minute break to stretch or grab water.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Chloe",
+          "text": "What about bedtime? Most of us use our phone as an alarm clock.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Callum",
+          "text": "That is the biggest trap! Buying a cheap bedside alarm clock lets you charge your phone outside the bedroom, so you stop scrolling through short videos before sleeping.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Chloe",
+          "text": "One trick that helped me was setting my screen to black and white after nine o'clock every evening.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Callum",
+          "text": "Grey-scale mode works wonders! Without bright red badges and glossy colours, video apps look far less tempting.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Chloe",
+          "text": "Any quick tip on staying safe on café Wi-Fi?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Callum",
+          "text": "Use your mobile hotspot for banking or college portals, and always switch on two-step verification.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Chloe",
+          "text": "Simple habits anyone can try tonight. Thanks so much, Callum!",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Callum",
+          "text": "My pleasure, Chloe. Good luck revising!",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "b1_erk_04_audio",
+      "purpose": "practice_erk",
+      "track_type": "practice_listening",
+      "student_self_study": true,
+      "title": "Unit 4 Listening: Opening the Solar Bicycle Hub",
+      "audio_filename": "b1_erk_04.mp3",
+      "play_twice": false,
+      "speech_rate": "-2%",
+      "intro_pause_ms": 2500,
+      "intro_text": "Unit four listening practice. You will hear reporter Owen interviewing city mobility planner Lotte at the opening of a new underground bicycle hub near Central Station. Read questions one to five before you listen.",
+      "speakers": {
+        "Narrator": "en-GB-LibbyNeural",
+        "Owen": "en-AU-WilliamMultilingualNeural",
+        "Lotte": "en-GB-SoniaNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Owen",
+          "text": "Morning, listeners! I am beneath Central Station square at our brand-new solar bicycle hub with mobility planner Lotte Vermeer. Lotte, why build underground?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Lotte",
+          "text": "Morning, Owen! Overflowing bike racks on the square blocked the pavement and slowed emergency vehicles. Moving parking underground frees the square for pedestrians and shade trees.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Owen",
+          "text": "How many bicycles can this facility hold?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Lotte",
+          "text": "Fourteen hundred secure spaces in total, including extra-wide bays on the lower level for family cargo bikes and adaptive cycles, all clearly numbered so you never forget where you parked.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Owen",
+          "text": "I noticed a striking glass canopy over the entrance ramp. How does that fit into the city's sustainability design?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Lotte",
+          "text": "The roof holds sixty solar panels generating electricity for our motion-sensor lighting and forty electric-bike charging lockers.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Owen",
+          "text": "Do commuters have to pay from the first hour?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Lotte",
+          "text": "No, the first twenty-four hours are completely free with a transport card. After that, it costs one euro twenty-five per day, which discourages abandoned bikes.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Owen",
+          "text": "What is that busy counter near the northern exit?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Lotte",
+          "text": "That is our staffed repair desk, open from seven thirty on weekdays. If you get a puncture, drop your bike off before your train and collect it fixed that evening.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Owen",
+          "text": "Are local students involved in running the hub?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Lotte",
+          "text": "Yes, four vocational mechanics trainees work alongside qualified staff here every term.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Owen",
+          "text": "A smart mix of green transport and practical training. Thanks, Lotte!",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Lotte",
+          "text": "Thanks for visiting, Owen. Enjoy a smoother commute!",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "b1_erk_05_audio",
+      "purpose": "practice_erk",
+      "track_type": "practice_listening",
+      "student_self_study": true,
+      "title": "Unit 5 Listening: Staying Healthy on Rotating Shifts",
+      "audio_filename": "b1_erk_05.mp3",
+      "play_twice": false,
+      "speech_rate": "-2%",
+      "intro_pause_ms": 2500,
+      "intro_text": "Unit five listening practice. You will hear a break-room conversation between trainee care assistant Samira and ward nurse Kieran about coping with irregular shifts. Read questions one to five before you listen.",
+      "speakers": {
+        "Narrator": "en-GB-LibbyNeural",
+        "Samira": "en-GB-MaisieNeural",
+        "Kieran": "en-IE-ConnorNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Kieran",
+          "text": "Hey Samira, take a seat. You look shattered today. Rough morning on the ward?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Samira",
+          "text": "The patients were lovely, Kieran, but I am exhausted. I switched from late evening shifts to seven o'clock starts this week and still cannot sleep before midnight.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Kieran",
+          "text": "Classic shift hangover. How much coffee are you drinking to survive the afternoon?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Samira",
+          "text": "Too much, probably—an espresso at eleven and an iced latte at half past three.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Kieran",
+          "text": "That afternoon latte keeps your brain wired at midnight. My rule is zero coffee or energy drinks after two o'clock. Switch to peppermint tea or water instead.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Samira",
+          "text": "Good point. Eating well is hard too. After a late shift, I am too tired to cook, so I skip dinner or grab biscuits.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Kieran",
+          "text": "Every Sunday evening I prep overnight oats and chicken wraps, so balanced meals are ready in the fridge for my next three shifts.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Samira",
+          "text": "Sunday prep sounds realistic. Anything else for tired shoulders mid-shift?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Kieran",
+          "text": "On your fifteen-minute afternoon break, leave this windowless room instead of scrolling on your phone. Step into the courtyard for fresh air and daylight.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Samira",
+          "text": "Even when it is chilly outside?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Kieran",
+          "text": "Especially then! Daylight resets your body clock, and two minutes of shoulder rolls eases tension.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Samira",
+          "text": "I will try the courtyard right now while I have ten minutes left.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Kieran",
+          "text": "Great, and speak up to our team lead early if the roster ever feels overwhelming.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Samira",
+          "text": "Thanks so much, Kieran. Really helpful advice.",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "b1_erk_06_audio",
+      "purpose": "practice_erk",
+      "track_type": "practice_listening",
+      "student_self_study": true,
+      "title": "Unit 6 Listening: Last-Minute Changes for the Charity Dinner",
+      "audio_filename": "b1_erk_06.mp3",
+      "play_twice": false,
+      "speech_rate": "-2%",
+      "intro_pause_ms": 2500,
+      "intro_text": "Unit six listening practice. You will hear a phone call between hotel events coordinator Priya and charity organiser Gareth about changes to Friday's awards dinner. Read questions one to five before you listen.",
+      "speakers": {
+        "Narrator": "en-GB-LibbyNeural",
+        "Priya": "en-GB-SoniaNeural",
+        "Gareth": "en-NZ-MitchellNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Priya",
+          "text": "Harbourview Conference Hotel, events desk, Priya speaking. How may I help?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Gareth",
+          "text": "Hi Priya, Gareth Evans here. I am panicking slightly about our charity dinner this Friday.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Priya",
+          "text": "Do not worry, Gareth. Tell me what has changed and we will sort it out.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Gareth",
+          "text": "Twelve extra guests confirmed late, bringing us from sixty to seventy-two. Also, two of them have a severe nut allergy.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Priya",
+          "text": "Thanks for calling three days ahead. Let me check Friday's floor plan.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Gareth",
+          "text": "Will the Maple Room be too tight for seventy-two people?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Priya",
+          "text": "Yes, it would feel crowded. Luckily, our larger Waterfront Hall is free, so I can move your dinner there at no extra room-hire cost. You only pay for the twelve extra meals.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Gareth",
+          "text": "What a relief! What about the nut allergies? Some venues require five days' notice.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Priya",
+          "text": "Not here. Our head chef will prepare separate nut-free starters and desserts and label both plates clearly for our waiting staff.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Gareth",
+          "text": "Wonderful. I will mark their exact table once you send the floor plan.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Priya",
+          "text": "Also, do your volunteers want early access to set up the projector and banners?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Gareth",
+          "text": "Yes please! What is the earliest time on Friday?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Priya",
+          "text": "From three thirty in the afternoon. Our technician will test the microphones at quarter to four.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Gareth",
+          "text": "You have genuinely saved my week, Priya. Thank you!",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Priya",
+          "text": "You are very welcome. I will email your revised booking summary within the hour.",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "b1_erk_07_audio",
+      "purpose": "practice_erk",
+      "track_type": "practice_listening",
+      "student_self_study": true,
+      "title": "Unit 7 Listening: Rebooking a Missed International Train",
+      "audio_filename": "b1_erk_07.mp3",
+      "play_twice": false,
+      "speech_rate": "-2%",
+      "intro_pause_ms": 2500,
+      "intro_text": "Unit seven listening practice. You will hear student traveller Tessa speaking with international ticket agent Liam after missing a connecting train. Read questions one to five before you listen.",
+      "speakers": {
+        "Narrator": "en-GB-LibbyNeural",
+        "Tessa": "en-AU-NatashaNeural",
+        "Liam": "en-CA-LiamNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Liam",
+          "text": "Good afternoon! International travel desk. How can I help today?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Tessa",
+          "text": "Hi! My earlier regional train was delayed forty minutes by signal repairs, so I missed my direct train to Lyon.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Liam",
+          "text": "Sorry about the disruption. May I see your rail pass and reservation?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Tessa",
+          "text": "Here they are. Please tell me I do not need to buy a brand-new full-price ticket!",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Liam",
+          "text": "Not at all. Because the network caused the delay, I will stamp a delay confirmation so your pass covers the next route free of charge.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Tessa",
+          "text": "Phew! Is there another direct service to Lyon today?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Liam",
+          "text": "The next direct train is full, but I can route you via Brussels with a short transfer. You will still reach Lyon before eight o'clock.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Tessa",
+          "text": "That works fine. Do I need a new seat reservation from Brussels?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Liam",
+          "text": "Yes, there is a nine-euro reservation fee, and I booked you a window seat in the quiet coach.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Tessa",
+          "text": "Nine euros is completely fair, and a quiet window seat sounds lovely after such a stressful morning. When does the Brussels train leave, and which platform should I head to?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Liam",
+          "text": "It leaves in thirty-five minutes from platform eleven, so you have plenty of time to grab a hot drink or sandwich in the main concourse before boarding.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Tessa",
+          "text": "Great! Is there anything special I need to show the ticket inspector on board?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Liam",
+          "text": "Just keep this stamped delay confirmation ready alongside your digital rail pass and your new paper seat ticket, and you will sail straight through.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Tessa",
+          "text": "Thank you for sorting that out so calmly!",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "b1_erk_08_audio",
+      "purpose": "practice_erk",
+      "track_type": "practice_listening",
+      "student_self_study": true,
+      "title": "Unit 8 Listening: Careers Fair Chat with a Smart-Building Electrician",
+      "audio_filename": "b1_erk_08.mp3",
+      "play_twice": false,
+      "speech_rate": "-2%",
+      "intro_pause_ms": 2500,
+      "intro_text": "Unit eight listening practice. You will hear student reporter Anouk interviewing Declan, a smart-building electrician, at a regional vocational careers fair. Read questions one to five before you listen.",
+      "speakers": {
+        "Narrator": "en-GB-LibbyNeural",
+        "Anouk": "en-NZ-MollyNeural",
+        "Declan": "en-IE-ConnorNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Anouk",
+          "text": "Hi Declan! Thanks for joining our college careers channel. What does a typical week look like for you?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Declan",
+          "text": "Happy to help! Our firm upgrades older terraced houses into low-energy homes. Most days I fit heat pumps, battery storage units, and solar panels.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Anouk",
+          "text": "Very modern work. How did you get into electrical engineering?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Declan",
+          "text": "Through a two-year work-study apprenticeship straight after school. I spent four days a week on site and one day in college learning wiring theory.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Anouk",
+          "text": "I see a rugged tablet on your belt. Have digital tools replaced hand tools completely?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Declan",
+          "text": "Not at all! You still need solid hands-on wiring and safety skills every day. The tablet simply helps run diagnostics and send inspection reports faster.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Anouk",
+          "text": "What skill surprises new apprentices most?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Declan",
+          "text": "Communication! Many expect silent work behind fuse boxes, yet half the job is explaining technical options clearly to homeowners in plain language.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Anouk",
+          "text": "Do you use English regularly on site?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Declan",
+          "text": "Constantly. Inverter manuals, diagnostic alerts, and manufacturer training videos are nearly all written in English, and we regularly collaborate with international technicians on larger commercial projects.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Anouk",
+          "text": "What practical advice would you give vocational students who enjoy hands-on work but are still unsure which technical speciality to pick?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Declan",
+          "text": "Visit local open workshops and ask to shadow a qualified professional for one full day before choosing. Experiencing a real work site tells you far more than reading glossy brochures.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Anouk",
+          "text": "Brilliant advice, Declan. Thanks for sharing!",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Declan",
+          "text": "Anytime, Anouk. Best of luck to everyone!",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "b1_erk_09_audio",
+      "purpose": "practice_erk",
+      "track_type": "practice_listening",
+      "student_self_study": true,
+      "title": "Unit 9 Listening: Planning the Community Radio Episode",
+      "audio_filename": "b1_erk_09.mp3",
+      "play_twice": false,
+      "speech_rate": "-2%",
+      "intro_pause_ms": 2500,
+      "intro_text": "Unit nine listening practice. You will hear volunteer radio coordinator Megan and media student Luca planning next week's neighbourhood podcast episode. Read questions one to five before you listen.",
+      "speakers": {
+        "Narrator": "en-GB-LibbyNeural",
+        "Megan": "en-US-JennyNeural",
+        "Luca": "en-GB-RyanNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Megan",
+          "text": "Morning, Luca! Thanks for sending the rough cut of Thursday's podcast. I really enjoyed the topic.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Luca",
+          "text": "Thanks, Megan! The teenagers restoring that abandoned riverside allotment garden had amazing energy. They already built six vegetable beds for local families.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Megan",
+          "text": "Uplifting story! One quick technical fix, though: could you re-record the opening interview with the garden coordinator?",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Luca",
+          "text": "Was my microphone too quiet?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Megan",
+          "text": "Your voice was clear, but wind noise near the bridge made the gardener hard to hear. Try recording inside the tool shed tomorrow.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Luca",
+          "text": "Will do! I also added a note that the new community kitchen opens on the fifteenth of May.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Megan",
+          "text": "Wait—did you confirm that date with the town hall?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Luca",
+          "text": "I saw it in a local social media group with loads of likes, so I assumed it was official.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Megan",
+          "text": "Never broadcast a rumour from one post! Always confirm facts with two reliable sources first—check the municipal calendar and call the manager.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Luca",
+          "text": "Fair point, I will check both today. How long should the finished episode run?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Megan",
+          "text": "Aim for exactly eighteen minutes so it fits neatly into our twenty-minute evening radio slot alongside the local weather forecast and two community notices.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Luca",
+          "text": "Speaking of notices, should I remind listeners how and when to send in their own local event announcements?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Megan",
+          "text": "Yes, please! Tell them to submit announcements through our station website before Wednesday at noon so our volunteer editors have time to check every detail.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Luca",
+          "text": "Got it. I will upload the revised file tomorrow afternoon.",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "b1_erk_10_audio",
+      "purpose": "practice_erk",
+      "track_type": "practice_listening",
+      "student_self_study": true,
+      "title": "Unit 10 Listening: End-of-Year Progress Check-In",
+      "audio_filename": "b1_erk_10.mp3",
+      "play_twice": false,
+      "speech_rate": "-2%",
+      "intro_pause_ms": 2500,
+      "intro_text": "Unit ten listening practice. You will hear an end-of-year check-in between English coach Sophie and student Ravi before his final B one exam. Read questions one to five before you listen.",
+      "speakers": {
+        "Narrator": "en-GB-LibbyNeural",
+        "Sophie": "en-US-AvaNeural",
+        "Ravi": "en-GB-ThomasNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Sophie",
+          "text": "Come in, Ravi! You finished every B one module right on schedule. How are you feeling before next week's final exam?",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Ravi",
+          "text": "Much more confident than in September, Sophie! Back then fast speakers made me freeze, whereas now listening is definitely the skill that improved most.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Sophie",
+          "text": "I saw that in class—you followed Irish and Australian accents smoothly. What helped most?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Ravi",
+          "text": "Listening to ten-minute English podcasts on the train every morning. And for speaking, recording ninety-second voice notes summarising articles stopped me hesitating.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Sophie",
+          "text": "Clever routine! Is any exam part still making you nervous?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Ravi",
+          "text": "The forty-minute writing task. I sometimes start writing straight away and end up with messy paragraphs.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Sophie",
+          "text": "Easy fix: never memorise a whole essay beforehand. Instead, spend five minutes sketching a four-bullet plan, write for thirty minutes, and leave five minutes to check tenses and spelling.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Ravi",
+          "text": "Five planning, thirty writing, five checking. That takes the pressure right off.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Sophie",
+          "text": "Exactly! And remember the pass rule: seventy percent average across all four skills, with no skill below forty percent.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Ravi",
+          "text": "I kept that pinned to my folder all year.",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Sophie",
+          "text": "What is your goal once you pass B one?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Ravi",
+          "text": "Moving up to the B two Mastery group next term and applying for an international internship in Ireland.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Sophie",
+          "text": "With your steady habits, you are completely ready. Keep it up!",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Ravi",
+          "text": "Thanks for all your feedback this year, Sophie.",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "b1_final_l1",
+      "purpose": "final_exam",
+      "track_type": "exam_listening",
+      "student_self_study": false,
+      "title": "Final Listening Exam B1 — Part 1: Organising the Regional Skills Fair",
+      "audio_filename": "b1_final_l1.mp3",
+      "play_twice": true,
+      "speech_rate": "-2%",
+      "intro_pause_ms": 3500,
+      "intro_text": "Final Listening Exam B one, Part One. You will hear two event coordinators, Hannah and Marcus, discussing final arrangements for the Regional Skills Fair. First, read questions one to five carefully.",
+      "speakers": {
+        "Narrator": "en-GB-LibbyNeural",
+        "Hannah": "en-GB-SoniaNeural",
+        "Marcus": "en-AU-WilliamMultilingualNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Hannah",
+          "text": "Hi Marcus! Only six days until the Regional Skills Fair, so let us check every detail.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Marcus",
+          "text": "Morning, Hannah! Did every college receive the venue update?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Hannah",
+          "text": "Yes. Because of emergency roof repairs at the Riverside Sports Hall, we moved the fair to the Central Innovation Pavilion, and all fifteen colleges confirmed.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Marcus",
+          "text": "Great, the pavilion has better daylight anyway. What are Thursday's opening hours?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Hannah",
+          "text": "Employers can set up from eight o'clock, doors open to visiting students at half past nine, and we close at four o'clock.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Marcus",
+          "text": "And how many employers confirmed this year? We had thirty stands last year.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Hannah",
+          "text": "Forty-two confirmed stands across healthcare, green technology, logistics, and hospitality—we even opened the upstairs gallery.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Marcus",
+          "text": "Forty-two companies is brilliant. Remind me—do visiting students pay an entry fee?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Hannah",
+          "text": "Entry is completely free for all students and teachers, though everyone must register online by Wednesday afternoon so our welcome desk can print personal name badges and workshop passes in advance.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Marcus",
+          "text": "Earlier this month our biggest headache was coach parking right outside the pavilion. Did the city transport office approve our alternative plan?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Hannah",
+          "text": "They did! Instead of squeezing twenty school coaches onto a narrow street, a free electric shuttle bus will run every fifteen minutes straight from Central Station to the pavilion entrance.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Marcus",
+          "text": "That solves the traffic congestion completely. What about catering and floor volunteers on the day?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Hannah",
+          "text": "Eighteen hospitality students are running the lunch counter. Volunteers receive free sandwiches and fruit, while visitors can buy five-euro meal vouchers. Plus, our headline panel starts at one o'clock with three former apprentices who launched their own firms.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Marcus",
+          "text": "Brilliantly organised, Hannah. Let us test the sound system on Wednesday morning.",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "b1_final_l2",
+      "purpose": "final_exam",
+      "track_type": "exam_listening",
+      "student_self_study": false,
+      "title": "Final Listening Exam B1 — Part 2: Podcast Interview — Starting a Circular Bike Workshop",
+      "audio_filename": "b1_final_l2.mp3",
+      "play_twice": true,
+      "speech_rate": "-2%",
+      "intro_pause_ms": 3500,
+      "intro_text": "Final Listening Exam B one, Part Two. You will hear a podcast interview in which host Yasmin talks to Theo, the young founder of a circular bicycle and cargo-bike workshop. First, read questions six to ten carefully.",
+      "speakers": {
+        "Narrator": "en-GB-LibbyNeural",
+        "Yasmin": "en-US-AriaNeural",
+        "Theo": "en-GB-RyanNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Yasmin",
+          "text": "Welcome to Future Makers! Today I am speaking with Theo van Dijk, founder of ReCycle Hub, a refurbished e-bike and cargo-bike workshop. Theo, how did it begin?",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Theo",
+          "text": "Thanks, Yasmin! It started three years ago inside a rented railway arch. I noticed dozens of abandoned bicycles with minor brake or chain faults being scrapped by the city depot, and thought we could rebuild them.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Yasmin",
+          "text": "Smart idea. What is your workshop schedule nowadays?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Theo",
+          "text": "We open Tuesday to Saturday from ten o'clock to six o'clock. We close Sundays and Mondays to collect donated frames and sort spare parts.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Yasmin",
+          "text": "I heard you partner with local vocational colleges too?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Theo",
+          "text": "Yes, each term we train six vocational apprentices alongside our three mechanics in wheel building, e-bike battery diagnostics, and customer advice.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Yasmin",
+          "text": "You offer monthly subscriptions instead of just sales. What do those cost?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Theo",
+          "text": "A refurbished city bike is twenty-two euros a month, and an electric cargo bike costs sixty-five euros a month, including free repairs and theft locks.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Yasmin",
+          "text": "What environmental impact have you achieved so far?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Theo",
+          "text": "Last year we rescued four hundred and eighty bikes from scrap metal, reusing roughly eighty percent of the original steel frames and wheels.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Yasmin",
+          "text": "What proved harder than you expected?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Theo",
+          "text": "Sourcing safe recycled battery cells for electric bikes took longer than planned. Safety always comes first, so we partnered with a certified testing lab in Eindhoven to inspect every single pack.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Yasmin",
+          "text": "And looking ahead, what is your biggest goal for next year?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Theo",
+          "text": "Next spring we plan to launch a mobile electric repair van that visits regional college campuses twice a month to offer students quick, affordable safety tune-ups.",
+          "pause_after_ms": 500
+        }
+      ]
+    }
+  ]
+}
