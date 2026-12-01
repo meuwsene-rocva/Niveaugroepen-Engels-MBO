@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Level Package Schema (A2, B1, B2, C1)",
+  "type": "object",
+  "required": ["level_id", "cefr_code", "title", "modules", "vocabulary_units", "grammar_units", "book_assignments", "final_test", "rubrics"],
+  "properties": {
+    "level_id": { "type": "string", "enum": ["a2", "b1", "b2", "c1"] },
+    "cefr_code": { "type": "string", "enum": ["A2", "B1", "B2", "C1"] },
+    "title": { "type": "string" },
+    "modules": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "period", "weeks", "lessons"],
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string" },
+          "period": { "type": "integer" },
+          "weeks": { "type": "integer" },
+          "lessons": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    },
+    "vocabulary_units": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "part", "unit_number", "theme", "words", "exercises"],
+        "properties": {
+          "id": { "type": "string" },
+          "part": { "type": "string" },
+          "unit_number": { "type": "integer" },
+          "theme": { "type": "string" },
+          "words": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["word", "pos", "definition_en", "translation_nl", "example"]
+            }
+          },
+          "exercises": { "type": "array" }
+        }
+      }
+    },
+    "grammar_units": { "type": "array" },
+    "book_assignments": { "type": "array" },
+    "final_test": { "type": "object" },
+    "rubrics": { "type": "array" }
+  }
+}

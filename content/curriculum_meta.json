@@ -1,0 +1,486 @@
+{
+  "package": {
+    "title": "Engels op Niveau",
+    "subtitle": "MBO Niveaugroepenpakket (ERK A2, B1, B2 & C1)",
+    "version": "1.0.0",
+    "license_content": "CC BY-SA 4.0",
+    "license_code": "MIT",
+    "target_audience": "MBO-breed generiek (niveau 2, 3, 4, keuzedelen & tweetalig mbo)"
+  },
+  "rules": {
+    "portfolio_pass_pct": 70,
+    "min_weeks_on_level": 10,
+    "max_test_attempts": 4,
+    "final_test_avg_pass_pct": 70,
+    "final_test_min_skill_pct": 40,
+    "placement": {
+      "duration_weeks": 4,
+      "skills": ["reading", "listening", "writing", "speaking"],
+      "thresholds": {
+        "promote_min_pct": 70,
+        "keep_min_pct": 50,
+        "demote_below_pct": 50
+      },
+      "tracks": [
+        {
+          "id": "regulier_b1",
+          "name": "Track Regulier (Meting op B1)",
+          "target_group": "MBO niveau 2, 3 en regulier niveau 4",
+          "test_level": "B1",
+          "outcomes": {
+            "promote": "B2",
+            "keep": "B1",
+            "demote": "A2"
+          }
+        },
+        {
+          "id": "hoog_b2",
+          "name": "Track Hoog / Tweetalig (Meting op B2)",
+          "target_group": "Tweetalig mbo, internationale opleidingen en sterke B1+-instromers",
+          "test_level": "B2",
+          "outcomes": {
+            "promote": "C1",
+            "keep": "B2",
+            "demote": "B1"
+          }
+        }
+      ]
+    }
+  },
+  "mbo_exam_requirements": [
+    {
+      "programme": "MBO Niveau 2 (Basisberoepsopleiding)",
+      "generic_exams": "Geen wettelijke generieke eis voor Engels (optioneel via keuzedeel).",
+      "vocational_exams": "Alleen indien voorgeschreven in het kwalificatiedossier (vaak A1/A2)."
+    },
+    {
+      "programme": "MBO Niveau 3 (Vakopleiding)",
+      "generic_exams": "Geen wettelijke generieke eis voor Engels (optioneel via keuzedeel, bijv. K0802 Engels A2/B1).",
+      "vocational_exams": "Afhankelijk van kwalificatiedossier (bijv. A2 of B1 op beroepsgerichte vaardigheden)."
+    },
+    {
+      "programme": "MBO Niveau 4 (Middenkaderopleiding)",
+      "generic_exams": "Verplicht generiek examen (WEB): B1 Lezen & Luisteren (Centraal Examen); A2 Spreken, Gesprekken voeren & Schrijven (Instellingsexamen).",
+      "vocational_exams": "Afhankelijk van kwalificatiedossier (vaak hogere beroepsspecifieke eisen, bijv. alles op B1)."
+    },
+    {
+      "programme": "MBO Niveau 4 — Tweetalig / Internationaal",
+      "generic_exams": "Generiek mbo-4 verplicht; veel tweetalige opleidingen hanteren daarnaast B2 op alle vijf vaardigheden (of extern certificaat zoals Cambridge/Anglia).",
+      "vocational_exams": "Beroepsspecifieke examens (minimaal B1, vaak B2 in het Engels afgenomen)."
+    }
+  ],
+  "levels": [
+    {
+      "id": "a2",
+      "code": "A2",
+      "name": "Starters",
+      "progression_label": "A2 → B1",
+      "color": "#D97706",
+      "accent_bg": "#FEF3C7",
+      "instruction_language": "Tweetalig (Nederlands & Engels): instructie in het Engels met directe Nederlandse ondersteuning; studenten proberen vragen/antwoorden in het Engels te stellen.",
+      "lesson_structure": {
+        "total_minutes": 90,
+        "plenary_minutes": 50,
+        "independent_minutes": 40
+      },
+      "cefr_global": "Kan zinnen en regelmatig voorkomende uitdrukkingen begrijpen die verband hebben met zaken van direct belang (persoonsgegevens, familie, winkelen, directe omgeving, werk). Kan communiceren in simpele, alledaagse taken en in eenvoudige bewoordingen aspecten van de eigen achtergrond en omgeving beschrijven.",
+      "portfolio_items": [
+        {
+          "id": "a2_introducing",
+          "title": "Introducing for Starters (Hey, this is me!)",
+          "category": "basis",
+          "assessment_type": "speaking_rubric",
+          "pass_pct": 70,
+          "ai_proof": "Live mondelinge presentatie met visuele ondersteuning."
+        },
+        {
+          "id": "a2_numbers",
+          "title": "Numbers for Starters (0–100)",
+          "category": "basis",
+          "assessment_type": "speaking_writing_test",
+          "pass_pct": 70,
+          "ai_proof": "Mondelinge tel- en speloefening + korte klassikale schrijfcheck."
+        },
+        {
+          "id": "a2_spelling",
+          "title": "Spelling for Starters (Alphabet & Names)",
+          "category": "basis",
+          "assessment_type": "speaking_rubric",
+          "pass_pct": 70,
+          "ai_proof": "Live mondelinge speltoets met aangereikte namen en woorden."
+        },
+        {
+          "id": "a2_timetelling",
+          "title": "What's the Time? (Time-telling)",
+          "category": "basis",
+          "assessment_type": "speaking_rubric",
+          "pass_pct": 70,
+          "ai_proof": "Live mondelinge tijdtoets (12/24u, analoog/digitaal, kwartieren)."
+        },
+        {
+          "id": "a2_vocab",
+          "title": "Vocabulary for Starters (P1, P2 & P3)",
+          "category": "vocabulary",
+          "assessment_type": "multi_test",
+          "required_units": 15,
+          "required_tests_passed": 2,
+          "total_tests": 3,
+          "pass_pct": 70,
+          "ai_proof": "Klassikale / afgeschermde digitale woordenschattoets."
+        },
+        {
+          "id": "a2_grammar",
+          "title": "Grammar for Starters (Part 1 & Part 2)",
+          "category": "grammar",
+          "assessment_type": "checklist_and_test",
+          "topics": [
+            "Indefinite & Definite Articles (a/an/the)",
+            "Too, to & two",
+            "They're, there & their",
+            "Adverbs of Time",
+            "Prepositions of Time",
+            "Prepositions of Place",
+            "Nouns: Countable & Uncountable",
+            "Basic Verbs (to be, to have, present simple basics)"
+          ],
+          "pass_pct": 70,
+          "ai_proof": "Gecontroleerde grammatica-eindtoets zonder hulpmiddelen."
+        },
+        {
+          "id": "a2_skills",
+          "title": "ERK Vaardigheidstraining A2 (8 units)",
+          "category": "skills",
+          "assessment_type": "unit_completion",
+          "required_units": 8,
+          "pass_pct": 70,
+          "ai_proof": "Oefenopdrachten in de les met procescheck."
+        },
+        {
+          "id": "a2_book1",
+          "title": "Boekopdracht A2 (1 boek naar keuze op A2-niveau)",
+          "category": "reading_book",
+          "assessment_type": "in_class_book_check",
+          "pass_pct": 70,
+          "ai_proof": "Klassikale open-vragen leescheck zonder telefoon + kort 1-op-1 boekgesprek (3 min)."
+        }
+      ],
+      "final_test_skills": [
+        {"id": "reading", "name": "Lezen A2", "format": "Leestoets (meerkeuze & open vragen)"},
+        {"id": "listening", "name": "Luisteren A2", "format": "Luistertoets met eigen MP3-fragmenten"},
+        {"id": "speaking", "name": "Spreken A2", "format": "Korte presentatie over jezelf + 3 vragen"},
+        {"id": "writing", "name": "Schrijven A2", "format": "Informele schrijftoets in de les (60–80 woorden)"}
+      ]
+    },
+    {
+      "id": "b1",
+      "code": "B1",
+      "name": "Apprentice",
+      "progression_label": "B1 → B2",
+      "color": "#15803D",
+      "accent_bg": "#DCFCE7",
+      "instruction_language": "Grotendeels Engels met Nederlandse ondersteuning bij complexe grammatica: studenten stellen vragen in het Engels en antwoorden zoveel mogelijk in het Engels.",
+      "lesson_structure": {
+        "total_minutes": 90,
+        "plenary_minutes": 40,
+        "independent_minutes": 50
+      },
+      "cefr_global": "Kan de belangrijkste punten begrijpen uit duidelijke standaardteksten over vertrouwde zaken op werk, school en in vrije tijd. Kan zich redden in de meeste reissituaties, eenvoudige lopende teksten schrijven over vertrouwde onderwerpen en kort redenen en verklaringen geven voor meningen en plannen.",
+      "portfolio_items": [
+        {
+          "id": "b1_spelling",
+          "title": "Spelling Apprentice",
+          "category": "basis",
+          "assessment_type": "dictation_and_speaking",
+          "pass_pct": 70,
+          "ai_proof": "Klassikaal woord- en zinnendictee met MP3-audio + korte mondelinge spelcheck."
+        },
+        {
+          "id": "b1_informal_writing",
+          "title": "Informal Writing (4 lessen + eindtoets)",
+          "category": "writing",
+          "assessment_type": "writing_rubric",
+          "lessons": 4,
+          "pass_pct": 70,
+          "ai_proof": "Afsluitende informele brief/e-mail geschreven onder toezicht in de les zonder AI."
+        },
+        {
+          "id": "b1_vocab",
+          "title": "Vocabulary Apprentice (P1, P2 & P3)",
+          "category": "vocabulary",
+          "assessment_type": "multi_test",
+          "required_units": 15,
+          "required_tests_passed": 2,
+          "total_tests": 3,
+          "pass_pct": 70,
+          "ai_proof": "Afgeschermde digitale of schriftelijke toets (aanvraagbaar na 10 weken)."
+        },
+        {
+          "id": "b1_grammar",
+          "title": "Grammar Apprentice (Part 1 & Part 2)",
+          "category": "grammar",
+          "assessment_type": "checklist_and_test",
+          "topics": [
+            "Present Simple",
+            "Present Continuous",
+            "Present Simple vs. Present Continuous",
+            "Adjectives (Comparative & Superlative)",
+            "Past Simple",
+            "Past Continuous",
+            "Past Simple vs. Past Continuous",
+            "Adverbs"
+          ],
+          "pass_pct": 70,
+          "ai_proof": "Gecontroleerde grammatica-eindtoets (aanvraagbaar zodra opdrachten zijn afgerond)."
+        },
+        {
+          "id": "b1_skills",
+          "title": "ERK Vaardigheidstraining B1 (10 units)",
+          "category": "skills",
+          "assessment_type": "unit_completion",
+          "required_units": 10,
+          "pass_pct": 70,
+          "ai_proof": "Zelfstandige en klassikale vaardigheidstraining ter voorbereiding op B1-eindtoetsen."
+        },
+        {
+          "id": "b1_book1",
+          "title": "Boekopdracht 1 (B1-boek naar keuze — Klassikale leescheck)",
+          "category": "reading_book",
+          "assessment_type": "in_class_book_test",
+          "pass_pct": 70,
+          "ai_proof": "Schriftelijke open-vragen boektoets in de les (zonder telefoon/AI, met eigen leesnotities op papier)."
+        },
+        {
+          "id": "b1_book2",
+          "title": "Boekopdracht 2 (B1-boek naar keuze — Gestructureerd interview)",
+          "category": "reading_book",
+          "assessment_type": "interview_rubric",
+          "pass_pct": 70,
+          "ai_proof": "Live boekinterview (duo of met docent) met onverwachte verdiepingsvragen."
+        }
+      ],
+      "final_test_skills": [
+        {"id": "reading", "name": "Lezen B1", "format": "Leestoets op B1-niveau"},
+        {"id": "listening", "name": "Luisteren B1", "format": "Luistertoets met eigen MP3-fragmenten"},
+        {"id": "speaking", "name": "Spreken B1", "format": "Presentatie over interessegebied + vragen"},
+        {"id": "writing", "name": "Schrijven B1", "format": "Informele/semi-formele schrijftoets in de les (120–160 woorden)"}
+      ]
+    },
+    {
+      "id": "b2",
+      "code": "B2",
+      "name": "Mastery",
+      "progression_label": "B2 → C1",
+      "color": "#1D4ED8",
+      "accent_bg": "#DBEAFE",
+      "instruction_language": "Volledig Engels: docent en studenten communiceren tijdens de gehele les uitsluitend in het Engels.",
+      "lesson_structure": {
+        "total_minutes": 90,
+        "plenary_minutes": 50,
+        "independent_minutes": 40
+      },
+      "cefr_global": "Kan de hoofdgedachte van een ingewikkelde tekst begrijpen over concrete en abstracte onderwerpen. Kan vloeiend en spontaan communiceren, duidelijke en gedetailleerde teksten schrijven over uiteenlopende onderwerpen en een standpunt over een actuele kwestie met voor- en nadelen uiteenzetten.",
+      "portfolio_items": [
+        {
+          "id": "b2_pechakucha",
+          "title": "Pecha Kucha Presentation (20×20s)",
+          "category": "speaking",
+          "assessment_type": "script_and_live_rubric",
+          "weights": {"preparation_script_pct": 20, "live_execution_pct": 80},
+          "pass_pct": 70,
+          "ai_proof": "Live getimede presentatie (20 slides × 20 seconden, alleen beeld) + korte Q&A."
+        },
+        {
+          "id": "b2_formal_writing",
+          "title": "Formal Writing (3 lessen + eindtoets)",
+          "category": "writing",
+          "assessment_type": "writing_rubric",
+          "lessons": 3,
+          "pass_pct": 70,
+          "ai_proof": "Formele schrijftoets (klacht, advies of zakelijke brief) onder toezicht in de les."
+        },
+        {
+          "id": "b2_vocab",
+          "title": "Vocabulary Mastery (Units 1–5 & Units 6–10)",
+          "category": "vocabulary",
+          "assessment_type": "multi_test",
+          "required_units": 10,
+          "required_tests_passed": 2,
+          "total_tests": 2,
+          "pass_pct": 70,
+          "ai_proof": "Twee gecontroleerde woordenschattoetsen (Unit 1–5 en Unit 6–10)."
+        },
+        {
+          "id": "b2_grammar_p1",
+          "title": "Grammar Mastery P1 (Perfect Tenses)",
+          "category": "grammar",
+          "assessment_type": "checklist_and_test",
+          "topics": [
+            "Present Perfect Simple",
+            "Present Perfect Continuous",
+            "Present Perfect vs. Past Simple",
+            "Past Perfect Simple",
+            "Past Perfect Continuous"
+          ],
+          "pass_pct": 70,
+          "ai_proof": "Afsluitende toets over alle vijf Perfect-tijden na module van 5 weken."
+        },
+        {
+          "id": "b2_grammar_p2",
+          "title": "Grammar Mastery P2 (5 deeltoetsen)",
+          "category": "grammar",
+          "assessment_type": "five_micro_tests",
+          "topics": [
+            "Prefixes and Suffixes (Affixes)",
+            "Will and Going to (for Predictions)",
+            "1st, 2nd & 3rd Conditionals",
+            "Direct and Reported Speech",
+            "Passive vs. Active Sentences"
+          ],
+          "pass_pct": 70,
+          "ai_proof": "Vijf korte eind-van-de-les toetsen (alle vijf ≥70%)."
+        },
+        {
+          "id": "b2_skills",
+          "title": "ERK Vaardigheidstraining B2 (10 units + 2 deeltoetsen)",
+          "category": "skills",
+          "assessment_type": "two_module_tests",
+          "required_units": 10,
+          "pass_pct": 70,
+          "ai_proof": "Twee gecontroleerde deeltoetsen (Units 1–5 en Units 6–10)."
+        },
+        {
+          "id": "b2_book1",
+          "title": "Boekopdracht 1 (B2-boek naar keuze — Analytische boektoets)",
+          "category": "reading_book",
+          "assessment_type": "in_class_book_test",
+          "pass_pct": 70,
+          "ai_proof": "Klassikale analytische boektoets zonder AI (o.a. thema, personages, citaatduiding)."
+        },
+        {
+          "id": "b2_book2",
+          "title": "Boekopdracht 2 (B2-boek naar keuze — Diepte-interview)",
+          "category": "reading_book",
+          "assessment_type": "interview_rubric",
+          "weights": {"preparation_questions_pct": 50, "live_interview_pct": 50},
+          "pass_pct": 70,
+          "ai_proof": "Eigen vragenset + live diepte-interview met spontane doorvragen."
+        }
+      ],
+      "final_test_skills": [
+        {"id": "reading", "name": "Lezen B2", "format": "Verdiepende leestoets (hoofdgedachte, toon, impliciet)"},
+        {"id": "listening", "name": "Luisteren B2", "format": "Luistertoets met eigen MP3-fragmenten"},
+        {"id": "speaking", "name": "Spreken B2", "format": "Stelling verdedigen & kritisch nagesprek"},
+        {"id": "writing", "name": "Schrijven B2", "format": "Formele opinie-/adviestekst in de les (180–230 woorden)"}
+      ]
+    },
+    {
+      "id": "c1",
+      "code": "C1",
+      "name": "Perfectionist",
+      "progression_label": "C1 → C2",
+      "color": "#6D28D9",
+      "accent_bg": "#EDE9FE",
+      "instruction_language": "Volledig academisch/professioneel Engels — zowel tijdens als rondom de les (immersie-omgeving).",
+      "lesson_structure": {
+        "total_minutes": 135,
+        "plenary_minutes": 50,
+        "independent_minutes": 85
+      },
+      "cefr_global": "Kan een uitgebreid scala van veeleisende, lange teksten begrijpen en impliciete betekenis herkennen. Kan zich vloeiend en spontaan uitdrukken voor sociale, academische en beroepsmatige doeleinden en duidelijke, goed gestructureerde teksten over complexe onderwerpen produceren.",
+      "portfolio_items": [
+        {
+          "id": "c1_academic_writing_1",
+          "title": "Academic Writing I: Essay & Cohesive Devices (4 lessen + eindessay)",
+          "category": "writing",
+          "assessment_type": "writing_rubric",
+          "lessons": 4,
+          "pass_pct": 70,
+          "ai_proof": "Procesportfolio (4 oefenopdrachten) + afsluitend essay geschreven onder toezicht."
+        },
+        {
+          "id": "c1_academic_writing_2",
+          "title": "Academic Writing II: Opinion & Newspaper Article (4 lessen + eindopdracht)",
+          "category": "writing",
+          "assessment_type": "writing_rubric",
+          "lessons": 4,
+          "pass_pct": 70,
+          "ai_proof": "Afsluitend opinie-/krantenartikel geschreven in gecontroleerde lesomgeving."
+        },
+        {
+          "id": "c1_collocations",
+          "title": "Collocations B2 & C1 (2×4 lessen + 2 eindtoetsen)",
+          "category": "vocabulary",
+          "assessment_type": "multi_test",
+          "required_tests_passed": 2,
+          "total_tests": 2,
+          "pass_pct": 70,
+          "ai_proof": "Twee gecontroleerde collocationstoetsen (B2-basis & C1-verdieping)."
+        },
+        {
+          "id": "c1_vocab",
+          "title": "Vocabulary Perfectionist (Academic Track A & B — 10 units)",
+          "category": "vocabulary",
+          "assessment_type": "multi_test",
+          "required_units": 10,
+          "required_tests_passed": 2,
+          "total_tests": 2,
+          "pass_pct": 70,
+          "ai_proof": "Twee gecontroleerde academische woordenschattoetsen (≥70%)."
+        },
+        {
+          "id": "c1_grammar",
+          "title": "Grammar Perfectionist",
+          "category": "grammar",
+          "assessment_type": "checklist_and_test",
+          "topics": [
+            "Future Tenses (Revision & Nuance)",
+            "Conditional Sentences (0–3 & Inversion)",
+            "Mixed Conditionals",
+            "Passive vs. Active & Impersonal Passive"
+          ],
+          "pass_pct": 70,
+          "ai_proof": "Afsluitende C1-grammaticatoets zonder hulpmiddelen."
+        },
+        {
+          "id": "c1_skills",
+          "title": "ERK Vaardigheidstraining C1 (14 units + 3 deeltoetsen)",
+          "category": "skills",
+          "assessment_type": "three_module_tests",
+          "required_units": 14,
+          "pass_pct": 70,
+          "ai_proof": "Drie gecontroleerde deeltoetsen (Units 1–4, 5–9 en 10–14, elk ≥70%)."
+        },
+        {
+          "id": "c1_tedxtalk",
+          "title": "TEDxTalk Presentation (12 minutes)",
+          "category": "speaking",
+          "assessment_type": "speaking_rubric",
+          "pass_pct": 70,
+          "ai_proof": "Live voordracht van exact 12 minuten (±30 sec) zonder voorlezen + kritische Q&A."
+        },
+        {
+          "id": "c1_book1",
+          "title": "Book Assignment 1 (C1 Non-fiction/Literature — Written Analysis + Defence)",
+          "category": "reading_book",
+          "assessment_type": "written_plus_oral_defence",
+          "pass_pct": 70,
+          "ai_proof": "Analytisch verslag aangevuld met een verplichte mondelinge verdediging van 5 min."
+        },
+        {
+          "id": "c1_book2",
+          "title": "Book Assignment 2 (C1 Non-fiction/Literature — Critical Presentation)",
+          "category": "reading_book",
+          "assessment_type": "speaking_rubric",
+          "pass_pct": 70,
+          "ai_proof": "Live kritische boekpresentatie + nagesprek op C1-niveau."
+        }
+      ],
+      "final_test_skills": [
+        {"id": "reading", "name": "Reading C1", "format": "Complex academic & editorial texts (implicit meaning)"},
+        {"id": "listening", "name": "Listening C1", "format": "Extended lecture & panel debate (eigen MP3)"},
+        {"id": "speaking", "name": "Speaking C1", "format": "Complex topic presentation & nuanced debate"},
+        {"id": "writing", "name": "Writing C1", "format": "Structured academic essay in-class (280–350 words)"}
+      ]
+    }
+  ]
+}

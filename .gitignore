@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Node / Webapp
+app/node_modules/
+app/dist/
+.vite/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+
+# Temp build files
+.tmp/
+*.tmp
+
+# Large generated media/LMS binaries (rebuild with `python3 scripts/build_all.py` or upload via Releases/Drive)
+dist/audio/
+dist/canvas/
+

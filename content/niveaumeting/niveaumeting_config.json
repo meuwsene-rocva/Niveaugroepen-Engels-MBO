@@ -1,0 +1,1005 @@
+{
+  "version": "1.0.0",
+  "title": "Niveaumeting Engels — 4-weekse Instaptoets",
+  "duration_weeks": 4,
+  "scoring_rules": {
+    "promote_min_pct": 70,
+    "keep_min_pct": 50,
+    "demote_below_pct": 50
+  },
+  "tracks": [
+    {
+      "id": "regulier_b1",
+      "name": "Track Regulier — Meting op ERK B1",
+      "cefr_level": "B1",
+      "target_group": "MBO niveau 2, niveau 3 en regulier mbo-niveau 4",
+      "outcomes": {
+        "promote": "B2",
+        "keep": "B1",
+        "demote": "A2"
+      },
+      "reading": {
+        "duration_minutes": 35,
+        "instructions_student": "Read both texts carefully and answer all 12 questions. You may not use a dictionary, phone, or translation tool. Write your answers clearly on your answer sheet.",
+        "passages": [
+          {
+            "id": "b1_r1",
+            "title": "Work Placement Abroad: Why More Vocational Students Are Choosing Erasmus+",
+            "source_type": "Online magazine article",
+            "text": "Every year, thousands of Dutch vocational students pack their bags and spend two to five months working in another European country. Through programmes such as Erasmus+, students in hospitality, healthcare, business, and technology can complete part of their internship abroad while receiving a monthly grant to help cover travel and accommodation costs.\n\nFor many students, the decision starts with excitement mixed with nerves. Leaving behind family, friends, and familiar routines is not always easy. \"During my first week in Dublin, I was terrified of answering the phone at reception,\" says 19-year-old Noah, who studied business administration. \"Everyone spoke so fast, and they used local expressions I had never heard in class. By the end of the first month, however, I stopped translating every sentence in my head and just talked.\"\n\nTeachers notice clear benefits when students return. Not only does their English improve rapidly because they use it in real workplace situations every day, they also become more independent problem-solvers. Managing a budget, dealing with cultural differences, and finding your way in an unfamiliar city are skills that employers value just as much as technical knowledge.\n\nStill, going abroad requires careful planning. Students are advised to start looking for a recognised host company at least four months in advance. Housing in popular cities such as Barcelona, Malta, or Dublin can be expensive and hard to find, so schools often help students connect with former interns or shared student apartments. Most returning students agree on one thing: although the preparation takes effort, the confidence you gain lasts far longer than the placement itself.",
+            "questions": [
+              {
+                "id": "b1_r1_q1",
+                "type": "mcq",
+                "prompt": "What is the main purpose of the Erasmus+ grant mentioned in paragraph 1?",
+                "options": [
+                  "A. To pay students a full-time salary during their internship.",
+                  "B. To help pay for travel and housing expenses abroad.",
+                  "C. To cover tuition fees at a foreign college.",
+                  "D. To pay for extra English lessons before departure."
+                ],
+                "points": 1,
+                "answer": "B",
+                "explanation": "Paragraph 1 states students receive 'a monthly grant to help cover travel and accommodation costs'."
+              },
+              {
+                "id": "b1_r1_q2",
+                "type": "mcq",
+                "prompt": "Why did Noah feel nervous during his first week in Dublin?",
+                "options": [
+                  "A. His colleagues were unfriendly and refused to help him.",
+                  "B. He did not like the tasks assigned to him at reception.",
+                  "C. People spoke quickly and used unfamiliar local phrases.",
+                  "D. He had trouble finding the office building."
+                ],
+                "points": 1,
+                "answer": "C",
+                "explanation": "Noah says: 'Everyone spoke so fast, and they used local expressions I had never heard in class.'"
+              },
+              {
+                "id": "b1_r1_q3",
+                "type": "true_false",
+                "prompt": "True or False: By the end of his first month, Noah still translated every sentence in his head before speaking.",
+                "options": ["True", "False"],
+                "points": 1,
+                "answer": "False",
+                "explanation": "He says: 'By the end of the first month, however, I stopped translating every sentence in my head and just talked.'"
+              },
+              {
+                "id": "b1_r1_q4",
+                "type": "mcq",
+                "prompt": "According to paragraph 3, what do employers appreciate besides technical knowledge?",
+                "options": [
+                  "A. Having worked in at least three different countries.",
+                  "B. High grades on school grammar tests.",
+                  "C. Independence, budgeting, and handling cultural differences.",
+                  "D. Speaking more than three foreign languages."
+                ],
+                "points": 1,
+                "answer": "C",
+                "explanation": "Paragraph 3 lists 'Managing a budget, dealing with cultural differences, and finding your way in an unfamiliar city'."
+              },
+              {
+                "id": "b1_r1_q5",
+                "type": "short_answer",
+                "prompt": "How far in advance should students start searching for a recognised host company?",
+                "points": 1,
+                "answer": "At least four months in advance (or: 4 months)",
+                "explanation": "Paragraph 4: 'at least four months in advance'."
+              },
+              {
+                "id": "b1_r1_q6",
+                "type": "mcq",
+                "prompt": "What problem is mentioned about popular internship destinations like Barcelona and Malta?",
+                "options": [
+                  "A. Companies rarely accept Dutch students.",
+                  "B. Accommodation is costly and difficult to arrange.",
+                  "C. Public transport is unreliable.",
+                  "D. Internships there are shorter than two months."
+                ],
+                "points": 1,
+                "answer": "B",
+                "explanation": "Paragraph 4 notes: 'Housing in popular cities such as Barcelona, Malta, or Dublin can be expensive and hard to find.'"
+              }
+            ]
+          },
+          {
+            "id": "b1_r2",
+            "title": "Green Commuting Guide for Young Professionals",
+            "source_type": "Practical workplace guide",
+            "text": "Travelling to school or a work placement every day can quickly become expensive and tiring, especially during rush hour. Many Dutch cities and employers are now encouraging young commuters to try greener and smarter ways to get to work.\n\n1. Off-Peak Travel Discounts\nIf your workplace allows flexible starting times, travelling outside peak hours (06:30–09:00 and 16:00–18:30) can save you up to 40% on train fares with a discount subscription. Trains are also much quieter, giving you a comfortable place to read or prepare for your day.\n\n2. E-Bike Leasing & Employer Schemes\nCycling remains the fastest option for trips under ten kilometres. For slightly longer distances—between 10 and 20 kilometres—an electric bike is an increasingly popular alternative to a scooter or car. Several large employers and municipalities offer low-cost e-bike trial schemes for interns and new staff members.\n\n3. Shared Rides for Hard-to-Reach Locations\nNot every business park has a frequent bus connection. In industrial areas or rural locations, carpooling apps let colleagues who live in the same neighbourhood share fuel costs and reduce traffic jams. Before signing up, check your company's intranet: many organisations run a private carpool group exclusively for staff and interns.\n\nTip: Before your first working day, always test your route at the exact time you plan to travel. What takes twenty minutes on a Sunday afternoon can easily take forty-five minutes on a rainy Monday morning.",
+            "questions": [
+              {
+                "id": "b1_r2_q7",
+                "type": "mcq",
+                "prompt": "When are the morning peak hours according to section 1?",
+                "options": [
+                  "A. 06:00–08:30",
+                  "B. 06:30–09:00",
+                  "C. 07:00–09:30",
+                  "D. 07:30–10:00"
+                ],
+                "points": 1,
+                "answer": "B",
+                "explanation": "Section 1 specifies '06:30–09:00 and 16:00–18:30'."
+              },
+              {
+                "id": "b1_r2_q8",
+                "type": "true_false",
+                "prompt": "True or False: Off-peak travel only helps you save money; it does not make the journey more comfortable.",
+                "options": ["True", "False"],
+                "points": 1,
+                "answer": "False",
+                "explanation": "Section 1 adds: 'Trains are also much quieter, giving you a comfortable place to read or prepare for your day.'"
+              },
+              {
+                "id": "b1_r2_q9",
+                "type": "mcq",
+                "prompt": "For which commuting distance is an electric bike especially recommended?",
+                "options": [
+                  "A. Under 5 kilometres.",
+                  "B. Between 10 and 20 kilometres.",
+                  "C. Between 25 and 40 kilometres.",
+                  "D. Only for trips inside the city centre."
+                ],
+                "points": 1,
+                "answer": "B",
+                "explanation": "Section 2 states: 'between 10 and 20 kilometres'."
+              },
+              {
+                "id": "b1_r2_q10",
+                "type": "mcq",
+                "prompt": "Why does section 3 suggest checking your company's intranet?",
+                "options": [
+                  "A. To download free train tickets.",
+                  "B. To report bus delays to your manager.",
+                  "C. To see if the company has its own carpool group.",
+                  "D. To borrow a company car for the weekend."
+                ],
+                "points": 1,
+                "answer": "C",
+                "explanation": "Section 3: 'many organisations run a private carpool group exclusively for staff and interns.'"
+              },
+              {
+                "id": "b1_r2_q11",
+                "type": "short_answer",
+                "prompt": "Give one reason mentioned in section 3 why people use carpooling apps.",
+                "points": 1,
+                "answer": "To share fuel costs / to reduce traffic jams / because some business parks lack frequent buses",
+                "explanation": "Any of the reasons stated in section 3 earns 1 point."
+              },
+              {
+                "id": "b1_r2_q12",
+                "type": "mcq",
+                "prompt": "What is the main message of the final tip?",
+                "options": [
+                  "A. Never travel to work by bike when it is raining.",
+                  "B. Practise your commute on a Sunday afternoon when roads are quiet.",
+                  "C. Try out your commute at your actual travel time to avoid surprises.",
+                  "D. Always leave at least one hour earlier than necessary."
+                ],
+                "points": 1,
+                "answer": "C",
+                "explanation": "The tip advises testing your route 'at the exact time you plan to travel'."
+              }
+            ]
+          }
+        ]
+      },
+      "listening": {
+        "duration_minutes": 30,
+        "instructions_student": "You will hear two English audio recordings. Each recording will be played TWICE. Read the questions carefully before each track begins and answer all 10 questions.",
+        "tracks": [
+          {
+            "id": "b1_l1",
+            "title": "Fragment 1: First Week at the Sports Centre",
+            "audio_filename": "niveaumeting_b1_track1.mp3",
+            "play_twice": true,
+            "intro_text": "Placement Listening Test B1, Part One. You will hear two students, Emma and Liam, talking about Liam's first week at his work placement. You will hear the recording twice. First, read questions one to five.",
+            "speakers": {
+              "Narrator": "en-GB-LibbyNeural",
+              "Emma": "en-GB-SoniaNeural",
+              "Liam": "en-GB-RyanNeural"
+            },
+            "dialogue": [
+              {"speaker": "Emma", "text": "Hey Liam! How was your first week at the Westside Sports Centre?", "pause_after_ms": 400},
+              {"speaker": "Liam", "text": "Hi Emma! Honestly, I'm pretty tired, but I really enjoyed it. Everyone on the team was super welcoming.", "pause_after_ms": 400},
+              {"speaker": "Emma", "text": "Nice! What kind of shifts are you working? Early mornings?", "pause_after_ms": 350},
+              {"speaker": "Liam", "text": "Well, I thought I'd start at seven, which worried me a bit. Luckily, interns start at eight thirty and finish at half past four, Monday to Thursday.", "pause_after_ms": 450},
+              {"speaker": "Emma", "text": "Wait, so you have Fridays off?", "pause_after_ms": 350},
+              {"speaker": "Liam", "text": "Not really—Fridays are my school days, so I still have classes. Still, four days at the centre is a great balance.", "pause_after_ms": 400},
+              {"speaker": "Emma", "text": "What surprised you most about the job so far?", "pause_after_ms": 350},
+              {"speaker": "Liam", "text": "I expected to spend all day cleaning equipment or setting up mats. Instead, my supervisor immediately let me help check in visitors at the front desk and answer questions about memberships. On Wednesday I even showed a new member around the gym.", "pause_after_ms": 450},
+              {"speaker": "Emma", "text": "That sounds awesome! Was anything difficult?", "pause_after_ms": 350},
+              {"speaker": "Liam", "text": "Definitely the booking software. It looks really old-fashioned and there are so many codes to remember. I accidentally booked two tennis groups onto the same court on Tuesday!", "pause_after_ms": 450},
+              {"speaker": "Emma", "text": "Oh no! Did your manager get angry?", "pause_after_ms": 350},
+              {"speaker": "Liam", "text": "Not at all. She laughed and said everyone makes that exact mistake in week one. She wrote me a little cheat sheet with the five most common codes.", "pause_after_ms": 400},
+              {"speaker": "Emma", "text": "Sounds like a great supervisor. What's coming up next week?", "pause_after_ms": 350},
+              {"speaker": "Liam", "text": "Next Saturday they're hosting a local charity swim, so all week I'm helping prepare the registration lists and welcome packs for about a hundred swimmers.", "pause_after_ms": 400},
+              {"speaker": "Emma", "text": "Good luck with that—let me know how it goes!", "pause_after_ms": 500}
+            ],
+            "questions": [
+              {
+                "id": "b1_l1_q1",
+                "type": "mcq",
+                "prompt": "What time does Liam start his internship shifts?",
+                "options": ["A. 07:00", "B. 08:00", "C. 08:30", "D. 09:00"],
+                "points": 1,
+                "answer": "C",
+                "explanation": "Liam says interns start at 8:30 and finish at 4:30."
+              },
+              {
+                "id": "b1_l1_q2",
+                "type": "true_false",
+                "prompt": "True or False: Liam has a completely free day on Fridays.",
+                "options": ["True", "False"],
+                "points": 1,
+                "answer": "False",
+                "explanation": "Fridays are his school days."
+              },
+              {
+                "id": "b1_l1_q3",
+                "type": "mcq",
+                "prompt": "What surprised Liam most during his first week?",
+                "options": [
+                  "A. He had to clean gym equipment all day.",
+                  "B. He was allowed to help visitors at the front desk right away.",
+                  "C. The sports centre had very few members.",
+                  "D. He had to lead a fitness class by himself."
+                ],
+                "points": 1,
+                "answer": "B",
+                "explanation": "He expected cleaning tasks, but immediately helped check in visitors and gave a tour."
+              },
+              {
+                "id": "b1_l1_q4",
+                "type": "mcq",
+                "prompt": "What mistake did Liam make on Tuesday?",
+                "options": [
+                  "A. He forgot to lock the gym doors.",
+                  "B. He gave a visitor the wrong membership price.",
+                  "C. He booked two tennis groups on the same court.",
+                  "D. He lost his supervisor's cheat sheet."
+                ],
+                "points": 1,
+                "answer": "C",
+                "explanation": "He accidentally double-booked a tennis court using the booking software."
+              },
+              {
+                "id": "b1_l1_q5",
+                "type": "short_answer",
+                "prompt": "What event is Liam helping prepare for next week?",
+                "points": 1,
+                "answer": "A (local) charity swim",
+                "explanation": "Liam mentions helping prepare registration lists and welcome packs for a local charity swim."
+              }
+            ]
+          },
+          {
+            "id": "b1_l2",
+            "title": "Fragment 2: Radio Interview — The Youth Tech Repair Café",
+            "audio_filename": "niveaumeting_b1_track2.mp3",
+            "play_twice": true,
+            "intro_text": "Placement Listening Test B1, Part Two. You will hear a short radio interview with David, who started a tech repair café for students and local residents. You will hear the recording twice. First, read questions six to ten.",
+            "speakers": {
+              "Narrator": "en-GB-LibbyNeural",
+              "Host": "en-US-JennyNeural",
+              "David": "en-GB-ThomasNeural"
+            },
+            "dialogue": [
+              {"speaker": "Host", "text": "Welcome back to City Focus. Today I'm joined by David Patel, founder of FixIt Youth, a community repair café for broken phones and laptops. David, how did this project begin?", "pause_after_ms": 450},
+              {"speaker": "David", "text": "Thanks for having me. It actually started two years ago in a community library. I noticed how many people threw away perfectly usable laptops just because of a worn-out battery or a loose charging port. At the same time, young electronics students were looking for hands-on practice.", "pause_after_ms": 450},
+              {"speaker": "Host", "text": "So visitors bring their broken devices and your volunteers fix them for free?", "pause_after_ms": 400},
+              {"speaker": "David", "text": "Almost! The labour is completely free, and we ask visitors to sit next to the volunteer so they can learn how the repair works. The only thing people pay for is any replacement part we need to order, like a new screen or battery.", "pause_after_ms": 450},
+              {"speaker": "Host", "text": "And how often are you open?", "pause_after_ms": 350},
+              {"speaker": "David", "text": "We open every second Saturday afternoon from one to five o'clock. On a busy day we see around thirty-five people, and we manage to repair roughly seventy percent of the devices brought in.", "pause_after_ms": 450},
+              {"speaker": "Host", "text": "Seventy percent is impressive! What is the most common problem you see?", "pause_after_ms": 350},
+              {"speaker": "David", "text": "Definitely cracked smartphone screens, followed closely by slow laptops that just need their dust cleaned out and a bit more memory. People are always amazed when a five-year-old computer suddenly runs like new.", "pause_after_ms": 450},
+              {"speaker": "Host", "text": "If listeners want to join as volunteers, do they need to be qualified technicians?", "pause_after_ms": 400},
+              {"speaker": "David", "text": "Not at all. Curiosity and patience are far more important. Experienced mentors pair up with newcomers during their first three sessions, and we also need friendly people to welcome guests and serve coffee.", "pause_after_ms": 500}
+            ],
+            "questions": [
+              {
+                "id": "b1_l2_q6",
+                "type": "mcq",
+                "prompt": "Where did David start the FixIt Youth repair café two years ago?",
+                "options": [
+                  "A. Inside a technical college.",
+                  "B. In a community library.",
+                  "C. At a local shopping centre.",
+                  "D. In his parents' garage."
+                ],
+                "points": 1,
+                "answer": "B",
+                "explanation": "David says: 'It actually started two years ago in a community library.'"
+              },
+              {
+                "id": "b1_l2_q7",
+                "type": "mcq",
+                "prompt": "What do visitors have to pay for at the repair café?",
+                "options": [
+                  "A. A fixed entry fee of five euros.",
+                  "B. The volunteer's working hours.",
+                  "C. Replacement parts that need to be ordered.",
+                  "D. Nothing at all, including new parts."
+                ],
+                "points": 1,
+                "answer": "C",
+                "explanation": "Labour is free; visitors only pay for replacement parts such as screens or batteries."
+              },
+              {
+                "id": "b1_l2_q8",
+                "type": "short_answer",
+                "prompt": "Roughly what percentage of devices are the volunteers able to repair?",
+                "points": 1,
+                "answer": "70% (or: seventy percent)",
+                "explanation": "David states: 'roughly seventy percent of the devices brought in'."
+              },
+              {
+                "id": "b1_l2_q9",
+                "type": "mcq",
+                "prompt": "What is the single most common problem brought into the café?",
+                "options": [
+                  "A. Water damage in tablets.",
+                  "B. Cracked smartphone screens.",
+                  "C. Broken laptop keyboards.",
+                  "D. Computer viruses."
+                ],
+                "points": 1,
+                "answer": "B",
+                "explanation": "David says: 'Definitely cracked smartphone screens'."
+              },
+              {
+                "id": "b1_l2_q10",
+                "type": "true_false",
+                "prompt": "True or False: You must already be a qualified technician to volunteer at FixIt Youth.",
+                "options": ["True", "False"],
+                "points": 1,
+                "answer": "False",
+                "explanation": "David says 'Not at all'—mentors pair up with newcomers and they also need people to welcome guests."
+              }
+            ]
+          }
+        ]
+      },
+      "writing": {
+        "duration_minutes": 35,
+        "word_range": "120–160 words",
+        "ai_policy": "Written under supervision in class (paper or locked exam environment). No AI tools, translation apps, or spellcheckers allowed.",
+        "prompt_title": "Email to Your Internship Coordinator",
+        "scenario": "Next month you are starting a 10-week work placement at an international company in Manchester (UK). Write an email to your internship coordinator, Sarah Jenkins (s.jenkins@northstar-uk.example), to introduce yourself before your first day.",
+        "requirements": [
+          "Greet Sarah politely and explain why you are writing.",
+          "Introduce yourself (your name, age, study programme, and one relevant strength or experience).",
+          "Ask TWO practical questions about your first working day (for example: dress code, starting time, lunch, or travel).",
+          "Close the email politely and express that you are looking forward to starting."
+        ],
+        "rubric": {
+          "total_points": 100,
+          "criteria": [
+            {
+              "name": "Inhoud & Opdrachtvervulling (Content)",
+              "max_points": 25,
+              "bands": [
+                {"points": 25, "label": "Goed (B1+)", "description": "Alle 4 de verplichte punten zijn volledig, helder en passend uitgewerkt binnen de woordgrens (120–160 woorden)."},
+                {"points": 18, "label": "Voldoende (B1)", "description": "Alle 4 de punten komen aan bod, maar één punt blijft wat summier of de lengte wijkt licht af."},
+                {"points": 10, "label": "Matig (A2)", "description": "Eén of twee verplichte punten ontbreken of de tekst is veel te kort (<90 woorden)."},
+                {"points": 0, "label": "Onvoldoende", "description": "De opdracht is niet uitgevoerd of onbegrijpelijk."}
+              ]
+            },
+            {
+              "name": "Grammatica & Zinsbouw (Grammar)",
+              "max_points": 25,
+              "bands": [
+                {"points": 25, "label": "Goed", "description": "Correct gebruik van basis- en werkwoordstijden en gevarieerde zinnen; slechts incidentele kleine foutjes die begrip niet storen."},
+                {"points": 18, "label": "Voldoende", "description": "Enkele grammaticale fouten (tijden, woordvolgorde), maar de boodschap blijft overal goed te volgen."},
+                {"points": 10, "label": "Matig", "description": "Veel elementaire fouten en uitsluitend korte, eenvoudige zinnen; af en toe moeite om de betekenis te volgen."},
+                {"points": 0, "label": "Onvoldoende", "description": "Ernstige grammaticale fouten maken de tekst grotendeels onbegrijpelijk."}
+              ]
+            },
+            {
+              "name": "Woordenschat (Vocabulary)",
+              "max_points": 20,
+              "bands": [
+                {"points": 20, "label": "Goed", "description": "Passende en gevarieerde B1-woordenschat voor studie/stagecontext; weinig letterlijke Nederlandse vertalingen."},
+                {"points": 14, "label": "Voldoende", "description": "Voldoende alledaagse woordenschat om alles duidelijk te maken; soms herhaling of een enkele Dutchism."},
+                {"points": 8, "label": "Matig", "description": "Beperkte A2-woordenschat met regelmatig onjuiste woordkeus of Nederlandse woorden."},
+                {"points": 0, "label": "Onvoldoende", "description": "Te beperkte woordenschat om de gevraagde informatie over te brengen."}
+              ]
+            },
+            {
+              "name": "Opbouw, Coherentie & Register",
+              "max_points": 15,
+              "bands": [
+                {"points": 15, "label": "Goed", "description": "Duidelijke e-mailstructuur (aanhef, alinea's, afsluiting), goede verbindingswoorden (because, however, also) en passend beleefd register."},
+                {"points": 10, "label": "Voldoende", "description": "Herkenbare e-mailopbouw en eenvoudige verbindingswoorden (and, but, so); register is grotendeels passend."},
+                {"points": 5, "label": "Matig", "description": "Nauwelijks alinea-indeling of onjuist register (bijv. veel te informeel/slang)."},
+                {"points": 0, "label": "Onvoldoende", "description": "Geen structuur of e-mailconventies zichtbaar."}
+              ]
+            },
+            {
+              "name": "Spelling & Interpunctie",
+              "max_points": 15,
+              "bands": [
+                {"points": 15, "label": "Goed", "description": "Nagenoeg foutloze spelling, hoofdletters ('I') en interpunctie."},
+                {"points": 10, "label": "Voldoende", "description": "Enkele spelfouten of vergeten leestekens, zonder begripsproblemen."},
+                {"points": 5, "label": "Matig", "description": "Frequente spelfouten in veelvoorkomende woorden en gebrekkige interpunctie."},
+                {"points": 0, "label": "Onvoldoende", "description": "Zoveel spelfouten dat zinnen moeilijk te lezen zijn."}
+              ]
+            }
+          ]
+        }
+      },
+      "speaking": {
+        "duration_minutes": 8,
+        "format": "Individual live conversation with assessor (Part 1: 2-min prepared pitch; Part 2: 4–5 min spontaneous Q&A)",
+        "preparation_minutes": 5,
+        "part1_pitch": {
+          "instructions": "Choose ONE of the three topics below. You have 5 minutes to jot down up to 10 keywords on paper (no full sentences). Then speak for about 2 minutes.",
+          "cards": [
+            "Card A — My Future Career: Describe the job or field you are training for, why you chose it, and what you hope to achieve in the next five years.",
+            "Card B — A Skill I Am Proud Of: Talk about a practical skill, hobby, or sport you enjoy. Explain how you learned it and why it matters to you.",
+            "Card C — A Memorable Experience: Tell the assessor about a trip, event, or workday you will never forget. What happened and what did you learn from it?"
+          ]
+        },
+        "part2_questions": [
+          "What part of your chosen topic do you find most challenging, and why?",
+          "Do you prefer working independently or in a team? Can you give an example?",
+          "How important do you think English will be in your future work or daily life?",
+          "If you had one free month with no school or work, how would you spend it?"
+        ],
+        "assessor_notes": "Allow the student to finish their 2-minute pitch without interrupting unless they completely freeze for more than 10 seconds. In Part 2, choose 3–4 follow-up questions to check spontaneous interaction.",
+        "rubric": {
+          "total_points": 100,
+          "criteria": [
+            {
+              "name": "Vloeiendheid & Tempo (Fluency)",
+              "max_points": 20,
+              "bands": [
+                {"points": 20, "label": "Goed", "description": "Spreekt grotendeels vloeiend in een natuurlijk tempo; korte pauzes zijn natuurlijk voor nadenken."},
+                {"points": 14, "label": "Voldoende", "description": "Spreekt begrijpelijk door met af en toe merkbare aarzelingen of zoeken naar woorden."},
+                {"points": 8, "label": "Matig", "description": "Veel lange pauzes, hakkelende zinnen en heeft vaak aanmoediging nodig om door te spreken."},
+                {"points": 0, "label": "Onvoldoende", "description": "Komt nauwelijks tot samenhangende spraak."}
+              ]
+            },
+            {
+              "name": "Grammatica (Grammar)",
+              "max_points": 20,
+              "bands": [
+                {"points": 20, "label": "Goed", "description": "Gebruikt verleden, heden en toekomst grotendeels correct; fouten verstoren communicatie niet."},
+                {"points": 14, "label": "Voldoende", "description": "Zichtbare fouten in werkwoordstijden of woordvolgorde, maar kernboodschap blijft helder."},
+                {"points": 8, "label": "Matig", "description": "Maakt voortdurend basisfouten en valt terug op losse woordgroepen."},
+                {"points": 0, "label": "Onvoldoende", "description": "Grammaticale tekortkomingen verhinderen begrip."}
+              ]
+            },
+            {
+              "name": "Woordenschat (Vocabulary)",
+              "max_points": 20,
+              "bands": [
+                {"points": 20, "label": "Goed", "description": "Ruime B1-woordenschat om eigen ervaringen en plannen precies te beschrijven; kan omschrijven bij gebrek aan een woord."},
+                {"points": 14, "label": "Voldoende", "description": "Voldoende alledaagse woorden; gebruikt soms eenvoudige omschrijvingen of een enkel Nederlands woord."},
+                {"points": 8, "label": "Matig", "description": "Beperkte woordenschat; schakelt geregeld over op Nederlands."},
+                {"points": 0, "label": "Onvoldoende", "description": "Onvoldoende Engelse woorden om vragen te beantwoorden."}
+              ]
+            },
+            {
+              "name": "Uitspraak & Verstaanbaarheid (Pronunciation)",
+              "max_points": 20,
+              "bands": [
+                {"points": 20, "label": "Goed", "description": "Duidelijke, goed verstaanbare uitspraak en natuurlijke klemtoon; licht accent is geen enkel bezwaar."},
+                {"points": 14, "label": "Voldoende", "description": "Over het algemeen goed verstaanbaar, met enkele uitspraakfouten bij lastigere woorden."},
+                {"points": 8, "label": "Matig", "description": "Sterk Nederlands accent en frequente uitspraakfouten vragen inspanning van de luisteraar."},
+                {"points": 0, "label": "Onvoldoende", "description": "Grotendeels onverstaanbaar."}
+              ]
+            },
+            {
+              "name": "Inhoud & Interactie (Interaction)",
+              "max_points": 20,
+              "bands": [
+                {"points": 20, "label": "Goed", "description": "Volledige pitch met goede voorbeelden en reageert spontaan en relevant op alle vervolgvragen."},
+                {"points": 14, "label": "Voldoende", "description": "Pitch is compleet en beantwoordt vervolgvragen adequaat, soms met korte antwoorden."},
+                {"points": 8, "label": "Matig", "description": "Zeer korte pitch en heeft moeite om vervolgvragen zonder herhaling te begrijpen of uit te breiden."},
+                {"points": 0, "label": "Onvoldoende", "description": "Geen interactie mogelijk."}
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "hoog_b2",
+      "name": "Track Hoog / Tweetalig — Meting op ERK B2",
+      "cefr_level": "B2",
+      "target_group": "Tweetalig mbo, internationale opleidingen en sterke B1+-instromers",
+      "outcomes": {
+        "promote": "C1",
+        "keep": "B2",
+        "demote": "B1"
+      },
+      "reading": {
+        "duration_minutes": 40,
+        "instructions_student": "Read both texts carefully and answer all 12 questions. Pay close attention to nuance, writer's opinion, and vocabulary in context. No dictionaries or digital aids allowed.",
+        "passages": [
+          {
+            "id": "b2_r1",
+            "title": "The Four-Day Workweek: Productivity Breakthrough or Operational Headache?",
+            "source_type": "Business editorial",
+            "text": "Over the past few years, the idea of a four-day workweek—working 80% of the hours for 100% of the pay while maintaining 100% output—has shifted from a radical fringe experiment to a serious boardroom discussion. Large-scale trials in the United Kingdom, Iceland, and the Netherlands have reported striking results: participating companies recorded lower staff turnover, fewer sick days, and, surprisingly, steady or slightly higher revenue.\n\nAdvocates argue that traditional five-day schedules contain large amounts of hidden inefficiency. Unnecessary status meetings, constant messaging interruptions, and afternoon fatigue eat away at focused work. When organisations commit to a shorter week, teams are forced to redesign their workflows, cut bloated meetings, and protect uninterrupted blocks of concentration. In theory, everyone wins: employees gain an extra day for rest, family, or education, while companies attract motivated talent.\n\nYet critics warn that the headlines paint an overly rosy picture. Most high-profile trials have been dominated by desk-based firms in marketing, software, and consultancy—sectors where output is measured by completed projects rather than hours on site. In healthcare, retail, logistics, and hospitality, however, a receptionist cannot greet guests 20% faster, nor can a nurse compress a twelve-hour ward shift into nine without hiring additional staff. For industries already facing severe labour shortages, reducing working hours without cutting pay could push operational costs to unsustainable levels.\n\nThere is also a quieter psychological risk. Several employees in compressed-hour pilots reported feeling intense pressure to squeeze five days of demands into four, leaving them more exhausted on working days than before. As a result, many workforce analysts suggest that the future is unlikely to be a rigid four-day model for all, but rather tailored flexibility—where industries adapt schedules to the realities of their work rather than chasing a one-size-fits-all slogan.",
+            "questions": [
+              {
+                "id": "b2_r1_q1",
+                "type": "mcq",
+                "prompt": "According to paragraph 1, what was surprising about the large-scale four-day workweek trials?",
+                "options": [
+                  "A. Employees were willing to accept a 20% pay cut.",
+                  "B. Companies maintained or slightly increased their revenue despite shorter hours.",
+                  "C. Staff turnover initially increased before falling.",
+                  "D. Only companies in Iceland reported positive results."
+                ],
+                "points": 1,
+                "answer": "B",
+                "explanation": "Paragraph 1 mentions 'and, surprisingly, steady or slightly higher revenue'."
+              },
+              {
+                "id": "b2_r1_q2",
+                "type": "mcq",
+                "prompt": "What does 'bloated' in paragraph 2 ('cut bloated meetings') most closely mean?",
+                "options": [
+                  "A. Secret and confidential",
+                  "B. Unnecessarily long and oversized",
+                  "C. Held online instead of in person",
+                  "D. Poorly attended by managers"
+                ],
+                "points": 1,
+                "answer": "B",
+                "explanation": "In context, 'bloated meetings' refers to overly long, inefficient meetings that waste focused time."
+              },
+              {
+                "id": "b2_r1_q3",
+                "type": "mcq",
+                "prompt": "Why do critics consider the trial results potentially misleading?",
+                "options": [
+                  "A. The studies lasted fewer than two weeks.",
+                  "B. Employees were not asked about their stress levels.",
+                  "C. Most participating firms were office-based rather than service- or shift-based.",
+                  "D. Companies refused to share their financial figures."
+                ],
+                "points": 1,
+                "answer": "C",
+                "explanation": "Paragraph 3 points out trials were 'dominated by desk-based firms', unlike healthcare, retail, or hospitality."
+              },
+              {
+                "id": "b2_r1_q4",
+                "type": "true_false",
+                "prompt": "True or False: In compressed-hour pilots, every participating worker felt less tired during their four working days.",
+                "options": ["True", "False"],
+                "points": 1,
+                "answer": "False",
+                "explanation": "Paragraph 4 states several employees felt intense pressure, 'leaving them more exhausted on working days than before'."
+              },
+              {
+                "id": "b2_r1_q5",
+                "type": "short_answer",
+                "prompt": "Mention ONE sector from paragraph 3 where cutting hours without hiring extra staff is especially difficult.",
+                "points": 1,
+                "answer": "Healthcare / retail / logistics / hospitality",
+                "explanation": "Any one of the four sectors named in paragraph 3."
+              },
+              {
+                "id": "b2_r1_q6",
+                "type": "mcq",
+                "prompt": "How would you best describe the writer's overall attitude towards the four-day workweek?",
+                "options": [
+                  "A. Entirely enthusiastic and convinced it should become law.",
+                  "B. Completely dismissive because it hurts productivity.",
+                  "C. Balanced, recognising real benefits while warning against universal application.",
+                  "D. Indifferent, focusing only on historical working hours."
+                ],
+                "points": 1,
+                "answer": "C",
+                "explanation": "The writer presents both documented benefits and practical/psychological limitations, advocating tailored flexibility."
+              }
+            ]
+          },
+          {
+            "id": "b2_r2",
+            "title": "Entry-Level Jobs in the Age of Automation: What Employers Actually Want Now",
+            "source_type": "Workplace trend report",
+            "text": "When generative AI tools first entered offices, headlines predicted the rapid disappearance of entry-level jobs. Three years on, hiring data paints a more nuanced picture. Rather than vanishing overnight, junior roles are being reshaped—and the qualities employers look for in recent graduates are shifting fast.\n\nRoutine first-draft tasks, such as summarising meeting notes, sorting basic customer enquiries, or translating simple product descriptions, are now frequently assisted by software. However, organisations quickly discovered a major catch: automated outputs often look polished on the surface while containing subtle factual errors, awkward cultural phrasing, or outdated policy details. As a result, junior employees are increasingly expected to act as editors and quality-checkers rather than mere typists.\n\n\"We don't hire interns just to produce text quickly anymore,\" explains Maya Lin, HR director at a Rotterdam logistics group. \"What truly sets a strong candidate apart is judgement—knowing which question to ask, spotting when an automated answer doesn't make sense, and handling a frustrated client with genuine empathy on the phone.\"\n\nVocational educators have welcomed this shift. Practical judgement and human communication cannot be downloaded overnight; they are built through real-world projects, internships, and face-to-face teamwork. For students entering the labour market today, the winning formula is clear: stay digitally fluent enough to work alongside new tools, while sharpening the distinctly human abilities—critical verification, clear communication, and accountability—that no algorithm can replace.",
+            "questions": [
+              {
+                "id": "b2_r2_q7",
+                "type": "mcq",
+                "prompt": "What has happened to entry-level jobs over the past three years according to paragraph 1?",
+                "options": [
+                  "A. They have disappeared almost completely.",
+                  "B. They have remained unchanged in most industries.",
+                  "C. They are changing in nature along with the skills employers prioritise.",
+                  "D. They now require a university degree in computer science."
+                ],
+                "points": 1,
+                "answer": "C",
+                "explanation": "Paragraph 1 says junior roles are 'being reshaped—and the qualities employers look for... are shifting fast'."
+              },
+              {
+                "id": "b2_r2_q8",
+                "type": "mcq",
+                "prompt": "What 'major catch' did companies encounter when relying on automated outputs?",
+                "options": [
+                  "A. Software tools were too slow to meet daily deadlines.",
+                  "B. Polished-looking outputs still contained hidden inaccuracies or unsuitable phrasing.",
+                  "C. Clients refused to read emails written on computers.",
+                  "D. Managers did not know how to install the software."
+                ],
+                "points": 1,
+                "answer": "B",
+                "explanation": "Paragraph 2 describes outputs looking polished 'while containing subtle factual errors, awkward cultural phrasing, or outdated policy details'."
+              },
+              {
+                "id": "b2_r2_q9",
+                "type": "short_answer",
+                "prompt": "In paragraph 2, what two new roles are junior employees increasingly expected to take on instead of being 'mere typists'?",
+                "points": 1,
+                "answer": "Editors and quality-checkers",
+                "explanation": "Paragraph 2 explicitly states 'editors and quality-checkers'."
+              },
+              {
+                "id": "b2_r2_q10",
+                "type": "true_false",
+                "prompt": "True or False: Maya Lin says speed of producing text is now the top quality she looks for in interns.",
+                "options": ["True", "False"],
+                "points": 1,
+                "answer": "False",
+                "explanation": "She says: 'We don't hire interns just to produce text quickly anymore. What truly sets a strong candidate apart is judgement...'"
+              },
+              {
+                "id": "b2_r2_q11",
+                "type": "mcq",
+                "prompt": "Why do vocational educators view this labour-market shift positively?",
+                "options": [
+                  "A. Because students no longer need to learn digital skills.",
+                  "B. Because practical judgement and communication are developed through real projects and internships.",
+                  "C. Because AI tools can now grade all student exams automatically.",
+                  "D. Because vocational schools will require fewer internship hours."
+                ],
+                "points": 1,
+                "answer": "B",
+                "explanation": "Paragraph 4 explains those human qualities 'are built through real-world projects, internships, and face-to-face teamwork'."
+              },
+              {
+                "id": "b2_r2_q12",
+                "type": "mcq",
+                "prompt": "Which headline would best summarise the conclusion in paragraph 4?",
+                "options": [
+                  "A. Reject Technology to Protect Your Future Career",
+                  "B. Combine Digital Fluency with Irreplaceable Human Skills",
+                  "C. Why Algorithms Will Soon Replace Customer Service",
+                  "D. Internships Are No Longer Needed in Modern Offices"
+                ],
+                "points": 1,
+                "answer": "B",
+                "explanation": "Paragraph 4 concludes with staying digitally fluent while sharpening critical verification, communication, and accountability."
+              }
+            ]
+          }
+        ]
+      },
+      "listening": {
+        "duration_minutes": 35,
+        "instructions_student": "You will hear two B2-level audio recordings. Each recording will be played TWICE. Read the questions carefully before each track starts and answer all 10 questions.",
+        "tracks": [
+          {
+            "id": "b2_l1",
+            "title": "Fragment 1: Podcast Debate — The Right to Disconnect",
+            "audio_filename": "niveaumeting_b2_track1.mp3",
+            "play_twice": true,
+            "intro_text": "Placement Listening Test B2, Part One. You will hear a podcast discussion between Hannah and Marcus about laws giving employees the right to ignore work messages outside office hours. You will hear the recording twice. First, read questions one to five.",
+            "speakers": {
+              "Narrator": "en-GB-SoniaNeural",
+              "Hannah": "en-GB-LibbyNeural",
+              "Marcus": "en-US-GuyNeural"
+            },
+            "dialogue": [
+              {"speaker": "Hannah", "text": "Welcome to Work Matters. Several countries have introduced a legal 'right to disconnect', meaning employees cannot be penalised for ignoring work emails or chat messages after hours. Marcus, you're a team lead in a global company—do you think legislation is the answer?", "pause_after_ms": 450},
+              {"speaker": "Marcus", "text": "Honestly, Hannah, I'm in two minds. On the one hand, burnout among young professionals is real, and constant evening notifications blur the boundary between work and recovery. Setting clear expectations is long overdue.", "pause_after_ms": 450},
+              {"speaker": "Hannah", "text": "Wait—I hear a 'but' coming.", "pause_after_ms": 300},
+              {"speaker": "Marcus", "text": "Exactly. A rigid legal cutoff at six p.m. can accidentally hurt the very flexibility many employees want. Take parents or students who prefer taking two hours off in the afternoon and finishing an email at eight in the evening. If servers automatically block messages after six, they lose that freedom.", "pause_after_ms": 450},
+              {"speaker": "Hannah", "text": "That's a fair point, though advocates say the law isn't about banning flexible workers from sending emails—it's about removing the unspoken expectation of an immediate reply. You can always use scheduled send so your message lands at nine the next morning.", "pause_after_ms": 450},
+              {"speaker": "Marcus", "text": "Scheduled send is brilliant, and my team actually adopted it last autumn. What changed our culture wasn't a government rule, though—it was managers visibly stopping late-night messaging themselves. When the boss stops emailing at ten p.m., junior staff finally feel safe switching off.", "pause_after_ms": 450},
+              {"speaker": "Hannah", "text": "So in your view, leadership behaviour matters more than formal policies?", "pause_after_ms": 350},
+              {"speaker": "Marcus", "text": "Without question. A policy in a handbook means very little if the unspoken norm rewards whoever replies fastest on a Sunday. Legislation starts the conversation, which is useful, but real change happens at team level.", "pause_after_ms": 500}
+            ],
+            "questions": [
+              {
+                "id": "b2_l1_q1",
+                "type": "mcq",
+                "prompt": "What is Marcus's initial reaction to 'right to disconnect' legislation?",
+                "options": [
+                  "A. He fully supports strict government bans after 6 p.m.",
+                  "B. He sees both advantages and drawbacks.",
+                  "C. He thinks burnout is exaggerated.",
+                  "D. He believes it only applies to managers."
+                ],
+                "points": 1,
+                "answer": "B",
+                "explanation": "Marcus says 'I'm in two minds' and discusses both burnout prevention and loss of flexibility."
+              },
+              {
+                "id": "b2_l1_q2",
+                "type": "mcq",
+                "prompt": "Why does Marcus worry about a strict 6 p.m. technical cutoff?",
+                "options": [
+                  "A. Clients in other time zones would cancel contracts.",
+                  "B. It could restrict workers who choose to finish tasks later in the evening.",
+                  "C. IT systems are too expensive to configure.",
+                  "D. Managers would receive too many phone calls instead."
+                ],
+                "points": 1,
+                "answer": "B",
+                "explanation": "He gives the example of parents or students who take afternoon time off and finish emails at 8 p.m."
+              },
+              {
+                "id": "b2_l1_q3",
+                "type": "short_answer",
+                "prompt": "What practical email feature does Hannah recommend to respect colleagues' evenings?",
+                "points": 1,
+                "answer": "Scheduled send",
+                "explanation": "Hannah recommends using 'scheduled send' so the message arrives at 9 a.m. the next morning."
+              },
+              {
+                "id": "b2_l1_q4",
+                "type": "mcq",
+                "prompt": "According to Marcus, what actually changed the culture in his own team?",
+                "options": [
+                  "A. A new national labour law.",
+                  "B. Deleting work chat apps from company phones.",
+                  "C. Managers setting an example by stopping late-night messages themselves.",
+                  "D. Giving bonuses to staff who logged off on time."
+                ],
+                "points": 1,
+                "answer": "C",
+                "explanation": "He states: 'it was managers visibly stopping late-night messaging themselves'."
+              },
+              {
+                "id": "b2_l1_q5",
+                "type": "true_false",
+                "prompt": "True or False: Marcus thinks legislation has zero value whatsoever.",
+                "options": ["True", "False"],
+                "points": 1,
+                "answer": "False",
+                "explanation": "He acknowledges: 'Legislation starts the conversation, which is useful, but real change happens at team level.'"
+              }
+            ]
+          },
+          {
+            "id": "b2_l2",
+            "title": "Fragment 2: Briefing — Cutting Plastic Waste at International Festivals",
+            "audio_filename": "niveaumeting_b2_track2.mp3",
+            "play_twice": true,
+            "intro_text": "Placement Listening Test B2, Part Two. You will hear Claire, a sustainability coordinator, giving a short briefing on how her festival reduced single-use plastic cups. You will hear the recording twice. First, read questions six to ten.",
+            "speakers": {
+              "Narrator": "en-GB-SoniaNeural",
+              "Claire": "en-AU-NatashaNeural"
+            },
+            "dialogue": [
+              {"speaker": "Claire", "text": "Good morning everyone. Today I want to share a quick case study from last summer's Harbour Sounds Festival—an event hosting forty thousand visitors over three days. Two years ago, our biggest environmental headache was single-use plastic: we cleared away nearly two hundred thousand disposable cups in a single weekend.", "pause_after_ms": 500},
+              {"speaker": "Claire", "text": "In our first attempt to switch to reusable hard-plastic cups, we introduced a two-euro deposit. Visitors paid extra on their first drink and got the money back at a refund booth when leaving. On paper, the system looked foolproof. In reality, it nearly backfired.", "pause_after_ms": 500},
+              {"speaker": "Claire", "text": "Why? Two reasons. First, at the end of the final concert, thousands of people queued simultaneously at just three refund booths, creating forty-minute waits and frustrated social media posts. Second, because visitors saw the cup as something they had paid for, almost a third simply took the cups home as souvenirs—which actually defeated the environmental purpose, since reusable cups only beat disposable ones if they are washed and reused at least ten times.", "pause_after_ms": 550},
+              {"speaker": "Claire", "text": "So last summer we completely redesigned the flow. Instead of cash refunds at the exit, we gave every attendee one free eco-token at the entrance. You handed the token to the bartender to receive your first cup; for every next drink you swapped your empty cup for a clean one at no extra charge. Only if you lost your cup did you pay a one-euro fee.", "pause_after_ms": 500},
+              {"speaker": "Claire", "text": "The results blew us away. Queues vanished, return rates jumped to ninety-two percent, and our overall single-use plastic waste dropped by seventy-eight percent. The takeaway for any event or hospitality manager is simple: sustainability works best when the green choice is also the most convenient one.", "pause_after_ms": 500}
+            ],
+            "questions": [
+              {
+                "id": "b2_l2_q6",
+                "type": "mcq",
+                "prompt": "Approximately how many disposable cups were left behind at the festival two years ago?",
+                "options": [
+                  "A. 40,000",
+                  "B. 100,000",
+                  "C. 200,000",
+                  "D. 300,000"
+                ],
+                "points": 1,
+                "answer": "C",
+                "explanation": "Claire mentions 'nearly two hundred thousand disposable cups in a single weekend'."
+              },
+              {
+                "id": "b2_l2_q7",
+                "type": "mcq",
+                "prompt": "Why did taking reusable cups home as souvenirs harm the environmental goal?",
+                "options": [
+                  "A. The cups could not be recycled in household bins.",
+                  "B. Reusable cups only have a lower footprint when reused at least ten times.",
+                  "C. The festival ran out of cups on day two.",
+                  "D. The ink on the cups faded after washing."
+                ],
+                "points": 1,
+                "answer": "B",
+                "explanation": "Claire explains reusable cups only beat disposables 'if they are washed and reused at least ten times'."
+              },
+              {
+                "id": "b2_l2_q8",
+                "type": "mcq",
+                "prompt": "How did the redesigned system handle a visitor's very first drink?",
+                "options": [
+                  "A. Visitors paid a two-euro deposit in cash.",
+                  "B. Visitors handed in a free eco-token received at the entrance.",
+                  "C. Visitors scanned their bank card at a refund booth.",
+                  "D. Visitors had to bring their own bottle from home."
+                ],
+                "points": 1,
+                "answer": "B",
+                "explanation": "Attendees received one free eco-token at the entrance and handed it to the bartender for their first cup."
+              },
+              {
+                "id": "b2_l2_q9",
+                "type": "short_answer",
+                "prompt": "By what percentage did overall single-use plastic waste drop last summer?",
+                "points": 1,
+                "answer": "78% (or: seventy-eight percent)",
+                "explanation": "Claire reports single-use plastic waste dropped by 78%."
+              },
+              {
+                "id": "b2_l2_q10",
+                "type": "mcq",
+                "prompt": "What is Claire's main conclusion at the end of the briefing?",
+                "options": [
+                  "A. Higher deposits are the only way to change visitor behaviour.",
+                  "B. Festivals should ban plastic entirely and use glass instead.",
+                  "C. Sustainable initiatives succeed best when they are effortless for users.",
+                  "D. Hiring more refund-booth staff solves every waste problem."
+                ],
+                "points": 1,
+                "answer": "C",
+                "explanation": "She concludes: 'sustainability works best when the green choice is also the most convenient one'."
+              }
+            ]
+          }
+        ]
+      },
+      "writing": {
+        "duration_minutes": 40,
+        "word_range": "180–230 words",
+        "ai_policy": "Written under supervision in class (paper or locked exam environment). No AI tools, translation apps, or spellcheckers allowed.",
+        "prompt_title": "Formal Advisory Email: Hybrid Learning & Working Proposal",
+        "scenario": "Your college management is considering a plan to move 50% of all theory classes online starting next semester, while keeping practical lessons on campus. Write a formal advisory email to the programme director, Dr. M. Vance (m.vance@college-international.example), presenting a balanced analysis and a clear recommendation.",
+        "requirements": [
+          "Use an appropriate formal email structure (subject line, salutation, clear paragraphs, formal sign-off).",
+          "Briefly state the purpose of your email and summarise the proposal.",
+          "Discuss at least TWO advantages and TWO disadvantages of moving half of theory classes online.",
+          "Conclude with a clear, reasoned recommendation (support, reject, or propose a compromise)."
+        ],
+        "rubric": {
+          "total_points": 100,
+          "criteria": [
+            {
+              "name": "Argumentation & Task Fulfilment",
+              "max_points": 25,
+              "bands": [
+                {"points": 25, "label": "Strong (B2+/C1)", "description": "All requirements thoroughly addressed within 180–230 words; well-developed pros/cons and a persuasive, nuanced recommendation."},
+                {"points": 18, "label": "Pass (B2)", "description": "Clear pros, cons, and recommendation present; minor imbalance in depth or slight deviation in word count."},
+                {"points": 10, "label": "Below B2 (B1)", "description": "One-sided argumentation, missing requirements, or overly simplistic points."},
+                {"points": 0, "label": "Fail", "description": "Off-topic or largely incomplete."}
+              ]
+            },
+            {
+              "name": "Grammatical Range & Accuracy",
+              "max_points": 25,
+              "bands": [
+                {"points": 25, "label": "Strong", "description": "Confident control of complex structures (conditionals, passives, relative clauses); rare slips do not impede clarity."},
+                {"points": 18, "label": "Pass", "description": "Good range of structures with occasional errors in complex sentences; meaning remains clear throughout."},
+                {"points": 10, "label": "Below B2", "description": "Relies mostly on simple B1 structures or frequent tense/agreement errors."},
+                {"points": 0, "label": "Fail", "description": "Persistent grammatical errors obscure meaning."}
+              ]
+            },
+            {
+              "name": "Lexical Resource (Vocabulary)",
+              "max_points": 20,
+              "bands": [
+                {"points": 20, "label": "Strong", "description": "Precise, varied B2/C1 vocabulary and natural collocations (e.g. 'student engagement', 'viable compromise')."},
+                {"points": 14, "label": "Pass", "description": "Adequate B2 vocabulary with minor repetition or occasional imprecise word choice."},
+                {"points": 8, "label": "Below B2", "description": "Basic vocabulary with frequent repetition or direct Dutch translations."},
+                {"points": 0, "label": "Fail", "description": "Severely limited vocabulary."}
+              ]
+            },
+            {
+              "name": "Organisation & Cohesion",
+              "max_points": 15,
+              "bands": [
+                {"points": 15, "label": "Strong", "description": "Logical paragraphing with effective cohesive devices (Furthermore, Nevertheless, Consequently, On the other hand)."},
+                {"points": 10, "label": "Pass", "description": "Clear structure and appropriate linking words, though transitions may feel slightly mechanical."},
+                {"points": 5, "label": "Below B2", "description": "Weak paragraphing or reliance only on basic connectors (and, but, because)."},
+                {"points": 0, "label": "Fail", "description": "Disorganised and difficult to follow."}
+              ]
+            },
+            {
+              "name": "Register, Tone & Mechanics",
+              "max_points": 15,
+              "bands": [
+                {"points": 15, "label": "Strong", "description": "Consistently formal, diplomatic register (no contractions/slang) and virtually error-free spelling/punctuation."},
+                {"points": 10, "label": "Pass", "description": "Largely formal register with occasional slips (e.g. one contraction) and minor spelling/punctuation errors."},
+                {"points": 5, "label": "Below B2", "description": "Inconsistent or overly informal tone and noticeable spelling mistakes."},
+                {"points": 0, "label": "Fail", "description": "Inappropriate register and heavy spelling errors."}
+              ]
+            }
+          ]
+        }
+      },
+      "speaking": {
+        "duration_minutes": 10,
+        "format": "Individual live speaking & debate assessment (Part 1: 2.5–3 min structured standpoint; Part 2: 5–6 min critical discussion)",
+        "preparation_minutes": 5,
+        "part1_pitch": {
+          "instructions": "Choose ONE statement below. You have 5 minutes to note down keywords (no full script). Present a clear, structured standpoint (2.5–3 minutes) including at least two arguments and one counterargument.",
+          "cards": [
+            "Statement A: 'All work placements in vocational and higher education should be legally required to pay at least minimum wage.'",
+            "Statement B: 'Public transport should be completely free for everyone under the age of 25, funded by higher taxes on short-haul flights.'",
+            "Statement C: 'Schools and employers should ban smartphones completely during working and classroom hours to improve focus and wellbeing.'"
+          ]
+        },
+        "part2_questions": [
+          "How would you respond to someone who argues your proposal is financially unrealistic?",
+          "Are there specific situations or exceptions where your rule should not apply?",
+          "What unintended side effects could occur if this policy were introduced nationwide?",
+          "Has your own experience changed how you view this issue over the last few years?"
+        ],
+        "assessor_notes": "Challenge the candidate constructively in Part 2 with at least one counterargument to test B2/C1 spontaneity, hedging language, and ability to sustain an argument under pressure.",
+        "rubric": {
+          "total_points": 100,
+          "criteria": [
+            {
+              "name": "Fluency & Spontaneity",
+              "max_points": 20,
+              "bands": [
+                {"points": 20, "label": "Strong (B2+/C1)", "description": "Speaks fluently and spontaneously at an even tempo; handles unexpected counterarguments effortlessly."},
+                {"points": 14, "label": "Pass (B2)", "description": "Generally fluent with occasional hesitation when searching for complex expressions."},
+                {"points": 8, "label": "Below B2", "description": "Noticeable pauses and restarts, especially during spontaneous follow-up questions."},
+                {"points": 0, "label": "Fail", "description": "Unable to sustain extended speech."}
+              ]
+            },
+            {
+              "name": "Grammatical Control",
+              "max_points": 20,
+              "bands": [
+                {"points": 20, "label": "Strong", "description": "Consistently accurate use of simple and complex structures; self-corrects occasional slips naturally."},
+                {"points": 14, "label": "Pass", "description": "Good control overall; some errors in complex structures without obscuring meaning."},
+                {"points": 8, "label": "Below B2", "description": "Frequent errors in tenses/agreement or avoids complex clauses entirely."},
+                {"points": 0, "label": "Fail", "description": "Severe grammatical inaccuracies prevent clear communication."}
+              ]
+            },
+            {
+              "name": "Vocabulary & Precision",
+              "max_points": 20,
+              "bands": [
+                {"points": 20, "label": "Strong", "description": "Wide, precise vocabulary for abstract and societal topics; uses idiomatic and hedging language naturally."},
+                {"points": 14, "label": "Pass", "description": "Good B2 lexical range; occasionally paraphrases or repeats key terms."},
+                {"points": 8, "label": "Below B2", "description": "Limited to everyday vocabulary; struggles to express nuance."},
+                {"points": 0, "label": "Fail", "description": "Insufficient vocabulary to discuss the topic."}
+              ]
+            },
+            {
+              "name": "Pronunciation & Intonation",
+              "max_points": 20,
+              "bands": [
+                {"points": 20, "label": "Strong", "description": "Clear, natural pronunciation with effective stress and intonation to emphasise key arguments."},
+                {"points": 14, "label": "Pass", "description": "Clear and intelligible throughout with minor mispronunciations of less common words."},
+                {"points": 8, "label": "Below B2", "description": "Flat intonation or mispronunciations occasionally distract the listener."},
+                {"points": 0, "label": "Fail", "description": "Difficult to understand."}
+              ]
+            },
+            {
+              "name": "Argumentation & Interaction",
+              "max_points": 20,
+              "bands": [
+                {"points": 20, "label": "Strong", "description": "Well-structured standpoint including counterargument; engages dynamically and persuasively with critical follow-up questions."},
+                {"points": 14, "label": "Pass", "description": "Clear arguments presented and responds relevantly to counterarguments, though occasionally briefly."},
+                {"points": 8, "label": "Below B2", "description": "Weak structure, misses counterargument, or struggles to defend standpoint when challenged."},
+                {"points": 0, "label": "Fail", "description": "Unable to engage in discussion."}
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
