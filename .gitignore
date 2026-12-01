@@ -8,6 +8,8 @@ venv/
 # Node / Webapp
 app/node_modules/
 app/dist/
+app/src/data/generated/
+app/public/audio/
 .vite/
 
 # OS & Editor
@@ -24,3 +26,5 @@ Thumbs.db
 dist/audio/
 dist/canvas/
 
+# Agent coordination metadata (never commit)
+.agents/
