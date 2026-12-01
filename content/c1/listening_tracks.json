@@ -1,0 +1,1714 @@
+{
+  "listening_tracks": [
+    {
+      "id": "c1_erk_01_audio",
+      "purpose": "practice_erk",
+      "track_type": "practice_listening",
+      "student_self_study": true,
+      "title": "Unit 1 Listening: Urban Mobility & Smart Infrastructure",
+      "audio_filename": "c1_erk_01.mp3",
+      "play_twice": false,
+      "speech_rate": "-2%",
+      "intro_pause_ms": 2500,
+      "intro_text": "Unit one listening practice. You will hear an interview from the podcast European Infrastructure Review, in which host Callum Fraser speaks to transport planner Doctor Fiona Gallagher about smart mobility systems in European cities. Read questions one to five before you listen.",
+      "speakers": {
+        "Narrator": "en-GB-LibbyNeural",
+        "Callum": "en-GB-RyanNeural",
+        "Fiona": "en-IE-EmilyNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Callum",
+          "text": "Welcome back to European Infrastructure Review. Today I'm joined by urban transport planner Doctor Fiona Gallagher. Fiona, city councils across Europe are investing heavily in sensor-driven traffic grids. Are smart junctions genuinely solving peak-hour congestion?",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Fiona",
+          "text": "Thanks, Callum. On the face of it, the promotional figures look impressive, yet I'm rather sceptical whenever technology is pitched as a painless substitute for political choices. Adaptive signals certainly smooth bus flow—in our Rotterdam corridor trial, tram and bus delays fell by eighteen per cent within six months.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Callum",
+          "text": "Eighteen per cent sounds like a clear win. Why the hesitation, then?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Fiona",
+          "text": "Because smoother flow for private cars triggers induced demand. Whenever we free up road capacity without reallocating space or curbing subsidised city-centre parking, drivers who previously took the train return to their cars, and congestion rebounds to previous levels within three years.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Callum",
+          "text": "So the glossy dashboards vendors bring to council meetings miss the behavioural rebound?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Fiona",
+          "text": "Precisely. Most commercial dashboards measure vehicle throughput—how many cars cross a junction per hour—rather than human accessibility, which asks how reliably a nurse or an apprentice can reach work without owning a car.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Callum",
+          "text": "What about freight? Surely logistics firms benefit from live routing data?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Fiona",
+          "text": "To be fair, live kerbside booking and dynamic routing genuinely cut delivery circling in historic centres. Where real-time data excels is coordinating zero-emission micro-hubs at the urban ring, where electric cargo bikes take over the final two kilometres.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Callum",
+          "text": "Critics of low-traffic neighbourhoods often argue they penalise outer-suburban commuters who lack frequent rail links. Is that criticism justified?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Fiona",
+          "text": "It is entirely justified if cities restrict cars before upgrading regional alternatives. Commuters will abandon private vehicles only when multimodal interchanges—connecting regional rail, rapid buses, and secure cycle parking—keep total transfer times under twelve minutes.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Callum",
+          "text": "And fare structures play a part too, presumably?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Fiona",
+          "text": "Enormously. Introducing a single regional fare cap removes the penalty of switching operators mid-journey. Without affordable integration, smart ticketing simply digitises an unfair pricing barrier.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Callum",
+          "text": "If you were advising a mid-sized municipality tomorrow, where should its next million euros go?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Fiona",
+          "text": "Skip the flagship control room. Invest seventy per cent in dedicated bus lanes and sheltered regional interchanges, and keep sensors modest—just enough to give public transport unconditional priority at every crossing.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Callum",
+          "text": "A refreshingly grounded corrective. Doctor Fiona Gallagher, thank you for joining us.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Fiona",
+          "text": "My pleasure, Callum.",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "c1_erk_02_audio",
+      "purpose": "practice_erk",
+      "track_type": "practice_listening",
+      "student_self_study": true,
+      "title": "Unit 2 Listening: Algorithmic Decision-Making & Public Accountability",
+      "audio_filename": "c1_erk_02.mp3",
+      "play_twice": false,
+      "speech_rate": "-2%",
+      "intro_pause_ms": 2500,
+      "intro_text": "Unit two listening practice. You will hear a university seminar exchange between administrative law scholar Professor Ingrid Vermeer and postgraduate researcher David Chen on automated decision-making in public services. Read questions one to five before you listen.",
+      "speakers": {
+        "Narrator": "en-GB-SoniaNeural",
+        "Ingrid": "en-GB-LibbyNeural",
+        "David": "en-CA-LiamNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "David",
+          "text": "Professor Vermeer, thank you for that lecture on municipal risk-scoring systems. May I challenge one point? Councils face severe staff shortages—if an algorithmic triage tool clears routine housing and welfare applications twice as fast, isn't refusing automation a luxury the public sector can ill afford?",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Ingrid",
+          "text": "That's a fair challenge, David, and I'm certainly not arguing that public agencies should return to paper ledgers. My objection isn't to speed; it's to delegating value-laden judgements to opaque statistical models without preserving citizens' statutory right to a reasoned explanation.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "David",
+          "text": "Yet most European municipalities now insist on keeping a human caseworker in the loop to sign off every negative decision. Surely that provides a safeguard?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Ingrid",
+          "text": "In theory, yes—in practice, rarely. Empirical workplace studies reveal severe automation bias. When a caseworker has a daily quota of forty-five files and only six minutes per case, overriding a confident-looking red risk flag requires written justification, whereas agreeing takes a single click.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "David",
+          "text": "So the human-in-the-loop becomes a rubber stamp that shields the institution from blame?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Ingrid",
+          "text": "Precisely. Worse still, historical datasets encode past enforcement patterns rather than objective behaviour. If inspectors previously audited low-income postcodes disproportionately, the algorithm learns to treat those same postcodes as high-risk proxies, turning yesterday's bias into tomorrow's automated neutrality.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "David",
+          "text": "Campaigners often demand full publication of the software's source code. Though I wonder—even if a city uploaded thousands of lines of code online, would an ordinary applicant actually be better equipped to contest a refusal?",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Ingrid",
+          "text": "You've put your finger on a vital distinction. Raw code disclosure helps independent auditors, not citizens. What an applicant needs is a plain-language notice identifying the decisive factors in their individual case, paired with a straightforward route to human review before benefits are suspended.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "David",
+          "text": "And what about proprietary contracts where private software vendors claim trade secrecy?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Ingrid",
+          "text": "Public procurement law must draw a firm line there. No agency should purchase a scoring system whose vendor refuses independent accuracy and disparity audits. Commercial confidentiality can never outrank constitutional accountability.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "David",
+          "text": "Have any local authorities implemented a model you consider genuinely constructive?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Ingrid",
+          "text": "Several Nordic and Dutch cities now maintain public algorithm registers listing each tool's purpose, training data, and error rates before launch. Crucially, they automate low-stakes eligibility checks while reserving complex vulnerability assessments for trained officers.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "David",
+          "text": "Automating administrative sorting while protecting human judgement feels far more workable than a blanket ban.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Ingrid",
+          "text": "Indeed. Accountability means designing institutions where efficiency never outruns fairness.",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "c1_erk_03_audio",
+      "purpose": "practice_erk",
+      "track_type": "practice_listening",
+      "student_self_study": true,
+      "title": "Unit 3 Listening: Circular Manufacturing & Industrial Redesign",
+      "audio_filename": "c1_erk_03.mp3",
+      "play_twice": false,
+      "speech_rate": "-2%",
+      "intro_pause_ms": 2500,
+      "intro_text": "Unit three listening practice. You will hear a conversation from the Industrial Futures Forum between journalist Gareth Davies and circularity engineer Hannah Novak on redesigning household appliances for remanufacturing. Read questions one to five before you listen.",
+      "speakers": {
+        "Narrator": "en-GB-ThomasNeural",
+        "Gareth": "en-GB-RyanNeural",
+        "Hannah": "en-AU-NatashaNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Gareth",
+          "text": "Hannah Novak, your firm builds commercial dishwashers and laundry machines designed to last twenty years rather than seven. Most manufacturers already boast high recycling rates, so why overhaul product architecture from scratch?",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Hannah",
+          "text": "Because conventional recycling is usually a polite word for downcycling, Gareth. Shredding a glued-together appliance recovers raw metal, certainly, yet you destroy ninety per cent of the embodied energy and engineering precision poured into pumps, motors, and circuit boards.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Gareth",
+          "text": "Whereas true remanufacturing preserves those core assemblies?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Hannah",
+          "text": "Exactly. By replacing welded seams and permanent adhesives with standardised mechanical fasteners, our technicians can strip a returned unit in twelve minutes—cutting component recovery time by sixty per cent. Worn bearings get swapped, software gets updated, and the chassis re-enters service with a full factory warranty.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Gareth",
+          "text": "That sounds compelling mechanically. What proved the hardest hurdle—engineering durability or convincing customers?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Hannah",
+          "text": "Neither, surprisingly. Our thorniest obstacle was corporate accounting. Traditional balance sheets depreciate equipment linearly to zero and reward quick upfront sales. When you lease modular machines under a product-as-a-service contract, banks see upfront capital tied up in stock rather than resilient recurring revenue.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Gareth",
+          "text": "That's a counter-intuitive bottleneck. Did right-to-repair legislation help shift the business case?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Hannah",
+          "text": "Considerably. European rules requiring manufacturers to stock key spare parts for ten years suddenly penalised sealed, disposable designs. Competitors who once mocked our modular casing are now scrambling to reverse-engineer repair manuals.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Gareth",
+          "text": "Still, let me test a common environmental objection. Shipping heavy appliances back and forth for refurbishment creates its own transport emissions, doesn't it?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Hannah",
+          "text": "It absolutely can if you run a single centralised factory across an entire continent. We learnt that the hard way during our first pilot. Now we authorise regional refurbishment hubs within two hundred kilometres of major clients, so only lightweight sub-modules ever travel long distances.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Gareth",
+          "text": "How do you prevent technicians from misdiagnosing older models across multiple product generations?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Hannah",
+          "text": "Every core assembly carries a digital product passport listing alloy grades, torque tolerances, and repair history. Crucially, independent workshops can read those passports too—circularity stalls if manufacturers monopolise repair diagnostics.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Gareth",
+          "text": "So openness is as vital as durability?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Hannah",
+          "text": "Without question. A circular economy isn't built by one heroic brand; it depends on shared component standards that outlive any single product cycle.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Gareth",
+          "text": "Hannah Novak, an illuminating perspective. Thank you.",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "c1_erk_04_audio",
+      "purpose": "practice_erk",
+      "track_type": "practice_listening",
+      "student_self_study": true,
+      "title": "Unit 4 Listening: Media Literacy & Visual Disinformation",
+      "audio_filename": "c1_erk_04.mp3",
+      "play_twice": false,
+      "speech_rate": "-2%",
+      "intro_pause_ms": 2500,
+      "intro_text": "Unit four listening practice. You will hear an excerpt from the broadcast programme Fact and Frame, in which presenter Owen Brooks interviews forensic media analyst Samira Patel about visual disinformation and verification habits. Read questions one to five before you listen.",
+      "speakers": {
+        "Narrator": "en-GB-LibbyNeural",
+        "Owen": "en-NZ-MitchellNeural",
+        "Samira": "en-GB-SoniaNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Owen",
+          "text": "Welcome to Fact and Frame. Public anxiety around synthetic media has surged this year, with fears that artificial intelligence will render video evidence meaningless. Forensic analyst Samira Patel joins me now. Samira, are hyper-realistic synthetic videos really our biggest threat right now?",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Samira",
+          "text": "Not quite, Owen—and that misdiagnosis matters. Synthetic clips grab headlines, yet in our crisis-monitoring lab roughly seventy per cent of viral visual falsehoods aren't generated by software at all. They are genuine archived videos or photographs detached from their original time and place.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Owen",
+          "text": "So-called cheapfakes—real footage of a storm in one country reposted three years later under a different city's name?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Samira",
+          "text": "Exactly. They are effortless to fabricate, emotionally potent, and completely immune to software designed to spot artificial pixels. Even more troublingly, constant warnings about synthetic media produce what researchers call the liar's dividend: public figures can dismiss genuine incriminating footage simply by claiming it was artificially generated.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Owen",
+          "text": "Several camera manufacturers and newsrooms are rolling out cryptographic provenance watermarks to prove an image's origin. Surely that solves the verification bottleneck?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Samira",
+          "text": "Provenance credentials are a welcome step for professional photojournalism, though I wouldn't oversell them as a silver bullet. Many messaging apps automatically strip metadata during compression, and a user can bypass any digital signature simply by taking a screenshot or filming a monitor with a second phone.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Owen",
+          "text": "Then what about media-literacy workshops that train students to scrutinise lighting, reflections, or awkward hands in suspicious photographs?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Samira",
+          "text": "Visual flaw checklists age terribly—generation models fix yesterday's glitches within months. Worse, training people to play amateur detective inside a single frame often breeds misplaced confidence. Professional fact-checkers rarely stare at an image in isolation.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Owen",
+          "text": "What do they do instead?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Samira",
+          "text": "They practise lateral reading. Within thirty seconds, you leave the post entirely, run a reverse image search, check who first uploaded the clip, and see whether two independent newsrooms or local meteorological records corroborate the claim.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Owen",
+          "text": "Isn't there a risk that encouraging relentless scepticism leaves citizens cynical toward credible journalism as well?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Samira",
+          "text": "A huge risk, yes. Blanket distrust is just as paralysing as gullibility. Good media literacy teaches calibrated trust—knowing which transparent editorial processes, correction policies, and primary archives earn our confidence, rather than assuming every image online is a trick.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Owen",
+          "text": "Calibrated trust over blanket cynicism. Samira Patel, thank you very much.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Samira",
+          "text": "Thanks for having me, Owen.",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "c1_erk_05_audio",
+      "purpose": "practice_erk",
+      "track_type": "practice_listening",
+      "student_self_study": true,
+      "title": "Unit 5 Listening: Demographic Shifts & Intergenerational Workplaces",
+      "audio_filename": "c1_erk_05.mp3",
+      "play_twice": false,
+      "speech_rate": "-2%",
+      "intro_pause_ms": 2500,
+      "intro_text": "Unit five listening practice. You will hear a workplace strategy roundtable featuring organisational sociologist Claire Beaumont and human resources director Martin Kowalski discussing multi-generational teams in ageing European economies. Read questions one to five before you listen.",
+      "speakers": {
+        "Narrator": "en-GB-SoniaNeural",
+        "Claire": "en-CA-ClaraNeural",
+        "Martin": "en-US-AndrewMultilingualNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Martin",
+          "text": "Claire, in our engineering group we now employ technicians aged nineteen alongside senior specialists approaching sixty-seven. Management magazines constantly warn of a generational clash between ambitious newcomers and change-averse veterans. Does your research support that narrative?",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Claire",
+          "text": "Frankly, Martin, most generational labelling belongs in horoscopes rather than workforce strategy. When we control for career stage, caring responsibilities, and job autonomy, birth cohort explains barely four per cent of the variance in workplace attitudes. Both a twenty-four-year-old and a sixty-year-old want clear feedback, meaningful work, and predictable hours.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Martin",
+          "text": "That chimes with what happened during our own digital overhaul last spring. Everyone assumed older plant technicians would resist the new diagnostics tablet, yet they adopted it faster than mid-career managers once they saw it eliminated duplicate paperwork.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Claire",
+          "text": "Precisely—people don't resist change; they resist poorly designed tools imposed without consultation. What genuinely differs across age brackets isn't personality, it's accumulated tacit knowledge and physical recovery needs.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Martin",
+          "text": "We learnt a humbling lesson when we launched a reverse-mentoring scheme pairing junior cloud analysts with veteran maintenance leads. On paper it looked inspiring, yet participation collapsed inside three months.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Claire",
+          "text": "Let me guess: you bolted mentoring onto full operational workloads without adjusting targets?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Martin",
+          "text": "Spot on. Senior staff felt they were doing unpaid extra shifts, and junior analysts felt awkward lecturing colleagues thirty years their senior. Once we reframed it as reciprocal pairing with two protected hours every Friday—cloud skills traded for fault-finding judgement—attendance jumped past eighty per cent.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Claire",
+          "text": "Protecting time signals institutional respect. Another overlooked lever is phased retirement. Many skilled employees leave early not because they dislike their craft, but because full-time shift work becomes punishing in their sixties.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Martin",
+          "text": "We piloted a four-day mentoring contract for technicians over sixty-two, shifting them off night call-outs while preserving pension contributions. Late-career retention rose by twenty-four per cent, and new apprentices reached independent certification six weeks faster.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Claire",
+          "text": "Notice how that outperforms superficial perks like mindfulness apps. Ergonomic redesign, flexible pacing, and structured handover solve real bottlenecks.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Martin",
+          "text": "One awkward question remains: how do we keep promotion pathways open for younger staff when senior specialists stay longer?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Claire",
+          "text": "Decouple seniority from line management. Create parallel technical-fellow tracks recognising complex problem-solving and coaching, freeing operational leadership for rising talent.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Martin",
+          "text": "Parallel ladders rather than a zero-sum queue—that gives our board a concrete blueprint.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Claire",
+          "text": "Treat longevity as an operational asset, Martin, and the generational divide disappears.",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "c1_erk_06_audio",
+      "purpose": "practice_erk",
+      "track_type": "practice_listening",
+      "student_self_study": true,
+      "title": "Unit 6 Listening: Coastal Resilience & Climate Adaptation",
+      "audio_filename": "c1_erk_06.mp3",
+      "play_twice": false,
+      "speech_rate": "-2%",
+      "intro_pause_ms": 2500,
+      "intro_text": "Unit six listening practice. You will hear a field interview from the documentary series Delta Dialogues, in which environmental correspondent Rachel Morrison speaks with coastal hydrologist Doctor Pieter Lindeman about nature-based sea defences. Read questions one to five before you listen.",
+      "speakers": {
+        "Narrator": "en-GB-ThomasNeural",
+        "Rachel": "en-NZ-MollyNeural",
+        "Pieter": "en-GB-RyanNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Rachel",
+          "text": "We're standing on a windswept North Sea estuary where engineers have deliberately breached an old concrete embankment to restore forty hectares of tidal salt marsh. Doctor Pieter Lindeman, to many coastal residents, removing a seawall sounds counter-intuitive—even reckless. Why invite the tide inland?",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Pieter",
+          "text": "I completely understand that instinctive alarm, Rachel. For generations, coastal safety meant pouring taller, thicker walls—what we call grey engineering. Yet rigid concrete has a fatal limitation: it reflects wave energy rather than absorbing it, erodes the seabed at its base, and cannot adapt incrementally as sea levels climb.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Rachel",
+          "text": "Whereas a vegetated salt marsh cushions storm surges before they reach the secondary dyke behind us?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Pieter",
+          "text": "Precisely. Dense marsh grasses can reduce incoming wave height by up to sixty per cent across just eighty metres of foreshore. Better still, healthy tidal wetlands trap suspended sediment, allowing the ground level to rise organically alongside moderate sea-level increase.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Rachel",
+          "text": "You've also written critically about the levee effect. What does that term mean in plain language?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Pieter",
+          "text": "It describes a dangerous psychological trap. Raising a towering floodwall encourages municipalities and insurers to approve dense housing right behind it, assuming the floodplain is permanently dry. Ordinary high tides stop occurring, so local awareness fades—and when a once-in-a-century storm finally overtops the crest, financial and human losses are vastly worse than if the buffer zone had remained open.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Rachel",
+          "text": "Are you suggesting European ports should abandon storm-surge barriers and concrete dykes altogether?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Pieter",
+          "text": "Certainly not—that would be irresponsible in densely populated deltas. Our goal is hybrid defence: pairing mechanical surge gates and reinforced inner dykes with living foreshores and dynamic sand engines, where mega-deposits of dredged sand let natural currents nourish beaches over twenty years.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Rachel",
+          "text": "Yet nature-based solutions demand far more horizontal space than a vertical wall. How have local farmers and port operators responded?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Pieter",
+          "text": "Honestly, land-use conflict is our biggest hurdle. Reclaiming agricultural polders for tidal basins triggers understandable grief and financial anxiety. Projects succeed only when regional funds offer fair land swaps or compensate farmers for seasonal water-retention services rather than issuing top-down compulsory orders.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Rachel",
+          "text": "And ecologically, the benefits extend beyond flood control?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Pieter",
+          "text": "Enormously—restored marshes filter agricultural nitrate runoff, sequester coastal carbon, and create nursery habitats for juvenile fish and migratory waders. Safety and biodiversity stop competing once we give water room to slow down.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Rachel",
+          "text": "Doctor Pieter Lindeman, thank you for walking us along the foreshore.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Pieter",
+          "text": "A pleasure, Rachel.",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "c1_erk_07_audio",
+      "purpose": "practice_erk",
+      "track_type": "practice_listening",
+      "student_self_study": true,
+      "title": "Unit 7 Listening: Behavioural Economics & Public Nudging",
+      "audio_filename": "c1_erk_07.mp3",
+      "play_twice": false,
+      "speech_rate": "-2%",
+      "intro_pause_ms": 2500,
+      "intro_text": "Unit seven listening practice. You will hear a policy podcast episode from Evidence and Ethics, in which host Aisha Al-Mansoor speaks with behavioural economist Professor Nathan Hargreaves about public nudging and choice architecture. Read questions one to five before you listen.",
+      "speakers": {
+        "Narrator": "en-GB-LibbyNeural",
+        "Aisha": "en-GB-SoniaNeural",
+        "Nathan": "en-AU-WilliamMultilingualNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Aisha",
+          "text": "Welcome to Evidence and Ethics. Over the past fifteen years, governments worldwide have set up behavioural insights teams to nudge citizens toward healthier meals, timely tax filings, and lower energy use. Professor Nathan Hargreaves, has choice architecture delivered on its early hype?",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Nathan",
+          "text": "Thanks, Aisha. My verdict is decidedly mixed. When behavioural interventions first entered Whitehall and European ministries, they seemed almost magical—tiny wording tweaks on letters allegedly unlocking massive fiscal savings. More rigorous recent meta-analyses tell a sobering story.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Aisha",
+          "text": "In what sense sobering? Did the original experiments fail to replicate?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Nathan",
+          "text": "Many did, largely due to publication bias—journals eagerly printed dramatic successes while shelving quiet null results. Once you strip out that bias and run full-scale municipal trials, light-touch messaging nudges typically shift behaviour by just two to four percentage points, and the gain often fades once the novelty wears off.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Aisha",
+          "text": "So does that mean behavioural economics has no legitimate place in public policy?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Nathan",
+          "text": "I wouldn't go nearly that far. Default settings—such as automatic workplace pension enrolment with a clear opt-out—still produce huge, lasting gains because they tackle genuine human inertia. What worries me is using cheap nudges as political camouflage to avoid harder structural policies like carbon pricing, insulation subsidies, or strict food-labelling rules.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Aisha",
+          "text": "Critics also raise an ethical objection—that steering decisions subconsciously treats citizens as flawed consumers rather than reasoning adults.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Nathan",
+          "text": "That critique deserves serious weight. Every form, menu, or portal already has a default layout, so pure neutrality is a myth; nevertheless, state choice architecture must pass a transparency test. If an intervention stops working the moment citizens are told about it, it crosses from guidance into covert manipulation.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Aisha",
+          "text": "You often contrast nudges with two other concepts: boosts and sludge. Could you unpack both?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Nathan",
+          "text": "Gladly. Sludge is the dark twin of nudging—deliberate administrative friction, like requiring a signed paper letter to cancel a subscription you opened in two clicks, or burying housing grants under twelve-page forms. Boosts, by contrast, invest in citizens' own competence, such as simplified comparative energy-tariff tables that help households make independent judgements.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Aisha",
+          "text": "If ministries want immediate high-impact wins, should they start by auditing their own sludge?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Nathan",
+          "text": "Unquestionably. Removing unnecessary paperwork barriers for low-income families claiming childcare support delivers far greater measurable equity than printing peer-comparison smiley faces on utility bills.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Aisha",
+          "text": "A sharp distinction between respectful simplification and gimmicks. Professor Nathan Hargreaves, thank you.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Nathan",
+          "text": "Thank you, Aisha.",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "c1_erk_08_audio",
+      "purpose": "practice_erk",
+      "track_type": "practice_listening",
+      "student_self_study": true,
+      "title": "Unit 8 Listening: Preventive Healthcare & Digital Diagnostics",
+      "audio_filename": "c1_erk_08.mp3",
+      "play_twice": false,
+      "speech_rate": "-2%",
+      "intro_pause_ms": 2500,
+      "intro_text": "Unit eight listening practice. You will hear a medical ethics seminar exchange between clinical epidemiologist Doctor Sinead O'Sullivan and digital health developer Doctor Karim Haddad on wearable sensors and preventive diagnostics. Read questions one to five before you listen.",
+      "speakers": {
+        "Narrator": "en-GB-SoniaNeural",
+        "Sinead": "en-IE-EmilyNeural",
+        "Karim": "en-GB-ThomasNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Karim",
+          "text": "Sinead, healthcare systems spend over eighty per cent of their budgets treating advanced chronic disease. Surely consumer wearables and machine-learning triage tools offer our best chance to catch cardiac arrhythmias and metabolic decline years earlier?",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Sinead",
+          "text": "The preventive ambition is admirable, Karim, yet epidemiology teaches us a counter-intuitive truth: screening healthy, low-risk populations indiscriminately often creates more harm than benefit. Even a smartwatch algorithm with ninety-eight per cent specificity generates thousands of false alarms when deployed across millions of young, healthy wrists.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Karim",
+          "text": "Wait—surely a false alarm merely leads to a reassuring clinic appointment, whereas missing a silent heart condition could be fatal?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Sinead",
+          "text": "If appointments were infinite and anxiety were harmless, perhaps. In reality, general practices are already stretched to breaking point. Flooding clinics with worried-well patients clutching consumer-grade heart graphs delays care for genuinely ill people and triggers cascades of invasive follow-up tests.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Karim",
+          "text": "Fair point—our own pilot in Utrecht confirmed that raw consumer alerts overwhelmed practice nurses within three weeks. That's why we shifted away from general wellness trackers toward clinician-prescribed remote monitoring for high-risk cohorts, such as patients recovering from heart failure.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Sinead",
+          "text": "Now that is a targeted use case where the statistical trade-off makes sense. When baseline risk is genuinely high, continuous home telemetry demonstrably cuts emergency readmissions—provided the data feeds into clear nurse-led escalation pathways.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Karim",
+          "text": "What still troubles you most about the current generation of diagnostic algorithms?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Sinead",
+          "text": "External validation—or rather, the lack of it. Far too many tools are trained and tested on neat datasets from wealthy urban teaching hospitals, then sold to rural clinics or diverse communities where skin-tone optical errors, older devices, and overlapping chronic illnesses sharply degrade accuracy.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Karim",
+          "text": "I can't dispute that. Regulators increasingly demand multi-centre trials across varied demographics before clinical certification, which slows launches yet protects patients.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Sinead",
+          "text": "There's also an equity paradox we rarely acknowledge. Subscription health apps predominantly attract affluent, health-literate users who already attend check-ups.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Karim",
+          "text": "Whereas low-income shift workers—who face the steepest preventive risks—are least likely to afford or trust continuous monitoring?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Sinead",
+          "text": "Exactly. Leaving prevention to the luxury gadget market widens health gaps instead of closing them.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Karim",
+          "text": "Which suggests public insurers should fund validated monitoring devices strictly on clinical need.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Sinead",
+          "text": "Precisely. Digital diagnostics belong in medicine when they narrow inequalities and lighten clinical load, not when they monetise everyday worry.",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "c1_erk_09_audio",
+      "purpose": "practice_erk",
+      "track_type": "practice_listening",
+      "student_self_study": true,
+      "title": "Unit 9 Listening: Cultural Heritage & Digital Archives",
+      "audio_filename": "c1_erk_09.mp3",
+      "play_twice": false,
+      "speech_rate": "-2%",
+      "intro_pause_ms": 2500,
+      "intro_text": "Unit nine listening practice. You will hear a museum symposium discussion between chief digital archivist Beatrice Conti and cultural historian Cormac Doyle on the promise and pitfalls of digitising fragile historical collections. Read questions one to five before you listen.",
+      "speakers": {
+        "Narrator": "en-GB-LibbyNeural",
+        "Beatrice": "en-US-EmmaMultilingualNeural",
+        "Cormac": "en-IE-ConnorNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Cormac",
+          "text": "Beatrice, your maritime museum recently completed high-resolution three-dimensional scans of four thousand seventeenth-century navigational instruments and logbooks. As a historian, I'm thrilled to inspect watermark details from Dublin without handling brittle parchment—yet donors often speak as if digitisation solves preservation once and for all.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Beatrice",
+          "text": "If only that were true, Cormac! That myth of digital permanence is probably the most expensive misconception in heritage policy. Well-stored parchment survives effortlessly for six hundred years, whereas proprietary digital file formats and storage media can become unreadable inside fifteen years without active migration.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Cormac",
+          "text": "So putting a collection online actually creates an ongoing maintenance commitment rather than a one-off capital project?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Beatrice",
+          "text": "Exactly. You're funding redundant servers, format conversion, cybersecurity, and continuous electricity—which carries a non-trivial carbon footprint if you store uncompressed scans blindly. Grant committees love funding shiny launch portals, yet quietly vanish when it's time to pay for routine server stewardship five years later.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Cormac",
+          "text": "There's a scholarly tension too. Zooming into a glowing screen reveals faded ink strokes invisible to the naked eye, certainly, yet you lose physical scale, binding repairs, and the material texture that tells you whether a logbook stayed dry in a captain's cabin or endured saltwater storms.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Beatrice",
+          "text": "I completely agree—a digital surrogate should widen scholarly access and reduce wear on fragile originals, never justify disposing of physical collections.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Cormac",
+          "text": "Did putting your catalogue online actually reduce in-person reading-room visits?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Beatrice",
+          "text": "Quite the opposite—it actually increased specialist requests to study particular bindings in person.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Cormac",
+          "text": "What about ethical stewardship? Some European archives hold colonial-era recordings and ceremonial artefacts whose source communities were never consulted before online upload.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Beatrice",
+          "text": "That's forced a vital shift in archival ethics. Radical open access isn't always synonymous with justice. Today we work with source communities on co-curation and provenance notes—agreeing what belongs in open domains and what requires community-governed access.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Cormac",
+          "text": "And practically, how do you protect digital catalogues if a single software vendor folds?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Beatrice",
+          "text": "Three strict rules: non-proprietary open file standards, richly documented metadata explaining how each scan was produced, and mirrored copies across at least three separate public repositories.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Cormac",
+          "text": "Less glamorous than virtual-reality headsets, perhaps, yet infinitely more durable.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Beatrice",
+          "text": "Boring, open standards are the unsung heroes of cultural memory, Cormac.",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "c1_erk_10_audio",
+      "purpose": "practice_erk",
+      "track_type": "practice_listening",
+      "student_self_study": true,
+      "title": "Unit 10 Listening: Sustainable Agri-Food Systems & Precision Farming",
+      "audio_filename": "c1_erk_10.mp3",
+      "play_twice": false,
+      "speech_rate": "-2%",
+      "intro_pause_ms": 2500,
+      "intro_text": "Unit ten listening practice. You will hear an episode of the podcast Field and Policy, in which agroecologist Doctor Evelyn Ward and cooperative farming adviser Lucas de Vries debate precision agriculture and soil restoration. Read questions one to five before you listen.",
+      "speakers": {
+        "Narrator": "en-GB-ThomasNeural",
+        "Evelyn": "en-AU-NatashaNeural",
+        "Lucas": "en-GB-RyanNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Lucas",
+          "text": "Evelyn, European growers face intense pressure to slash nitrogen runoff while maintaining yields. Drone imaging and variable-rate sprayers cut synthetic fertiliser use by thirty per cent on our cooperative's trial plots. Why remain wary of agritech as our main remedy?",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Evelyn",
+          "text": "Credit where it's due, Lucas: cutting chemical runoff by a third is a genuine win. Yet precision hardware often treats soil as an inert chemical sponge—fine-tuning synthetic inputs onto fragile monocultures rather than rebuilding living soil structure.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Lucas",
+          "text": "Are those approaches mutually exclusive? Plenty of our members pair moisture sensors with nitrogen-fixing clover and five-year rotations.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Evelyn",
+          "text": "Combined like that, they're deeply complementary. Where I push back is proprietary machinery economics. Autonomous tractors plus annual software subscriptions cost hundreds of thousands of euros—locking family farms into debt and strict vendor repair restrictions.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Lucas",
+          "text": "Vendor lock-in is a real headache. Last harvest, a grower near Arnhem lost two dry days waiting for a licensed technician to clear a locked diagnostic error code on a combine harvester.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Evelyn",
+          "text": "And who owns the field-yield data uploaded to corporate clouds? When suppliers aggregate regional soil maps without farmer control, growers lose bargaining power over seed and input pricing.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Lucas",
+          "text": "Precisely why our cooperative started pooling robotic mechanical weeders and multispectral drones across fourteen neighbouring farms—halving per-hectare capital costs while insisting on local data sovereignty in every contract.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Evelyn",
+          "text": "Cooperative pools solve the scale trap brilliantly. Still, hardware cannot substitute for living biology. During last summer's four-week drought, fields rich in compost and diverse roots held twice as much moisture as neighbouring sensor-monitored plots with compacted topsoil.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Lucas",
+          "text": "True—drip irrigation fails if groundwater runs dry. Yet shifting to diverse rotations often triggers a temporary yield dip during the first two seasons.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Evelyn",
+          "text": "That transition gap is where public subsidies belong—rewarding verifiable gains in soil carbon, pollinator strips, and water retention rather than flat per-hectare cheques.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Lucas",
+          "text": "Would farmers accept outcome-based payments if verification adds heavy bureaucracy?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Evelyn",
+          "text": "Only if measurements stay lean—using simple annual soil-carbon audits rather than endless form-filling.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Lucas",
+          "text": "So living biology sets the foundation, and shared open-access tools sharpen execution.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Evelyn",
+          "text": "Exactly—smart tools serving ecosystems, not replacing them.",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "c1_erk_11_audio",
+      "purpose": "practice_erk",
+      "track_type": "practice_listening",
+      "student_self_study": true,
+      "title": "Unit 11 Listening: Global Supply Chains & European Nearshoring",
+      "audio_filename": "c1_erk_11.mp3",
+      "play_twice": false,
+      "speech_rate": "-2%",
+      "intro_pause_ms": 2500,
+      "intro_text": "Unit eleven listening practice. You will hear an interview from the economics broadcast Trade Winds, in which correspondent Niamh Kavanagh speaks with trade economist Professor Simon Mercer about European nearshoring and supply-chain resilience. Read questions one to five before you listen.",
+      "speakers": {
+        "Narrator": "en-GB-LibbyNeural",
+        "Niamh": "en-IE-EmilyNeural",
+        "Simon": "en-US-BrianMultilingualNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Niamh",
+          "text": "Welcome to Trade Winds. After consecutive shipping bottlenecks and energy shocks, European executives and policymakers alike are championing nearshoring—bringing manufacturing closer to home. Professor Simon Mercer, is ultra-lean globalised sourcing genuinely on its way out?",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Simon",
+          "text": "It is certainly being recalibrated, Niamh, though the rhetoric runs far ahead of the customs data. For three decades, firms treated inventories as pure waste under just-in-time logistics. Relocating final assembly from East Asia to Poland, Portugal, or Morocco can slash shipping lead times from eight weeks to roughly ten days.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Niamh",
+          "text": "Ten days instead of eight weeks sounds transformational for agile manufacturers. Where does the reality fall short of the rhetoric?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Simon",
+          "text": "Upstream dependencies. You can assemble medical scanners or battery packs inside Europe, yet if eighty per cent of the refined critical minerals or active pharmaceutical precursors still originate from a single distant region, you haven't achieved strategic autonomy—you've merely lengthened the hidden tail of the chain.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Niamh",
+          "text": "Politicians often speak warmly of full domestic self-sufficiency in strategic sectors. Is that economically realistic?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Simon",
+          "text": "Honestly, pure autarky is both ruinously expensive and surprisingly fragile. Concentrating every stage of production inside a single domestic market leaves you exposed to local power outages, regional labour shortages, or domestic floods. Resilience comes from geographic diversification, not pulling up the drawbridge.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Niamh",
+          "text": "How are mid-sized European industrial firms actually adapting without pricing themselves out of export markets?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Simon",
+          "text": "The sharpest companies are adopting a hybrid model: dual-sourcing critical components across at least two unrelated trade corridors, paired with selective just-in-case buffer stocks for low-cost bottleneck items—things like specialised valves or microcontrollers that cost pennies yet can halt an entire factory line.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Niamh",
+          "text": "Doesn't holding extra stock and qualifying second suppliers eat straight into profit margins?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Simon",
+          "text": "In calm years, yes—it adds roughly three to five per cent to procurement costs. Yet one six-week factory shutdown wipes out a decade of lean savings. Chief financial officers are finally pricing disruption risk properly rather than treating calm seas as the permanent baseline.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Niamh",
+          "text": "What role should European public policy play, beyond offering generous factory subsidies?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Simon",
+          "text": "Focus on enabling infrastructure—reliable clean-energy grids, faster cross-border rail freight, and mutual standards recognition with trusted partner economies—rather than subsidising high-cost plants that collapse the moment public grants expire.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Niamh",
+          "text": "Diversified corridors over costly isolation. Professor Simon Mercer, many thanks.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Simon",
+          "text": "Thank you, Niamh.",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "c1_erk_12_audio",
+      "purpose": "practice_erk",
+      "track_type": "practice_listening",
+      "student_self_study": true,
+      "title": "Unit 12 Listening: Cognitive Load, Deep Work & Attention Economics",
+      "audio_filename": "c1_erk_12.mp3",
+      "play_twice": false,
+      "speech_rate": "-2%",
+      "intro_pause_ms": 2500,
+      "intro_text": "Unit twelve listening practice. You will hear an episode of the research podcast Mind at Work, in which science presenter Ben Whitaker interviews cognitive psychologist Doctor Maya Lindholm on workplace interruptions and attention residue. Read questions one to five before you listen.",
+      "speakers": {
+        "Narrator": "en-GB-SoniaNeural",
+        "Ben": "en-US-ChristopherNeural",
+        "Maya": "en-CA-ClaraNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Ben",
+          "text": "Welcome to Mind at Work. Modern offices boast faster collaboration tools than ever, yet many professionals end the day exhausted with barely any analytical writing or problem-solving finished. Cognitive psychologist Doctor Maya Lindholm, what is actually happening inside our brains during a typical chat-heavy workday?",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Maya",
+          "text": "Thanks, Ben. The culprit isn't simply the total minutes lost answering messages—it's a phenomenon called attention residue. Observational studies show knowledge workers average barely eleven minutes on a demanding task before switching screens or fielding a notification.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Ben",
+          "text": "Surely glancing at a quick message for forty seconds and clicking back costs less than a minute?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Maya",
+          "text": "That's the illusion that traps whole teams. Human working memory doesn't swap tasks cleanly like browser tabs. Even a brief forty-second glance leaves fragments of the unresolved query lingering in executive memory, imposing a measurable cognitive recovery lag of several minutes and sharply increasing subtle reasoning errors.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Ben",
+          "text": "Productivity books usually prescribe individual willpower—silencing your phone, deleting social apps, or attempting a weekend digital detox. Does that approach actually stick?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Maya",
+          "text": "Rarely for long, because attention fragmentation isn't primarily a personal moral failing—it's an organisational coordination problem. If your workplace culture treats instant replies as proof of commitment—what sociologists call performative responsiveness—then muting notifications simply makes an individual employee look uncooperative.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Ben",
+          "text": "So without changing team norms, telling staff to focus better just adds guilt on top of overload?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Maya",
+          "text": "Precisely. By contrast, organisations that redesign communication protocols see remarkable turnarounds. In one European software consultancy we tracked, teams separated genuine emergencies—routed by phone—from routine coordination, which moved to structured asynchronous documents updated in two daily batching windows.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Ben",
+          "text": "And what happened to response times and client satisfaction?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Maya",
+          "text": "Clients noticed zero slowdown on urgent faults, while complex project delivery accelerated because engineers finally enjoyed protected ninety-minute blocks of uninterrupted deep work every morning. Crucially, junior staff reported higher learning quality too, since senior colleagues gave thoughtful written reviews instead of rushed two-word chat replies.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Ben",
+          "text": "Wait—isn't there a downside? Spontaneous corridor chats and quick check-ins can spark creative ideas, can't they?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Maya",
+          "text": "Absolutely—deep focus shouldn't turn an office into a silent monastery. The secret is deliberate rhythm: dedicated quiet blocks for complex synthesis, balanced by clear collaborative hours when colleagues can brainstorm freely without fearing they are wrecking someone's concentration.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Ben",
+          "text": "Protected rhythm rather than relentless availability. Doctor Maya Lindholm, thank you for joining us.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Maya",
+          "text": "My pleasure, Ben.",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "c1_erk_13_audio",
+      "purpose": "practice_erk",
+      "track_type": "practice_listening",
+      "student_self_study": true,
+      "title": "Unit 13 Listening: Civic Participation & Deliberative Democracy",
+      "audio_filename": "c1_erk_13.mp3",
+      "play_twice": false,
+      "speech_rate": "-2%",
+      "intro_pause_ms": 2500,
+      "intro_text": "Unit thirteen listening practice. You will hear a studio discussion from Civic Forum featuring political scientist Doctor Tessa Vermeulen and municipal democracy officer Gavin Stewart on citizens' assemblies and local governance. Read questions one to five before you listen.",
+      "speakers": {
+        "Narrator": "en-GB-ThomasNeural",
+        "Tessa": "en-GB-LibbyNeural",
+        "Gavin": "en-NZ-MitchellNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Gavin",
+          "text": "Tessa, municipalities across Europe are experimenting with citizens' assemblies to break deadlocks over wind turbines, urban housing density, and traffic plans. Yet sceptical councillors ask why we need lottery-selected panels when residents can already attend open public hearings.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Tessa",
+          "text": "Because conventional town-hall meetings suffer from severe self-selection bias, Gavin. If you schedule a consultation on a rainy Tuesday evening, you predominantly hear from retired homeowners, organised lobby groups, and the angriest opponents—rarely shift workers, young tenants, or pragmatic moderates.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Gavin",
+          "text": "Whereas stratified lottery selection—sortition—draws roughly one hundred residents who mirror the city's actual spread of age, education, neighbourhood, and initial viewpoints?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Tessa",
+          "text": "Exactly. And crucially, you don't simply poll their gut instincts on day one. Over four or five weekends, professional facilitators guide small-table deliberation informed by balanced, peer-reviewed briefings from both proponents and critics. Given fair evidence and modest stipends covering childcare and travel, ordinary citizens consistently forge nuanced trade-offs that surprise partisan politicians.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Gavin",
+          "text": "Still, let me play devil's advocate. Unelected assemblies lack electoral accountability—you can't vote them out if their proposals backfire. Aren't elected councillors right to retain final authority?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Tessa",
+          "text": "They are entirely right. Deliberative panels should complement representative democracy, never supplant it. However, the gravest threat to citizens' assemblies isn't overreach—it's participatory theatre.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Gavin",
+          "text": "Meaning councils convene a high-profile assembly, applaud the final report for the cameras, and then quietly shelve every politically inconvenient recommendation?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Tessa",
+          "text": "Precisely. Nothing poisons civic trust faster than asking residents to invest fifty hours of serious deliberation only to watch their work ignored without explanation. In two regions I studied, poorly followed-up assemblies actually left participants more cynical than before they joined.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Gavin",
+          "text": "That warning shaped our municipal charter last year. Before inviting anyone, the council signed a binding ninety-day response rule: councillors may reject a proposal, yet must publish a reasoned explanation and debate it openly.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Tessa",
+          "text": "That's gold-standard institutional design—clarity up front, transparent reasoning afterwards. Did it strengthen acceptance of your district-heating plan?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Gavin",
+          "text": "Dramatically. Even residents who disliked specific street layouts respected the outcome once they saw neighbours from every postcode had weighed costs alongside engineers.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Tessa",
+          "text": "And did councillors themselves warm to the format once the pilot concluded?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Gavin",
+          "text": "Several sceptics became its loudest backers, saying it freed them from shouting matches with entrenched lobbies.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Tessa",
+          "text": "When institutions listen credibly before deciding, disagreement becomes navigable rather than polarising.",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "c1_erk_14_audio",
+      "purpose": "practice_erk",
+      "track_type": "practice_listening",
+      "student_self_study": true,
+      "title": "Unit 14 Listening: Vocational Excellence, Lifelong Learning & Automation",
+      "audio_filename": "c1_erk_14.mp3",
+      "play_twice": false,
+      "speech_rate": "-2%",
+      "intro_pause_ms": 2500,
+      "intro_text": "Unit fourteen listening practice. You will hear an interview from the symposium Skills and Futures, in which workforce strategist Declan Byrne talks to vocational education researcher Doctor Joanna Pritchard about automation, task recomposition, and lifelong learning. Read questions one to five before you listen.",
+      "speakers": {
+        "Narrator": "en-GB-LibbyNeural",
+        "Declan": "en-IE-ConnorNeural",
+        "Joanna": "en-GB-SoniaNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Declan",
+          "text": "Joanna, breathless forecasts keep predicting that robotics and generative software will wipe out half of all mid-level technical occupations within a decade. Does labour-market evidence from European vocational sectors actually back up those sweeping warnings?",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Joanna",
+          "text": "Not really, Declan—wholesale occupational extinction makes dramatic headlines, yet what we observe on shop floors, clinics, and logistics hubs is task recomposition. Individual routine tasks—such as logging maintenance diagnostics or drafting standard compliance forms—automate rapidly, while the overarching role evolves rather than vanishes.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Declan",
+          "text": "And which human capabilities rise in value once routine tasks are offloaded to software?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Joanna",
+          "text": "Three above all: diagnosing novel, messy physical faults that never appear in training manuals; explaining complex trade-offs empathetically to anxious clients or patients; and exercising ethical oversight when automated recommendations clash with real-world safety constraints.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Declan",
+          "text": "Policymakers love proposing short digital micro-credentials so adult workers can reskill rapidly. Are employers genuinely trusting those badges in recruitment?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Joanna",
+          "text": "Here I have to sound a cautious note. The market is flooded with unregulated six-hour online certificates that vary wildly in rigour. Employers struggle to benchmark what a graduate can actually execute under pressure unless micro-credentials are assessed practically and anchored inside recognised European qualification frameworks.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Declan",
+          "text": "We see an equally stubborn barrier on the learner side. Asking a full-time electrical technician with young children to complete unpaid evening courses on a laptop after a nine-hour shift simply excludes the people who need upskilling most.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Joanna",
+          "text": "Absolutely—lifelong learning cannot rest solely on private grit. Countries with strong adult training uptake share two institutional features: paid study-release days negotiated at sector level, and portable individual learning accounts funded jointly by employers and public agencies.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Declan",
+          "text": "How should vocational colleges redesign initial diplomas so today's graduates stay adaptable across a forty-year career?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Joanna",
+          "text": "Avoid training narrowly for a single proprietary software suite that may be obsolete in four years. Pair deep craft competence with systems thinking, critical data literacy, and cross-disciplinary problem-solving.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Declan",
+          "text": "Won't some employers complain that broader foundations slow down day-one productivity for newly hired graduates?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Joanna",
+          "text": "Short-sighted firms sometimes do, yet regional industry partners quickly realise that technicians who grasp underlying principles adapt to new machinery in days rather than months.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Declan",
+          "text": "That challenges the outdated snobbery separating practical vocational craft from high-level analytical judgement.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Joanna",
+          "text": "Indeed. In automated workplaces, the most indispensable professionals unite hands-on technical rigour with independent critical reasoning.",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "c1_subtest_1_audio",
+      "purpose": "subtest_erk",
+      "track_type": "exam_listening",
+      "student_self_study": false,
+      "title": "Subtest 1 Listening (Units 1–4): Evaluating Urban Digital Twins and Public Consent",
+      "audio_filename": "c1_subtest_1.mp3",
+      "play_twice": true,
+      "speech_rate": "-2%",
+      "intro_pause_ms": 3500,
+      "intro_text": "C one Subtest One Listening. You will hear a European municipal policy roundtable in which a Chair moderates a discussion between systems architect Doctor Anika Sharma and civic ethics scholar Professor Ronan Kelly on urban digital twins and public consent. First, read questions one to six carefully.",
+      "speakers": {
+        "Narrator": "en-GB-LibbyNeural",
+        "Chair": "en-GB-ThomasNeural",
+        "Anika": "en-AU-NatashaNeural",
+        "Ronan": "en-IE-ConnorNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Chair",
+          "text": "Good afternoon. Our panel examines the urban digital twin—a live, three-dimensional virtual replica of a city fed by traffic, energy, and weather sensors. Doctor Anika Sharma, after three years of operating one, what tangible public value has it delivered?",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Anika",
+          "text": "Stripping away marketing hype, the savings are verifiable. By simulating district-heating pressure alongside insulation profiles, we cut municipal thermal waste by fourteen per cent over two winters. Planners also stress-test bus corridors and flood drainage virtually before pouring irreversible concrete.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Chair",
+          "text": "Professor Ronan Kelly, do you dispute those operational savings?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Ronan",
+          "text": "Not at all—modelling pipes or culverts is sound physics. My alarm begins when cities apply that same engineering confidence to social behaviour, treating a living neighbourhood like a predictable circuit board.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Anika",
+          "text": "That's a slight caricature, Ronan. We never claim sensors capture human motives—we use anonymised mobility streams solely to spot congestion pinch points and underserved transit zones.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Ronan",
+          "text": "Even anonymised streams carry blind spots. Mobile telemetry systematically under-represents older residents without smartphones, walking schoolchildren, and informal street markets. Rendered as a sleek three-dimensional model in a council chamber, partial data gains an aura of infallible authority.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Chair",
+          "text": "So the danger lies in how visual polish persuades councillors as much as in the code?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Ronan",
+          "text": "Precisely. Photorealistic simulations suppress uncertainty. Councillors rarely question a glossy animation, even when modest changes to its behavioural assumptions would reverse the policy advice.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Anika",
+          "text": "I'll concede that visual authority can mislead—councillors treated a tentative flood projection as settled prophecy at a zoning hearing last autumn. Now we publish explicit confidence margins alongside every scenario and hold plain-language resident workshops.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Chair",
+          "text": "What about vendor dependency and public consent over continuous sensor feeds?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Ronan",
+          "text": "That's my second red line. Several councils bought proprietary cloud platforms where private firms control the algorithms. When a city faces prohibitive exit fees to migrate its own data, public infrastructure is privatised by stealth.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Anika",
+          "text": "There we fully agree. We adopted open modular data standards backed by an independent consent charter forbidding any repurposing of environmental sensors for individual policing or advertising.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Ronan",
+          "text": "Pair open architecture with binding purpose limits and honest uncertainty ranges, and my scepticism softens considerably.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Chair",
+          "text": "A constructive convergence between engineering pragmatism and civic ethics. Thank you both.",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "c1_subtest_2_audio",
+      "purpose": "subtest_erk",
+      "track_type": "exam_listening",
+      "student_self_study": false,
+      "title": "Subtest 2 Listening (Units 5–9): Balancing Climate Adaptation with Cultural Preservation in Historic Ports",
+      "audio_filename": "c1_subtest_2.mp3",
+      "play_twice": true,
+      "speech_rate": "-2%",
+      "intro_pause_ms": 3500,
+      "intro_text": "C one Subtest Two Listening. You will hear an interdisciplinary symposium panel moderated by a host, featuring maritime heritage architect Doctor Willem Hofman and coastal resilience planner Kerryn Walsh, discussing climate adaptation in historic port districts. First, read questions one to six carefully.",
+      "speakers": {
+        "Narrator": "en-GB-SoniaNeural",
+        "Moderator": "en-US-AriaNeural",
+        "Willem": "en-GB-RyanNeural",
+        "Kerryn": "en-NZ-MollyNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Moderator",
+          "text": "Welcome to our symposium on historic waterfronts. Across European ports, nineteenth-century warehouses and cobbled quays face mounting storm surges and summer heatwaves. Doctor Willem Hofman, critics accuse heritage committees of blocking urgent climate upgrades. How do you respond?",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Willem",
+          "text": "That confuses principled stewardship with nostalgia. Historic ports endured centuries of maritime weather because traditional builders understood moisture. What we resist are crude two-metre concrete floodwalls that sever residents from their harbour and trap damp inside breathable brickwork.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Moderator",
+          "text": "Kerryn Walsh, can traditional craft techniques genuinely cope with mid-century storm-surge projections?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Kerryn",
+          "text": "Up to a point, yet compound tides and cloudbursts now exceed historical records. In one harbour district I advised, strict facade rules delayed external shading and permeable paving—even while elderly waterfront residents endured dangerous indoor heat stress during two consecutive August heatwaves.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Willem",
+          "text": "Fair point—public health must never be subordinated to postcard aesthetics. Where adaptive reuse excels is pairing discreet modern engineering with traditional craft: demountable stainless-steel flood barriers recessed beneath granite quays, breathable lime mortars that dry swiftly after inundation, and internal timber shutters that cut summer solar gain without disfiguring listed windows.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Kerryn",
+          "text": "Demountable barriers perform brilliantly provided municipal crews rehearse deployment twice a year and residents trust early storm warnings. Still, on low-lying outer wharves exposed to rising tides, physical preservation eventually becomes untenable. What should heritage bodies prioritise then?",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Willem",
+          "text": "Honest triage rather than silent decay. Where historic structures truly cannot be defended safely, we should commission thorough three-dimensional laser scanning, archival material sampling, and recorded oral histories with retired dockworkers before careful dismantling—turning unavoidable physical loss into an open public archive.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Moderator",
+          "text": "Does framing climate retrofits around heritage continuity actually shift how harbour residents respond?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Kerryn",
+          "text": "Remarkably so. Behavioural trials consistently show that top-down emergency mandates provoke defensive resistance. When planners co-design shaded promenade embankments alongside long-term residents, initial suspicion steadily gives way to genuine civic pride.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Moderator",
+          "text": "And who actually builds these specialist hybrid retrofits on the ground?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Willem",
+          "text": "That's our acute bottleneck: Europe faces a severe shortage of conservation craftspeople. Tying municipal climate funding directly to accredited apprenticeships—pairing vocational students with master stonemasons and green-roof engineers—secures both physical resilience and endangered craft skills.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Kerryn",
+          "text": "Plus, bringing younger apprentices onto historic quays bridges the generational divide over who the waterfront belongs to.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Willem",
+          "text": "Precisely—a historic port stays faithful to its past only when communities adapt it intelligently for the future.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Moderator",
+          "text": "Doctor Willem Hofman and Kerryn Walsh, thank you both.",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "c1_subtest_3_audio",
+      "purpose": "subtest_erk",
+      "track_type": "exam_listening",
+      "student_self_study": false,
+      "title": "Subtest 3 Listening (Units 10–14): Skill Obsolescence, Productivity, and Civic Trust in Automated Sectors",
+      "audio_filename": "c1_subtest_3.mp3",
+      "play_twice": true,
+      "speech_rate": "-2%",
+      "intro_pause_ms": 3500,
+      "intro_text": "C one Subtest Three Listening. You will hear an economic and labour policy symposium hosted by a presenter, featuring industrial economist Doctor Oliver Bennett and workplace researcher Doctor Freya Lindqvist, discussing productivity, automation, and trust across European industries. First, read questions one to six carefully.",
+      "speakers": {
+        "Narrator": "en-GB-ThomasNeural",
+        "Host": "en-CA-ClaraNeural",
+        "Oliver": "en-US-EricNeural",
+        "Freya": "en-GB-LibbyNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Host",
+          "text": "Welcome to our policy symposium on work and competitiveness. Despite heavy corporate spending on robotics, algorithmic scheduling, and automated logistics across Europe, aggregate productivity growth has stayed stubbornly modest. Doctor Oliver Bennett, why isn't automation delivering the promised economic leap?",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Oliver",
+          "text": "Economists call it the implementation paradox, Host. Firms frequently bolt expensive automated sorting or pallet systems onto legacy factory layouts without redesigning upstream supply-chain bottlenecks or retraining frontline supervisors. When an automated line jams because a supplier ships slightly irregular packaging, an under-trained floor team loses half a shift waiting for external vendor engineers.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Host",
+          "text": "Doctor Freya Lindqvist, your fieldwork examines the human dimension of those exact rollouts. Does your research echo Oliver's explanation?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Freya",
+          "text": "It complements it directly—and reveals a cost rarely logged on engineering spreadsheets. When automation arrives top-down alongside real-time pace-tracking dashboards, workers experience intense cognitive load and heightened suspicion. Instead of sharing minor workflow glitches early, staff keep their heads down, fearing algorithmic performance penalties.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Oliver",
+          "text": "That silence is commercially ruinous. Experienced operators possess irreplaceable tacit judgement—they hear a failing conveyor bearing hours before a sensor trips. Alienate them through intrusive surveillance, and you forfeit the very defect-prevention gains automation was meant to unlock.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Host",
+          "text": "Have you documented firms that escaped that downward spiral?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Freya",
+          "text": "Yes—particularly in Dutch and Nordic food-processing and precision-engineering plants that brought elected works councils into procurement before contracts were signed. Where employees co-designed how automated tasks handed off to human troubleshooting, plants recorded thirty per cent lower staff turnover and substantially faster defect resolution.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Oliver",
+          "text": "Yet smaller regional suppliers often protest they lack the financial cushion to release technicians whenever production software changes.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Freya",
+          "text": "Which is why reskilling cannot remain each small firm's private burden. Industry associations and regional vocational colleges need pooled sector-wide training funds.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Oliver",
+          "text": "So modular refreshers during paid hours become portable whenever local supply chains restructure?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Freya",
+          "text": "Exactly—workers keep recognised credentials even if they move between employers.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Host",
+          "text": "Does workplace governance actually ripple outward into broader civic trust?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Freya",
+          "text": "Strongly. Longitudinal surveys show workers who experience transparent voice and fair reskilling during automation report higher trust in democratic institutions, whereas abrupt displacement fuels deep alienation.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Oliver",
+          "text": "In short, participatory redesign and funded lifelong learning aren't soft welfare concessions—they are the hard prerequisites for real productivity.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Host",
+          "text": "Doctor Oliver Bennett and Doctor Freya Lindqvist, thank you for an incisive discussion.",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "c1_final_l1",
+      "purpose": "final_exam",
+      "track_type": "exam_listening",
+      "student_self_study": false,
+      "title": "Final Listening Exam C1 — Part 1: Keynote Lecture — The Paradox of Efficiency in Complex Systems",
+      "audio_filename": "c1_final_l1.mp3",
+      "play_twice": true,
+      "speech_rate": "-2%",
+      "intro_pause_ms": 3500,
+      "intro_text": "Final Listening Exam C one, Part One. You will hear an academic keynote lecture delivered by Professor Alistair Grant titled The Paradox of Efficiency in Complex Systems. First, read questions one to five carefully.",
+      "speakers": {
+        "Narrator": "en-GB-LibbyNeural",
+        "Host": "en-IE-EmilyNeural",
+        "Professor Alistair Grant": "en-GB-ThomasNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Host",
+          "text": "Good morning, delegates, and welcome to the opening keynote of the European Systems Governance Conference. It is my privilege to introduce Professor Alistair Grant, Chair of Infrastructure Resilience, speaking on the paradox of efficiency in complex systems.",
+          "pause_after_ms": 500
+        },
+        {
+          "speaker": "Professor Alistair Grant",
+          "text": "Thank you very much, and good morning, everyone. Few words command more automatic reverence in modern management and public administration than efficiency. Stripping out spare capacity, merging overlapping teams, and running infrastructure at ninety-eight per cent utilisation are routinely praised as institutional excellence.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Professor Alistair Grant",
+          "text": "Yet today I want to advance a deliberately uncomfortable thesis: beyond a definable threshold, relentless hyper-optimisation does not strengthen complex systems—it renders them catastrophically brittle.",
+          "pause_after_ms": 500
+        },
+        {
+          "speaker": "Professor Alistair Grant",
+          "text": "Let us examine two European illustrations. First, consider regional electricity transmission grids trimmed to operate near peak thermal load during mild winters. On paper, deferring spare transformer capacity saves millions in annual capital charges—until an unexpected week-long cold snap coincides with low wind generation, turning one localised fault into cascading regional load-shedding.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Professor Alistair Grant",
+          "text": "Second, consider cross-border pharmaceutical distribution. Over two decades, European hospital procurement consolidated generic antibiotics onto single lowest-cost production plants holding ultra-lean inventories. When a maritime bottleneck delayed shipments by barely ten days, a five-cent saving per dose left national hospital wards facing acute clinical shortages.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Professor Alistair Grant",
+          "text": "To diagnose these recurring failures, systems theorists distinguish sharply between static efficiency and adaptive resilience. Static efficiency minimises unit cost within a narrow band of predictable conditions. Adaptive resilience, drawing on ecological science, preserves modular redundancy and diverse recovery pathways so systems bend under sudden volatility rather than fracturing.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Professor Alistair Grant",
+          "text": "Now, let me anticipate an obvious objection. I am emphatically not advocating bureaucratic bloat, unscrutinised public spending, or nostalgia for sluggish state monopolies. Undisciplined slack merely inflates overhead without buying safety—sprawling, poorly coordinated organisations can easily be both wasteful and fragile at once.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Professor Alistair Grant",
+          "text": "The deeper flaw sits inside quarterly accounting incentives. Financial dashboards visibly reward managers who cut maintenance crews or close regional backup depots today, because savings register immediately. Conversely, the deferred risk of systemic breakdown sits invisibly off the balance sheet—typically landing on a successor's desk five years later.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Professor Alistair Grant",
+          "text": "Mature institutional design therefore demands not blanket surplus everywhere, but purposeful slack—deliberate, audited buffers placed precisely at high-consequence choke points.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Professor Alistair Grant",
+          "text": "In operational practice, purposeful slack takes three verifiable forms: modular backup infrastructure that isolates faults before they cascade; cross-trained technicians capable of redeploying smoothly during demand surges; and routine, unannounced stress-testing that exposes hidden interdependencies while conditions remain calm.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Professor Alistair Grant",
+          "text": "Ultimately, widening our time horizon resolves the paradox. Measured over a single quiet quarter, resilience appears an avoidable expense. Measured across a turbulent decade, purposeful resilience is the sole foundation on which lasting efficiency can survive. Thank you.",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "c1_final_l2",
+      "purpose": "final_exam",
+      "track_type": "exam_listening",
+      "student_self_study": false,
+      "title": "Final Listening Exam C1 — Part 2: Panel Debate — Should Public Institutions Mandate Open-Source Infrastructure?",
+      "audio_filename": "c1_final_l2.mp3",
+      "play_twice": true,
+      "speech_rate": "-2%",
+      "intro_pause_ms": 3500,
+      "intro_text": "Final Listening Exam C one, Part Two. You will hear a panel debate in which a Moderator chairs a discussion between digital governance scholar Doctor Elena Vance and enterprise security adviser Professor Marcus Reid on whether public institutions should mandate open-source software infrastructure. First, read questions six to ten carefully.",
+      "speakers": {
+        "Narrator": "en-GB-LibbyNeural",
+        "Moderator": "en-CA-LiamNeural",
+        "Dr Elena Vance": "en-GB-SoniaNeural",
+        "Prof. Marcus Reid": "en-AU-WilliamMultilingualNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Moderator",
+          "text": "Welcome to our closing panel: should public institutions—municipalities, hospitals, and colleges—be legally required to adopt open-source software for core infrastructure? Doctor Elena Vance, you champion public money, public code. Make your opening case.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Dr Elena Vance",
+          "text": "Gladly. Under proprietary software contracts, taxpayers finance essential public platforms they neither own nor can independently audit. Closed data formats lock councils into escalating annual licensing renewals and prohibitive switching costs. Open-source infrastructure restores digital sovereignty and enables hundreds of municipalities to reuse proven public code.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Moderator",
+          "text": "Professor Marcus Reid, as an enterprise security adviser, do you accept that sovereignty argument?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Prof. Marcus Reid",
+          "text": "I admire Elena's idealism, yet open-source software is free only the way a rescued puppy is free—acquisition costs nothing, while lifelong upkeep can drain your budget. Most regional hospitals and mid-sized councils simply lack in-house engineering teams capable of maintaining complex open codebases.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Dr Elena Vance",
+          "text": "Nobody claims open source runs on magic, Marcus. Maintenance always costs money; the crucial difference is building lasting shared public capability instead of paying perpetual commercial rent.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Prof. Marcus Reid",
+          "text": "In practice, under-staffed agencies end up hiring boutique systems integrators at steep consultancy rates—creating a fresh dependency without the clear contractual liability guarantees or round-the-clock security patching commitments major enterprise vendors shoulder.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Moderator",
+          "text": "What about cybersecurity? Doesn't open code benefit from thousands of independent eyes scrutinising vulnerabilities?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Prof. Marcus Reid",
+          "text": "Flagship projects certainly do. Yet public platforms rely on dozens of obscure supporting libraries maintained by two exhausted volunteers in their spare time. Unpatched flaws can sit undetected for months precisely because everyone assumes somebody else is watching.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Dr Elena Vance",
+          "text": "That's a genuine weakness, Marcus, and I won't gloss over it—chronic maintainer burnout happens when wealthy institutions consume open code without funding its upkeep. I'll also concede that forcing overnight migration across fragile legacy hospital or payroll systems would invite operational chaos.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Prof. Marcus Reid",
+          "text": "A fair concession. Equally candidly, Elena, commercial vendors aren't blameless either: many deliberately obstruct data portability and exaggerate switching risks to protect recurring revenue, while closed code merely conceals flaws.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Moderator",
+          "text": "If abrupt mandates are reckless yet passive vendor lock-in is untenable, where is the pragmatic middle ground?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Dr Elena Vance",
+          "text": "Move to open by default paired with pooled capacity: require open data standards and auditable interfaces on all new public contracts immediately, while funding inter-municipal maintenance cooperatives and European grants paying core maintainers directly.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Prof. Marcus Reid",
+          "text": "On mandatory open standards, enforceable portability clauses, and funded independent audits, I'd sign that charter tomorrow. Let public procurement reward verifiable resilience—whether the underlying licence is open or commercial.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Dr Elena Vance",
+          "text": "Fair enough—once exit paths are genuinely transparent and shared cooperatives mature, I suspect commercial lock-in will lose much of its grip anyway.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Prof. Marcus Reid",
+          "text": "And if those cooperatives match commercial reliability under audit, I'll gladly be proven wrong.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Moderator",
+          "text": "A constructive synthesis. Doctor Vance and Professor Reid, thank you both.",
+          "pause_after_ms": 500
+        }
+      ]
+    }
+  ]
+}

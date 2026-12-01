@@ -1,0 +1,958 @@
+{
+  "modules": [
+    {
+      "id": "c1_academic_writing_1",
+      "name": "Academic Writing I: Essay & Cohesive Devices",
+      "category": "writing",
+      "period": 1,
+      "weeks": 4,
+      "ai_policy": "Four-task process portfolio drafted during seminar workshops followed by a supervised 55-minute in-class final essay (280–350 words) written strictly without AI tools, translation software, dictionaries, spellcheckers, phones, or pre-written drafts.",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "title": "Academic Essay Architecture, Thesis Precision & Paragraph Unity",
+          "objectives": [
+            "Design a balanced 280–350 word C1 academic essay architecture consisting of a funnel introduction, unified analytical body paragraphs, and a synthesising conclusion.",
+            "Distinguish descriptive topic announcements from arguable, properly qualified C1 thesis statements.",
+            "Construct unified body paragraphs governed by explicit topic sentences and Claim–Evidence–Analysis–Link (CEAL) progression.",
+            "Craft conclusions that synthesise competing perspectives without copying introductory phrasing or introducing unrelated new evidence."
+          ],
+          "theory_md": "At CEFR C1, an academic essay is not an unstructured list of opinions; it is a disciplined argument built so that every sentence advances a single controlling claim. Within a tight **280–350 word** brief, structural precision separates persuasive C1 scholarship from descriptive B2 prose.\n\n#### 1. Macro-Architecture for a 280–350 Word Essay\n\n| Section | Target Length | Core Academic Function | Common B2 Pitfall to Avoid |\n|---|---|---|---|\n| **Introduction** | 50–65 words | Broad civic or professional context → analytical tension → single arguable **thesis statement** | Writing empty announcements (*\"In this essay I will discuss...\"*) or defining obvious terms |\n| **Body Paragraph 1** | 85–105 words | Primary line of argument developed via **CEAL** (*Claim → Evidence → Analysis → Link*) | Listing three half-explained points in one paragraph without analytical depth |\n| **Body Paragraph 2** | 85–105 words | Second distinct analytical angle — or integrated counterargument and principled qualification/rebuttal | Repeating the same reason in different words or ignoring valid objections |\n| **Conclusion** | 45–60 words | Synthesise the central tension, reframe the thesis in fresh words, and state one measured implication | Copying the introduction verbatim or dropping in an unsubstantiated new argument |\n\n#### 2. From Topic Announcement to Qualified C1 Thesis\n\nA genuine C1 thesis statement performs two jobs simultaneously: it stakes an **arguable position** (a reasonable scholar could contest it) and signals the **analytical qualification** that makes the claim defensible.\n\n- **Weak announcement (B2):** *\"This essay will explore the advantages and disadvantages of hybrid vocational apprenticeships.\"* (No stance; purely descriptive.)\n- **Overstated absolute (B2):** *\"Online modules are completely useless for technical trainees and should be banned immediately.\"* (Unhedged; easily refuted.)\n- **Precise C1 thesis:** *\"Although digital simulations widen regional access to theoretical coursework, hands-on workshop supervision remains indispensable for cultivating diagnostic judgement in complex technical trades.\"* (Arguable, balanced, and structurally predictive.)\n\n#### 3. Paragraph Unity & the CEAL Pattern\n\nEvery body paragraph must obey **single-idea unity**: its opening **topic sentence** declares the exact analytical claim of that paragraph, and every subsequent sentence must substantiate, unpack, or qualify that claim.\n\n1. **Claim (Topic Sentence):** State one clear sub-argument directly tied to your thesis.\n2. **Evidence:** Anchor the claim in concrete policy logic, institutional practice, or verifiable trends.\n3. **Analysis:** Explain *why* or *how* that evidence proves your claim — never assume evidence speaks for itself.\n4. **Link:** Close the paragraph by connecting the insight back to the thesis or bridging cleanly towards the next paragraph.",
+          "model_example_md": "**Worked Exemplar — Introduction & Body Paragraph 1 (Topic: Apprenticeship Reform in the Green Energy Transition)**\n\nAcross Europe, vocational colleges face unprecedented pressure to align electrical, construction, and logistics curricula with rapid decarbonisation targets. While short modular certificates promise swift workforce deployment, critics question whether accelerated pathways sacrifice deep technical competence. Although condensed upskilling courses play a valuable transitional role for experienced technicians, long-term green infrastructure reliability depends upon preserving multi-year apprenticeships anchored in supervised workplace practice.\n\nFirst and foremost, complex energy-transition installations demand situational judgement that abbreviated classroom modules rarely cultivate. When retrofitting heritage municipal buildings with heat-pump networks, for instance, trainees encounter irregular piping, legacy wiring, and strict thermal regulations that seldom resemble standardised textbook diagrams. Guided problem-solving alongside master practitioners enables apprentices to diagnose unforeseen faults systematically rather than relying on rote checklists. Consequently, eroding multi-year workplace mentoring in pursuit of rapid certification risks transferring costly maintenance failures onto public budgets.",
+          "exercises": [
+            {
+              "id": "c1_aw1_l1_q1",
+              "type": "mcq",
+              "prompt": "Which statement best exemplifies an arguable, properly qualified C1 academic thesis?",
+              "options": [
+                "A. In this essay, I am going to examine both the advantages and disadvantages of subsidised public transport for vocational students across the country.",
+                "B. Subsidised public transport already operates in several European regions and requires substantial municipal tax revenue every financial year.",
+                "C. While off-peak subsidies ease barriers for apprentices, universal fare abolition risks straining maintenance budgets without new municipal revenue.",
+                "D. Public transport must immediately become completely free for every citizen on earth because charging fares is always morally indefensible."
+              ],
+              "points": 1,
+              "answer": "C",
+              "explanation": "Option C stakes a defensible, qualified analytical position that anticipates fiscal trade-offs. Option A is merely a topic announcement, Option B states an uncontested fact, and Option D is an unhedged absolute."
+            },
+            {
+              "id": "c1_aw1_l1_q2",
+              "type": "mcq",
+              "prompt": "Read this body-paragraph outline on urban cycle logistics: (1) Cargo-bike hubs substantially cut last-mile delivery emissions in dense historic districts. (2) Consolidation depots at city perimeters allow electric trikes to replace idling diesel vans during peak morning hours. (3) Municipal surveys in Utrecht and Ghent indicate measurable reductions in kerbside congestion following micro-hub pilots. (4) Meanwhile, long-distance maritime container shipping still relies heavily on heavy fuel oil across intercontinental routes. Which sentence breaks paragraph unity?",
+              "options": [
+                "A. Sentence 4, because intercontinental maritime shipping falls outside the controlling claim on urban cargo-bike hubs.",
+                "B. Sentence 1, because an academic topic sentence should never assert a direct analytical claim at the start of a paragraph.",
+                "C. Sentence 2, because explaining how perimeter consolidation depots operate introduces overly technical operational detail.",
+                "D. Sentence 3, because citing municipal pilot surveys from Utrecht and Ghent is too localised for an academic body paragraph."
+              ],
+              "points": 1,
+              "answer": "A",
+              "explanation": "Paragraph unity requires every sentence to develop the topic sentence. Sentence 4 introduces an unrelated transport sector (intercontinental maritime shipping) that does not support or qualify urban cargo-bike hubs."
+            },
+            {
+              "id": "c1_aw1_l1_q3",
+              "type": "true_false",
+              "prompt": "An effective C1 academic conclusion should introduce a completely fresh main argument backed by new statistical data in order to finish strongly.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "False",
+              "explanation": "A strong C1 conclusion synthesises the arguments already developed, reframes the thesis in fresh language, and offers a measured implication; introducing brand-new unsupported arguments destabilises essay architecture."
+            },
+            {
+              "id": "c1_aw1_l1_q4",
+              "type": "fill_blank",
+              "prompt": "Write the standard academic term for the single arguable controlling sentence — normally placed at the end of an essay's introduction — that defines the writer's position and frames the essay's reasoning.",
+              "points": 1,
+              "answer": "thesis statement",
+              "accepted_answers": [
+                "thesis"
+              ],
+              "explanation": "The thesis statement anchors an academic essay by articulating the writer's arguable, qualified claim and signalling the analytical direction of the body paragraphs."
+            },
+            {
+              "id": "c1_aw1_l1_q5",
+              "type": "mcq",
+              "prompt": "Which concluding sentence best synthesises an essay arguing that vocational curricula should balance digital fluency with traditional hands-on craft?",
+              "options": [
+                "A. To conclude, as already stated in paragraph one, digital fluency and practical hands-on craft are both very important subjects in colleges today.",
+                "B. Finally, vocational colleges should also redesign canteen menus and locker facilities so that trainees feel more comfortable during exam weeks.",
+                "C. In conclusion, this essay has proved beyond all doubt that modern digital technology can never meaningfully assist any skilled technical trade.",
+                "D. Ultimately, resilient vocational training treats digital diagnostics not as a replacement for craft, but as a complement to workshop mastery."
+              ],
+              "points": 1,
+              "answer": "D",
+              "explanation": "Option D reframes the thesis in original, elevated academic prose and synthesises both dimensions into a coherent takeaway, avoiding verbatim repetition (A), unrelated new points (B), and extreme overstatement (C)."
+            },
+            {
+              "id": "c1_aw1_l1_q6",
+              "type": "short_answer",
+              "prompt": "Transform this weak B2 topic announcement into ONE precise, arguable, and properly qualified C1 thesis statement (20–38 words): \"In this essay I will write about electric delivery vans in Dutch city centres. They have clear benefits but also some real drawbacks.\"",
+              "points": 2,
+              "answer": "Although zero-emission delivery vans substantially reduce urban air pollution and street-level noise, their full environmental benefit depends upon coordinated charging infrastructure and stricter vehicle-weight limits in historic districts.",
+              "explanation": "An effective C1 thesis replaces 'I will write about' with an objective, contestable claim structured around a concession ('Although...') and a concrete analytical qualification."
+            }
+          ]
+        },
+        {
+          "lesson_number": 2,
+          "title": "Five-Category Cohesive Devices Taxonomy",
+          "objectives": [
+            "Classify advanced English cohesive devices accurately across five core functional categories: Addition & Listing, Contrast & Concession, Cause, Effect & Result, Exemplification & Clarification, and Conclusion & Synthesis.",
+            "Distinguish subtle semantic differences between near-synonyms (such as 'conversely' vs 'however', and 'namely' vs 'for instance').",
+            "Integrate cohesive devices organically in both sentence-initial and mid-clause positions without creating mechanical over-signposting."
+          ],
+          "theory_md": "Cohesion is the logical glue that allows an academic reader to follow complex reasoning effortlessly. At C1 level, writers move well beyond repetitive B2 staples (*and, but, also, so, because*) and select cohesive devices with surgical semantic precision across **five core categories**.\n\n#### 1. The Five-Category Cohesive Devices Taxonomy\n\n| Category | High-Precision C1 Devices | Semantic Nuance & Original Example |\n|---|---|---|\n| **1. Addition & Listing Points** | *furthermore, moreover, in addition (to), beyond this, equally significant, first and foremost, correspondingly* | **Moreover** escalates an argument by adding a weightier point; **correspondingly** signals a parallel development. *\"Apprenticeship grants reduce dropout rates; **moreover**, they strengthen regional employer retention.\"* |\n| **2. Contrast & Concession** | *however, nevertheless, nonetheless, conversely, whereas, whilst, albeit, on the other hand, notwithstanding* | **Conversely** marks a direct mirror reversal; **nevertheless/nonetheless** concede a point yet maintain the main claim; **albeit** introduces a concise phrase/adjective. *\"Northern depots automated sorting early; **conversely**, southern branches prioritised manual quality control.\"* |\n| **3. Cause, Effect & Result** | *consequently, therefore, hence, thus, accordingly, as a result, owing to, stem from, give rise to* | **Consequently** and **accordingly** highlight logical or policy outcomes; **hence** often introduces a concise noun phrase or clause. *\"Lab capacity remained static for a decade; **consequently**, cohort waiting lists doubled.\"* |\n| **4. Exemplification & Clarification** | *for instance, notably, specifically, to illustrate, namely, in other words, put differently* | **For instance** offers one illustrative example; **namely** introduces an *exhaustive* specification; **notably** spotlights a particularly telling case. *\"Two bottlenecks delayed certification — **namely**, examiner shortages and outdated testing rigs.\"* |\n| **5. Conclusion & Synthesis** | *in summary, ultimately, taken together, on balance, all things considered, in short* | **On balance** and **taken together** signal reasoned weighing of competing evidence rather than a mechanical recap. *\"**On balance**, phased grid upgrades offer greater fiscal resilience than emergency subsidies.\"* |\n\n#### 2. Semantic Precision & Restraint\n\nTwo habits immediately elevate C1 prose:\n\n- **Vary syntactic placement:** Instead of starting every sentence with a heavy fronted adverb (*\"Furthermore, ... However, ... Consequently, ...\"*), embed devices mid-clause where rhythm benefits: *\"Regional hospitals, **however**, face sharper night-shift recruitment pressures.\"* or *\"This policy **therefore** merits phased implementation.\"*\n- **Never over-signpost:** If a logical link is already unmistakable from sentence content, forcing an extra transition word makes prose sound artificial and formulaic. Aim for purposeful, varied markers rather than one at the start of every line.",
+          "model_example_md": "**Worked Exemplar — Cohesive Integration Across All Five Categories (Topic: Regional Rail Electrification & Freight Logistics)**\n\nShifting short-haul European freight from motorway corridors onto electrified regional rail delivers substantial carbon reductions; moreover, it eases chronic maintenance wear along arterial bridges. Expanding rail capacity, however, requires resolving two structural obstacles — namely, inconsistent cross-border signalling protocols and limited nocturnal siding slots at inland terminals. Several logistics hubs in Rotterdam and Antwerp, notably, have piloted automated shunting yards to accelerate container transfers. Nevertheless, capital outlays remain daunting for independent hauliers operating on narrow margins. Consequently, environmental targets risk stalling unless national ministries co-finance terminal modernisation alongside rolling-stock leases. Taken together, these operational realities demonstrate that modal shift succeeds only when climate ambition is matched by coordinated infrastructure investment.",
+          "exercises": [
+            {
+              "id": "c1_aw1_l2_q1",
+              "type": "mcq",
+              "prompt": "Which sentence deploys the cohesive device 'conversely' with accurate C1 semantic precision?",
+              "options": [
+                "A. The revised apprenticeship handbook clarifies electrical safety procedures; conversely, it also includes a detailed glossary of technical terms.",
+                "B. Electrical-engineering applications rose twelve per cent at vocational institutes; conversely, retail-administration enrolments fell sharply.",
+                "C. Regional broadband speeds improved substantially last year across rural districts; conversely, more remote clinics adopted video triage services.",
+                "D. Several municipal colleges restructured their evening timetables this autumn; conversely, campuses in Zwolle and Arnhem extended workshop hours."
+              ],
+              "points": 1,
+              "answer": "B",
+              "explanation": "'Conversely' signals a direct reversal or mirror contrast between two comparable trends (rising enrolment vs declining enrolment). Options A, C, and D express addition, result, and exemplification respectively."
+            },
+            {
+              "id": "c1_aw1_l2_q2",
+              "type": "fill_blank",
+              "prompt": "Complete the sentence with the single Clarification linker that introduces an exhaustive specification of the two items just mentioned: \"The audit identified exactly two compliance gaps — ________, uncalibrated pressure gauges and incomplete handover logs.\"",
+              "points": 1,
+              "answer": "namely",
+              "explanation": "'Namely' specifies the complete set of items just announced ('exactly two compliance gaps'), whereas 'for instance' would imply only partial illustration."
+            },
+            {
+              "id": "c1_aw1_l2_q3",
+              "type": "mcq",
+              "prompt": "Choose the sentence in which the cohesive device matches the logical relationship between both halves accurately.",
+              "options": [
+                "A. Independent craft bakeries faced soaring grain and electricity prices this winter; for instance, several scaled back late-evening trading hours.",
+                "B. Coastal dyke reinforcement requires multi-decade capital planning; on the other hand, flood modelling must account for rising storm surges.",
+                "C. Hybrid laboratory simulations cut hazardous chemical waste dramatically; therefore, they cannot wholly replicate tactile calibration skills.",
+                "D. Acoustic baffling in open workshops raised upfront expenditure; nevertheless, trainee focus and safety compliance rose markedly in one term."
+              ],
+              "points": 1,
+              "answer": "D",
+              "explanation": "Option D expresses genuine concession and contrast ('higher upfront expenditure' countered by 'improved concentration and safety compliance'), which 'nevertheless' signals accurately. Options A, B, and C mismatch result/exemplification and contrast/addition."
+            },
+            {
+              "id": "c1_aw1_l2_q4",
+              "type": "true_false",
+              "prompt": "Placing a heavy sentence-initial transition adverb (such as 'Furthermore,', 'Moreover,', or 'Consequently,') at the beginning of every single sentence in a paragraph generally undermines natural C1 cohesion.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "True",
+              "explanation": "Over-signposting creates mechanical, formulaic prose. Strong C1 writers vary placement (including mid-clause positions) and rely on clear thematic progression alongside selective cohesive markers."
+            },
+            {
+              "id": "c1_aw1_l2_q5",
+              "type": "fill_blank",
+              "prompt": "Complete the Cause/Effect transition with one formal C1 conjunctive adverb (capitalised, without punctuation): \"Apprenticeship stipends lagged behind regional living costs for three consecutive years. ________, retention in precision metalwork dropped by nearly a fifth.\"",
+              "points": 1,
+              "answer": "Consequently",
+              "accepted_answers": [
+                "Therefore",
+                "Accordingly",
+                "Thus",
+                "Hence"
+              ],
+              "explanation": "'Consequently' (along with 'Therefore', 'Accordingly', 'Thus', or 'Hence') marks a direct, formal causal outcome between lagging stipends and declining retention."
+            },
+            {
+              "id": "c1_aw1_l2_q6",
+              "type": "short_answer",
+              "prompt": "Combine these three detached statements into TWO cohesive C1 sentences using ONE Contrast/Concession device and ONE Exemplification/Clarification device: (1) Automated roster software reduces hospital scheduling errors. (2) Senior nurses sometimes report rigid shift patterns that ignore informal mentoring needs. (3) Newly qualified ward staff in Groningen struggled to pair with experienced preceptors during night rotations.",
+              "points": 2,
+              "answer": "Although automated roster software substantially reduces hospital scheduling errors, senior nurses frequently report that rigid shift algorithms overlook informal mentoring needs. Notably, newly qualified ward staff in Groningen struggled to pair with experienced preceptors during night rotations.",
+              "explanation": "Check for accurate integration of one Contrast/Concession device ('Although', 'However', 'Nevertheless') and one Exemplification/Clarification device ('Notably', 'For instance', 'Specifically') across exactly two fluent C1 sentences."
+            }
+          ]
+        },
+        {
+          "lesson_number": 3,
+          "title": "Complex Clause Syntax, Prepositional Linkers & Reference Cohesion",
+          "objectives": [
+            "Differentiate subordinating conjunctions taking finite clauses ('because', 'although', 'whereas') from prepositional linkers taking noun phrases or gerunds ('owing to', 'due to', 'despite', 'in spite of').",
+            "Punctuate conjunctive adverbs ('however', 'therefore', 'consequently', 'nevertheless', 'hence') accurately to eliminate comma splices.",
+            "Replace vague standalone demonstratives ('This shows...') with precise retrospective shell-noun phrases ('this disparity', 'these operational bottlenecks') for seamless inter-sentence cohesion."
+          ],
+          "theory_md": "Knowing *what* a cohesive device means is only half of C1 control; knowing its **exact grammatical frame** prevents the syntactic errors that routinely cap otherwise thoughtful essays at B2.\n\n#### 1. Subordinating Conjunctions (+ Clause) vs Prepositional Linkers (+ Noun Phrase)\n\n| Logical Function | Subordinating Conjunction (+ Subject + Verb) | Prepositional Linker (+ Noun Phrase / Gerund) | Classic Error to Eliminate |\n|---|---|---|---|\n| **Cause / Reason** | *because, since, as* — *\"**Because** component deliveries stalled, assembly slowed.\"* | *because of, due to, owing to, on account of* — *\"**Owing to** stalled component deliveries, assembly slowed.\"* | Never write *\"due to deliveries stalled\"* (missing noun phrase). Avoid bloated *\"due to the fact that\"* when *because* or a concise noun phrase works better. |\n| **Concession / Contrast** | *although, even though, whereas, whilst* — *\"**Although** margins narrowed, investment held steady.\"* | *despite, in spite of, notwithstanding* — *\"**Despite** narrowing margins, investment held steady.\"* / *\"**Despite** facing tighter margins...\"* | Never write *\"despite of\"* (mixes *despite* + *in spite of*) and never follow *despite* directly with a finite clause (*\"despite margins narrowed\"*). |\n\n#### 2. Conjunctive Adverbs vs Coordinating Conjunctions (Zero Comma Splices!)\n\nCoordinating conjunctions (*and, but, yet, so*) can join two independent clauses after a comma, although *so* and *but* feel informal if overused in academic prose. By contrast, formal **conjunctive adverbs** (*however, therefore, consequently, nevertheless, hence, moreover*) are **NOT conjunctions** — they **cannot** join two finite clauses with a comma alone.\n\n- **Comma splice (incorrect):** *\"Grid fees rose sharply, therefore smaller workshops delayed electrification.\"*\n- **Full stop (correct):** *\"Grid fees rose sharply. **Therefore**, smaller workshops delayed electrification.\"*\n- **Semicolon (correct):** *\"Grid fees rose sharply**; consequently,** smaller workshops delayed electrification.\"*\n- **Mid-clause adverb (correct):** *\"Grid fees rose sharply; smaller workshops, **therefore**, delayed electrification.\"*\n\n#### 3. Reference Cohesion & Shell Nouns (`this / these / such` + Abstract Noun)\n\nOpening a sentence with an unattended *\"This causes...\"* or *\"These are...\"* forces the reader to guess which preceding noun or idea is meant. Anchor every backward-looking demonstrative with a **shell noun** — an abstract summarising noun that encapsulates the previous proposition and signals your analytical stance:\n\n- **Vague B2 reference:** *\"Rural clinics receive half the diagnostic bandwidth of urban hospitals. **This** delays patient referrals.\"*\n- **Cohesive C1 shell noun:** *\"Rural clinics receive half the diagnostic bandwidth of urban hospitals; **this infrastructural disparity** directly delays patient referrals.\"*\n- **High-utility academic shell nouns:** *this trend, this tension, this constraint, this disparity, these operational bottlenecks, such regulatory ambiguity, this trajectory, this shift*.",
+          "model_example_md": "**Worked Exemplar — Syntax & Shell-Noun Revision (Topic: Circular Packaging Standards in Food Retail)**\n\n*Flawed B2 Draft:* Despite the regulations became stricter in 2024, many wholesalers kept using mixed-plastic trays, therefore recycling plants rejected whole batches. This wasted tonnes of material and increased municipal fees.\n\n*Polished C1 Revision:* Despite stricter national packaging regulations introduced in recent years, numerous food wholesalers retained composite-plastic trays; consequently, automated sorting plants rejected entire contaminated batches. This persistent material mismatch not only squandered recoverable polymers, but also inflated municipal processing levies. Owing to the high unit cost of mono-material alternatives, smaller distributors resisted rapid conversion; nevertheless, shared regional procurement pools have begun to narrow this financial barrier.",
+          "exercises": [
+            {
+              "id": "c1_aw1_l3_q1",
+              "type": "mcq",
+              "prompt": "Which sentence demonstrates 100% accurate C1 syntax and punctuation with prepositional and clausal linkers?",
+              "options": [
+                "A. Despite tight municipal budgets and prolonged planning consultations, the regional logistics campus opened on schedule.",
+                "B. Despite of tight municipal budgets, the regional logistics campus opened on schedule.",
+                "C. Although tight municipal budgets and prolonged consultations, the regional logistics campus opened on schedule.",
+                "D. Tight municipal budgets delayed early groundwork, however, the regional logistics campus opened on schedule."
+              ],
+              "points": 1,
+              "answer": "A",
+              "explanation": "Option A correctly pairs 'Despite' with a coordinated noun phrase. Option B uses the non-existent 'Despite of', Option C follows 'Although' without a finite verb, and Option D commits a comma splice with 'however'."
+            },
+            {
+              "id": "c1_aw1_l3_q2",
+              "type": "fill_blank",
+              "prompt": "Complete the sentence with ONE formal two-word prepositional cause linker suitable before a noun phrase (capitalised): \"________ an acute shortage of certified marine electricians, the dry-dock vessel overhaul was postponed by six weeks.\"",
+              "points": 1,
+              "answer": "Owing to",
+              "accepted_answers": [
+                "Due to",
+                "Because of"
+              ],
+              "explanation": "'Owing to' (or 'Due to' / 'Because of') is a prepositional linker correctly followed by a noun phrase ('an acute shortage...')."
+            },
+            {
+              "id": "c1_aw1_l3_q3",
+              "type": "mcq",
+              "prompt": "Select the option that corrects this comma splice cleanly without changing the formal academic register: \"Sensor calibration intervals were extended without technical validation, consequently defect rates climbed across two production lines.\"",
+              "options": [
+                "A. Sensor calibration intervals were extended without technical validation, so consequently defect rates climbed across two production lines.",
+                "B. Sensor calibration intervals were extended without technical validation consequently, defect rates climbed across two production lines.",
+                "C. Sensor calibration intervals were extended without technical validation; consequently, defect rates climbed across two production lines.",
+                "D. Sensor calibration intervals were extended without technical validation, hence defect rates climbed across two production lines."
+              ],
+              "points": 1,
+              "answer": "C",
+              "explanation": "A semicolon before the conjunctive adverb 'consequently' and a comma after it eliminates the comma splice cleanly whilst preserving formal academic register."
+            },
+            {
+              "id": "c1_aw1_l3_q4",
+              "type": "true_false",
+              "prompt": "In formal academic English, the sentence \"Despite the apprenticeship grant was reduced, completion rates remained stable\" is grammatically accurate.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "False",
+              "explanation": "'Despite' is a preposition requiring a noun phrase or gerund ('Despite the reduction in the apprenticeship grant...'), not a finite clause ('the grant was reduced'). Use 'Although' before a finite clause."
+            },
+            {
+              "id": "c1_aw1_l3_q5",
+              "type": "fill_blank",
+              "prompt": "Replace the vague bare pronoun 'This' with a precise two-word shell-noun phrase ('this' + a noun meaning 'unequal gap or imbalance'): \"Rural clinics receive less than half the fibre-optic bandwidth available to metropolitan hospitals; ________ directly delays remote diagnostic consultations.\"",
+              "points": 1,
+              "answer": "this disparity",
+              "accepted_answers": [
+                "this imbalance",
+                "this gap",
+                "this inequality"
+              ],
+              "explanation": "Pairing 'this' with a summarising abstract shell noun ('this disparity', 'this imbalance', 'this gap') encapsulates the preceding contrast and clarifies the grammatical subject."
+            },
+            {
+              "id": "c1_aw1_l3_q6",
+              "type": "short_answer",
+              "prompt": "Rewrite this syntactically flawed draft as TWO polished C1 academic sentences using (a) 'despite' + a noun phrase and (b) one retrospective shell-noun phrase ('this' / 'these' + abstract noun): \"Although the high cost of solar battery storage, several agricultural cooperatives installed micro-grids, however grid operators refused to buy back surplus power. This discouraged neighbouring farms from joining.\"",
+              "points": 2,
+              "answer": "Despite the substantial capital cost of solar battery storage, several agricultural cooperatives installed local micro-grids; however, regional grid operators declined to purchase surplus electricity. This regulatory impasse subsequently discouraged neighbouring farms from participating.",
+              "explanation": "Verify valid 'Despite' + noun phrase syntax, elimination of the comma splice before 'however' (using semicolon or full stop), and a clear shell-noun phrase ('This regulatory impasse', 'This refusal', 'This policy bottleneck') replacing bare 'This'."
+            }
+          ]
+        },
+        {
+          "lesson_number": 4,
+          "title": "Academic Register, Hedging, Counterargument Integration & Self-Editing",
+          "objectives": [
+            "Maintain formal academic register through controlled nominalisation, objective framing, and elimination of contractions, colloquialisms, and Dutch-to-English literalisms.",
+            "Calibrate claims with appropriate epistemic hedging without weakening arguments through redundant double-hedging.",
+            "Integrate credible counterarguments systematically using the Concede–Qualify–Refute framework.",
+            "Execute a timed five-point C1 self-editing protocol during the closing minutes of a supervised writing assessment."
+          ],
+          "theory_md": "Commanding C1 academic register means sounding measured, authoritative, and intellectually fair — never chatty, never dogmatically overstated, and never stiffly unreadable.\n\n#### 1. Academic Register, Nominalisation & Eliminating L1 Literalisms\n\n**Nominalisation** converts sprawling personal clauses into dense, objective noun phrases, shifting focus from unnamed individuals to concepts and processes:\n- *Informal / B2:* \"When factories throw away too many offcuts, local residents get angry and councils have to pay more.\"\n- *Academic C1:* \"Excessive industrial offcut disposal provokes civic dissatisfaction and inflates municipal waste-management expenditure.\"\n\nWatch closely for **common Dutch-to-English literalisms** that break academic register:\n\n| Literal L1 Transfer (Avoid) | Idiomatic Academic British English (Use) |\n|---|---|\n| *make a research / do a research* | **conduct research / carry out empirical research** (*research* is uncountable) |\n| *on the other side* (for argument contrast) | **on the other hand / conversely / by contrast** |\n| *learn students how to analyse* | **teach / train students to analyse** |\n| *a lot of / loads of / super big* | **considerable / substantial / marked / widespread** |\n| *people don't wanna / can't* | **stakeholders are reluctant to / are unable to** (zero contractions in formal essays) |\n\n#### 2. Calibrated Epistemic Hedging\n\nSerious scholarship rarely claims absolute certainty unless citing an immutable mathematical law. **Epistemic hedging** signals precision about the strength of evidence:\n- **Modal & lexical hedges:** *suggests that, tends to indicate, appears to mitigate, is likely to accelerate, in many institutional contexts, arguably, frequently*.\n- **Avoid double-hedging:** Writing *\"It might possibly perhaps seem to suggest that...\"* signals timidity rather than precision. One crisp hedge per proposition is optimal.\n\n#### 3. Counterargument Integration (Concede → Qualify → Refute)\n\nAnticipating the strongest objection to your thesis demonstrates intellectual maturity:\n1. **Concede:** *\"Admittedly, establishing shared vocational testing centres demands substantial upfront coordination...\"*\n2. **Qualify / Pivot:** *\"...yet this administrative hurdle is predominantly transitional rather than structural...\"*\n3. **Refute / Synthesise:** *\"...whereas fragmented campus-by-campus certification perpetuates costly duplication year after year.\"*\n\n#### 4. The 5-Point C1 Self-Editing Protocol (Final 8 Minutes)\n\n1. **Thesis & Word Count:** Verify an arguable, qualified thesis and count words cleanly (target **280–350 words**).\n2. **Cohesion & Clause Syntax:** Scan every `however`, `therefore`, `consequently`, `despite`, and `owing to` for comma splices or clause/NP mismatches.\n3. **Shell Nouns & Register:** Replace bare *This/It* subjects with shell nouns; strip all contractions and colloquialisms.\n4. **Hedging & Counterargument:** Soften any sweeping absolutes (*always, never, proves completely*) and confirm one fair counterargument is addressed.\n5. **British English Orthography:** Check `-ise` (*organisation, analyse, summarise, prioritise*), `-our` (*behaviour, labour*), `-re` (*centre*), `programme`, `practise` (verb) vs `practice` (noun), and `defence`.",
+          "model_example_md": "**Worked Exemplar — Counterargument Integration & Calibrated Hedging (Topic: Standardised Digital Credentials in European Vocational Mobility)**\n\nAdmittedly, scepticism regarding standardised European digital credentials is not wholly unfounded. Critics rightly observe that harmonising assessment rubrics across diverse national apprenticeship traditions risks flattening valuable regional specialisms, whilst smaller training providers often lack dedicated compliance teams to audit cross-border verification portals. Such institutional reservations, however, appear to reflect remediable governance weaknesses rather than an inherent flaw in portable credential frameworks. Where regional boards retain authority over trade-specific practical modules while adopting interoperable verification metadata, early cross-border pilots suggest that graduate placement rates rise noticeably without eroding craft rigour. On balance, therefore, modular digital credential standards are likely to enhance labour mobility provided they supplement, rather than supplant, locally anchored workplace examinations.",
+          "exercises": [
+            {
+              "id": "c1_aw1_l4_q1",
+              "type": "mcq",
+              "prompt": "Which sentence demonstrates properly calibrated C1 epistemic hedging (avoiding both sweeping absolutism and timid over-hedging)?",
+              "options": [
+                "A. Mentoring partnerships always guarantee a one hundred per cent reduction in trainee attrition across every vocational discipline without exception.",
+                "B. Longitudinal college evaluations suggest structured workplace mentoring tends to curb early trainee attrition in demanding programmes.",
+                "C. Mentoring might perhaps possibly kind of seem to maybe help some students a tiny bit sometimes, though nobody can ever really tell for sure.",
+                "D. Honestly, workplace mentoring obviously works brilliantly everywhere and anyone who questions its impact clearly has not paid attention."
+              ],
+              "points": 1,
+              "answer": "B",
+              "explanation": "Option B pairs authoritative source framing ('evaluations suggest') with measured hedging ('tends to reduce', 'particularly in...'), avoiding unhedged absolutism (A), weak multi-hedging (C), and informal polemic (D)."
+            },
+            {
+              "id": "c1_aw1_l4_q2",
+              "type": "mcq",
+              "prompt": "Which formal rewrite best eliminates colloquialisms, contractions, and Dutch-to-English literalisms from: \"On the other side, many employers don't wanna make a big research because it costs loads of money\"?",
+              "options": [
+                "A. On the other side, many employers still do not want to make a big empirical research project due to very high financial costs.",
+                "B. Conversely, employers can't really do a big research study in their workshops because it's super expensive for their budgets.",
+                "C. However, lots of company bosses don't like conducting researches since the administrative bills are always huge for them.",
+                "D. Conversely, many employers remain reluctant to commission extensive empirical research owing to the considerable costs."
+              ],
+              "points": 1,
+              "answer": "D",
+              "explanation": "Option D replaces 'On the other side' ('Conversely'), contractions ('remain reluctant'), countable 'a research' ('commission extensive empirical research'), and 'loads of money' ('considerable costs')."
+            },
+            {
+              "id": "c1_aw1_l4_q3",
+              "type": "true_false",
+              "prompt": "Fairly conceding a plausible counterargument before qualifying or refuting it strengthens the scholarly credibility of a C1 academic essay.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "True",
+              "explanation": "Addressing credible objections demonstrates critical balance and pre-empts reader scepticism, elevating an essay from one-sided opinion to C1 academic argumentation."
+            },
+            {
+              "id": "c1_aw1_l4_q4",
+              "type": "fill_blank",
+              "prompt": "Complete the formal counterargument opening with ONE concise single-word concession adverb (capitalised): \"________, retrofitting historic vocational workshops requires considerable capital investment; nevertheless, reduced energy expenditure offsets those outlays within four years.\"",
+              "points": 1,
+              "answer": "Admittedly",
+              "accepted_answers": [
+                "Granted"
+              ],
+              "explanation": "'Admittedly' (or 'Granted') signals a poised academic concession before pivoting with 'nevertheless' to re-establish the writer's primary argument."
+            },
+            {
+              "id": "c1_aw1_l4_q5",
+              "type": "mcq",
+              "prompt": "Which sentence applies formal academic nominalisation accurately while preserving clarity and British English spelling?",
+              "options": [
+                "A. Rapid digitalisation of clinical intake has improved triage efficiency, yet uneven staff training impedes full implementation.",
+                "B. The rapidly digitalizing of clinical intake procedures making better efficiency, although staff training is not being implemented.",
+                "C. When clinics digitalise intake procedures fastly, efficiency goes up a bunch even though technical staff don't get trained well.",
+                "D. Rapid digitalization of clinical intake things improved triage quickly, however uneven staff training stops implementation fully."
+              ],
+              "points": 1,
+              "answer": "A",
+              "explanation": "Option A nominalises cleanly ('Rapid digitalisation', 'triage efficiency', 'full implementation'), uses British English '-ise/-isation', and maintains flawless clause syntax."
+            },
+            {
+              "id": "c1_aw1_l4_q6",
+              "type": "short_answer",
+              "prompt": "Self-edit this flawed draft paragraph into polished, hedged C1 Academic British English (fix register, contractions, Dutchism, comma splice, sweeping absolute, and US spelling): \"On the other side, students don't always analyze data properly, therefore colleges must ban digital notebooks completely. A research always proves that paper is better.\"",
+              "points": 2,
+              "answer": "Conversely, because learners do not consistently analyse complex data accurately on screens, some educators advocate restricting digital notebooks during foundational seminars. Empirical research suggests that handwriting frequently supports deeper conceptual retention, although wholesale bans may overlook legitimate accessibility needs.",
+              "explanation": "Look for elimination of 'On the other side', contractions ('don't'), US spelling ('analyze' → 'analyse'), comma splice before 'therefore', countable 'A research', and sweeping absolutes ('ban... completely', 'always proves')."
+            }
+          ]
+        }
+      ],
+      "assessment": {
+        "type": "writing_rubric",
+        "title": "Supervised Academic Essay Assessment",
+        "duration_minutes": 55,
+        "word_range": "280–350 words",
+        "student_instructions_md": "#### Portfolio Process & Supervised Final Essay\n\nTo complete **Academic Writing I**, you must satisfy two linked requirements:\n\n1. **Process Portfolio (4 Formative Seminar Tasks):** Complete all four workshop assignments across Lessons 1–4 (thesis formulation, five-category cohesive revision, complex clause/shell-noun editing, and hedged counterargument drafting) prior to requesting your final assessment slot.\n2. **Supervised In-Class Academic Essay (55 minutes · 280–350 words):** Compose one original, well-structured C1 academic essay under direct invigilation in response to an unseen prompt distributed at the start of the session.\n\n#### Recommended Time Allocation (55 Minutes)\n\n- **8 minutes — Plan:** Deconstruct the prompt, formulate a single arguable and qualified thesis, outline two analytical body paragraphs plus one integrated counterargument, and select target cohesive devices.\n- **39 minutes — Draft:** Write cleanly with unified paragraphs (CEAL structure), varied five-category cohesive devices, accurate prepositional and clausal linkers, retrospective shell nouns, and calibrated academic hedging.\n- **8 minutes — Self-Edit:** Count your words strictly (**280–350 words**), inspect every conjunctive adverb for comma splices, strip contractions or informal drift, and verify consistent British English spelling.\n\n#### AI-Proof Conditions & Pass Threshold\n\n- Completed individually under direct teacher supervision on paper or in a locked assessment environment.\n- **Strictly prohibited:** Generative AI tools, online translators, spellcheckers, dictionaries, mobile phones, and pre-prepared notes or templates.\n- Graded out of **100 points** using the official **Academic Writing I Assessment Rubric** in your Assessment Booklet (Argumentation & Thesis 25p, Cohesion & Architecture 25p, Complex Syntax 20p, Academic Lexis & Register 15p, Mechanics & British English 15p). A minimum score of **70 / 100 points (70%)** is required to pass (maximum **4 attempts**).",
+        "teacher_instructions_md": "#### Invigilation Protocol — Supervised Academic Essay (55 min · AI-Proof)\n\n- **Verification Prerequisite:** Confirm that the student has completed the four formative workshop tasks from Lessons 1–4 before admitting them to the supervised writing session.\n- **Conditions:** Individual, strictly invigilated writing session (pen-and-paper or locked exam browser without spellcheck, translation extensions, dictionaries, mobile devices, pre-written notes, or generative AI). Distribute the unseen prompt only once the 55-minute timer begins.\n\n#### Official Assessment Prompt — Attempt 1 (280–350 words)\n\n> **Academic Essay Prompt — Interdisciplinary Sustainability Modules in Vocational Education (280–350 words)**  \n> Across European vocational colleges, policymakers increasingly propose making interdisciplinary sustainability modules compulsory across every technical, healthcare, and commercial programme. Proponents contend that future professionals must grasp lifecycle impact and regulatory compliance regardless of trade; sceptics counter that mandatory cross-disciplinary coursework crowds out core practical workshop hours.  \n>   \n> **Task:** Write a structured C1 academic essay evaluating whether vocational colleges should make interdisciplinary sustainability modules mandatory across all programmes. Present a clear, qualified thesis, substantiate your reasoning with specific institutional or workplace analysis, address at least one substantive counterargument, and conclude with a reasoned synthesis.\n\n#### Resit Assessment Prompt — Attempts 2–4 (280–350 words)\n\n> **Resit Academic Essay Prompt — Algorithmic Screening in Entry-Level Vocational Recruitment (280–350 words)**  \n> Large employers increasingly deploy automated screening algorithms to shortlist entry-level applicants and apprentices. Advocates argue that standardised scoring accelerates hiring and reduces subjective human bias; critics warn that automated filters penalise non-traditional candidates and obscure accountability.  \n>   \n> **Task:** Write a structured C1 academic essay evaluating whether automated recruitment screening improves fairness in entry-level hiring or entrenches structural bias. Establish a qualified thesis, develop coherent analytical paragraphs with varied cohesive devices, integrate a credible counterargument, and end with a concise synthesis.\n\n#### Marking & Calibration Notes (Academic Writing I Assessment Rubric — 100 points · Pass ≥ 70)\n\n- **Argumentation, Thesis Precision & Task Fulfilment (25p):** Verify word count (target 280–350 words; below 250 or above 390 caps this criterion at *Below C1* 10p). Distinguish genuine qualified theses from descriptive announcements and verify that a substantive counterargument is genuinely engaged rather than dismissed in a single cliché.\n- **Cohesion & Paragraph Architecture (25p):** Reward natural integration across multiple cohesive categories and explicit shell-noun referencing (*this tension*, *such constraints*). Penalise mechanical sentence-initial over-signposting or unattended bare *This* subjects.\n- **Grammatical Range & Accuracy (20p):** Check explicitly for prepositional vs clausal accuracy (*despite* + NP, *owing to* + NP, *although* + clause) and zero comma splices around *however*, *therefore*, and *consequently*.\n- **Academic Lexis & Register (15p):** Look for precise academic collocations, controlled nominalisation, calibrated hedging, and absence of contractions or Dutchisms (*make a research*, *on the other side*).\n- **Mechanics & British English (15p):** Verify consistent British English orthography (*programme*, *organisation*, *analyse*, *practise* verb) and disciplined punctuation.",
+        "rubric_id": "rubric_c1_academic_writing_1"
+      }
+    },
+    {
+      "id": "c1_academic_writing_2",
+      "name": "Academic Writing II: Opinion & Newspaper Article",
+      "category": "writing",
+      "period": 2,
+      "weeks": 4,
+      "ai_policy": "Supervised 50-minute in-class broadsheet opinion or newspaper article assessment (260–320 words) written strictly without AI tools, translators, dictionaries, spellcheckers, phones, or pre-written drafts.",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "title": "Editorial Stance, Angle Selection & Broadsheet Voice",
+          "objectives": [
+            "Differentiate the communicative purpose, audience, and tone of a broadsheet opinion article from both an academic essay and tabloid commentary.",
+            "Narrow a broad societal issue into a sharp, timely editorial angle capable of sustaining a 260–320 word column.",
+            "Adopt an authoritative, engaging broadsheet voice characterised by active verbs, concrete civic anchors, and restrained wit."
+          ],
+          "theory_md": "An academic essay persuades through detached scholarly structure; a **broadsheet opinion article** persuades an educated public readership through sharper voice, immediate relevance, and crisp journalistic discipline. Mastering this genre switch is a hallmark of CEFR C1 register flexibility.\n\n#### 1. Academic Essay vs Broadsheet Opinion Article vs Tabloid Polemic\n\n| Dimension | Academic Essay | Broadsheet Opinion Article (C1 Target) | Tabloid Polemic (Avoid) |\n|---|---|---|---|\n| **Audience & Purpose** | Academic assessor; demonstrate rigorous balanced inquiry | Educated newspaper readership; provoke informed civic debate and persuade | Mass sensational readership; trigger instant outrage or clicks |\n| **Voice & Register** | Objective, impersonal, formally hedged | Confident, lucid, authoritative, sparingly witty, grounded in evidence | Hyperbolic, melodramatic, personal attacks, exclamation marks |\n| **Structure & Rhythm** | Longer analytical paragraphs (CEAL), synthesis conclusion | Punchy headline, vivid lead, **nut graf**, taut 2–4 sentence paragraphs, resonant kicker | Fragmented one-liners, rhetorical rants without counter-evidence |\n| **Lexical Style** | Formal nominalisation and technical precision | Crisp active verbs, vivid civic imagery, idiomatic C1 collocations | Slang, clichés, loaded name-calling |\n\n#### 2. Choosing a Sharp Editorial Angle\n\nNewspaper editors routinely reject drafts that attempt to summarise an entire policy field in 300 words. A strong column isolates a **specific, timely angle**:\n- **Too broad (encyclopaedic):** *\"Housing in Europe is expensive and governments should build more homes.\"* (Nothing fresh; impossible to argue deeply in 300 words.)\n- **Too sensational (tabloid):** *\"Greedy City Planners Are Destroying Young Workers' Futures Forever!\"* (Credibility lost immediately.)\n- **Sharp C1 broadsheet angle:** *\"Converting Vacant Suburban Office Parks into Apprentice Residences Could Break Europe's Urban Housing Deadlock.\"* (Specific mechanism, identifiable stakeholders, clear arguable stance.)\n\n#### 3. Cultivating Broadsheet Voice\n\n- **Anchor abstractions in lived civic reality:** Rather than referring endlessly to *\"labour-force mobility challenges\"*, picture *\"a nineteen-year-old refrigeration apprentice commuting ninety minutes each way because nearby studio rents consume two-thirds of a training wage.\"*\n- **Favour strong active verbs:** Replace sluggish constructions (*\"There has been a noticeable decline in public confidence\"*) with energetic precision (*\"Public confidence has quietly eroded\"*).",
+          "model_example_md": "**Worked Exemplar — Register Shift from Academic Essay to Broadsheet Column (Topic: Nocturnal Public Transport for Shift Workers)**\n\n*Academic Essay Style:* Insufficient nocturnal public transport provision imposes disproportionate economic burdens upon essential shift workers and undermines municipal sustainability objectives.\n\n*Broadsheet Opinion Voice:* At four thirty on a Tuesday morning, Rotterdam's financial district sleeps, yet its hospital wards, port terminals, and wholesale bakeries are already running at full tilt. For the technicians, nurses, and drivers keeping those essential services alive, Europe's celebrated green transit networks vanish precisely when the working day begins. Treating night buses as an optional leisure perk for weekend revellers is not merely an oversight; it is a quiet tax on the people least able to afford private cars.",
+          "exercises": [
+            {
+              "id": "c1_aw2_l1_q1",
+              "type": "mcq",
+              "prompt": "Which proposal provides the sharpest, most viable C1 broadsheet editorial angle for a 260–320 word newspaper opinion column?",
+              "options": [
+                "A. Traffic congestion in major cities has existed for decades and affects many drivers every single day.",
+                "B. Why Expanding Municipal Park-and-Ride Freight Hubs Offers a Fairer Path to Clean City Centres than Blanket Van Bans.",
+                "C. SHOCKING: Out-of-Touch Councillors Declare Total War on Hard-Working Delivery Drivers!",
+                "D. This report will comprehensively review the historical evolution of European road-building legislation since 1950."
+              ],
+              "points": 1,
+              "answer": "B",
+              "explanation": "Option B isolates a timely, debatable policy tension with an unmistakable editorial stance suited to a broadsheet readership. Options A and D are overly broad/encyclopaedic, while Option C uses tabloid sensationalism."
+            },
+            {
+              "id": "c1_aw2_l1_q2",
+              "type": "mcq",
+              "prompt": "Which sentence best captures an authentic, authoritative C1 broadsheet voice rather than dry bureaucracy or tabloid outrage?",
+              "options": [
+                "A. Pursuant to municipal budget subsection four, evening library operating-hour reductions shall hereby commence in the forthcoming fiscal quarter.",
+                "B. Closing local public libraries in the evening is an absolute disgrace and every councillor who voted for it ought to hang their head in shame!!!",
+                "C. Cutting evening library hours may save a modest sum on municipal energy bills, yet it locks shift workers out of their sole free study space.",
+                "D. In this newspaper article I would like to discuss some good things and some bad things about public libraries in our regional towns today."
+              ],
+              "points": 1,
+              "answer": "C",
+              "explanation": "Option C pairs lucid contrast, active verbs ('Cutting', 'locks... out'), and concrete civic grounding with poised broadsheet restraint — avoiding administrative stiffness (A), tabloid fury (B), and naive essay framing (D)."
+            },
+            {
+              "id": "c1_aw2_l1_q3",
+              "type": "true_false",
+              "prompt": "Because a newspaper opinion column defends an explicit personal stance, the writer should replace reasoned public-interest evidence with emphatic exclamation marks and emotional accusations.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "False",
+              "explanation": "Broadsheet opinion journalism earns authority through crisp argumentation, verifiable civic examples, and controlled tone; exclamation marks and emotional tirades destroy credibility."
+            },
+            {
+              "id": "c1_aw2_l1_q4",
+              "type": "fill_blank",
+              "prompt": "Write the single editorial noun referring to the specific, timely lens or focused perspective through which a journalist frames a broad public topic for readers.",
+              "points": 1,
+              "answer": "angle",
+              "accepted_answers": [
+                "editorial angle"
+              ],
+              "explanation": "Selecting a focused editorial angle narrows an unwieldy subject into a sharp, arguable perspective tailored to current public debate."
+            },
+            {
+              "id": "c1_aw2_l1_q5",
+              "type": "mcq",
+              "prompt": "Which opening sentence best replaces vague abstraction with vivid broadsheet grounding on vocational skill shortages?",
+              "options": [
+                "A. Walk into almost any mid-sized Dutch solar installation firm this autumn and you will find full order books sitting beside empty apprentice workbenches.",
+                "B. Technical labour-market supply-and-demand equilibrium currently exhibits persistent structural misalignment across diverse industrial subsectors.",
+                "C. Many people nowadays talk a lot about the fact that companies need more skilled workers to do important jobs.",
+                "D. Employers are totally panicking because literally nobody wants to pick up a screwdriver anymore!"
+              ],
+              "points": 1,
+              "answer": "A",
+              "explanation": "Option A grounds the economic trend in an immediately visual, concrete scene ('full order books sitting beside empty apprentice workbenches') using natural broadsheet rhythm."
+            },
+            {
+              "id": "c1_aw2_l1_q6",
+              "type": "short_answer",
+              "prompt": "Narrow the overly broad subject \"Artificial intelligence in vocational education\" into ONE specific, debatable broadsheet editorial angle and write a crisp 2-sentence editorial stance suitable for an international European newspaper.",
+              "points": 2,
+              "answer": "Angle: Banning generative AI from drafting coursework whilst leaving practical workshop assessment unchanged misses the real challenge. Vocational colleges should treat AI fluency as a supervised diagnostic tool rather than contraband, reserving unaided live demonstrations to verify authentic trade competence.",
+              "explanation": "Check for a narrowed, concrete policy focus (not vague 'AI has pros and cons'), active broadsheet verbs, formal yet engaging voice, and consistent British English ('whilst')."
+            }
+          ]
+        },
+        {
+          "lesson_number": 2,
+          "title": "Headline Craft, Nut Graf & Compelling Leads",
+          "objectives": [
+            "Compose concise, informative broadsheet headlines (6–10 words) using active verbs, sharp contrast, or colon framing without clickbait.",
+            "Apply three effective C1 lead techniques: the scene-setting lead, the paradox/contrast lead, and the provocative claim lead.",
+            "Construct a disciplined nut graf that pivots cleanly from the opening hook to the column's central argument and timeliness.",
+            "Distinguish the inverted-pyramid structure of straight news reporting from the narrative-persuasive arc of an opinion column."
+          ],
+          "theory_md": "Newspaper readers decide within five seconds whether to keep reading or turn the page. Three interlocking architectural components — the **headline**, the **lead**, and the **nut graf** — govern that decision.\n\n#### 1. Broadsheet Headline Craft\n\nA disciplined broadsheet headline typically spans **6–10 words**, avoids generic labels (*\"An Article About Rail\"*), and avoids clickbait (*\"You Will Never Guess What Trains Did Next\"*):\n- **Colon structure (Hook: Clear Clarification):** *\"Built to Throw Away: Why Right-to-Repair Laws Need Local Workshops\"*\n- **Active-verb claim:** *\"Empty Office Towers Can Solve Our Apprentice Housing Crunch\"*\n- **Sharp contrast:** *\"Faster Screens, Shorter Focus: Reclaiming Deep Craft in Digital Classrooms\"*\n\n#### 2. Three Proven C1 Lead Techniques\n\n| Lead Technique | How It Works | Crisp Example |\n|---|---|---|\n| **1. Scene-Setting / Anecdotal Lead** | Opens with one concrete, representative vignette that embodies the wider trend | *\"Every Saturday morning in Haarlem, a queue of residents forms outside a community workshop clutching silent coffee machines, cracked tablets, and stubbornly jammed bicycles.\"* |\n| **2. Contrast / Paradox Lead** | Juxtaposes a celebrated achievement against an uncomfortable hidden contradiction | *\"European consumers bought a record volume of energy-efficient appliances last year — yet discarded millions of still-repairable devices for want of a ten-euro spare part.\"* |\n| **3. Bold Claim / Provocative Question Lead** | Challenges conventional wisdom immediately with intellectual poise | *\"What if the greatest obstacle to Europe's circular economy is not consumer apathy, but warranty rules that punish independent repairers?\"* |\n\n#### 3. The Indispensable Nut Graf (Paragraph 2)\n\nIf you open with a vignette or paradox, Paragraph 2 **must** deliver the **nut graf** (*\"in a nutshell\"* paragraph): two or three crisp sentences that zoom out from the hook, state your unmistakable editorial thesis, and answer *\"Why does this matter right now?\"*.\n\n#### 4. Inverted Pyramid vs Opinion Column Arc\n\n- **Straight News Report (`Inverted Pyramid`):** Places the core facts (*Who, What, Where, When, Why*) in the opening paragraph and arranges secondary details in descending order of importance so editors can trim from the bottom.\n- **Opinion / Feature Article:** Follows a deliberate persuasive arc: **Headline → Compelling Lead → Nut Graf (Thesis & Stakes) → Developed Arguments & Attribution → Concession & Rebuttal → Resonant Kicker**.",
+          "model_example_md": "**Worked Exemplar — Headline, Paradox Lead & Nut Graf (Topic: Right-to-Repair Legislation and Independent Workshops)**\n\n**Built to Replace: Why Europe's Right-to-Repair Push Needs Independent Technicians**\n\nEuropean households invested billions last year in energy-rated appliances touted as milestones of green engineering; yet thousands of those very machines ended up in municipal recycling yards within thirty-six months because a sealed circuit board cost nearly as much as a brand-new unit.\n\nAs EU right-to-repair directives take effect across member states, policymakers rightly celebrate longer manufacturer warranties. Yet statutory guarantees alone will not forge a durable circular economy unless Brussels also opens diagnostic software, spare-part pricing, and repair manuals to independent local workshops — the skilled technicians who actually keep neighbourhood equipment running.",
+          "exercises": [
+            {
+              "id": "c1_aw2_l2_q1",
+              "type": "mcq",
+              "prompt": "Which headline exemplifies C1 broadsheet craft (concise, informative, active, free of clickbait)?",
+              "options": [
+                "A. Vocational Education and Energy",
+                "B. You Won't Believe This One Crazy Trick Colleges Are Using to Train Electricians!",
+                "C. An Opinion Article Explaining Why Local Technical Colleges Should Receive More Modern Equipment for Renewable Energy Training Programmes",
+                "D. Green Ambition, Ageing Labs: Why Technical Colleges Need Grid-Ready Workshops"
+              ],
+              "points": 1,
+              "answer": "D",
+              "explanation": "Option D uses a crisp 10-word colon structure pairing vivid contrast ('Green Ambition, Ageing Labs') with a clear, arguable stance — avoiding vague labels (A), clickbait (B), and bloated phrasing (C)."
+            },
+            {
+              "id": "c1_aw2_l2_q2",
+              "type": "fill_blank",
+              "prompt": "Write the standard two-word journalistic term for the concise paragraph directly following the lead that crystallises the article's core thesis and explains why the issue matters now.",
+              "points": 1,
+              "answer": "nut graf",
+              "accepted_answers": [
+                "nut graph"
+              ],
+              "explanation": "The 'nut graf' ('in a nutshell' paragraph) bridges an engaging opening lead to the broader argument and timeliness of an opinion or feature article."
+            },
+            {
+              "id": "c1_aw2_l2_q3",
+              "type": "mcq",
+              "prompt": "Identify the lead technique used in this opening sentence: \"The Netherlands now boasts the highest per-capita density of rooftop solar panels in Europe — yet dozens of newly built vocational campuses cannot switch theirs on because local substations are full.\"",
+              "options": [
+                "A. Chronological biographical lead",
+                "B. Direct statistical bibliography lead",
+                "C. Paradox / contrast lead",
+                "D. Formulaic essay-announcement lead"
+              ],
+              "points": 1,
+              "answer": "C",
+              "explanation": "The sentence creates immediate journalistic tension by juxtaposing a headline success (record rooftop solar) against an unexpected infrastructural contradiction (full local substations)."
+            },
+            {
+              "id": "c1_aw2_l2_q4",
+              "type": "true_false",
+              "prompt": "An anecdotal or scene-setting lead succeeds only when the nut graf explicitly connects that opening vignette to the article's broader public-interest thesis.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "True",
+              "explanation": "Without a strong nut graf linking the opening scene to wider policy stakes, an anecdotal lead reads like an aimless personal story rather than disciplined opinion journalism."
+            },
+            {
+              "id": "c1_aw2_l2_q5",
+              "type": "fill_blank",
+              "prompt": "Write the two-word journalistic term for the classic straight-news reporting structure that places the most vital facts in the opening paragraph and orders background details in descending importance.",
+              "points": 1,
+              "answer": "inverted pyramid",
+              "explanation": "Straight news articles follow the inverted pyramid so readers grasp core facts instantly and sub-editors can shorten copy from the bottom without losing essential information."
+            },
+            {
+              "id": "c1_aw2_l2_q6",
+              "type": "short_answer",
+              "prompt": "Draft (a) a crisp 6–10 word broadsheet headline and (b) a 2-sentence paradox/contrast lead for an opinion article arguing that vocational colleges should teach civic media verification alongside practical trade skills.",
+              "points": 2,
+              "answer": "Headline: Beyond the Workbench: Why Skilled Trades Need Civic Media Literacy. Lead: Today's vocational graduates can diagnose a complex hybrid-engine fault in under ten minutes, yet many struggle to spot a fabricated industry claim circulating on short-video feeds. Equipping young specialists for modern workplaces demands sharpening their critical verification habits alongside their technical craft.",
+              "explanation": "Evaluate for a concise 6–10 word broadsheet headline, an authentic contrast/paradox opening without clickbait, active verbs, and consistent British English register."
+            }
+          ]
+        },
+        {
+          "lesson_number": 3,
+          "title": "Persuasive Rhetoric, Concession & Anticipating Counterarguments",
+          "objectives": [
+            "Deploy purposeful broadsheet rhetorical devices — including antithesis, tricolon, restrained rhetorical questions, and credible attribution — without slipping into melodrama.",
+            "Distinguish principled steel-manning of opposing views from fallacious straw-man caricatures.",
+            "Execute a tight three-move editorial rebuttal (Acknowledge → Pivot → Anchor with public-interest consequence).",
+            "Write a resonant journalistic kicker that closes an opinion column memorably without essay-style summary clichés."
+          ],
+          "theory_md": "Readers of quality newspapers are sceptical by habit. If a columnist ignores obvious objections or mocks critics unfairly, thoughtful readers immediately distrust the piece. Persuasive C1 opinion writing combines **disciplined rhetorical craft** with **intellectual generosity towards opposing views**.\n\n#### 1. The Broadsheet Rhetorical Toolkit\n\n- **Antithesis (Balanced Contrast):** Sharpens choices into memorable symmetry: *\"Modernising apprenticeships is not an act of nostalgia, but an investment in industrial resilience.\"*\n- **Tricolon (Rule of Three):** Builds rhythmic momentum through three parallel elements: *\"Reliable regional transit demands predictable timetables, transparent pricing, and coordinated cross-border ticketing.\"*\n- **Restrained Rhetorical Question:** Poses one piercing question and answers it immediately with concrete reasoning — never stringing together four angry questions in a row.\n- **Credible Attribution:** Grounds claims outside personal anecdote (*\"As municipal economists note...\"*, *\"According to recent European audit data...\"*).\n\n#### 2. Steel-Manning vs Straw-Manning\n\n- **Straw-man fallacy (weak / manipulative):** Distorting an opponent's position into an absurd caricature so it is effortless to knock down (*\"Critics of congestion charging simply want children to breathe toxic fumes\"*).\n- **Steel-manning (strong C1 persuasion):** Framing the most reasonable, compelling version of the opposing argument before showing why your stance still prevails on balance.\n\n#### 3. The Three-Move Editorial Rebuttal\n\n1. **Acknowledge genuine merit:** *\"Small independent retailers are right to warn that poorly timed delivery restrictions can squeeze tight operating margins.\"*\n2. **Pivot decisively:** *\"Yet that understandable anxiety mistakes an outdated logistics model for an unchangeable law of commerce.\"*\n3. **Anchor in concrete consequence:** *\"Cities that paired clean-air zones with subsidised perimeter micro-hubs actually recorded higher pedestrian footfall and steadier retail turnover within eighteen months.\"*\n\n#### 4. Crafting the Resonant Kicker\n\nNever close a newspaper article with *\"In conclusion, I have outlined three reasons why...\"*. Instead, finish with a **kicker** — a brisk final paragraph (2–3 sentences) that circles back to your opening image, reframes the civic choice sharply, and lingers in the reader's memory.",
+          "model_example_md": "**Worked Exemplar — Steel-Man Rebuttal & Resonant Kicker (Topic: Cashless Municipal Services & Financial Inclusion)**\n\nMunicipal treasurers make a compelling administrative case for going entirely cashless. Digital payments cut security-transport overheads, accelerate reconciliation, and reduce counter queues across busy civic offices. Yet efficiency metrics tell only half the civic story. When parking meters, swimming pools, and public libraries refuse legal tender altogether, they quietly erect a barrier against elderly citizens, newly arrived residents awaiting bank verification, and budget-conscious households who rely on cash envelopes to avoid debt.\n\nA genuinely modern city measures innovation not by how effortlessly it serves its fastest smartphone users, but by whether it leaves a single resident stranded at the ticket desk. Keeping one cash-accessible counter open is not a step backwards into the past; it is the modest price of an inclusive public square.",
+          "exercises": [
+            {
+              "id": "c1_aw2_l3_q1",
+              "type": "mcq",
+              "prompt": "Which pair of rhetorical devices is deliberately combined in: \"The rushed procurement policy promised speed, clarity, and savings — yet delivered only gridlock, confusion, and waste\"?",
+              "options": [
+                "A. Antithesis and tricolon",
+                "B. Euphemism and hyperbole",
+                "C. Straw-man fallacy and rhetorical question",
+                "D. Anecdotal lead and inverted pyramid"
+              ],
+              "points": 1,
+              "answer": "A",
+              "explanation": "Antithesis (balanced contrast) and tricolon (rule of three) are combined here: the sentence pairs two parallel three-part lists ('speed, clarity, and savings' vs 'gridlock, confusion, and waste') in a direct antithetical contrast."
+            },
+            {
+              "id": "c1_aw2_l3_q2",
+              "type": "mcq",
+              "prompt": "Which excerpt demonstrates a fair steel-man concession followed by a principled editorial rebuttal?",
+              "options": [
+                "A. Opponents of extending college library hours are clearly lazy administrators who refuse to acknowledge that trainees need quiet evening study facilities to pass exams.",
+                "B. Directors rightly note that late heating and security add costs; yet opening one shared regional wing delivers most student benefit at a fraction of campus-wide spending.",
+                "C. Keeping college libraries open late is undeniably expensive for municipal budgets, which proves we should simply close them early instead of pursuing my earlier proposal.",
+                "D. Some campus administrators strongly disagree with extending evening library opening hours, yet their complaints are obviously misguided and do not merit detailed discussion."
+              ],
+              "points": 1,
+              "answer": "B",
+              "explanation": "Option B articulates the strongest realistic objection (heating and security costs) fairly before pivoting to a concrete, workable counter-proposal. Option A is a straw-man insult, C abandons the thesis, and D dismisses critics without reasoning."
+            },
+            {
+              "id": "c1_aw2_l3_q3",
+              "type": "true_false",
+              "prompt": "Ending a C1 broadsheet opinion column with \"In conclusion, for all the three arguments I have discussed above, we must act now\" exemplifies strong journalistic kicker craft.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "False",
+              "explanation": "Formulaic school-essay recaps flatten journalistic momentum. A strong broadsheet kicker echoes an opening image or delivers a concise, memorable reframing of the public choice."
+            },
+            {
+              "id": "c1_aw2_l3_q4",
+              "type": "fill_blank",
+              "prompt": "Write the two-word name of the logical fallacy in which a writer misrepresents or oversimplifies an opponent's viewpoint in order to attack it easily.",
+              "points": 1,
+              "answer": "straw man",
+              "accepted_answers": [
+                "straw-man",
+                "strawman"
+              ],
+              "explanation": "A 'straw man' fallacy distorts an opposing argument into a weak caricature, undermining credibility in C1 editorial writing."
+            },
+            {
+              "id": "c1_aw2_l3_q5",
+              "type": "mcq",
+              "prompt": "An opinion article on urban noise pollution opened with a commuter struggling to hear a quiet conversation beside a six-lane ring road. Which closing kicker best echoes that opening motif?",
+              "options": [
+                "A. To summarise, acoustic asphalt, lower speed limits, and electric buses were the three urban noise solutions analysed earlier in this opinion article.",
+                "B. Traffic noise is clearly bad for public health and regional municipalities really should think carefully about making busy streets much quieter soon.",
+                "C. Until budgets value calm as seriously as traffic speed, a quiet conversation on a European pavement will remain a luxury rather than a civic right.",
+                "D. Do you honestly think roaring ring-road traffic is acceptable?! Write an angry letter to your local town council immediately!"
+              ],
+              "points": 1,
+              "answer": "C",
+              "explanation": "Option C loops gracefully back to the opening image ('a quiet conversation') and elevates it into a memorable civic principle with broadsheet poise."
+            },
+            {
+              "id": "c1_aw2_l3_q6",
+              "type": "short_answer",
+              "prompt": "Write a tight 3-sentence steel-man concession and rebuttal paragraph for an opinion column supporting low-emission congestion pricing in historic city centres, fairly acknowledging small-business delivery costs before pivoting to your counter-argument.",
+              "points": 2,
+              "answer": "Independent city-centre traders rightly caution that poorly designed entry charges can eat into slim delivery margins. Yet treating congestion fees purely as a penalty overlooks the commercial cost of existing gridlock, which already traps vans in costly stop-start traffic every morning. When revenues fund off-peak consolidation depots and cleaner pedestrian promenades, local shops typically gain more reliable deliveries alongside livelier high-street footfall.",
+              "explanation": "Verify a respectful steel-man acknowledgement of trader margin pressures, an explicit pivot ('Yet...'), and a concrete public-interest or commercial rebuttal."
+            }
+          ]
+        },
+        {
+          "lesson_number": 4,
+          "title": "Register Control, Concision & Editorial Polishing",
+          "objectives": [
+            "Eliminate bureaucratic deadwood and redundant filler phrases to maximise impact within a strict 260–320 word column.",
+            "Control journalistic sentence rhythm and deploy editorial punctuation (em-dashes, colons, quotation marks) accurately.",
+            "Identify and eliminate high-frequency Dutch-to-English false friends ('actually', 'eventually', 'consequent', 'sympathetic') in editorial prose.",
+            "Apply a systematic five-minute sub-editor's proofing pass prior to submitting a supervised article."
+          ],
+          "theory_md": "In a **260–320 word** broadsheet column, every flabby phrase steals space from sharper evidence or stronger cadence. Sub-editors measure C1 polish by **concision, rhythm, lexical accuracy, and effortless British English mechanics**.\n\n#### 1. Pruning Bureaucratic Deadwood\n\n| Wordy Padding (Cut) | Crisp Broadsheet Equivalent (Keep) |\n|---|---|\n| *due to the fact that / owing to the fact that* | **because / since** |\n| *in the event that* | **if** |\n| *a significant number of* | **many / numerous / dozens of** |\n| *make a decision regarding* | **decide on** |\n| *conduct an investigation into* | **investigate** |\n| *at this particular point in time* | **now / currently** |\n\n#### 2. High-Frequency False Friends in European Opinion Writing\n\n| Frequently Misused Word | Common L1 Misuse (Avoid) | Accurate C1 Broadsheet Equivalent (Use) |\n|---|---|---|\n| **actually** | Used to mean *current / topical* | **currently / topical / up to date** (*actually* means *in fact* or *contrary to expectation*) |\n| **eventually** | Used to mean *possibly / optionally* | **possibly / potentially / if required** (*eventually* means *finally, after delay*) |\n| **consequent** | Used to mean *consistent / steady* | **consistent / principled** (*consequent* means *occurring as a result*) |\n| **sympathetic** | Used to mean *likeable / pleasant* | **likeable / engaging / well-meaning** (*sympathetic* means *showing compassion or understanding*) |\n\n#### 3. Rhythmic Variation & Editorial Punctuation\n\n- **Long-to-short cadence:** Build analytical tension across a 25-word complex sentence, then land a crisp 7-word verdict: *\"Yet the budget figures tell another story.\"*\n- **Colons & em-dashes:** A **colon** announces an explanation or payoff after a complete clause (*\"One barrier dwarfs all others: political timidity.\"*). Never drop a colon directly between a verb and its object (*\"The plan includes: buses...\"* is wrong). Use **em-dashes (`—`)** sparingly for parenthetical emphasis or sharp turns.\n\n#### 4. The 5-Minute Sub-Editor's Proofing Pass\n\n1. **Word Count & Format:** Confirm **260–320 words** (headline included), clear headline, vivid lead, explicit nut graf, short crisp paragraphs, and memorable kicker.\n2. **Active Verbs & Concision:** Hunt down *due to the fact that*, *make a decision*, and redundant *very/really*.\n3. **False Friends & Collocations:** Check every occurrence of *actually*, *eventually*, *consequent*, and prepositions.\n4. **Punctuation & Rhythm:** Verify zero comma splices, proper colon/dash placement, and varied sentence lengths.\n5. **British English Consistency:** Confirm `-ise` (*pedestrianise, modernise, prioritise*), `-our` (*neighbourhood, behaviour*), `-re` (*centre*), `programme`, `councillor`, and `per cent`.",
+          "model_example_md": "**Worked Exemplar — Full Broadsheet Opinion Column (~290 words)**\n\n**Quiet Streets, Open Minds: Why Pedestrianising Campus Corridors Pays Off**\n\nBetween lectures in Delft, Utrecht, and Tilburg, thousands of vocational and university students still weave past idling delivery lorries just to cross from a workshop block to a canteen. For institutions preaching sustainable innovation inside the classroom, the tarmac outside tells an oddly dated story.\n\nAs municipal councils revise post-2025 urban mobility plans, turning busy college corridors into daytime pedestrian zones deserves far higher priority. This is not merely an aesthetic makeover; it is a practical upgrade for road safety, local retail, and everyday learning.\n\nCritics — particularly nearby shopkeepers and facility managers — rightly worry about morning supply access and displaced commuter parking. Those operational concerns merit serious engineering, not dismissal. Yet European campuses that shifted freight deliveries to pre-nine-o'clock windows and added perimeter cycle hubs saw zero sustained drop in local trade. On the contrary, calmer pavements encouraged students and residents to linger at neighbourhood cafés rather than rushing indoors.\n\nThe educational dividend is equally tangible. Acoustic surveys consistently show that constant heavy-vehicle rumble erodes spoken comprehension in ground-floor classrooms and drives up student fatigue across long studio blocks. Quiet outdoor courtyards also function as informal seminar rooms where apprentices from different trades actually talk to one another.\n\nTrue, reallocating kerbside lanes demands political nerve during the first noisy months of public consultation. Still, every European city that reclaimed its historic squares from through-traffic soon wondered why it waited so long. When colleges align the streets outside their doors with the future they teach within, the entire neighbourhood breathes easier.",
+          "exercises": [
+            {
+              "id": "c1_aw2_l4_q1",
+              "type": "mcq",
+              "prompt": "Which sentence best prunes bureaucratic deadwood while preserving complete C1 broadsheet nuance?",
+              "options": [
+                "A. Due to the fact that a significant number of apprentices are at this point in time making the decision to commute by rail, councils need to conduct an investigation into platform capacity.",
+                "B. Because of the fact that lots of young people ride trains nowadays, councils have to check the platforms out.",
+                "C. Owing to the circumstance that numerous trainees currently opt for railway travel, municipal authorities must initiate an investigative review regarding station capacity.",
+                "D. Because growing numbers of apprentices now commute by rail, municipal councils must urgently assess platform capacity."
+              ],
+              "points": 1,
+              "answer": "D",
+              "explanation": "Option D trims bloated phrases ('due to the fact that', 'at this point in time', 'make the decision', 'conduct an investigation into') into crisp, active broadsheet prose without becoming informal (B)."
+            },
+            {
+              "id": "c1_aw2_l4_q2",
+              "type": "mcq",
+              "prompt": "Identify the sentence that is 100% free of European L1-to-English false friends.",
+              "options": [
+                "A. Regional transit boards must adopt a consistent fare policy if they hope to address topical commuter frustrations.",
+                "B. Regional transit boards must adopt a consequent fare policy if they hope to solve actual commuter frustrations.",
+                "C. Planners should budget for eventual repairs on actual tram lines before winter arrives.",
+                "D. The new station director seemed very sympathetic during our brief corridor greeting, and her consequent schedule impressed commuters."
+              ],
+              "points": 1,
+              "answer": "A",
+              "explanation": "Option A uses 'consistent' (not 'consequent') and 'topical' (not 'actual'). Options B, C, and D fall into classic false-friend traps ('consequent', 'actual', 'eventual', 'sympathetic')."
+            },
+            {
+              "id": "c1_aw2_l4_q3",
+              "type": "true_false",
+              "prompt": "Pairing a longer multi-clause analytical sentence with a brief, declarative follow-up sentence is an effective broadsheet technique for rhythmic emphasis.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "True",
+              "explanation": "Deliberate sentence-length contrast heightens journalistic punch and keeps educated newspaper readers actively engaged."
+            },
+            {
+              "id": "c1_aw2_l4_q4",
+              "type": "fill_blank",
+              "prompt": "Replace the misused false friend 'consequent' with the accurate C1 English adjective: \"Broadsheet readers expect an editorial columnist to maintain a ________ analytical voice from headline to kicker.\"",
+              "points": 1,
+              "answer": "consistent",
+              "explanation": "In standard English, 'consistent' means steady and principled, whereas 'consequent' means 'following as a result'."
+            },
+            {
+              "id": "c1_aw2_l4_q5",
+              "type": "mcq",
+              "prompt": "Which sentence punctuates an editorial colon or em-dash accurately?",
+              "options": [
+                "A. Regional housing reform requires: quicker planning permits, modular timber frames, and fair apprentice leases.",
+                "B. Housing reform hinges on one priority: aligning municipal permit deadlines with modular construction cycles.",
+                "C. Regional housing reform is genuinely urgent — yet councils delay planning permits, however developers wait.",
+                "D. Regional housing reform: requires far quicker planning permits, modular timber frames, and fair leases."
+              ],
+              "points": 1,
+              "answer": "B",
+              "explanation": "Option B introduces a colon only after a complete independent clause ('hinges on one priority:'). Options A and D break verb-object grammar with misplaced colons, and C commits a comma splice."
+            },
+            {
+              "id": "c1_aw2_l4_q6",
+              "type": "short_answer",
+              "prompt": "Tighten this bloated 43-word draft into ONE crisp, active broadsheet sentence of no more than 22 words (eliminating deadwood and false friends): \"Due to the fact that a very large number of commuters are currently making the decision to leave cars behind in the event that regional rail timetables are reliable, transport planners actually need to make an investment in punctuality.\"",
+              "points": 2,
+              "answer": "Because commuters gladly abandon their cars when regional trains run reliably, transport planners must prioritise timetable punctuality above all else.",
+              "explanation": "Check that the revision stays ≤22 words, strips 'due to the fact that', 'making the decision', 'in the event that', and misused 'actually', uses active verbs, and maintains British English ('prioritise')."
+            }
+          ]
+        }
+      ],
+      "assessment": {
+        "type": "writing_rubric",
+        "title": "Supervised Opinion & Newspaper Article Assessment",
+        "duration_minutes": 50,
+        "word_range": "260–320 words",
+        "student_instructions_md": "#### Assessment Overview\n\nTo complete **Academic Writing II**, you will write one original **broadsheet opinion / newspaper article (260–320 words, headline included)** during a supervised 50-minute session. Your teacher will issue the editorial brief at the start of the sitting.\n\n#### Required Broadsheet Architecture & Timing (50 Minutes)\n\n- **7 minutes — Angle & Plan:** Narrow the editorial brief into a clear, debatable stance; sketch your headline (6–10 words), opening lead, nut graf, two supporting points, one fair steel-man rebuttal, and closing kicker.\n- **36 minutes — Write:** Draft in short, energetic journalistic paragraphs using active verbs, credible attribution, restrained rhetorical craft, and an authoritative broadsheet voice (never tabloid slang, never stiff essay recaps).\n- **7 minutes — Sub-Edit:** Verify word count (**260–320 words**), trim bureaucratic deadwood, inspect Dutch-English false friends (*actually, eventually, consequent*), check colons/em-dashes and zero comma splices, and ensure consistent British English orthography.\n\n#### AI-Proof Conditions & Pass Threshold\n\n- Completed individually under direct teacher supervision on paper or in a locked assessment browser.\n- **Strictly prohibited:** AI tools, translators, spellcheckers, dictionaries, phones, and pre-written drafts.\n- Scored out of **100 points** using the official **Academic Writing II Assessment Rubric** in your Assessment Booklet (Editorial Angle & Stance 25p, Headline/Lead/Nut Graf/Architecture 25p, Persuasive Rhetoric & Rebuttal 20p, Lexis & Grammar 15p, Concision & British English Mechanics 15p). Minimum pass threshold: **70 / 100 points (70%)** (maximum **4 attempts**).",
+        "teacher_instructions_md": "#### Invigilation Protocol — Supervised Opinion & Newspaper Article (50 min · AI-Proof)\n\n- **Conditions:** Individual, directly invigilated writing session (paper or locked exam environment with spellcheck, translation tools, dictionaries, mobile phones, notes, and generative AI strictly prohibited). Issue the brief only when the 50-minute timer starts.\n\n#### Official Editorial Brief — Attempt 1 (260–320 words)\n\n> **Broadsheet Opinion Brief — Europe's Night-Train Revival: Climate Lifeline or Expensive Nostalgia? (260–320 words)**  \n> Across continental Europe, national rail operators and private startups have launched new overnight sleeper routes connecting major capitals and industrial hubs. Climate campaigners hail sleeper trains as a low-carbon alternative to short-haul aviation; transport economists warn that high rolling-stock costs, fragmented cross-border track fees, and modest passenger capacity make overnight services an expensive subsidy compared with daytime high-speed rail upgrades.  \n>   \n> **Task:** Write an opinion article for an international European broadsheet newspaper taking a clear, well-reasoned editorial stance on whether governments should heavily subsidise overnight sleeper trains. Include a sharp headline, compelling lead, explicit nut graf, concrete public-interest reasoning, a fair steel-man rebuttal, and a memorable kicker.\n\n#### Resit Editorial Brief — Attempts 2–4 (260–320 words)\n\n> **Resit Broadsheet Opinion Brief — The Four-Day Working Week in Essential Services (260–320 words)**  \n> Following high-profile corporate trials, advocates propose rolling out a four-day full-pay working week across European sectors, arguing that rested staff deliver higher productivity and lower burnout. Employers in healthcare, hospitality, and technical maintenance respond that fixed-shift operations cannot compress forty hours of live service into four days without severe staffing shortfalls.  \n>   \n> **Task:** Write a 260–320 word broadsheet opinion article taking a clear editorial stance on whether a four-day working week is a realistic reform or an unaffordable luxury for essential vocational sectors. Follow full broadsheet architecture (headline, lead, nut graf, steel-man rebuttal, kicker).\n\n#### Marking & Calibration Notes (Academic Writing II Assessment Rubric — 100 points · Pass ≥ 70)\n\n- **Editorial Angle & Stance (25p):** Verify word count including headline (260–320 words; below 230 or above 360 caps criterion at *Below C1* 10p). Distinguish genuine newspaper editorial framing from a generic academic essay.\n- **Headline, Lead, Nut Graf & Architecture (25p):** Require an informative 6–10 word headline (zero clickbait), a distinct lead pivoting cleanly into a nut graf, concise journalistic paragraphs, and a genuine kicker (penalise formulaic *'In conclusion...'* endings).\n- **Persuasive Rhetoric & Concession (20p):** Reward credible steel-manning of opposing economic/practical concerns followed by a decisive rebuttal and authentic broadsheet tone (penalise tabloid exclamation marks or straw-man caricatures).\n- **Lexis & Grammar (15p):** Check for idiomatic C1 journalistic collocations, active verbs, and absence of Dutch false friends (*actually, eventually, consequent*).\n- **Concision & British English Mechanics (15p):** Penalise bureaucratic deadwood (*due to the fact that*), misplaced colons, comma splices, and US spelling.",
+        "rubric_id": "rubric_c1_academic_writing_2"
+      }
+    },
+    {
+      "id": "c1_tedxtalk",
+      "name": "TEDxTalk Presentation (12 minutes)",
+      "category": "speaking",
+      "period": 3,
+      "weeks": 4,
+      "ai_policy": "Live unscripted 12-minute presentation (±30 seconds; 11:30–12:30 window) using strictly minimalist visual slides or a single keyword cue card (zero full sentences, zero script-reading) followed by 3–5 minutes of unannounced critical Q&A.",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "title": "Idea Worth Spreading: Thesis Distillation, Narrative Arc & Structural Signposting",
+          "objectives": [
+            "Distil a complex vocational, technological, or societal topic into a single arguable TEDxTalk throughline sentence.",
+            "Structure a 12-minute unscripted talk across a four-act arc calibrated to the 11:30–12:30 timing window.",
+            "Design explicit, conversational spoken signposts that orient a live audience without visual reading crutches."
+          ],
+          "theory_md": "A 12-minute **TEDxTalk** is neither a classroom summary nor a hurried lecture. Its power rests on one disciplined principle: **one memorable, contestable idea** unpacked with intellectual generosity, vivid evidence, and structural clarity.\n\n#### 1. The One-Sentence Throughline Test\n\nEvery effective TEDxTalk can be distilled into a single **throughline** — the central claim connecting every story, statistic, and slide. Test your topic before drafting a single slide:\n- **Too broad (encyclopaedic topic):** *\"Today I want to tell you all about circular construction materials.\"* (Audience has no puzzle to solve.)\n- **Disconnected double-thesis:** *\"I will discuss both apprenticeship mental health and solar roof engineering.\"* (Splinters attention.)\n- **Sharp C1 throughline:** *\"Until European industries grant maintenance technicians the cultural prestige currently reserved for inventors, our greenest technologies will fail prematurely.\"* (Fresh, arguable, emotionally and intellectually anchored.)\n\n#### 2. Four-Act Architecture for the 12-Minute (±30s) Window\n\n| Act & Timestamp | Target Duration | Core Spoken Purpose | Mandatory Audience Payoff |\n|---|---|---|---|\n| **Act 1: Hook & Throughline** | 0:00 – 1:45 (~1.5–2 min) | Concrete opening story, stark paradox, or intellectual puzzle → explicit throughline | Audience grasps immediately *why* this idea matters now |\n| **Act 2: Complication & Evidence** | 1:45 – 6:00 (~4 min) | Expose why conventional thinking falls short via 2–3 anchored cases or humanised data | Audience sees the stakes are real and systemic |\n| **Act 3: Core Insight & Trade-Offs** | 6:00 – 10:15 (~4 min) | Unpack your central shift, concede one genuine counter-perspective, weigh practical limits | Audience trusts your C1 intellectual honesty |\n| **Act 4: Synthesis & Resonance** | 10:15 – 12:00 (~1.5–2 min) | Circle back to the opening motif and land on a sharp shift in perspective | Audience leaves carrying one unforgettable question or principle |\n\n#### 3. Audible Structural Signposting\n\nBecause live listeners cannot scroll back to re-read an earlier paragraph, spoken signposts must be clearer — yet warmer — than written transitions:\n- **Framing the shift:** *\"That tension brings me to the turning point of my argument...\"*\n- **Inviting scrutiny:** *\"Now, a sceptical economist in this room might fairly object that...\"*\n- **Signalling synthesis:** *\"So if we return to that workshop bench I described ten minutes ago...\"*",
+          "model_example_md": "**Worked Exemplar — 12-Minute TEDxTalk Structural Blueprint & Opening Hook**\n\n**Working Title:** *The Quiet Genius of Maintenance: Why Society Over-Rewards Invention and Under-Values Repair*\n**One-Sentence Throughline:** *Long-term technological resilience depends less on celebrating disruptive launches than on elevating the diagnostic craft of the specialists who maintain complex systems.*\n\n**Opening Hook (0:00–1:30 — Spoken Cadence):**\n\"Think about the last ribbon-cutting ceremony you saw on the evening news. Cameras clustered around a gleaming electric ferry, a new wind turbine, or a shiny autonomous warehouse. Nobody ever invites television crews back four years later — at three in the morning in driving rain — when a diagnostic technician calmly traces a corroded relay that keeps that very system running. We live in a culture intoxicated by launch days, yet quietly dependent on repair days. Over the next twelve minutes, I want to make a case that sounds deceptively modest: if we want our infrastructure, our climate transition, and our workplaces to endure, we have to stop treating maintenance as an afterthought and recognise it as a first-tier form of innovation.\"\n\n**Timestamp Checkpoints:** 1:45 Throughline stated → 5:45 Two empirical failures of launch-first culture unpacked → 9:45 Counter-argument on automation costs addressed honestly → 11:45 Callback to the three-in-the-morning technician and closing resonance.",
+          "exercises": [
+            {
+              "id": "c1_tedx_l1_q1",
+              "type": "mcq",
+              "prompt": "Which statement passes the C1 TEDxTalk One-Sentence Throughline Test?",
+              "options": [
+                "A. Good morning everyone, today I am going to give a presentation about urban architecture and public parks.",
+                "B. Technology has changed modern workplaces enormously, and there are also many interesting developments in hospitality tourism.",
+                "C. Designing public buildings around acoustic calm rather than open-plan spectacle measurably improves focus, accessibility, and civic trust.",
+                "D. Communication is very important for human beings and everyone should try to listen better."
+              ],
+              "points": 1,
+              "answer": "C",
+              "explanation": "Option C states one sharp, specific, contestable idea with clear analytical stakes. Options A and D are vague clichés/topic labels, and Option B splits into two unrelated subjects."
+            },
+            {
+              "id": "c1_tedx_l1_q2",
+              "type": "true_false",
+              "prompt": "Explicit verbal signposting is more essential in a live 12-minute talk than in a printed essay because listeners cannot pause or scroll back to re-read an earlier section.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "True",
+              "explanation": "Spoken discourse is linear and fleeting; concise audible signposts orient listeners seamlessly across narrative shifts and counterarguments."
+            },
+            {
+              "id": "c1_tedx_l1_q3",
+              "type": "fill_blank",
+              "prompt": "Write the single presentation term for the unifying central idea or connecting thread that binds every anecdote, piece of evidence, and slide in a TEDxTalk together.",
+              "points": 1,
+              "answer": "throughline",
+              "accepted_answers": [
+                "through-line",
+                "through line"
+              ],
+              "explanation": "A strong 'throughline' guarantees thematic discipline across all twelve minutes so no story or slide drifts off purpose."
+            },
+            {
+              "id": "c1_tedx_l1_q4",
+              "type": "mcq",
+              "prompt": "Which spoken transition most naturally introduces a credible counter-perspective at Minute 7 of a 12-minute C1 talk?",
+              "options": [
+                "A. Next slide please, point number four on my list is about several people who strongly disagree with my main proposal.",
+                "B. Furthermore, in section three point two of this presentation, alternative stakeholder viewpoints shall hereby be enumerated.",
+                "C. Obviously some people think differently about this topic, anyway let us move rapidly onwards to my final slide example.",
+                "D. Before this sounds too tidy, let us test the claim against the sharpest objection a finance director would raise."
+              ],
+              "points": 1,
+              "answer": "D",
+              "explanation": "Option D sounds conversational, intellectually honest, and signposted for a live audience — avoiding slide-driven mechanical cues (A), stiff written legalese (B), and dismissive brushing off (C)."
+            },
+            {
+              "id": "c1_tedx_l1_q5",
+              "type": "short_answer",
+              "prompt": "Distil the broad topic \"Smartphones and youth concentration\" into (a) ONE sharp TEDxTalk throughline sentence and (b) a 3-sentence spoken opening hook (avoiding generic openings like 'Hello everyone, today I will talk about...').",
+              "points": 2,
+              "answer": "Throughline: Restoring sustained focus among young adults requires redesigning social expectations around instant availability rather than relying on individual willpower apps. Hook: Think of the last time you left your phone in another room for an hour and felt a tiny spike of guilt — not because you missed entertainment, but because someone might think you were ignoring them. We keep framing distraction as a personal failure of self-control. Yet what if the real trap is an unspoken workplace and peer norm that confuses constant availability with reliability?",
+              "explanation": "Evaluate for a genuinely contestable throughline (not a vague topic statement) and an immediate, conversational opening hook that engages the audience's lived experience."
+            }
+          ]
+        },
+        {
+          "lesson_number": 2,
+          "title": "Rhetorical Craft: Ethos, Logos, Pathos, Triads, Anaphora & Visual Discipline",
+          "objectives": [
+            "Balance ethos, humanised logos, and grounded pathos to persuade an educated C1 live audience.",
+            "Craft audible rhetorical patterns — including triads (rule of three), anaphora, and contrastive framing — that heighten spoken memorability.",
+            "Enforce strict minimalist slide discipline (clean imagery or single diagrams, maximum eight words per slide, zero bullet walls)."
+          ],
+          "theory_md": "An incisive idea still falls flat if delivered as a dry spreadsheet recital. C1 public speaking marries **classical rhetorical balance** with **ruthless visual restraint**.\n\n#### 1. Calibrating Ethos, Logos & Pathos for C1 Talks\n\n- **Ethos (Earned Credibility):** Build trust through transparent sourcing, concrete domain familiarity, and intellectual humility (*\"When our logistics team audited forty regional depots, two assumptions we held turned out to be dead wrong\"*). Boasting erodes ethos; honest scrutiny strengthens it.\n- **Logos (Humanised Evidence):** Raw numbers vanish quickly in speech. Translate abstract figures into tangible scale: instead of *\"thirty-eight thousand megawatt-hours wasted annually\"*, say *\"enough electricity to power every vocational college in two provinces from September to June.\"*\n- **Pathos (Grounded Human Stakes):** Anchor systemic arguments in one authentic, dignified human scenario rather than melodramatic exaggeration.\n\n#### 2. High-Impact Audible Rhetorical Figures\n\n| Rhetorical Device | Structural Pattern | Original Spoken Example |\n|---|---|---|\n| **Triad (Rule of Three)** | Three rhythmically parallel phrases building closure | *\"Good infrastructure should be **built to last**, **designed to open**, and **simple to repair**.\"* |\n| **Anaphora** | Deliberate repetition of an opening clause across 2–3 beats | *\"**We reward** the startup that announces a prototype. **We reward** the press release that promises disruption. **We rarely reward** the quiet team that keeps the grid standing.\"* |\n| **Chiasmus / Contrastive Turn** | Reversing parallel terms to crystallise an insight | *\"We do not need smarter dashboards to replace skilled judgement; we need skilled judgement to discipline smarter dashboards.\"* |\n\n#### 3. Visual Discipline — Slides Amplify, Never Replace, Your Voice\n\nAudience brains cannot simultaneously read dense text and absorb nuanced spoken English (cognitive dual-channel overload). Follow four non-negotiable TEDxTalk slide rules:\n1. **Maximum 10–12 slides** across 12 minutes (roughly one intentional shift per minute).\n2. **Maximum 8 words per slide** — or a single high-resolution photograph, clean diagram, or stripped-down chart with one highlighted trend line.\n3. **Zero full sentences and zero bullet-point lists** — your slides are visual anchors for listeners, never a hidden teleprompter.\n4. **Use a blank dark slide** during pivotal stories or Q&A transitions so all attention returns directly to you.",
+          "model_example_md": "**Worked Exemplar — Rhetorical Integration & Minimalist Visual Cue (Minute 4:30 Excerpt)**\n\n`[Slide 4: Single high-contrast photograph of a coastal sluice-gate control room; caption: '40-Year Design Life']`\n\n\"When I shadowed a water-board technician in Zeeland last winter, I expected a wall of glowing futuristic screens. Instead, she pointed to a laminated folder of hand-annotated maintenance logs dating back to nineteen eighty-seven. Every storm surge, every valve replacement, every subtle vibration pattern had been recorded by three generations of engineers. Notice what that archive really represents. It is not paperwork; it is institutional memory. We fund the concrete pouring with fanfare; we fund the ribbon-cutting with champagne; we rarely fund the quiet apprenticeship hours that pass institutional memory from retiring specialists to twenty-year-old recruits.\"\n\n`[Slide 5: Blank dark slide — 2-second pause before moving into the core thesis shift]`",
+          "exercises": [
+            {
+              "id": "c1_tedx_l2_q1",
+              "type": "mcq",
+              "prompt": "Which rhetorical figure is purposefully deployed in: \"We measure the speed of delivery; we measure the cost per click; we rarely measure the silence required to think\"?",
+              "options": [
+                "A. Anaphora",
+                "B. Metaphorical euphemism",
+                "C. Logical circularity",
+                "D. Passive nominalisation"
+              ],
+              "points": 1,
+              "answer": "A",
+              "explanation": "Anaphora (deliberate repetition of an opening clause structure across parallel beats) is deployed via 'We measure...; we measure...; we rarely measure...' across three rhythmic beats with a closing contrast."
+            },
+            {
+              "id": "c1_tedx_l2_q2",
+              "type": "mcq",
+              "prompt": "Which slide design adheres strictly to C1 TEDxTalk visual discipline?",
+              "options": [
+                "A. A slide containing seven full-sentence bullet points in 14-point font summarising every statistic the speaker intends to mention.",
+                "B. A clean uncluttered graph displaying one highlighted trend line accompanied by a five-word takeaway title.",
+                "C. A collage of six overlapping stock photos with spinning entrance animations and a 95-word quotation box.",
+                "D. A screenshot of a dense twelve-column spreadsheet copied directly from an annual municipal audit."
+              ],
+              "points": 1,
+              "answer": "B",
+              "explanation": "Option B eliminates cognitive overload by keeping the visual instantly scannable (one highlighted data takeaway + ≤8 words) so the audience listens fully to the speaker."
+            },
+            {
+              "id": "c1_tedx_l2_q3",
+              "type": "true_false",
+              "prompt": "Putting a detailed 120-word paragraph on every slide helps a live audience follow a C1 talk because people can read dense prose and listen to complex spoken arguments simultaneously at full comprehension.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "False",
+              "explanation": "Reading dense slide text competes directly with auditory language processing; audiences either tune out the speaker to read or ignore the cluttered slide altogether."
+            },
+            {
+              "id": "c1_tedx_l2_q4",
+              "type": "fill_blank",
+              "prompt": "Write the classical Aristotelian term for the rhetorical appeal grounded in a speaker's earned credibility, intellectual honesty, and transparent sourcing.",
+              "points": 1,
+              "answer": "ethos",
+              "explanation": "'Ethos' establishes trustworthiness and authority through fair sourcing, lived competence, and balanced acknowledgement of limits."
+            },
+            {
+              "id": "c1_tedx_l2_q5",
+              "type": "short_answer",
+              "prompt": "Write a 3-sentence spoken TEDxTalk passage arguing that skilled technical apprenticeships deserve equal cultural prestige to university degrees, deliberately incorporating (a) ONE triad (rule of three) and (b) ONE humanised scale comparison.",
+              "points": 2,
+              "answer": "Every morning before a single policy brief is drafted, the modern city runs because craft specialists keep its grids balanced, its clinics sterilised, and its bridges inspected. A country currently facing a shortfall of fifty thousand heat-pump and electrical technicians is effectively leaving an entire mid-sized city waiting in the dark. Treating practical mastery as a second-choice fallback rather than an intellectual discipline in its own right is a luxury Europe can no longer afford.",
+              "explanation": "Confirm three parallel beats forming a natural triad ('grids balanced, clinics sterilised, bridges inspected'), a tangible humanised comparison ('an entire mid-sized city'), and conversational C1 spoken cadence."
+            }
+          ]
+        },
+        {
+          "lesson_number": 3,
+          "title": "Unscripted Stagecraft: 12-Minute Pacing (±30s), Prosody & Handling Hostile/Critical Q&A",
+          "objectives": [
+            "Internalise structural beats and transitions so a 12-minute talk is delivered wholly unscripted without verbatim memorisation or reading.",
+            "Manage live pacing reliably within the strict 11:30–12:30 timing window using internal checkpoints and modular accordion examples.",
+            "Control vocal prosody — tempo, pitch variation, contrastive stress, and deliberate pauses — alongside grounded stage presence.",
+            "Handle sceptical, probing, or challenging live Q&A exchanges calmly using the L-A-P-A response framework."
+          ],
+          "theory_md": "The final leap to C1 public speaking happens off the page. Reading aloud from a script turns a live talk into an oral essay and disqualifies natural stagecraft; conversely, memorising 1,700 words verbatim creates fragility because a single forgotten clause triggers panic.\n\n#### 1. Unscripted Mastery: Beats, Not Memorised Sentences\n\n- **Internalise ideas, improvise phrasing:** Rehearse out loud from a **structural beat map** (no more than 15 bullet keywords on one optional palm-sized cue card; zero full sentences). Each rehearsal will phrase ideas slightly differently — that natural freshness is precisely what keeps audiences lean-forward attentive.\n- **Lock only two moments:** Rehearse your **opening two sentences** (to conquer initial nerves smoothly) and your **closing two sentences** (to land cleanly without trailing off with *\"Yeah, so, that's basically it\"*).\n\n#### 2. Hitting the Exact 11:30–12:30 Timing Window\n\n1. **Set three silent timing checkpoints** during timed rehearsals: **Minute 2:00** (throughline complete), **Minute 6:00** (midpoint shift into core insight), and **Minute 10:00** (entering synthesis).\n2. **Build one 'Accordion Example' at Minute 8:** Prepare one vivid 45-second case study that you can smoothly expand to 75 seconds if running fast, or condense cleanly to a single 15-second sentence if running tight — allowing you to land squarely between **11:30 and 12:30** without ever visibly rushing.\n\n#### 3. Prosody, Pausing & Presence\n\n- **Conversational tempo (~130–145 words per minute):** Adrenaline speeds speakers up by twenty per cent; consciously slow down on key claims and figures.\n- **Strategic 2-second pauses:** Silence immediately after a pivotal question or paradox signals authority and lets complex C1 ideas register.\n- **Vocal & physical modulation:** Vary pitch naturally to mark contrast or irony, plant both feet comfortably without pacing aimlessly, and triangulate eye contact gently across left, centre, and right sections of the room.\n\n#### 4. Handling Critical or Sceptical Q&A (The L-A-P-A Framework)\n\n| Step | Principle | Diplomatic C1 Spoken Formula |\n|---|---|---|\n| **L — Listen** | Hear the entire question calmly without interrupting, frowning, or rehearsing defensively | Maintain poised eye contact; take one calm breath before replying |\n| **A — Acknowledge** | Validate the serious premise or clarify the exact scope of the challenge | *\"That cuts straight to the toughest operational trade-off in my argument...\"* |\n| **P — Pivot & Answer** | Respond concisely (45–60 seconds max) with evidence, qualification, or candid limits — NEVER invent data | *\"Where I would qualify my claim is...\"* / *\"I do not have exact longitudinal figures for small rural contractors, yet municipal trials indicate...\"* |\n| **A — Anchor** | Connect briefly back to your central throughline and invite the next question | *\"Which reinforces why phased co-financing matters more than top-down mandates.\"* |",
+          "model_example_md": "**Worked Exemplar — Handling a Sceptical Critical Q&A Exchange (L-A-P-A in Action)**\n\n**Assessor Probe:** \"Your talk painted a persuasive picture of neighbourhood repair hubs, yet isn't that completely unrealistic when mass-produced electronics drop in price every year? Why would any busy household pay forty euros to fix a blender they can replace online for thirty-five?\"\n\n**C1 Speaker Response (48 seconds):** \"That cuts directly to the economic tension that trips up almost every circular-economy pilot — and you are absolutely right that, on a thirty-five-euro disposable blender, pure individual price logic favours replacement today. Where my argument actually focuses, however, is mid-to-high-value domestic and commercial equipment — washing machines, heat pumps, e-bike batteries, and hospitality machinery — where replacement costs run into hundreds or thousands of euros and where repair currently fails not because of labour cost, but because manufacturers lock spare parts and firmware. If right-to-repair rules unlock diagnostics for those higher-value tiers first, regional workshops gain the steady revenue needed to train apprentices — which brings us straight back to treating repair capacity as serious economic infrastructure rather than charity.\"",
+          "exercises": [
+            {
+              "id": "c1_tedx_l3_q1",
+              "type": "mcq",
+              "prompt": "Which preparation method best enables a speaker to land reliably inside the 11:30–12:30 timing window while maintaining natural, unscripted delivery?",
+              "options": [
+                "A. Memorising a complete 1,800-word written manuscript word for word and reciting every paragraph aloud at steady speed.",
+                "B. Placing full explanatory paragraphs on twelve sequential slides so each slide lasts roughly sixty seconds when read aloud.",
+                "C. Improvising completely without rehearsing aloud and watching audience reactions to guess when twelve minutes have elapsed.",
+                "D. Rehearsing structural beats with three timed checkpoints plus a modular 'accordion example' that expands or contracts."
+              ],
+              "points": 1,
+              "answer": "D",
+              "explanation": "Timed beat checkpoints combined with a flexible accordion illustration maintain authentic unscripted delivery while giving precise live control over the 11:30–12:30 window."
+            },
+            {
+              "id": "c1_tedx_l3_q2",
+              "type": "mcq",
+              "prompt": "During critical Q&A, an assessor challenges your claim with a sceptical counter-example for which you do not possess exact national statistics. Which response best exemplifies the C1 L-A-P-A framework?",
+              "options": [
+                "A. Immediately invent a plausible-sounding national percentage so you appear authoritative and never show hesitation in front of the assessor.",
+                "B. Listen calmly, acknowledge the challenge, state what data you hold, qualify your claim with pilot evidence, and link to your throughline.",
+                "C. Interrupt halfway through the assessor's counter-example to insist they misunderstood the opening trend chart displayed back at Minute 3.",
+                "D. Deliver an unplanned four-minute monologue repeating your entire opening story and closing recommendation until the Q&A timer finally runs out."
+              ],
+              "points": 1,
+              "answer": "B",
+              "explanation": "Intellectual honesty, calm acknowledgement, concise evidence-based qualification, and anchoring back to the throughline are hallmarks of C1 oral composure; fabricating statistics destroys ethos."
+            },
+            {
+              "id": "c1_tedx_l3_q3",
+              "type": "true_false",
+              "prompt": "Holding a deliberate one- to two-second pause immediately after posing a pivotal question enhances vocal authority and gives live listeners essential processing space.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "True",
+              "explanation": "Purposeful pauses project calm confidence, highlight rhetorical turns, and allow complex C1 concepts to land cleanly."
+            },
+            {
+              "id": "c1_tedx_l3_q4",
+              "type": "fill_blank",
+              "prompt": "Write the single linguistic noun referring to the combined patterns of rhythm, stress, pitch modulation, tempo, and pausing in spoken delivery.",
+              "points": 1,
+              "answer": "prosody",
+              "accepted_answers": [
+                "intonation"
+              ],
+              "explanation": "'Prosody' encompasses rhythm, pitch movement, stress, pacing, and strategic silence — the vocal architecture that brings unscripted speech to life."
+            },
+            {
+              "id": "c1_tedx_l3_q5",
+              "type": "short_answer",
+              "prompt": "Draft a calm, concise 3–4 sentence L-A-P-A response to a sceptical audience member who asks: \"Isn't your proposal for paid apprentice mentoring hours completely unrealistic for small technical firms operating on razor-thin margins?\"",
+              "points": 2,
+              "answer": "That raises the single most practical concern for independent workshops, and expecting a four-person firm to absorb mentoring costs entirely alone would indeed be unrealistic. Where the model works in practice, however, is through shared sectoral training funds that reimburse verified mentoring hours directly, much like existing safety-certification grants. When small employers stop losing skilled trainees midway through year two, lower recruitment turnover quickly outweighs the modest administrative step — reinforcing why mentoring belongs inside collective sector funding rather than individual overhead.",
+              "explanation": "Verify all four L-A-P-A moves: diplomatic acknowledgement of margin reality, calm pivot with concrete mechanism (sectoral reimbursement), concise length (~45s spoken), and anchoring back to the core argument."
+            }
+          ]
+        }
+      ],
+      "assessment": {
+        "type": "speaking_rubric",
+        "title": "Live 12-Minute TEDxTalk & Critical Q&A",
+        "duration_minutes": 20,
+        "time_limit_desc": "12 minutes (±30 seconds) live unscripted delivery + 3–5 minutes critical Q&A",
+        "student_instructions_md": "#### Assessment Overview\n\nTo complete the **TEDxTalk Presentation** portfolio module, you will conceive, research, rehearse, and deliver one original, unscripted **12-minute live talk** on a compelling vocational, technological, societal, or cultural *idea worth spreading*, immediately followed by **3–5 minutes of unannounced critical Q&A**.\n\n#### Non-Negotiable Delivery & Visual Standards\n\n- **Exact Timing Window:** Your talk must land within **11 minutes 30 seconds to 12 minutes 30 seconds (12:00 ±30 seconds)**. Rehearse with a stopwatch using timing checkpoints and a modular accordion example.\n- **Strictly Unscripted Delivery:** **Reading from a written manuscript, teleprompter, phone, or dense slides is strictly forbidden** and results in failure on Delivery. You may hold **one palm-sized keyword cue card** containing a maximum of **15 single keywords or short beat labels** (zero full sentences).\n- **Minimalist Slide Discipline:** Optional slide deck capped at **10–12 clean slides** featuring high-impact imagery, stripped-down graphs, or **≤8 words per slide** (zero bullet walls). Submit your visual deck at least 24 hours prior to your scheduled presentation slot.\n- **Critical Q&A (3–5 minutes):** Immediately after your closing line, your assessor (and peers, where scheduled) will ask 3–4 unannounced probing or sceptical questions testing depth of knowledge, trade-offs, and spontaneous C1 command.\n\n#### AI-Proof Verification & Pass Threshold\n\n- While you may use digital tools ethically for background research during preparation, the live unscripted 12-minute delivery and spontaneous critical Q&A directly verify authentic, unaided C1 oral mastery.\n- Assessed out of **100 points** using the official **TEDxTalk Presentation Assessment Rubric** in your Assessment Booklet (Core Idea & Narrative Arc 20p, Rhetorical Craft & Visual Discipline 20p, Unscripted Delivery/Pacing/Prosody 20p, Spoken Accuracy/Lexis/Articulation 20p, Critical Q&A Agility 20p). Minimum pass score: **70 / 100 points (70%)** (maximum **4 attempts**).",
+        "teacher_instructions_md": "#### Assessor Protocol — Live 12-Minute TEDxTalk & Critical Q&A (20 min total slot)\n\n- **Pre-Talk Topic & Deck Check:** Approve each student's one-sentence throughline at least two weeks ahead to ensure C1 intellectual complexity and genuine originality. Inspect the slide deck (if used) 24 hours before delivery to verify strict minimalist standards (≤12 slides, ≤8 words/slide, zero hidden reading paragraphs) and inspect any palm-sized cue card immediately prior to start (max 15 bullet keywords, zero full sentences).\n- **Stopwatch & Pacing Protocol:** Start a silent visible stopwatch on the speaker's first spoken word and stop on their final closing syllable. Give one discreet visual cue at **10:00** (two minutes remaining) and **11:30** (inside target window). Record the exact elapsed duration on the assessment sheet:\n  - `11:30 – 12:30`: Full window compliance (eligible for *Distinction* 20p on Delivery/Pacing).\n  - `11:15 – 11:29` or `12:31 – 12:45`: Minor deviation (eligible up to *Pass* 14p if wholly unscripted).\n  - Under `10:45` or over `13:15`: Significant timing failure (caps Delivery/Pacing at *Below C1* 8p; intervene politely at `13:30` to preserve Q&A time).\n- **Unscripted-Delivery Verification:** If a candidate reads continuous sentences from cards, phone, laptop, or slides, cap Delivery/Pacing at *Fail* (0p) and document specific timestamps observed. Note whether recitation sounds mechanically memorised — probe specifically in Q&A to verify authentic conceptual ownership.\n\n#### Critical Q&A Probing Bank (Select 3–4 Unannounced Probes per Candidate · 3–5 Minutes)\n\n1. **Counter-Evidence Stress Test:** *\"What is the strongest empirical or economic argument against your central throughline, and why did it not persuade you to change stance?\"*\n2. **Scalability & Marginal Cost:** *\"Your primary example worked well in one specific context; what breaks first if you try to scale that model across smaller, cash-strapped organisations?\"*\n3. **Stakeholder Blind Spot:** *\"Whose voice or economic interest was largely absent from your twelve-minute narrative, and how might they challenge your conclusion?\"*\n4. **Definition & Boundary Test:** *\"You relied heavily on the concept of [speaker's key term] — where exactly do you draw the boundary between responsible implementation and unintended overreach?\"*\n5. **Source & Epistemic Verification:** *\"Walk me through the evidence behind the claim you made around the midpoint — what assumptions does that figure rest upon?\"*\n6. **Implementation Trade-Off:** *\"If a municipal or industry board gave you half the budget and one year instead of five, which single element of your proposal survives and which do you cut?\"*\n7. **Long-Term Unintended Consequence:** *\"Imagine your proposal succeeds completely over the next decade — what unexpected secondary problem might that very success create?\"*\n8. **Personal Vocational Transfer:** *\"How does this idea alter a concrete decision or practice within your own professional field starting next month?\"*\n\n#### Calibration Notes (TEDxTalk Presentation Assessment Rubric — 100 points · Pass ≥ 70)\n\n- Score all five 20-point criteria independently using observable live evidence. Pay close attention to whether Q&A language quality matches prepared-talk quality — sharp drops in fluency, lexical range, or conceptual recall during Q&A signal over-memorised or externally drafted scripts and must be reflected accurately across Q&A Agility and Spoken Accuracy.",
+        "rubric_id": "rubric_c1_tedxtalk"
+      }
+    }
+  ]
+}

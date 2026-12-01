@@ -1,0 +1,3603 @@
+{
+  "vocabulary_units": [
+    {
+      "id": "c1_v01",
+      "part": "Academic Track A",
+      "unit_number": 1,
+      "theme": "Research Methodology & Empirical Evidence",
+      "words": [
+        {
+          "word": "empirical",
+          "pos": "adj",
+          "definition_en": "based on systematic observation, controlled experiment, or verifiable measurement rather than pure speculation",
+          "translation_nl": "empirisch / op waarneming gebaseerd",
+          "example": "The doctoral thesis grounded its policy recommendations in empirical data gathered across twelve vocational colleges."
+        },
+        {
+          "word": "corroborate",
+          "pos": "verb",
+          "definition_en": "to confirm or give independent evidentiary support to a finding, testimony, or hypothesis",
+          "translation_nl": "bevestigen / onafhankelijk staven",
+          "example": "Independent water samples collected in Delft corroborate the earlier laboratory findings on nitrate concentration."
+        },
+        {
+          "word": "substantiate",
+          "pos": "verb",
+          "definition_en": "to provide convincing, verifiable proof that establishes the validity of a claim or argument",
+          "translation_nl": "onderbouwen / met bewijs staven",
+          "example": "Reviewers rejected the draft because the authors failed to substantiate their causal claims with longitudinal figures."
+        },
+        {
+          "word": "discrepancy",
+          "pos": "noun",
+          "definition_en": "an unexpected inconsistency or divergence between two figures, accounts, or datasets that ought to align",
+          "translation_nl": "discrepantie / tegenstrijdigheid",
+          "example": "An external audit uncovered a sharp discrepancy between reported energy savings and actual smart-meter readings."
+        },
+        {
+          "word": "scrutinise",
+          "pos": "verb",
+          "definition_en": "to examine data, methodological design, or institutional claims closely and critically for flaws or bias",
+          "translation_nl": "nauwgezet onderzoeken / kritisch doorlichten",
+          "example": "Peer reviewers must scrutinise sampling methods thoroughly before recommending an article for publication."
+        },
+        {
+          "word": "paradigm",
+          "pos": "noun",
+          "definition_en": "a dominant theoretical framework or shared model of assumptions guiding enquiry within a discipline",
+          "translation_nl": "paradigma / wetenschappelijk denkraam",
+          "example": "Advances in genomic sequencing established an entirely new paradigm for diagnosing inherited metabolic disorders."
+        },
+        {
+          "word": "rigorous",
+          "pos": "adj",
+          "definition_en": "conducted with disciplined thoroughness, precision, and strict adherence to methodological standards",
+          "translation_nl": "streng / methodologisch gedegen",
+          "example": "Only trials that meet rigorous blinding and randomisation standards are included in the systematic review."
+        },
+        {
+          "word": "extrapolate",
+          "pos": "verb",
+          "definition_en": "to project or infer unknown values or trends beyond the observed range of existing empirical data",
+          "translation_nl": "extrapoleren / doortrekken",
+          "example": "Statisticians cautioned against attempts to extrapolate national employment trends from a single regional pilot."
+        },
+        {
+          "word": "confounding",
+          "pos": "adj",
+          "definition_en": "distorting an apparent causal relationship because an unmeasured factor influences both cause and outcome",
+          "translation_nl": "verstorend / vertroebelend (variabele)",
+          "example": "Socioeconomic status acted as a confounding variable that obscured the genuine impact of classroom lighting."
+        },
+        {
+          "word": "anomaly",
+          "pos": "noun",
+          "definition_en": "an observation or data point that departs markedly from the standard pattern or theoretical expectation",
+          "translation_nl": "anomalie / uitzonderlijke afwijking",
+          "example": "Rather than discarding the temperature anomaly as sensor noise, the climatologists investigated its local origin."
+        },
+        {
+          "word": "reproducibility",
+          "pos": "noun",
+          "definition_en": "the capacity of independent researchers to obtain consistent results using the same raw data and procedures",
+          "translation_nl": "reproduceerbaarheid",
+          "example": "Publishing annotated analysis scripts has become essential for strengthening reproducibility across the social sciences."
+        },
+        {
+          "word": "postulate",
+          "pos": "verb",
+          "definition_en": "to put forward a foundational proposition or hypothesis as the basis for reasoned investigation",
+          "translation_nl": "postuleren / als uitgangspunt stellen",
+          "example": "Early urban theorists postulate that mixed-use neighbourhoods naturally foster higher levels of civic trust."
+        },
+        {
+          "word": "tentative",
+          "pos": "adj",
+          "definition_en": "provisional, cautiously framed, and open to revision as more comprehensive evidence emerges",
+          "translation_nl": "voorlopig / voorzichtig geformuleerd",
+          "example": "Given the modest sample size, the team offered only tentative conclusions regarding long-term retention."
+        },
+        {
+          "word": "synthesise",
+          "pos": "verb",
+          "definition_en": "to integrate findings from diverse studies or disciplines into a coherent, overarching analytical account",
+          "translation_nl": "synthetiseren / samenbrengen tot een geheel",
+          "example": "Her literature review manages to synthesise thirty years of European research on vocational assessment."
+        },
+        {
+          "word": "disseminate",
+          "pos": "verb",
+          "definition_en": "to circulate research findings, guidance, or scholarly knowledge widely across academic and practitioner communities",
+          "translation_nl": "verspreiden / breed delen",
+          "example": "Open-access repositories enable applied researchers to disseminate validated tools rapidly to educators."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1_voc_u01_q1",
+          "type": "mcq",
+          "prompt": "Choose the most precise academic verb: 'Two independent laboratories in Leiden and Glasgow were able to ________ the original team's toxicology results.'",
+          "options": [
+            "A. corroborate",
+            "B. extrapolate",
+            "C. postulate",
+            "D. disseminate"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "'Corroborate' means to confirm or give independent evidentiary support to an earlier finding."
+        },
+        {
+          "id": "c1_voc_u01_q2",
+          "type": "mcq",
+          "prompt": "Which term denotes an unaccounted third factor that distorts the apparent link between a policy intervention and its measured outcome?",
+          "options": [
+            "A. a tentative paradigm",
+            "B. a confounding variable",
+            "C. an empirical anomaly",
+            "D. a rigorous discrepancy"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "A 'confounding' variable distorts an observed causal link because it correlates with both the presumed cause and the measured effect."
+        },
+        {
+          "id": "c1_voc_u01_q3",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a noun from Unit 1: 'Accountants flagged a substantial ________ between the invoice totals and the verified warehouse delivery logs.'",
+          "points": 1,
+          "answer": "discrepancy",
+          "explanation": "A 'discrepancy' is an unexpected inconsistency between two sets of figures or records that should agree."
+        },
+        {
+          "id": "c1_voc_u01_q4",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a British-spelled verb from Unit 1: 'The final chapter aims to ________ insights from ergonomics, economics, and organisational psychology into one unified model.'",
+          "points": 1,
+          "answer": "synthesise",
+          "explanation": "'Synthesise' means to integrate findings from multiple sources into a coherent whole (British English '-ise')."
+        },
+        {
+          "id": "c1_voc_u01_q5",
+          "type": "true_false",
+          "prompt": "True or False: Describing a research conclusion as 'tentative' signals that it is provisional and subject to refinement once fuller evidence is collected.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "'Tentative' accurately denotes a cautious, provisional finding pending further empirical verification."
+        }
+      ]
+    },
+    {
+      "id": "c1_v02",
+      "part": "Academic Track A",
+      "unit_number": 2,
+      "theme": "Economic Policy & Resource Allocation",
+      "words": [
+        {
+          "word": "fiscal",
+          "pos": "adj",
+          "definition_en": "relating to government taxation, public borrowing, budgetary expenditure, and state revenue policy",
+          "translation_nl": "fiscaal / begrotings-",
+          "example": "Tighter fiscal discipline enabled the treasury to stabilise public debt without cutting core healthcare services."
+        },
+        {
+          "word": "allocate",
+          "pos": "verb",
+          "definition_en": "to distribute limited funds, staff, or institutional resources deliberately for designated priorities",
+          "translation_nl": "toewijzen / gericht verdelen",
+          "example": "The regional council voted to allocate forty per cent of its infrastructure budget to flood resilience."
+        },
+        {
+          "word": "incentivise",
+          "pos": "verb",
+          "definition_en": "to encourage specific economic or organisational behaviour through targeted financial or structural rewards",
+          "translation_nl": "stimuleren / met prikkels aanzetten tot",
+          "example": "Targeted tax credits were introduced to incentivise smaller manufacturers to adopt heat-recovery equipment."
+        },
+        {
+          "word": "austerity",
+          "pos": "noun",
+          "definition_en": "strict economic policy intended to curb public deficits through expenditure reductions and higher taxation",
+          "translation_nl": "bezuinigingsbeleid / begrotingssoberheid",
+          "example": "Prolonged austerity measures delayed essential maintenance across municipal bridges and public libraries."
+        },
+        {
+          "word": "volatile",
+          "pos": "adj",
+          "definition_en": "prone to sudden, steep, and unpredictable swings in price, demand, or investor confidence",
+          "translation_nl": "volatiel / sterk schommelend",
+          "example": "Energy-intensive greenhouses struggled to set annual pricing during an unusually volatile winter gas market."
+        },
+        {
+          "word": "stagnation",
+          "pos": "noun",
+          "definition_en": "a protracted period characterised by sluggish or absent economic growth, productivity gains, or wage progression",
+          "translation_nl": "stagnatie / langdurige stilstand",
+          "example": "Economists warned that persistent underinvestment in technical training could trigger a decade of productivity stagnation."
+        },
+        {
+          "word": "subsidise",
+          "pos": "verb",
+          "definition_en": "to support an essential service, sector, or household group financially from public funds to lower costs",
+          "translation_nl": "subsidiëren",
+          "example": "Regional transport authorities continue to subsidise rural bus routes that would otherwise prove commercially unviable."
+        },
+        {
+          "word": "disparity",
+          "pos": "noun",
+          "definition_en": "a pronounced and often inequitable gap in earnings, capital, or access to public services",
+          "translation_nl": "ongelijkheid / groot verschil",
+          "example": "The parliamentary report documented a widening disparity in broadband speeds between urban hubs and coastal villages."
+        },
+        {
+          "word": "procurement",
+          "pos": "noun",
+          "definition_en": "the regulated process through which a public body or enterprise specifies, tenders, and purchases goods or services",
+          "translation_nl": "aanbesteding / inkoopproces",
+          "example": "Revising public procurement rules allowed hospitals to reward durable, repairable medical devices over cheapest bids."
+        },
+        {
+          "word": "viable",
+          "pos": "adj",
+          "definition_en": "practically feasible and capable of remaining financially self-sustaining over the long term",
+          "translation_nl": "levensvatbaar / haalbaar",
+          "example": "Without dependable rail freight links, the inland logistics terminal did not appear economically viable."
+        },
+        {
+          "word": "disproportionately",
+          "pos": "adv",
+          "definition_en": "to a degree that is markedly out of balance relative to a group's size, share, or baseline capacity",
+          "translation_nl": "onevenredig",
+          "example": "Flat consumption levies tend to affect lower-income households disproportionately compared with wealthier earners."
+        },
+        {
+          "word": "equity",
+          "pos": "noun",
+          "definition_en": "fairness, justice, and impartiality in the distribution of resources, opportunities, and fiscal burdens",
+          "translation_nl": "billijkheid / rechtvaardige verdeling",
+          "example": "Modern pension reforms seek to balance financial solvency with intergenerational equity."
+        },
+        {
+          "word": "lucrative",
+          "pos": "adj",
+          "definition_en": "generating substantial financial profit or commercial return relative to investment",
+          "translation_nl": "lucratief / zeer winstgevend",
+          "example": "Offshore wind maintenance has evolved into a highly lucrative specialist market for Dutch maritime engineers."
+        },
+        {
+          "word": "exacerbate",
+          "pos": "verb",
+          "definition_en": "to intensify or worsen an already acute economic, social, or structural difficulty",
+          "translation_nl": "verergeren / aanscherpen",
+          "example": "Restrictive zoning laws can inadvertently exacerbate housing shortages in rapidly expanding university towns."
+        },
+        {
+          "word": "pragmatic",
+          "pos": "adj",
+          "definition_en": "guided by realistic constraints and observable practical outcomes rather than rigid theoretical doctrine",
+          "translation_nl": "pragmatisch / praktisch gericht",
+          "example": "The coalition adopted a pragmatic phased timetable so small employers could absorb compliance costs gradually."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1_voc_u02_q1",
+          "type": "mcq",
+          "prompt": "Choose the verb that accurately fits the sentence: 'Withdrawing regional childcare grants prematurely would ________ existing staffing shortages across clinics.'",
+          "options": [
+            "A. allocate",
+            "B. subsidise",
+            "C. exacerbate",
+            "D. incentivise"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "'Exacerbate' means to make an existing problem noticeably worse."
+        },
+        {
+          "id": "c1_voc_u02_q2",
+          "type": "mcq",
+          "prompt": "Which adjective best describes commodity markets subject to sudden, unpredictable price swings?",
+          "options": [
+            "A. fiscal",
+            "B. pragmatic",
+            "C. viable",
+            "D. volatile"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "'Volatile' describes markets or conditions liable to rapid, unpredictable fluctuations."
+        },
+        {
+          "id": "c1_voc_u02_q3",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a noun from Unit 2: 'Public ________ guidelines now require municipalities to include lifecycle carbon emissions when evaluating construction tenders.'",
+          "points": 1,
+          "answer": "procurement",
+          "explanation": "'Procurement' refers to the formal process of specifying, tendering, and acquiring goods or services."
+        },
+        {
+          "id": "c1_voc_u02_q4",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with an adverb from Unit 2: 'Because essential food takes up a larger share of modest budgets, inflation burdens low-wage earners ________.'",
+          "points": 1,
+          "answer": "disproportionately",
+          "explanation": "'Disproportionately' means to an extent out of balance with a group's baseline share."
+        },
+        {
+          "id": "c1_voc_u02_q5",
+          "type": "true_false",
+          "prompt": "True or False: In economic policy, 'austerity' refers to an expansionary programme of heavy public borrowing and generous tax rebates.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "'Austerity' means the opposite: strict deficit-reduction measures involving public spending cuts and/or higher taxation."
+        }
+      ]
+    },
+    {
+      "id": "c1_v03",
+      "part": "Academic Track A",
+      "unit_number": 3,
+      "theme": "Governance, Law & Institutional Integrity",
+      "words": [
+        {
+          "word": "accountability",
+          "pos": "noun",
+          "definition_en": "the formal obligation of officials or organisations to justify decisions and accept responsibility for consequences",
+          "translation_nl": "verantwoordingsplicht / aansprakelijkheid",
+          "example": "Clear audit trails are indispensable for safeguarding public accountability when municipal tasks are outsourced."
+        },
+        {
+          "word": "stringent",
+          "pos": "adj",
+          "definition_en": "exceptionally strict, exacting, and rigorously enforced, particularly regarding statutory rules or safety criteria",
+          "translation_nl": "streng / strikt",
+          "example": "Aviation regulators enforce stringent rest-period rules to prevent fatigue among long-haul flight crews."
+        },
+        {
+          "word": "jurisdiction",
+          "pos": "noun",
+          "definition_en": "the official legal authority of a court, regulator, or public body over a specified territory or subject area",
+          "translation_nl": "rechtsmacht / bevoegdheidsgebied",
+          "example": "Cross-border cloud services frequently raise complex questions about which national privacy regulator holds jurisdiction."
+        },
+        {
+          "word": "transparency",
+          "pos": "noun",
+          "definition_en": "institutional openness in procedures, contracts, and deliberations that permits independent public scrutiny",
+          "translation_nl": "transparantie / openheid van bestuur",
+          "example": "Publishing full lobby registers improved legislative transparency and strengthened citizen confidence."
+        },
+        {
+          "word": "precedent",
+          "pos": "noun",
+          "definition_en": "an earlier judicial ruling or authoritative decision serving as a guiding standard for subsequent similar cases",
+          "translation_nl": "precedent / richtinggevend voorbeeld",
+          "example": "The Supreme Court judgement set an influential precedent regarding employer obligations during remote work."
+        },
+        {
+          "word": "mandate",
+          "pos": "noun",
+          "definition_en": "official legal or democratic authority conferred upon a body or official to execute a defined remit",
+          "translation_nl": "mandaat / bestuurlijke opdracht",
+          "example": "The independent ombudsman operates under a statutory mandate to investigate complaints of administrative unfairness."
+        },
+        {
+          "word": "arbitrary",
+          "pos": "adj",
+          "definition_en": "determined by personal whim or unreasoned discretion rather than transparent rules or objective evidence",
+          "translation_nl": "willekeurig / ongegrond",
+          "example": "Procedural safeguards protect applicants from arbitrary exclusions during competitive grant evaluations."
+        },
+        {
+          "word": "compliance",
+          "pos": "noun",
+          "definition_en": "consistent adherence to statutory regulations, contractual obligations, or professional ethical standards",
+          "translation_nl": "naleving / regelconformiteit",
+          "example": "Annual third-party inspections verify compliance with European food-traceability directives."
+        },
+        {
+          "word": "impartial",
+          "pos": "adj",
+          "definition_en": "treating all competing parties and arguments equitably without prejudice, bias, or favouritism",
+          "translation_nl": "onpartijdig / objectief",
+          "example": "An impartial appeals board reviewed the examination marking before issuing its binding determination."
+        },
+        {
+          "word": "ratify",
+          "pos": "verb",
+          "definition_en": "to give formal constitutional or institutional approval to a treaty, accord, or statute so that it enters into force",
+          "translation_nl": "ratificeren / formeel bekrachtigen",
+          "example": "National parliaments must ratify the updated maritime safety convention before its enforcement clauses apply."
+        },
+        {
+          "word": "redress",
+          "pos": "noun",
+          "definition_en": "formal legal remedy, restitution, or administrative correction granted for an institutional wrong or grievance",
+          "translation_nl": "herstel / genoegdoening",
+          "example": "Consumers denied lawful warranty repairs can seek formal redress through the regional dispute tribunal."
+        },
+        {
+          "word": "oversight",
+          "pos": "noun",
+          "definition_en": "independent supervision and ongoing review of institutional conduct to detect error and deter abuse",
+          "translation_nl": "toezicht / bestuurlijke controle",
+          "example": "Parliamentary oversight committees questioned agency directors over delays in digital identity rollouts."
+        },
+        {
+          "word": "undermine",
+          "pos": "verb",
+          "definition_en": "to erode the legitimacy, authority, or operational effectiveness of an institution gradually or covertly",
+          "translation_nl": "ondermijnen",
+          "example": "Selective enforcement of planning regulations can rapidly undermine public trust in local governance."
+        },
+        {
+          "word": "provisional",
+          "pos": "adj",
+          "definition_en": "arranged or enacted on an interim basis pending final approval, full audit, or permanent legislation",
+          "translation_nl": "voorlopig / tijdelijk",
+          "example": "The accreditation panel granted provisional status to the new programme subject to a follow-up visit in twelve months."
+        },
+        {
+          "word": "unprecedented",
+          "pos": "adj",
+          "definition_en": "without any earlier parallel, historical example, or prior comparable occurrence",
+          "translation_nl": "ongekend / zonder voorgaande",
+          "example": "European energy regulators coordinated an unprecedented joint storage reserve ahead of the winter peak."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1_voc_u03_q1",
+          "type": "mcq",
+          "prompt": "Which word best completes the legal sentence: 'Because the data centre operates in Dublin while serving Dutch patients, counsel had to clarify which tribunal holds ________.'",
+          "options": [
+            "A. jurisdiction",
+            "B. redress",
+            "C. precedent",
+            "D. compliance"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "'Jurisdiction' refers to the official legal authority of a court or regulator over a defined territory or domain."
+        },
+        {
+          "id": "c1_voc_u03_q2",
+          "type": "mcq",
+          "prompt": "Choose the closest synonym for 'unreasoned and based on personal whim rather than consistent rules':",
+          "options": [
+            "A. impartial",
+            "B. stringent",
+            "C. arbitrary",
+            "D. provisional"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "'Arbitrary' denotes decisions made on whim or unchecked discretion rather than transparent rules."
+        },
+        {
+          "id": "c1_voc_u03_q3",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a verb from Unit 3: 'Before the cross-border rail agreement becomes legally binding, both national legislatures must ________ the signed text.'",
+          "points": 1,
+          "answer": "ratify",
+          "explanation": "To 'ratify' a treaty or agreement is to grant it formal legal approval so it takes effect."
+        },
+        {
+          "id": "c1_voc_u03_q4",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a noun from Unit 3: 'Citizens wrongly penalised by an automated tax assessment must have an accessible avenue for legal ________.'",
+          "points": 1,
+          "answer": "redress",
+          "explanation": "'Redress' means formal legal or administrative remedy and correction for a wrong."
+        },
+        {
+          "id": "c1_voc_u03_q5",
+          "type": "true_false",
+          "prompt": "True or False: In institutional governance, 'oversight' means independent monitoring and supervision designed to ensure lawful, accountable conduct.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "In governance, 'oversight' refers to formal supervision and review (distinct from the everyday sense of an accidental omission)."
+        }
+      ]
+    },
+    {
+      "id": "c1_v04",
+      "part": "Academic Track A",
+      "unit_number": 4,
+      "theme": "Technological Disruption & Ethical Frameworks",
+      "words": [
+        {
+          "word": "ubiquitous",
+          "pos": "adj",
+          "definition_en": "present, embedded, or encountered seemingly everywhere across modern civic and professional environments",
+          "translation_nl": "alomtegenwoordig",
+          "example": "Contactless payment terminals have become so ubiquitous in urban retail that cash-only counters are increasingly rare."
+        },
+        {
+          "word": "autonomous",
+          "pos": "adj",
+          "definition_en": "capable of operating and executing complex tasks independently without continuous human intervention",
+          "translation_nl": "autonoom / zelfsturend",
+          "example": "Port terminals in Rotterdam deploy autonomous straddle carriers to move containers safely during night shifts."
+        },
+        {
+          "word": "ramification",
+          "pos": "noun",
+          "definition_en": "a complex, far-reaching, and often unforeseen consequence flowing from a policy or technological shift",
+          "translation_nl": "vertakking / verstrekkend gevolg",
+          "example": "Lawmakers examined the ethical ramifications of training diagnostic software on unrepresentative hospital cohorts."
+        },
+        {
+          "word": "obsolescence",
+          "pos": "noun",
+          "definition_en": "the state or process of becoming outdated, superseded, or functionally unusable",
+          "translation_nl": "veroudering / in onbruik raken",
+          "example": "Right-to-repair directives aim to curb planned obsolescence by guaranteeing spare parts for ten years."
+        },
+        {
+          "word": "proprietary",
+          "pos": "adj",
+          "definition_en": "privately owned and legally closed to external inspection, modification, or free redistribution",
+          "translation_nl": "eigendomsrechtelijk beschermd / gesloten",
+          "example": "Civil-rights scholars questioned the fairness of using proprietary risk-scoring algorithms in public welfare decisions."
+        },
+        {
+          "word": "algorithmic",
+          "pos": "adj",
+          "definition_en": "governed by formal computational rules, automated weighting models, or data-driven mathematical procedures",
+          "translation_nl": "algoritmisch",
+          "example": "Trade unions negotiated clauses requiring human review whenever algorithmic scheduling alters employee shifts."
+        },
+        {
+          "word": "surveillance",
+          "pos": "noun",
+          "definition_en": "continuous, systematic monitoring of individuals, public spaces, or digital communications",
+          "translation_nl": "surveillance / stelselmatige bewaking",
+          "example": "Municipal councils debated strict limits on biometric surveillance cameras near public transport hubs."
+        },
+        {
+          "word": "safeguard",
+          "pos": "noun",
+          "definition_en": "a deliberate technical, procedural, or statutory measure designed to prevent harm, error, or misuse",
+          "translation_nl": "waarborg / beschermingsmaatregel",
+          "example": "Mandatory human-in-the-loop sign-off serves as an essential safeguard in automated clinical triage."
+        },
+        {
+          "word": "interoperability",
+          "pos": "noun",
+          "definition_en": "the technical capacity of distinct digital platforms or institutions to exchange and interpret data reliably",
+          "translation_nl": "interoperabiliteit / onderlinge koppelbaarheid",
+          "example": "Weak interoperability between regional clinics previously forced patients to repeat routine diagnostic scans."
+        },
+        {
+          "word": "augment",
+          "pos": "verb",
+          "definition_en": "to enhance, strengthen, or extend human skill or system capability through complementary tools",
+          "translation_nl": "versterken / uitbreiden",
+          "example": "Well-designed decision-support tools augment rather than replace the clinical judgement of experienced nurses."
+        },
+        {
+          "word": "opaque",
+          "pos": "adj",
+          "definition_en": "difficult to inspect, explain, or audit because underlying criteria or workings are obscured",
+          "translation_nl": "ondoorzichtig / intransparant",
+          "example": "Regulators warned that opaque deep-learning models complicate accountability when loan applications are declined."
+        },
+        {
+          "word": "deterrent",
+          "pos": "noun",
+          "definition_en": "a sanction, architectural control, or legal penalty intended to discourage unlawful or reckless behaviour",
+          "translation_nl": "afschrikmiddel / ontmoedigende maatregel",
+          "example": "Turnover-linked fines under European privacy law act as a credible deterrent against careless data harvesting."
+        },
+        {
+          "word": "pervasive",
+          "pos": "adj",
+          "definition_en": "spreading extensively throughout a sector, culture, or institution with lasting behavioural influence",
+          "translation_nl": "doordringend / wijdverbreid",
+          "example": "Psychologists investigated the pervasive influence of infinite-scroll interfaces on adolescent sleep patterns."
+        },
+        {
+          "word": "consent",
+          "pos": "noun",
+          "definition_en": "freely given, informed, and specific permission granted before data processing or an intervention occurs",
+          "translation_nl": "instemming / geïnformeerde toestemming",
+          "example": "Under data-protection statutes, pre-ticked checkboxes do not constitute valid user consent."
+        },
+        {
+          "word": "calibrate",
+          "pos": "verb",
+          "definition_en": "to fine-tune a technical instrument, predictive model, or policy threshold against verified benchmarks",
+          "translation_nl": "kalibreren / nauwkeurig afstemmen",
+          "example": "Engineers regularly calibrate automated optical sorters to minimise false rejections on the recycling line."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1_voc_u04_q1",
+          "type": "mcq",
+          "prompt": "Choose the adjective that best describes a black-box scoring system whose decision criteria cannot easily be inspected or explained:",
+          "options": [
+            "A. ubiquitous",
+            "B. opaque",
+            "C. autonomous",
+            "D. pervasive"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "'Opaque' means non-transparent and difficult to inspect or explain."
+        },
+        {
+          "id": "c1_voc_u04_q2",
+          "type": "mcq",
+          "prompt": "Which noun refers to the technical ability of two different hospital software systems to exchange patient records seamlessly?",
+          "options": [
+            "A. obsolescence",
+            "B. surveillance",
+            "C. ramification",
+            "D. interoperability"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "'Interoperability' denotes the capacity of separate digital systems to exchange and utilise data reliably."
+        },
+        {
+          "id": "c1_voc_u04_q3",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a verb from Unit 4: 'The training programme teaches technicians how analytical dashboards can ________ rather than replace human diagnostic judgement.'",
+          "points": 1,
+          "answer": "augment",
+          "explanation": "'Augment' means to enhance or extend human capability with complementary support."
+        },
+        {
+          "id": "c1_voc_u04_q4",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a noun from Unit 4: 'Substantial statutory penalties serve as an effective ________ against negligent handling of sensitive medical files.'",
+          "points": 1,
+          "answer": "deterrent",
+          "explanation": "A 'deterrent' is a penalty or measure intended to discourage undesirable or unlawful conduct."
+        },
+        {
+          "id": "c1_voc_u04_q5",
+          "type": "true_false",
+          "prompt": "True or False: Software described as 'proprietary' is open-source code that any member of the public may freely inspect, copy, and redistribute.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "'Proprietary' means privately owned and legally restricted from open inspection or free redistribution — the opposite of open-source."
+        }
+      ]
+    },
+    {
+      "id": "c1_v05",
+      "part": "Academic Track A",
+      "unit_number": 5,
+      "theme": "Environmental Sustainability & Systems Thinking",
+      "words": [
+        {
+          "word": "mitigate",
+          "pos": "verb",
+          "definition_en": "to lessen the severity, probability, or harmful consequences of an environmental or systemic risk",
+          "translation_nl": "beperken / verzachten (risico's)",
+          "example": "Permeable street paving helps urban planners mitigate flash-flooding during extreme summer cloudbursts."
+        },
+        {
+          "word": "resilience",
+          "pos": "noun",
+          "definition_en": "the capacity of an ecosystem, infrastructure network, or community to absorb shock and recover effectively",
+          "translation_nl": "veerkracht / herstelvermogen",
+          "example": "Diversifying regional water storage reservoirs substantially enhanced agricultural resilience during prolonged drought."
+        },
+        {
+          "word": "depletion",
+          "pos": "noun",
+          "definition_en": "the progressive exhaustion of a natural stock or resource faster than natural processes can replenish it",
+          "translation_nl": "uitputting",
+          "example": "Unregulated groundwater extraction has accelerated aquifer depletion across several Mediterranean basins."
+        },
+        {
+          "word": "irreversible",
+          "pos": "adj",
+          "definition_en": "incapable of being undone, repaired, or restored to a previous ecological or physical state",
+          "translation_nl": "onomkeerbaar",
+          "example": "Marine ecologists warned that sustained ocean warming could inflict irreversible damage on cold-water coral reefs."
+        },
+        {
+          "word": "equilibrium",
+          "pos": "noun",
+          "definition_en": "a state of dynamic balance in which competing ecological, physical, or systemic forces remain stable",
+          "translation_nl": "evenwicht / dynamische balans",
+          "example": "Introducing an invasive predator rapidly disrupted the delicate ecological equilibrium of the freshwater marsh."
+        },
+        {
+          "word": "biodiversity",
+          "pos": "noun",
+          "definition_en": "the richness and variability of living organisms, species, and habitats within a defined environment",
+          "translation_nl": "biodiversiteit",
+          "example": "Replacing mown monoculture verges with native wildflower corridors boosted insect biodiversity along regional motorways."
+        },
+        {
+          "word": "decarbonise",
+          "pos": "verb",
+          "definition_en": "to reduce systematically or eliminate carbon dioxide emissions across energy, industrial, and transport systems",
+          "translation_nl": "decarboniseren / koolstofvrij maken",
+          "example": "Heavy maritime shipping remains one of the hardest sectors to decarbonise without green synthetic fuels."
+        },
+        {
+          "word": "threshold",
+          "pos": "noun",
+          "definition_en": "a critical quantitative boundary or tipping point beyond which a system shifts abruptly into a new state",
+          "translation_nl": "drempelwaarde / kantelpunt",
+          "example": "Climate modellers monitor permafrost thaw closely to assess how close the Arctic stands to a critical threshold."
+        },
+        {
+          "word": "interdependent",
+          "pos": "adj",
+          "definition_en": "mutually reliant such that a disruption in one element transmits directly across linked subsystems",
+          "translation_nl": "onderling afhankelijk",
+          "example": "Power grids, water treatment plants, and telecommunications form an interdependent infrastructure network."
+        },
+        {
+          "word": "remediation",
+          "pos": "noun",
+          "definition_en": "the planned removal, containment, or ecological restoration of polluted soil, water, or industrial sites",
+          "translation_nl": "sanering / milieuherstel",
+          "example": "Extensive soil remediation was completed before the former shipyard could be redeveloped for housing."
+        },
+        {
+          "word": "stewardship",
+          "pos": "noun",
+          "definition_en": "the ethical, long-term responsible management and care of shared environmental or civic assets",
+          "translation_nl": "rentmeesterschap / zorgvuldig beheer",
+          "example": "Cooperative forestry agreements treat timber harvesting as generational stewardship rather than short-term extraction."
+        },
+        {
+          "word": "finite",
+          "pos": "adj",
+          "definition_en": "strictly bounded in supply, capacity, or duration rather than indefinitely renewable",
+          "translation_nl": "eindig / beperkt beschikbaar",
+          "example": "Designing electronics for easy disassembly acknowledges that rare-earth minerals are finite resources."
+        },
+        {
+          "word": "circularity",
+          "pos": "noun",
+          "definition_en": "an industrial and design principle keeping materials in continuous productive circulation while eliminating waste",
+          "translation_nl": "circulariteit / kringloopgerichtheid",
+          "example": "Standardised modular timber joints allow architects to embed circularity into commercial office construction."
+        },
+        {
+          "word": "retrofitting",
+          "pos": "noun",
+          "definition_en": "the technical upgrading of existing buildings or machinery with energy-efficient or climate-resilient systems",
+          "translation_nl": "verduurzaming / achteraf aanpassen (gebouwen)",
+          "example": "Large-scale thermal retrofitting of post-war apartment blocks cuts winter heating demand substantially."
+        },
+        {
+          "word": "precautionary",
+          "pos": "adj",
+          "definition_en": "adopted proactively to avert plausible serious harm even before exhaustive scientific certainty is achieved",
+          "translation_nl": "voorzorgs- / uit voorzorg genomen",
+          "example": "Environmental agencies invoked the precautionary principle when restricting persistent synthetic coatings in packaging."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1_voc_u05_q1",
+          "type": "mcq",
+          "prompt": "Which noun best describes the process of upgrading existing post-war housing with modern insulation and heat pumps?",
+          "options": [
+            "A. depletion",
+            "B. remediation",
+            "C. equilibrium",
+            "D. retrofitting"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "'Retrofitting' specifically denotes upgrading existing structures or equipment with modern efficient technology."
+        },
+        {
+          "id": "c1_voc_u05_q2",
+          "type": "mcq",
+          "prompt": "Choose the verb that fits the policy statement: 'Restoring tidal salt marshes can ________ storm-surge energy before waves reach residential dykes.'",
+          "options": [
+            "A. mitigate",
+            "B. decarbonise",
+            "C. deplete",
+            "D. retrofit"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "'Mitigate' means to reduce the severity or harmful impact of a hazard."
+        },
+        {
+          "id": "c1_voc_u05_q3",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a noun from Unit 5: 'Extensive chemical ________ was required to remove heavy metals from the former industrial harbour before public parks could open.'",
+          "points": 1,
+          "answer": "remediation",
+          "explanation": "'Remediation' is the deliberate cleanup and ecological restoration of contaminated land or water."
+        },
+        {
+          "id": "c1_voc_u05_q4",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with an adjective from Unit 5: 'Because regional energy, transport, and water grids are deeply ________, a failure in one rapidly cascades into the others.'",
+          "points": 1,
+          "answer": "interdependent",
+          "explanation": "'Interdependent' means mutually reliant so that a change or shock in one component affects the rest."
+        },
+        {
+          "id": "c1_voc_u05_q5",
+          "type": "true_false",
+          "prompt": "True or False: Acting on a 'precautionary' basis means introducing protective safeguards proactively to prevent plausible serious harm even before absolute scientific certainty is reached.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "The precautionary principle justifies proactive preventive measures when credible risk of serious or irreversible harm exists."
+        }
+      ]
+    },
+    {
+      "id": "c1_v06",
+      "part": "Academic Track B",
+      "unit_number": 6,
+      "theme": "Rhetoric, Persuasion & Public Discourse",
+      "words": [
+        {
+          "word": "ambiguous",
+          "pos": "adj",
+          "definition_en": "open to more than one plausible interpretation and thus lacking clear, settled meaning",
+          "translation_nl": "dubbelzinnig / meerduidig",
+          "example": "Because the contract contained an ambiguous termination clause, both parties sought independent legal counsel."
+        },
+        {
+          "word": "bolster",
+          "pos": "verb",
+          "definition_en": "to strengthen, reinforce, or add persuasive weight to an argument, claim, or institutional stance",
+          "translation_nl": "versterken / kracht bijzetten",
+          "example": "The keynote speaker cited longitudinal employment figures to bolster her defence of dual-track vocational training."
+        },
+        {
+          "word": "nuance",
+          "pos": "noun",
+          "definition_en": "a subtle distinction in meaning, tone, or implication that guards against crude generalisation",
+          "translation_nl": "nuance / fijn onderscheid",
+          "example": "Effective academic essays preserve analytical nuance rather than reducing complex debates to binary slogans."
+        },
+        {
+          "word": "fallacy",
+          "pos": "noun",
+          "definition_en": "a structural flaw in logical reasoning that invalidates an argument despite its superficial appeal",
+          "translation_nl": "drogreden / denkfout",
+          "example": "Equating statistical correlation with direct causation remains a remarkably common fallacy in media commentary."
+        },
+        {
+          "word": "polemical",
+          "pos": "adj",
+          "definition_en": "sharply contentious and adversarial in tone, aimed at attacking opponents rather than building synthesis",
+          "translation_nl": "polemisch / scherp betogend",
+          "example": "While the column's polemical style drew rapid online attention, scholars criticised its selective use of evidence."
+        },
+        {
+          "word": "rhetorical",
+          "pos": "adj",
+          "definition_en": "crafted primarily for persuasive impact, stylistic emphasis, or audience engagement rather than neutral description",
+          "translation_nl": "retorisch / op overtuiging gericht",
+          "example": "The parliamentary debate hinged less on technical projections than on clever rhetorical framing by party leaders."
+        },
+        {
+          "word": "concise",
+          "pos": "adj",
+          "definition_en": "conveying complex analytical substance clearly and completely without superfluous phrasing",
+          "translation_nl": "beknopt / bondig",
+          "example": "Executive briefings must remain concise enough for busy ministers to digest key trade-offs within five minutes."
+        },
+        {
+          "word": "refute",
+          "pos": "verb",
+          "definition_en": "to disprove a claim or counter-argument systematically using verifiable evidence or sound logic",
+          "translation_nl": "weerleggen",
+          "example": "Field measurements from three coastal stations enabled hydrologists to refute the claim that salinity had stabilised."
+        },
+        {
+          "word": "concede",
+          "pos": "verb",
+          "definition_en": "to acknowledge fairly that a counter-point has genuine merit without abandoning one's core thesis",
+          "translation_nl": "toegeven / erkennen (een punt)",
+          "example": "Even ardent advocates of congestion pricing concede that reliable public transit alternatives must arrive first."
+        },
+        {
+          "word": "eloquent",
+          "pos": "adj",
+          "definition_en": "fluent, articulate, and stylistically compelling in spoken or written expression",
+          "translation_nl": "welsprekend",
+          "example": "Her eloquent closing address convinced sceptical committee members to preserve community archive funding."
+        },
+        {
+          "word": "polarising",
+          "pos": "adj",
+          "definition_en": "dividing public or institutional opinion sharply into antagonistic camps with little shared ground",
+          "translation_nl": "polariserend",
+          "example": "Proposals to close historic city centres to private vehicles often prove deeply polarising during local elections."
+        },
+        {
+          "word": "implication",
+          "pos": "noun",
+          "definition_en": "a logical consequence or indirect conclusion suggested by a statement without being spelt out verbatim",
+          "translation_nl": "implicatie / onderliggende betekenis",
+          "example": "Readers immediately grasped the political implication of the minister's pointed refusal to endorse the draft bill."
+        },
+        {
+          "word": "credibility",
+          "pos": "noun",
+          "definition_en": "the earned quality of being authoritative, honest, and trustworthy to a critical audience",
+          "translation_nl": "geloofwaardigheid",
+          "example": "Correcting factual errors promptly and transparently is vital for preserving a newspaper's long-term credibility."
+        },
+        {
+          "word": "assert",
+          "pos": "verb",
+          "definition_en": "to state a proposition, legal right, or analytical stance clearly and with deliberate confidence",
+          "translation_nl": "stelling nemen / nadrukkelijk beweren",
+          "example": "Critics assert that unverified summary metrics obscure genuine differences in teaching quality across faculties."
+        },
+        {
+          "word": "ostensibly",
+          "pos": "adv",
+          "definition_en": "apparently or purportedly on the surface, often contrasting with a different underlying motive or reality",
+          "translation_nl": "ogenschijnlijk / naar buiten toe",
+          "example": "The restructuring was ostensibly designed to simplify workflows, though staff suspected cost-cutting drove the plan."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1_voc_u06_q1",
+          "type": "mcq",
+          "prompt": "Choose the verb that accurately fits the academic strategy: 'Strong essays often ________ a legitimate limitation in their own argument before explaining why the main thesis still holds.'",
+          "options": [
+            "A. refute",
+            "B. concede",
+            "C. bolster",
+            "D. assert"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "To 'concede' is to acknowledge fairly that an opposing point or limitation has validity without surrendering one's thesis."
+        },
+        {
+          "id": "c1_voc_u06_q2",
+          "type": "mcq",
+          "prompt": "Which adverb means 'on the surface or according to stated appearances, though possibly concealing a different true motive'?",
+          "options": [
+            "A. concisely",
+            "B. eloquently",
+            "C. ostensibly",
+            "D. polemically"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "'Ostensibly' signals a gap between what is publicly claimed and what appears to be the real underlying reason."
+        },
+        {
+          "id": "c1_voc_u06_q3",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a noun from Unit 6: 'Attacking an opponent's personal character instead of addressing their data is a classic logical ________.'",
+          "points": 1,
+          "answer": "fallacy",
+          "explanation": "A 'fallacy' is a flaw in reasoning (here, an ad hominem fallacy) that undermines an argument's logical validity."
+        },
+        {
+          "id": "c1_voc_u06_q4",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with an adjective from Unit 6: 'Legal drafters must revise ________ wording so that judges cannot read two contradictory duties into the same paragraph.'",
+          "points": 1,
+          "answer": "ambiguous",
+          "explanation": "'Ambiguous' means open to multiple conflicting interpretations."
+        },
+        {
+          "id": "c1_voc_u06_q5",
+          "type": "true_false",
+          "prompt": "True or False: Calling an editorial 'polemical' indicates that it adopts a calm, neutral, and purely descriptive tone seeking consensus.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "'Polemical' means sharply combative and controversial, attacking an opposing viewpoint rather than aiming for neutral consensus."
+        }
+      ]
+    },
+    {
+      "id": "c1_v07",
+      "part": "Academic Track B",
+      "unit_number": 7,
+      "theme": "Cognitive Bias & Behavioural Analysis",
+      "words": [
+        {
+          "word": "heuristic",
+          "pos": "noun",
+          "definition_en": "an intuitive mental shortcut allowing rapid decisions under uncertainty, though vulnerable to systematic bias",
+          "translation_nl": "heuristiek / mentale vuistregel",
+          "example": "Relying on the availability heuristic leads commuters to overestimate rare aviation incidents while underestimating road risks."
+        },
+        {
+          "word": "cognitive",
+          "pos": "adj",
+          "definition_en": "relating to mental operations of perception, attention, memory, judgement, and problem-solving",
+          "translation_nl": "cognitief",
+          "example": "Excessive notification alerts impose a steep cognitive load that fragments analytical reading."
+        },
+        {
+          "word": "susceptible",
+          "pos": "adj",
+          "definition_en": "particularly liable to be influenced, swayed, or compromised by a specified bias or external pressure",
+          "translation_nl": "vatbaar / gevoelig voor",
+          "example": "Even seasoned investment committees remain susceptible to herd behaviour during speculative asset booms."
+        },
+        {
+          "word": "predisposition",
+          "pos": "noun",
+          "definition_en": "an ingrained psychological inclination to interpret events or respond in a certain way before examining evidence",
+          "translation_nl": "aanleg / vooringenomen neiging",
+          "example": "Confirmation bias reinforces a reader's existing predisposition rather than prompting impartial reassessment."
+        },
+        {
+          "word": "rationalise",
+          "pos": "verb",
+          "definition_en": "to invent plausible-sounding retrospective justifications for an impulsive, biased, or flawed decision",
+          "translation_nl": "rationaliseren / achteraf goedpraten",
+          "example": "Managers trapped in the sunk-cost fallacy frequently rationalise pouring further capital into a failing IT project."
+        },
+        {
+          "word": "salience",
+          "pos": "noun",
+          "definition_en": "the degree to which a feature, risk, or piece of information stands out prominently in human attention",
+          "translation_nl": "opvallendheid / saillantie",
+          "example": "Displaying real-time kilowatt usage in the kitchen increases the visual salience of household electricity consumption."
+        },
+        {
+          "word": "compulsion",
+          "pos": "noun",
+          "definition_en": "a powerful, persistent psychological urge to perform a repetitive action despite recognising its drawbacks",
+          "translation_nl": "dwangmatigheid / sterke drang",
+          "example": "Variable-reward design exploits behavioural compulsion to keep users refreshing social feeds late at night."
+        },
+        {
+          "word": "aversion",
+          "pos": "noun",
+          "definition_en": "a marked psychological reluctance or strong resistance towards a specific risk, loss, or course of action",
+          "translation_nl": "aversie / sterke weerzin",
+          "example": "Loss aversion explains why citizens resist a modest surcharge far more fiercely than they value an equivalent rebate."
+        },
+        {
+          "word": "inadvertently",
+          "pos": "adv",
+          "definition_en": "unintentionally or accidentally, typically as a result of oversight or unexamined cognitive habits",
+          "translation_nl": "onbedoeld / per ongeluk",
+          "example": "Leading phrasing in a customer survey can inadvertently skew responses towards the researcher's preferred conclusion."
+        },
+        {
+          "word": "conform",
+          "pos": "verb",
+          "definition_en": "to modify one's stated judgements or actions to align with prevailing group norms or authority cues",
+          "translation_nl": "zich conformeren / aanpassen aan de norm",
+          "example": "Anonymous pre-meeting ballots reduce pressure on junior analysts to conform with a vocal director's initial hunch."
+        },
+        {
+          "word": "intrinsic",
+          "pos": "adj",
+          "definition_en": "inherent to an activity or entity itself, driven by internal satisfaction rather than external rewards",
+          "translation_nl": "intrinsiek / inherent",
+          "example": "Studies suggest that overly rigid point schemes can crowd out students' intrinsic curiosity for complex reading."
+        },
+        {
+          "word": "dissonance",
+          "pos": "noun",
+          "definition_en": "mental tension experienced when holding contradictory beliefs or acting inconsistently with one's stated values",
+          "translation_nl": "dissonantie / innerlijke spanning",
+          "example": "Frequent flyers who care deeply about climate stability often describe acute cognitive dissonance."
+        },
+        {
+          "word": "deliberative",
+          "pos": "adj",
+          "definition_en": "marked by unhurried, reflective, analytical reasoning rather than rapid automatic impulse",
+          "translation_nl": "weloverwogen / bedachtzaam",
+          "example": "Structured checklist reviews encourage deliberative clinical judgement during high-pressure emergency handovers."
+        },
+        {
+          "word": "distortion",
+          "pos": "noun",
+          "definition_en": "a systematic skewing or misrepresentation of probabilities, memories, or comparative facts",
+          "translation_nl": "vertekening / verdraaiing",
+          "example": "Survivorship bias introduces severe distortion when analysts study only thriving firms while ignoring bankruptcies."
+        },
+        {
+          "word": "metacognition",
+          "pos": "noun",
+          "definition_en": "conscious awareness, monitoring, and critical evaluation of one's own reasoning strategies and assumptions",
+          "translation_nl": "metacognitie / reflectie op eigen denken",
+          "example": "Explicit training in metacognition helps advanced learners recognise when fluency masks shallow comprehension."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1_voc_u07_q1",
+          "type": "mcq",
+          "prompt": "Which noun refers to the psychological discomfort felt when one's daily behaviour clashes with one's professed ethical convictions?",
+          "options": [
+            "A. salience",
+            "B. aversion",
+            "C. dissonance",
+            "D. predisposition"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "Cognitive 'dissonance' is the psychological discomfort arising from conflicting beliefs or values and actions."
+        },
+        {
+          "id": "c1_voc_u07_q2",
+          "type": "mcq",
+          "prompt": "Choose the adjective that accurately completes the sentence: 'Slow, ________ analysis helps hiring panels counter snap impressions formed during the first thirty seconds of an interview.'",
+          "options": [
+            "A. deliberative",
+            "B. susceptible",
+            "C. intrinsic",
+            "D. heuristic"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "'Deliberative' describes careful, reflective, unhurried reasoning as opposed to automatic impulse."
+        },
+        {
+          "id": "c1_voc_u07_q3",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a British-spelled verb from Unit 7: 'Rather than admitting the forecast was flawed, the committee tried to ________ the overspend as an unavoidable learning cost.'",
+          "points": 1,
+          "answer": "rationalise",
+          "explanation": "'Rationalise' means to invent seemingly logical retrospective justifications for an error or biased choice."
+        },
+        {
+          "id": "c1_voc_u07_q4",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a noun from Unit 7: 'Developing strong ________ enables students to audit their own reading strategies and detect hidden blind spots.'",
+          "points": 1,
+          "answer": "metacognition",
+          "explanation": "'Metacognition' is active reflection on and monitoring of one's own cognitive processes."
+        },
+        {
+          "id": "c1_voc_u07_q5",
+          "type": "true_false",
+          "prompt": "True or False: In behavioural science, a 'heuristic' is a fast mental rule of thumb that simplifies complex judgements but can introduce systematic errors.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "Heuristics are efficient cognitive shortcuts that work well in many settings yet produce predictable biases under uncertainty."
+        }
+      ]
+    },
+    {
+      "id": "c1_v08",
+      "part": "Academic Track B",
+      "unit_number": 8,
+      "theme": "Globalisation, Diplomacy & Trade Dynamics",
+      "words": [
+        {
+          "word": "multilateral",
+          "pos": "adj",
+          "definition_en": "involving three or more sovereign states or international institutions negotiating collective frameworks",
+          "translation_nl": "multilateraal",
+          "example": "Coordinating maritime carbon levies requires durable multilateral cooperation rather than isolated national decrees."
+        },
+        {
+          "word": "sovereignty",
+          "pos": "noun",
+          "definition_en": "the supreme constitutional authority of a state to govern its territory and legislation independently",
+          "translation_nl": "soevereiniteit",
+          "example": "Trade treaties routinely spark debate over where shared regulatory standards encroach upon national sovereignty."
+        },
+        {
+          "word": "tariff",
+          "pos": "noun",
+          "definition_en": "an official customs duty or schedule of taxes levied by a government on imported or exported goods",
+          "translation_nl": "invoertarief / douaneheffing",
+          "example": "Raising the import tariff on refined aluminium drove up component costs for European vehicle manufacturers."
+        },
+        {
+          "word": "geopolitical",
+          "pos": "adj",
+          "definition_en": "relating to the strategic interaction between geography, resource routes, and international power",
+          "translation_nl": "geopolitiek",
+          "example": "Semiconductor supply chains have shifted from purely commercial networks into major geopolitical priorities."
+        },
+        {
+          "word": "bilateral",
+          "pos": "adj",
+          "definition_en": "negotiated, signed, or reciprocal specifically between two countries, regions, or institutional partners",
+          "translation_nl": "bilateraal / tweezijdig",
+          "example": "The Netherlands and Belgium signed a bilateral energy-interconnector agreement to balance North Sea wind output."
+        },
+        {
+          "word": "protectionism",
+          "pos": "noun",
+          "definition_en": "trade policy shielding domestic producers from overseas rivals via tariffs, quotas, or restrictive subsidies",
+          "translation_nl": "protectionisme",
+          "example": "Export-oriented ports face acute disruption whenever major trading blocs pivot towards defensive protectionism."
+        },
+        {
+          "word": "consensus",
+          "pos": "noun",
+          "definition_en": "broad, negotiated collective agreement achieved across diverse states or stakeholders despite competing interests",
+          "translation_nl": "consensus / brede overeenstemming",
+          "example": "After three nights of technical amendments, the delegations reached a fragile consensus on cross-border rail standards."
+        },
+        {
+          "word": "sanction",
+          "pos": "noun",
+          "definition_en": "a formal economic, financial, or diplomatic penalty imposed to compel compliance with international law",
+          "translation_nl": "sanctie / strafmaatregel",
+          "example": "Multilateral enforcement agencies monitored shipping registries closely to prevent evasion of financial sanctions."
+        },
+        {
+          "word": "arbitration",
+          "pos": "noun",
+          "definition_en": "formal dispute settlement conducted by an independent specialist tribunal outside ordinary domestic courts",
+          "translation_nl": "arbitrage / geschillenbeslechting",
+          "example": "International infrastructure contracts typically refer cross-border payment disputes to neutral commercial arbitration."
+        },
+        {
+          "word": "diaspora",
+          "pos": "noun",
+          "definition_en": "a globally dispersed community maintaining enduring cultural, linguistic, or economic ties with a shared origin",
+          "translation_nl": "diaspora",
+          "example": "Skilled professionals within the international diaspora frequently channel vital venture capital back into emerging regions."
+        },
+        {
+          "word": "hegemony",
+          "pos": "noun",
+          "definition_en": "predominant geopolitical, financial, or cultural ascendancy exercised by one state or bloc over others",
+          "translation_nl": "hegemonie / overwicht",
+          "example": "Historians analysed how maritime hegemony in the seventeenth century reshaped global trade routes and insurance law."
+        },
+        {
+          "word": "concession",
+          "pos": "noun",
+          "definition_en": "a deliberate compromise, quota adjustment, or right granted during talks to unlock broader agreement",
+          "translation_nl": "concessie / tegemoetkoming",
+          "example": "Securing mutual recognition of vocational diplomas required measured concessions from both negotiating teams."
+        },
+        {
+          "word": "embargo",
+          "pos": "noun",
+          "definition_en": "an official state prohibition banning commercial trade or specified exports with a designated territory",
+          "translation_nl": "embargo / handelsverbod",
+          "example": "An export embargo on dual-use microchips compelled manufacturers to restructure their supplier audits."
+        },
+        {
+          "word": "unilaterally",
+          "pos": "adv",
+          "definition_en": "executed by a single state or actor alone without consulting or obtaining agreement from affected partners",
+          "translation_nl": "eenzijdig / zonder overleg",
+          "example": "Trading partners protested when the administration acted unilaterally to suspend long-standing customs exemptions."
+        },
+        {
+          "word": "intermediary",
+          "pos": "noun",
+          "definition_en": "a neutral third-party actor, institution, or broker facilitating communication or settlement between rivals",
+          "translation_nl": "tussenpersoon / bemiddelende partij",
+          "example": "Norway served as an experienced diplomatic intermediary during stalled maritime boundary negotiations."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1_voc_u08_q1",
+          "type": "mcq",
+          "prompt": "Which noun refers to formal dispute settlement handled by an independent specialist panel outside conventional national courts?",
+          "options": [
+            "A. hegemony",
+            "B. sovereignty",
+            "C. protectionism",
+            "D. arbitration"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "'Arbitration' is formal, binding dispute resolution overseen by an independent tribunal outside ordinary national courts."
+        },
+        {
+          "id": "c1_voc_u08_q2",
+          "type": "mcq",
+          "prompt": "Choose the adverb that fits the diplomatic report: 'Rather than coordinating through the regional council, the state moved ________ to close two border crossings.'",
+          "options": [
+            "A. multilaterally",
+            "B. unilaterally",
+            "C. bilaterally",
+            "D. geopolitically"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "'Unilaterally' means acting alone without consulting or securing agreement from partner states."
+        },
+        {
+          "id": "c1_voc_u08_q3",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a noun from Unit 8: 'Economists warned that aggressive ________—through steep import quotas and buy-local mandates—often invites costly retaliation abroad.'",
+          "points": 1,
+          "answer": "protectionism",
+          "explanation": "'Protectionism' is economic policy shielding domestic industries from foreign competition via trade barriers."
+        },
+        {
+          "id": "c1_voc_u08_q4",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a noun from Unit 8: 'When direct talks between the two ministries stalled, a neutral Nordic diplomat stepped in as an ________.'",
+          "points": 1,
+          "answer": "intermediary",
+          "explanation": "An 'intermediary' is a neutral third party facilitating negotiation between opposing sides."
+        },
+        {
+          "id": "c1_voc_u08_q5",
+          "type": "true_false",
+          "prompt": "True or False: A 'bilateral' treaty is a global accord negotiated jointly by twenty or more sovereign nations.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "'Bilateral' specifically involves two parties; accords involving three or more nations are 'multilateral'."
+        }
+      ]
+    },
+    {
+      "id": "c1_v09",
+      "part": "Academic Track B",
+      "unit_number": 9,
+      "theme": "Cultural Critique, Media & Aesthetics",
+      "words": [
+        {
+          "word": "aesthetic",
+          "pos": "adj",
+          "definition_en": "pertaining to visual harmony, artistic form, sensory appreciation, and critical standards of beauty",
+          "translation_nl": "esthetisch",
+          "example": "Industrial architects sought to reconcile practical acoustic insulation with clean minimalist aesthetic principles."
+        },
+        {
+          "word": "curate",
+          "pos": "verb",
+          "definition_en": "to select, arrange, and frame cultural artefacts, exhibitions, or media collections with critical intent",
+          "translation_nl": "samenstellen / cureren",
+          "example": "Museum archivists collaborated with community historians to curate an exhibition on twentieth-century port labour."
+        },
+        {
+          "word": "nostalgia",
+          "pos": "noun",
+          "definition_en": "an idealised, wistful longing for a selective version of the past that often softens historical hardship",
+          "translation_nl": "nostalgie",
+          "example": "Heritage documentaries risk trading rigorous historical critique for comforting architectural nostalgia."
+        },
+        {
+          "word": "satire",
+          "pos": "noun",
+          "definition_en": "an artistic or literary mode exposing institutional hypocrisy, pretension, or folly through irony and wit",
+          "translation_nl": "satire",
+          "example": "Sharp political satire thrives when audiences instantly recognise the bureaucratic clichés being parodied."
+        },
+        {
+          "word": "canonical",
+          "pos": "adj",
+          "definition_en": "recognised by critics and scholars as forming part of an authoritative, foundational body of cultural works",
+          "translation_nl": "canoniek / tot de canon behorend",
+          "example": "Contemporary literature syllabi increasingly pair canonical nineteenth-century novels with neglected colonial memoirs."
+        },
+        {
+          "word": "ephemeral",
+          "pos": "adj",
+          "definition_en": "fleeting and short-lived, fading swiftly from public attention or archival memory",
+          "translation_nl": "vluchtig / kortstondig",
+          "example": "Digital librarians face an urgent challenge in preserving ephemeral web journalism before links vanish."
+        },
+        {
+          "word": "subversive",
+          "pos": "adj",
+          "definition_en": "deliberately challenging, unsettling, or overturning entrenched social norms, conventions, or power hierarchies",
+          "translation_nl": "subversief / gezagsondermijnend",
+          "example": "Beneath its polished courtroom dialogue, the play delivers a quietly subversive critique of inherited privilege."
+        },
+        {
+          "word": "commodification",
+          "pos": "noun",
+          "definition_en": "the transformation of cultural traditions, public spaces, or creative identities into saleable market goods",
+          "translation_nl": "commercialisering / vermarkting",
+          "example": "Sociologists examined how the commodification of local craft festivals altered both pricing and neighbourhood life."
+        },
+        {
+          "word": "allegory",
+          "pos": "noun",
+          "definition_en": "a narrative, film, or artwork in which concrete figures and events symbolise broader moral or political truths",
+          "translation_nl": "allegorie / zinnebeeldig verhaal",
+          "example": "Literary critics read the dystopian fable as a thinly veiled allegory for unchecked administrative surveillance."
+        },
+        {
+          "word": "juxtapose",
+          "pos": "verb",
+          "definition_en": "to place two contrasting images, voices, or concepts side by side so their tension sharpens interpretation",
+          "translation_nl": "naast elkaar plaatsen (ter contrastering)",
+          "example": "The photojournalist chose to juxtapose gleaming financial towers with cramped dockside tenements."
+        },
+        {
+          "word": "authenticity",
+          "pos": "noun",
+          "definition_en": "the quality of being historically genuine, uncontrived, and faithful to a claimed provenance or lived voice",
+          "translation_nl": "authenticiteit / echtheid",
+          "example": "Audiences swiftly detect when corporate sustainability campaigns perform sincerity without genuine authenticity."
+        },
+        {
+          "word": "discourse",
+          "pos": "noun",
+          "definition_en": "the shared language, framing assumptions, and communicative conventions shaping how society debates an issue",
+          "translation_nl": "discours / maatschappelijk vertoog",
+          "example": "Shifting public discourse from 'waste disposal' to 'resource recovery' reframed municipal recycling targets."
+        },
+        {
+          "word": "vernacular",
+          "pos": "noun",
+          "definition_en": "the everyday regional speech, idiom, or locally rooted architectural style of ordinary communities",
+          "translation_nl": "volkstaal / streekgebonden idioom",
+          "example": "Blending academic vocabulary with lively coastal vernacular gave the memoir its distinctive narrative rhythm."
+        },
+        {
+          "word": "derivative",
+          "pos": "adj",
+          "definition_en": "imitative and heavily reliant on earlier works or formulas rather than demonstrating original vision",
+          "translation_nl": "afgeleid / weinig origineel",
+          "example": "Despite lavish visual effects, film reviewers dismissed the sequel as timid and overly derivative."
+        },
+        {
+          "word": "recontextualise",
+          "pos": "verb",
+          "definition_en": "to situate an artwork, quotation, or historical artefact in a fresh setting that transforms audience meaning",
+          "translation_nl": "hercontextualiseren / in een nieuwe context plaatsen",
+          "example": "Curators added archival merchant ledgers to recontextualise seventeenth-century portraits within global trade history."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1_voc_u09_q1",
+          "type": "mcq",
+          "prompt": "Which adjective accurately describes viral digital trends that dominate headlines for forty-eight hours and then disappear completely?",
+          "options": [
+            "A. ephemeral",
+            "B. canonical",
+            "C. subversive",
+            "D. aesthetic"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "'Ephemeral' means lasting only a very short time."
+        },
+        {
+          "id": "c1_voc_u09_q2",
+          "type": "mcq",
+          "prompt": "Choose the verb that fits the critical review: 'By choosing to ________ archival factory footage alongside sleek advertising clips, the filmmaker exposes the human cost of fast fashion.'",
+          "options": [
+            "A. curate",
+            "B. concede",
+            "C. bolster",
+            "D. juxtapose"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "'Juxtapose' means to place contrasting elements side by side to highlight tension or irony."
+        },
+        {
+          "id": "c1_voc_u09_q3",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a noun from Unit 9: 'Cultural critics argue that turning spontaneous street music into ticketed luxury packages accelerates the ________ of urban heritage.'",
+          "points": 1,
+          "answer": "commodification",
+          "explanation": "'Commodification' denotes converting cultural practices or community traditions into marketable commodities."
+        },
+        {
+          "id": "c1_voc_u09_q4",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with an adjective from Unit 9: 'Critics noted that the debut novel felt overly ________, borrowing plot twists almost wholesale from earlier thrillers.'",
+          "points": 1,
+          "answer": "derivative",
+          "explanation": "'Derivative' describes creative work that imitates existing models rather than displaying genuine originality."
+        },
+        {
+          "id": "c1_voc_u09_q5",
+          "type": "true_false",
+          "prompt": "True or False: In cultural studies, 'recontextualise' means placing an artefact or statement in a new historical or analytical setting that reshapes how audiences interpret it.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "'Recontextualise' accurately describes reframing an object, text, or image within a new context to reveal new meanings."
+        }
+      ]
+    },
+    {
+      "id": "c1_v10",
+      "part": "Academic Track B",
+      "unit_number": 10,
+      "theme": "Organisational Strategy, Leadership & Innovation",
+      "words": [
+        {
+          "word": "synergy",
+          "pos": "noun",
+          "definition_en": "combined organisational performance that surpasses what separate teams or units could accomplish independently",
+          "translation_nl": "synergie / versterkende samenwerking",
+          "example": "Co-locating industrial designers alongside materials chemists created genuine synergy during prototype testing."
+        },
+        {
+          "word": "agile",
+          "pos": "adj",
+          "definition_en": "capable of adapting structures, workflows, and strategic priorities swiftly in response to shifting conditions",
+          "translation_nl": "wendbaar / flexibel",
+          "example": "Smaller regional logistics firms stayed agile enough to reroute perishable freight within hours of the strike."
+        },
+        {
+          "word": "bottleneck",
+          "pos": "noun",
+          "definition_en": "a point of congestion within a workflow or supply chain that constrains total system output",
+          "translation_nl": "knelpunt / flessenhals",
+          "example": "Manual customs verification proved to be the main bottleneck slowing overnight deliveries across the border."
+        },
+        {
+          "word": "benchmark",
+          "pos": "noun",
+          "definition_en": "a rigorous, verified reference standard against which institutional quality or efficiency is measured",
+          "translation_nl": "maatstaf / referentiepunt (benchmark)",
+          "example": "The vocational consortium published quarterly placement rates as an open benchmark for regional colleges."
+        },
+        {
+          "word": "catalyst",
+          "pos": "noun",
+          "definition_en": "an event, policy, or leader that precipitates and accelerates major organisational or sector-wide change",
+          "translation_nl": "katalysator / aanjager",
+          "example": "Stricter European battery recycling targets acted as a powerful catalyst for modular electronics engineering."
+        },
+        {
+          "word": "delegate",
+          "pos": "verb",
+          "definition_en": "to entrust defined operational authority and accountability to skilled colleagues rather than micromanaging",
+          "translation_nl": "delegeren / overdragen",
+          "example": "Effective programme directors delegate day-to-day scheduling so they can focus on long-term strategic partnerships."
+        },
+        {
+          "word": "contingency",
+          "pos": "noun",
+          "definition_en": "a pre-arranged fallback plan or reserve prepared in advance for an unforeseen operational disruption",
+          "translation_nl": "noodplan / voorziening voor onvoorziene omstandigheden",
+          "example": "Hospital estates teams maintain generator fuel reserves as a core contingency against prolonged grid outages."
+        },
+        {
+          "word": "stakeholder",
+          "pos": "noun",
+          "definition_en": "any individual, team, community, or institution holding a legitimate interest in an organisation's decisions",
+          "translation_nl": "belanghebbende / stakeholder",
+          "example": "Early dialogue with every local stakeholder helped the transit authority resolve noise concerns before excavation."
+        },
+        {
+          "word": "scalability",
+          "pos": "noun",
+          "definition_en": "the capacity of a workflow, digital platform, or service model to expand substantially without losing quality",
+          "translation_nl": "schaalbaarheid",
+          "example": "While the bespoke apprenticeship mentoring pilot excelled locally, reviewers questioned its national scalability."
+        },
+        {
+          "word": "cohesion",
+          "pos": "noun",
+          "definition_en": "the internal unity, shared purpose, and mutual trust holding a multidisciplinary team together",
+          "translation_nl": "samenhang / interne cohesie",
+          "example": "Rapid executive turnover eroded departmental cohesion and slowed cross-functional problem-solving."
+        },
+        {
+          "word": "streamline",
+          "pos": "verb",
+          "definition_en": "to simplify and reorganise cumbersome procedures so redundant approvals and delays are removed",
+          "translation_nl": "stroomlijnen / vereenvoudigen",
+          "example": "Consolidating three separate travel forms allowed administrators to streamline reimbursement within forty-eight hours."
+        },
+        {
+          "word": "complacency",
+          "pos": "noun",
+          "definition_en": "uncritical self-satisfaction following past success that blinds leadership to emerging competitive risks",
+          "translation_nl": "zelfgenoegzaamheid / gemakzucht",
+          "example": "Market dominance bred strategic complacency, leaving the legacy manufacturer unprepared for low-cost entrants."
+        },
+        {
+          "word": "pivotal",
+          "pos": "adj",
+          "definition_en": "of decisive, turning-point significance in shaping the trajectory or success of an endeavour",
+          "translation_nl": "cruciaal / van doorslaggevend belang",
+          "example": "Experienced workshop mentors play a pivotal role in guiding apprentices from classroom theory to workplace autonomy."
+        },
+        {
+          "word": "retention",
+          "pos": "noun",
+          "definition_en": "an organisation's sustained capacity to keep skilled employees, trainees, or clients over time",
+          "translation_nl": "behoud (van personeel of studenten)",
+          "example": "Transparent career pathways and manageable caseloads significantly improved nurse retention across regional hospitals."
+        },
+        {
+          "word": "foster",
+          "pos": "verb",
+          "definition_en": "to nurture and actively encourage the steady development of a constructive culture, skill, or partnership",
+          "translation_nl": "bevorderen / koesteren",
+          "example": "Psychological safety is indispensable if leaders wish to foster candid reporting of near-miss safety incidents."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1_voc_u10_q1",
+          "type": "mcq",
+          "prompt": "Which noun best captures the dangerous attitude of a formerly market-leading firm that stops innovating because it assumes past dominance will automatically endure?",
+          "options": [
+            "A. cohesion",
+            "B. complacency",
+            "C. scalability",
+            "D. contingency"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "'Complacency' is uncritical satisfaction with past achievements that blinds an organisation to new threats."
+        },
+        {
+          "id": "c1_voc_u10_q2",
+          "type": "mcq",
+          "prompt": "Choose the verb that fits the operational improvement note: 'Eliminating duplicate sign-offs will ________ grant approvals without weakening financial scrutiny.'",
+          "options": [
+            "A. delegate",
+            "B. foster",
+            "C. streamline",
+            "D. benchmark"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "'Streamline' means to simplify procedures by removing unnecessary steps and delays."
+        },
+        {
+          "id": "c1_voc_u10_q3",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a noun from Unit 10: 'Because only one specialist inspector was licensed to sign off electrical plans, that desk became a severe operational ________.'",
+          "points": 1,
+          "answer": "bottleneck",
+          "explanation": "A 'bottleneck' is a single congested stage in a workflow that restricts overall throughput."
+        },
+        {
+          "id": "c1_voc_u10_q4",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with an adjective from Unit 10: 'Securing municipal grid capacity proved ________ to the consortium's decision to build the battery plant in Zeeland.'",
+          "points": 1,
+          "answer": "pivotal",
+          "explanation": "'Pivotal' means of decisive, turning-point importance."
+        },
+        {
+          "id": "c1_voc_u10_q5",
+          "type": "true_false",
+          "prompt": "True or False: To 'delegate' a task effectively means completing every minor operational step personally to avoid trusting colleagues.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "To 'delegate' means the opposite: entrusting defined authority and responsibility to capable colleagues."
+        }
+      ]
+    }
+  ],
+  "vocabulary_tests": [
+    {
+      "id": "c1_vocab_test_a",
+      "part": "Academic Track A",
+      "title": "Vocabulary Test A — Academic Track A (Units 1–5)",
+      "duration_minutes": 25,
+      "pass_pct": 70,
+      "ai_policy": "Two supervised academic vocabulary tests completed in class without dictionaries, notes, or AI tools (pass threshold ≥ 70% on both).",
+      "questions": [
+        {
+          "id": "c1_voc_ta_q01",
+          "section_label": "Unit 1 — Research Methodology & Empirical Evidence",
+          "type": "mcq",
+          "prompt": "Choose the verb that best completes the academic sentence: 'The committee refused to accept the unverified projection because the consultants could not ________ their assumptions with primary field data.'",
+          "options": [
+            "A. substantiate",
+            "B. extrapolate",
+            "C. disseminate",
+            "D. postulate"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "'Substantiate' means to support a claim with solid, verifiable evidence."
+        },
+        {
+          "id": "c1_voc_ta_q02",
+          "section_label": "Unit 1 — Research Methodology & Empirical Evidence",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with ONE noun from Unit 1: 'Sharing anonymised datasets alongside statistical code has significantly improved the ________ of published clinical trials.'",
+          "points": 1,
+          "answer": "reproducibility",
+          "explanation": "'Reproducibility' is the ability of independent researchers to obtain consistent findings using the same data and methods."
+        },
+        {
+          "id": "c1_voc_ta_q03",
+          "section_label": "Unit 1 — Research Methodology & Empirical Evidence",
+          "type": "mcq",
+          "prompt": "Which word denotes an isolated data point that deviates starkly from the expected distribution and warrants further investigation?",
+          "options": [
+            "A. paradigm",
+            "B. anomaly",
+            "C. discrepancy",
+            "D. synthesis"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "An 'anomaly' is an observation or result departing sharply from what is normal or predicted."
+        },
+        {
+          "id": "c1_voc_ta_q04",
+          "section_label": "Unit 2 — Economic Policy & Resource Allocation",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with ONE British-spelled verb from Unit 2: 'Regional governments may ________ clean-energy apprenticeships by offering employers direct payroll rebates.'",
+          "points": 1,
+          "answer": "incentivise",
+          "accepted_answers": [
+            "subsidise"
+          ],
+          "explanation": "'Incentivise' (or 'subsidise' in the financial-support sense) fits cleanly in British English '-ise' spelling."
+        },
+        {
+          "id": "c1_voc_ta_q05",
+          "section_label": "Unit 2 — Economic Policy & Resource Allocation",
+          "type": "mcq",
+          "prompt": "Select the noun describing a prolonged period in which economic output and productivity fail to grow:",
+          "options": [
+            "A. equity",
+            "B. disparity",
+            "C. stagnation",
+            "D. austerity"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "'Stagnation' refers to extended lack of economic or productivity growth."
+        },
+        {
+          "id": "c1_voc_ta_q06",
+          "section_label": "Unit 2 — Economic Policy & Resource Allocation",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with ONE adjective from Unit 2: 'Rather than pursuing an ideological overhaul, the finance minister favoured a ________ compromise that municipalities could implement immediately.'",
+          "points": 1,
+          "answer": "pragmatic",
+          "explanation": "'Pragmatic' describes an approach guided by practical feasibility and real-world results."
+        },
+        {
+          "id": "c1_voc_ta_q07",
+          "section_label": "Unit 3 — Governance, Law & Institutional Integrity",
+          "type": "mcq",
+          "prompt": "Choose the adjective that accurately completes the sentence: 'Following the bridge collapse, parliament enacted far more ________ load-testing regulations for heavy freight operators.'",
+          "options": [
+            "A. provisional",
+            "B. arbitrary",
+            "C. unprecedented",
+            "D. stringent"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "'Stringent' means exceptionally strict and rigorously enforced, especially of regulations or standards."
+        },
+        {
+          "id": "c1_voc_ta_q08",
+          "section_label": "Unit 3 — Governance, Law & Institutional Integrity",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with ONE noun from Unit 3: 'The tribunal's landmark verdict established an important legal ________ that lower courts have cited repeatedly ever since.'",
+          "points": 1,
+          "answer": "precedent",
+          "explanation": "A 'precedent' is an earlier ruling that serves as an authoritative guide for subsequent similar cases."
+        },
+        {
+          "id": "c1_voc_ta_q09",
+          "section_label": "Unit 3 — Governance, Law & Institutional Integrity",
+          "type": "mcq",
+          "prompt": "Which verb means 'to weaken the legitimacy, authority, or effectiveness of an institution gradually'?",
+          "options": [
+            "A. ratify",
+            "B. undermine",
+            "C. scrutinise",
+            "D. allocate"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "'Undermine' means to erode institutional legitimacy, authority, or effectiveness."
+        },
+        {
+          "id": "c1_voc_ta_q10",
+          "section_label": "Unit 4 — Technological Disruption & Ethical Frameworks",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with ONE adjective from Unit 4: 'Smartphone authentication apps have grown so ________ that many public offices assume every citizen carries one.'",
+          "points": 1,
+          "answer": "ubiquitous",
+          "explanation": "'Ubiquitous' means present or encountered seemingly everywhere."
+        },
+        {
+          "id": "c1_voc_ta_q11",
+          "section_label": "Unit 4 — Technological Disruption & Ethical Frameworks",
+          "type": "mcq",
+          "prompt": "Choose the noun that fits the sentence: 'Policymakers failed to anticipate the wider labour-market ________ of automating routine customs inspections overnight.'",
+          "options": [
+            "A. safeguards",
+            "B. deterrents",
+            "C. ramifications",
+            "D. consents"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "'Ramifications' (plural of 'ramification') denotes complex, far-reaching, and often unintended consequences."
+        },
+        {
+          "id": "c1_voc_ta_q12",
+          "section_label": "Unit 4 — Technological Disruption & Ethical Frameworks",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with ONE verb from Unit 4: 'Before launching the diagnostic model nationwide, engineers must ________ its alert thresholds against validated hospital benchmarks.'",
+          "points": 1,
+          "answer": "calibrate",
+          "explanation": "'Calibrate' means to adjust an instrument, model, or threshold precisely against verified standards."
+        },
+        {
+          "id": "c1_voc_ta_q13",
+          "section_label": "Unit 5 — Environmental Sustainability & Systems Thinking",
+          "type": "mcq",
+          "prompt": "Select the noun describing ethical, long-term responsible care of shared ecological or civic resources:",
+          "options": [
+            "A. circularity",
+            "B. depletion",
+            "C. resilience",
+            "D. stewardship"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "'Stewardship' refers to responsible, long-term ethical management of shared natural or public assets."
+        },
+        {
+          "id": "c1_voc_ta_q14",
+          "section_label": "Unit 5 — Environmental Sustainability & Systems Thinking",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with ONE adjective from Unit 5: 'Once an endangered coastal wetland is paved over for industrial storage, the ecological loss is effectively ________.'",
+          "points": 1,
+          "answer": "irreversible",
+          "explanation": "'Irreversible' means incapable of being undone or restored to its previous state."
+        },
+        {
+          "id": "c1_voc_ta_q15",
+          "section_label": "Unit 5 — Environmental Sustainability & Systems Thinking",
+          "type": "mcq",
+          "prompt": "Which noun refers to a critical ecological boundary beyond which a system undergoes rapid, qualitative transformation?",
+          "options": [
+            "A. threshold",
+            "B. biodiversity",
+            "C. equilibrium",
+            "D. remediation"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "A 'threshold' is a critical limit or tipping point beyond which systemic conditions change markedly."
+        }
+      ]
+    },
+    {
+      "id": "c1_vocab_test_b",
+      "part": "Academic Track B",
+      "title": "Vocabulary Test B — Academic Track B (Units 6–10)",
+      "duration_minutes": 25,
+      "pass_pct": 70,
+      "ai_policy": "Two supervised academic vocabulary tests completed in class without dictionaries, notes, or AI tools (pass threshold ≥ 70% on both).",
+      "questions": [
+        {
+          "id": "c1_voc_tb_q01",
+          "section_label": "Unit 6 — Rhetoric, Persuasion & Public Discourse",
+          "type": "mcq",
+          "prompt": "Choose the verb that best fits the academic context: 'Fresh archaeological dating allowed historians to ________ the long-standing hypothesis that the port was abandoned in 1410.'",
+          "options": [
+            "A. bolster",
+            "B. concede",
+            "C. refute",
+            "D. assert"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "'Refute' means to disprove a hypothesis or counter-argument using solid evidence."
+        },
+        {
+          "id": "c1_voc_tb_q02",
+          "section_label": "Unit 6 — Rhetoric, Persuasion & Public Discourse",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with ONE noun from Unit 6: 'A thoughtful policy brief preserves analytical ________ instead of flattening complex regional trade-offs into slogans.'",
+          "points": 1,
+          "answer": "nuance",
+          "explanation": "'Nuance' refers to subtle distinctions in meaning, tone, or evidence."
+        },
+        {
+          "id": "c1_voc_tb_q03",
+          "section_label": "Unit 6 — Rhetoric, Persuasion & Public Discourse",
+          "type": "mcq",
+          "prompt": "Which adjective describes a controversial policy debate that splits public opinion sharply into two hostile camps?",
+          "options": [
+            "A. concise",
+            "B. eloquent",
+            "C. ambiguous",
+            "D. polarising"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "'Polarising' means dividing opinion sharply into antagonistic camps with little middle ground."
+        },
+        {
+          "id": "c1_voc_tb_q04",
+          "section_label": "Unit 7 — Cognitive Bias & Behavioural Analysis",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with ONE adjective from Unit 7: 'Exhausted night-shift clinicians are measurably more ________ to anchoring bias when reviewing rushed handovers.'",
+          "points": 1,
+          "answer": "susceptible",
+          "explanation": "'Susceptible (to)' means particularly vulnerable to or easily influenced by a bias or factor."
+        },
+        {
+          "id": "c1_voc_tb_q05",
+          "section_label": "Unit 7 — Cognitive Bias & Behavioural Analysis",
+          "type": "mcq",
+          "prompt": "Which noun refers to the prominence with which a risk or piece of visual data captures human attention?",
+          "options": [
+            "A. salience",
+            "B. compulsion",
+            "C. distortion",
+            "D. metacognition"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "'Salience' measures how noticeably an item or risk stands out in human attention."
+        },
+        {
+          "id": "c1_voc_tb_q06",
+          "section_label": "Unit 7 — Cognitive Bias & Behavioural Analysis",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with ONE adverb from Unit 7: 'Poorly worded questionnaire items can ________ nudge interviewees towards socially desirable answers.'",
+          "points": 1,
+          "answer": "inadvertently",
+          "explanation": "'Inadvertently' means unintentionally or accidentally through oversight."
+        },
+        {
+          "id": "c1_voc_tb_q07",
+          "section_label": "Unit 8 — Globalisation, Diplomacy & Trade Dynamics",
+          "type": "mcq",
+          "prompt": "Select the noun meaning predominant political, financial, or cultural influence exercised by one major power over others:",
+          "options": [
+            "A. consensus",
+            "B. hegemony",
+            "C. diaspora",
+            "D. concession"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "'Hegemony' refers to predominant geopolitical, economic, or cultural ascendancy."
+        },
+        {
+          "id": "c1_voc_tb_q08",
+          "section_label": "Unit 8 — Globalisation, Diplomacy & Trade Dynamics",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with ONE noun from Unit 8: 'Both maritime delegations accepted a modest customs ________ on spare engine parts in order to finalise the wider accord.'",
+          "points": 1,
+          "answer": "concession",
+          "explanation": "A 'concession' is a deliberate compromise granted during negotiations to achieve broader agreement."
+        },
+        {
+          "id": "c1_voc_tb_q09",
+          "section_label": "Unit 8 — Globalisation, Diplomacy & Trade Dynamics",
+          "type": "mcq",
+          "prompt": "Which term denotes an official state ban prohibiting trade or specified exports with a designated territory?",
+          "options": [
+            "A. tariff",
+            "B. arbitration",
+            "C. sovereignty",
+            "D. embargo"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "An 'embargo' is an official governmental prohibition on commercial trade with a specified country or sector."
+        },
+        {
+          "id": "c1_voc_tb_q10",
+          "section_label": "Unit 9 — Cultural Critique, Media & Aesthetics",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with ONE noun from Unit 9: 'Literary scholars read the island fable as a pointed political ________ on colonial resource extraction.'",
+          "points": 1,
+          "answer": "allegory",
+          "explanation": "An 'allegory' is a narrative in which characters and events represent broader moral or political truths."
+        },
+        {
+          "id": "c1_voc_tb_q11",
+          "section_label": "Unit 9 — Cultural Critique, Media & Aesthetics",
+          "type": "mcq",
+          "prompt": "Choose the adjective describing cultural works widely recognised by scholars as belonging to an authoritative core tradition:",
+          "options": [
+            "A. canonical",
+            "B. ephemeral",
+            "C. derivative",
+            "D. subversive"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "'Canonical' denotes works accepted as part of an influential, authoritative cultural canon."
+        },
+        {
+          "id": "c1_voc_tb_q12",
+          "section_label": "Unit 9 — Cultural Critique, Media & Aesthetics",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with ONE noun from Unit 9: 'Rather than writing in stiff bureaucratic jargon, the playwright captured the authentic coastal ________ of dockworkers.'",
+          "points": 1,
+          "answer": "vernacular",
+          "explanation": "'Vernacular' refers to the everyday, locally rooted speech or idiom of ordinary communities."
+        },
+        {
+          "id": "c1_voc_tb_q13",
+          "section_label": "Unit 10 — Organisational Strategy, Leadership & Innovation",
+          "type": "mcq",
+          "prompt": "Which noun refers to a pre-planned fallback measure prepared ahead of time for an unforeseen operational shock?",
+          "options": [
+            "A. benchmark",
+            "B. contingency",
+            "C. synergy",
+            "D. retention"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "A 'contingency' is a fallback plan or reserve designed for unexpected disruption."
+        },
+        {
+          "id": "c1_voc_tb_q14",
+          "section_label": "Unit 10 — Organisational Strategy, Leadership & Innovation",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with ONE noun from Unit 10: 'Evaluators praised the local mentoring scheme's outcomes yet doubted its financial ________ across forty regional campuses.'",
+          "points": 1,
+          "answer": "scalability",
+          "explanation": "'Scalability' is the capacity of a model or programme to expand smoothly without losing effectiveness."
+        },
+        {
+          "id": "c1_voc_tb_q15",
+          "section_label": "Unit 10 — Organisational Strategy, Leadership & Innovation",
+          "type": "mcq",
+          "prompt": "Choose the noun describing an event, directive, or leader that accelerates sweeping organisational transformation:",
+          "options": [
+            "A. stakeholder",
+            "B. bottleneck",
+            "C. catalyst",
+            "D. cohesion"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "A 'catalyst' triggers and accelerates significant structural or cultural transformation."
+        }
+      ]
+    }
+  ],
+  "collocation_modules": [
+    {
+      "id": "c1_colloc_b2",
+      "portfolio_item_id": "c1_collocations",
+      "track": "B2 Foundation",
+      "title": "Collocations Track 1 — B2 Foundation",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "title": "Adjectives + Prepositions",
+          "collocations": [
+            {
+              "phrase": "accountable for",
+              "category": "adj+prep",
+              "meaning_en": "formally responsible for explaining and justifying an outcome or decision",
+              "translation_nl": "verantwoordelijk voor",
+              "example": "Department heads remain directly accountable for compliance with workplace safety audits."
+            },
+            {
+              "phrase": "capable of",
+              "category": "adj+prep",
+              "meaning_en": "possessing the technical competence or capacity required to perform a demanding task",
+              "translation_nl": "in staat tot",
+              "example": "The upgraded filtration unit is capable of purifying twelve thousand litres per hour."
+            },
+            {
+              "phrase": "consistent with",
+              "category": "adj+prep",
+              "meaning_en": "in logical agreement with prior evidence, established standards, or official policy",
+              "translation_nl": "in overeenstemming met",
+              "example": "These coastal tide readings are wholly consistent with the meteorological agency's ten-year forecast."
+            },
+            {
+              "phrase": "dependent on",
+              "category": "adj+prep",
+              "meaning_en": "relying heavily on another resource, partner, or external condition to operate",
+              "translation_nl": "afhankelijk van",
+              "example": "Rural apprenticeships are often dependent on reliable regional rail and bus timetables."
+            },
+            {
+              "phrase": "eligible for",
+              "category": "adj+prep",
+              "meaning_en": "meeting the formal criteria required to qualify for funding, status, or admission",
+              "translation_nl": "in aanmerking komend voor",
+              "example": "Students who pass all nine portfolio components become eligible for the C1 Final Exam."
+            },
+            {
+              "phrase": "familiar with",
+              "category": "adj+prep",
+              "meaning_en": "having solid practical knowledge of a system, discipline, or regulatory procedure",
+              "translation_nl": "vertrouwd met",
+              "example": "Every trainee laboratory technician must become familiar with hazard-labelling protocols during week one."
+            },
+            {
+              "phrase": "keen on",
+              "category": "adj+prep",
+              "meaning_en": "strongly enthusiastic about pursuing a particular method, partnership, or opportunity",
+              "translation_nl": "enthousiast over / gebrand op",
+              "example": "Regional employers are especially keen on hosting bilingual apprentices with strong presentation skills."
+            },
+            {
+              "phrase": "liable to",
+              "category": "adj+prep",
+              "meaning_en": "likely to suffer from or display a recurring failure, reaction, or fluctuation",
+              "translation_nl": "geneigd tot / vatbaar voor",
+              "example": "Uninsulated timber joints are liable to warp rapidly in humid coastal climates."
+            },
+            {
+              "phrase": "reluctant to",
+              "category": "adj+prep",
+              "meaning_en": "hesitant or unwilling to take a step without clear evidence or guarantees",
+              "translation_nl": "terughoudend om",
+              "example": "Small clinic owners were initially reluctant to migrate patient files to an unfamiliar cloud platform."
+            },
+            {
+              "phrase": "sceptical about",
+              "category": "adj+prep",
+              "meaning_en": "harbouring reasoned doubt regarding the reliability, fairness, or feasibility of a claim",
+              "translation_nl": "sceptisch over",
+              "example": "Independent economists remained sceptical about projections that ignored rising maintenance expenses."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "c1_col_b2_l1_q1",
+              "type": "mcq",
+              "prompt": "Choose the accurate preposition: 'The findings from the Rotterdam survey are fully consistent ________ those reported in Antwerp last spring.'",
+              "options": [
+                "A. with",
+                "B. to",
+                "C. for",
+                "D. about"
+              ],
+              "points": 1,
+              "answer": "A",
+              "explanation": "'Consistent' collocates with 'with' when comparing evidence or standards that align."
+            },
+            {
+              "id": "c1_col_b2_l1_q2",
+              "type": "mcq",
+              "prompt": "Choose the accurate adjective-preposition collocation: 'Without regular calibration, optical sensors are ________ produce misleading alerts.'",
+              "options": [
+                "A. eligible for",
+                "B. liable to",
+                "C. familiar with",
+                "D. accountable for"
+              ],
+              "points": 1,
+              "answer": "B",
+              "explanation": "'Liable to + bare infinitive' expresses a recurring tendency towards a fault or unwanted outcome."
+            },
+            {
+              "id": "c1_col_b2_l1_q3",
+              "type": "fill_blank",
+              "prompt": "Complete the collocation with ONE preposition: 'Senior managers are held legally accountable ________ ensuring that contractors follow environmental licences.'",
+              "points": 1,
+              "answer": "for",
+              "explanation": "'Accountable' takes 'for' before the duty or outcome being justified."
+            },
+            {
+              "id": "c1_col_b2_l1_q4",
+              "type": "fill_blank",
+              "prompt": "Complete the collocation with ONE preposition: 'Several board members remained deeply sceptical ________ the vendor's promise of zero downtime.'",
+              "points": 1,
+              "answer": "about",
+              "accepted_answers": [
+                "of"
+              ],
+              "explanation": "'Sceptical' naturally collocates with 'about' (and also 'of') in formal British English."
+            },
+            {
+              "id": "c1_col_b2_l1_q5",
+              "type": "true_false",
+              "prompt": "True or False: The phrase 'eligible for a research stipend' is a standard and accurate adjective + preposition collocation.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "True",
+              "explanation": "'Eligible' collocates with 'for' before a noun phrase denoting a grant, role, or entitlement."
+            }
+          ]
+        },
+        {
+          "lesson_number": 2,
+          "title": "Verbs + Prepositions",
+          "collocations": [
+            {
+              "phrase": "adhere to",
+              "category": "verb+prep",
+              "meaning_en": "to observe a statutory rule, technical protocol, or ethical guideline strictly",
+              "translation_nl": "zich strikt houden aan",
+              "example": "All clinical laboratories must adhere to strict cold-chain storage regulations at every stage."
+            },
+            {
+              "phrase": "apologise for",
+              "category": "verb+prep",
+              "meaning_en": "to express formal institutional or personal regret regarding an error or delay",
+              "translation_nl": "excuses aanbieden voor",
+              "example": "The rail operator issued a formal statement to apologise for the unscheduled timetable cancellation."
+            },
+            {
+              "phrase": "benefit from",
+              "category": "verb+prep",
+              "meaning_en": "to derive a measurable advantage, skill gain, or improvement from a measure",
+              "translation_nl": "profiteren van",
+              "example": "First-year trainees benefit from structured peer review before submitting formal reports."
+            },
+            {
+              "phrase": "comment on",
+              "category": "verb+prep",
+              "meaning_en": "to offer an analytical remark, appraisal, or formal response concerning a topic",
+              "translation_nl": "commentaar geven op",
+              "example": "The spokesperson declined to comment on confidential tender negotiations while bids were under review."
+            },
+            {
+              "phrase": "comply with",
+              "category": "verb+prep",
+              "meaning_en": "to act in full accordance with a legal obligation, safety standard, or policy rule",
+              "translation_nl": "voldoen aan / naleven",
+              "example": "Imported battery chargers must comply with European electromagnetic safety directives."
+            },
+            {
+              "phrase": "contribute to",
+              "category": "verb+prep",
+              "meaning_en": "to play a partial causal role in producing an effect or advancing a shared outcome",
+              "translation_nl": "bijdragen aan",
+              "example": "Clear architectural signage can contribute to faster emergency evacuations in busy stations."
+            },
+            {
+              "phrase": "insist on",
+              "category": "verb+prep",
+              "meaning_en": "to demand firmly that a specific condition, safeguard, or procedure be upheld",
+              "translation_nl": "aandringen op / staan op",
+              "example": "The ethics panel will insist on written informed consent before any interviews commence."
+            },
+            {
+              "phrase": "object to",
+              "category": "verb+prep",
+              "meaning_en": "to state formal disagreement with or principled opposition to a proposal or measure",
+              "translation_nl": "bezwaar maken tegen",
+              "example": "Several neighbourhood associations formally object to extending night-freight deliveries past midnight."
+            },
+            {
+              "phrase": "refrain from",
+              "category": "verb+prep",
+              "meaning_en": "to deliberately hold back from an unsuitable, disruptive, or prohibited action",
+              "translation_nl": "zich onthouden van",
+              "example": "Candidates are instructed to refrain from consulting unauthorised notes during supervised tests."
+            },
+            {
+              "phrase": "specialise in",
+              "category": "verb+prep",
+              "meaning_en": "to concentrate professional expertise, training, or research within a defined domain",
+              "translation_nl": "zich specialiseren in",
+              "example": "Our engineering faculty allows fourth-year students to specialise in offshore wind turbine diagnostics."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "c1_col_b2_l2_q1",
+              "type": "mcq",
+              "prompt": "Choose the accurate preposition: 'During the peer-assessment workshop, evaluators were asked to refrain ________ making vague personal remarks.'",
+              "options": [
+                "A. of",
+                "B. against",
+                "C. from",
+                "D. to"
+              ],
+              "points": 1,
+              "answer": "C",
+              "explanation": "'Refrain' always collocates with 'from' + gerund/noun ('refrain from making')."
+            },
+            {
+              "id": "c1_col_b2_l2_q2",
+              "type": "mcq",
+              "prompt": "Choose the accurate verb-preposition pair: 'Local merchants strongly ________ converting the loading lane into a paid parking zone without consultation.'",
+              "options": [
+                "A. adhered to",
+                "B. specialised in",
+                "C. complied with",
+                "D. objected to"
+              ],
+              "points": 1,
+              "answer": "D",
+              "explanation": "'Object to + -ing' expresses formal opposition to a proposed measure."
+            },
+            {
+              "id": "c1_col_b2_l2_q3",
+              "type": "fill_blank",
+              "prompt": "Complete the collocation with ONE preposition: 'All accredited laboratories must adhere ________ international calibration guidelines without exception.'",
+              "points": 1,
+              "answer": "to",
+              "explanation": "'Adhere' collocates strictly with 'to'."
+            },
+            {
+              "id": "c1_col_b2_l2_q4",
+              "type": "fill_blank",
+              "prompt": "Complete the collocation with ONE preposition: 'The hospital director will insist ________ full data anonymisation before sharing records with external researchers.'",
+              "points": 1,
+              "answer": "on",
+              "explanation": "'Insist' takes 'on' before a noun phrase or gerund."
+            },
+            {
+              "id": "c1_col_b2_l2_q5",
+              "type": "true_false",
+              "prompt": "True or False: In formal English, the correct collocation is 'comply to the new environmental standards'.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "False",
+              "explanation": "'Comply' takes 'with' ('comply with the new environmental standards'), never 'to'."
+            }
+          ]
+        },
+        {
+          "lesson_number": 3,
+          "title": "Verb + Noun & Noun + Verb Collocations",
+          "collocations": [
+            {
+              "phrase": "conduct research",
+              "category": "verb+noun",
+              "meaning_en": "to design and execute a structured empirical investigation or academic study",
+              "translation_nl": "onderzoek uitvoeren",
+              "example": "Graduate fellows will conduct research into low-carbon concrete durability across three coastal bridges."
+            },
+            {
+              "phrase": "reach a compromise",
+              "category": "verb+noun",
+              "meaning_en": "to arrive at a mutually acceptable settlement through reciprocal concessions",
+              "translation_nl": "een compromis bereiken",
+              "example": "Employers and union negotiators worked overnight to reach a compromise on flexible shift allowances."
+            },
+            {
+              "phrase": "raise awareness",
+              "category": "verb+noun",
+              "meaning_en": "to expand public or institutional understanding of a pressing social or technical issue",
+              "translation_nl": "bewustzijn vergroten",
+              "example": "The municipal campaign sought to raise awareness of phishing tactics targeting older residents."
+            },
+            {
+              "phrase": "meet a requirement",
+              "category": "verb+noun",
+              "meaning_en": "to satisfy an official prerequisite, statutory criterion, or quality threshold",
+              "translation_nl": "aan een vereiste voldoen",
+              "example": "Every submitted dissertation must meet a strict citation requirement before external grading."
+            },
+            {
+              "phrase": "launch an initiative",
+              "category": "verb+noun",
+              "meaning_en": "to introduce and set in motion a structured institutional programme or reform",
+              "translation_nl": "een initiatief starten",
+              "example": "Four regional vocational colleges collaborated to launch an initiative linking apprentices with green-tech start-ups."
+            },
+            {
+              "phrase": "pose a challenge",
+              "category": "verb+noun",
+              "meaning_en": "to present a substantial obstacle requiring sustained analytical or operational effort",
+              "translation_nl": "een uitdaging vormen",
+              "example": "Intermittent winter wind output continues to pose a challenge for regional grid balancing."
+            },
+            {
+              "phrase": "draw a conclusion",
+              "category": "verb+noun",
+              "meaning_en": "to arrive at a reasoned analytical judgement based on inspected evidence",
+              "translation_nl": "een conclusie trekken",
+              "example": "Researchers should not draw a hasty conclusion before checking whether sampling bias distorted the survey."
+            },
+            {
+              "phrase": "a dispute arises",
+              "category": "noun+verb",
+              "meaning_en": "a formal disagreement or legal conflict emerges between parties",
+              "translation_nl": "een geschil ontstaat",
+              "example": "When a dispute arises over warranty liability, the contract mandates independent mediation first."
+            },
+            {
+              "phrase": "standards decline",
+              "category": "noun+verb",
+              "meaning_en": "the quality, rigour, or reliability of services or outputs deteriorates markedly",
+              "translation_nl": "normen dalen / de kwaliteit loopt terug",
+              "example": "Inspectors warned that maintenance standards decline swiftly whenever supervisory budgets are cut."
+            },
+            {
+              "phrase": "evidence emerges",
+              "category": "noun+verb",
+              "meaning_en": "new factual proof or testimony comes to light during an enquiry or review",
+              "translation_nl": "bewijs komt naar voren",
+              "example": "The panel agreed to reopen the case immediately if credible new evidence emerges."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "c1_col_b2_l3_q1",
+              "type": "mcq",
+              "prompt": "Select the idiomatic verb that collocates with 'a challenge': 'Rapid demographic ageing will ________ a considerable challenge for municipal care services.'",
+              "options": [
+                "A. do",
+                "B. pose",
+                "C. pull",
+                "D. lift"
+              ],
+              "points": 1,
+              "answer": "B",
+              "explanation": "'Pose a challenge' is the natural formal verb-noun collocation."
+            },
+            {
+              "id": "c1_col_b2_l3_q2",
+              "type": "mcq",
+              "prompt": "Select the most natural verb to complete the academic sentence: 'Without longitudinal follow-up, evaluators cannot ________ a reliable conclusion about career progression.'",
+              "options": [
+                "A. draw",
+                "B. pull",
+                "C. take",
+                "D. strike"
+              ],
+              "points": 1,
+              "answer": "A",
+              "explanation": "In English academic prose, one 'draws a conclusion' (never 'pulls' or 'takes' a conclusion)."
+            },
+            {
+              "id": "c1_col_b2_l3_q3",
+              "type": "fill_blank",
+              "prompt": "Complete the verb-noun collocation with ONE verb: 'The institute secured European funding to ________ research on sustainable port logistics.'",
+              "points": 1,
+              "answer": "conduct",
+              "explanation": "'Conduct research' is the standard formal C1 collocation (preferable to informal 'do research')."
+            },
+            {
+              "id": "c1_col_b2_l3_q4",
+              "type": "fill_blank",
+              "prompt": "Complete the noun-verb collocation with ONE verb (3rd-person singular): 'Whenever a contractual dispute ________ between subcontractors, the arbitration clause specifies a fourteen-day cooling-off period.'",
+              "points": 1,
+              "answer": "arises",
+              "explanation": "'A dispute arises' is the precise formal noun-verb collocation."
+            },
+            {
+              "id": "c1_col_b2_l3_q5",
+              "type": "true_false",
+              "prompt": "True or False: In formal reporting, 'evidence emerges' is a natural noun + verb collocation meaning that new proof comes to light.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "True",
+              "explanation": "'Evidence emerges' is a standard, idiomatic academic and journalistic collocation."
+            }
+          ]
+        },
+        {
+          "lesson_number": 4,
+          "title": "Fixed & Prepositional Phrases",
+          "collocations": [
+            {
+              "phrase": "by and large",
+              "category": "fixed_phrase",
+              "meaning_en": "considering the full picture on the whole, despite minor exceptions",
+              "translation_nl": "over het algemeen",
+              "example": "By and large, commuters welcomed the new contactless ticketing system despite brief opening-week glitches."
+            },
+            {
+              "phrase": "in the long run",
+              "category": "fixed_phrase",
+              "meaning_en": "over an extended time horizon rather than looking solely at immediate costs",
+              "translation_nl": "op de lange termijn",
+              "example": "Investing in triple-glazed windows raises upfront outlay yet saves considerable energy in the long run."
+            },
+            {
+              "phrase": "at short notice",
+              "category": "fixed_phrase",
+              "meaning_en": "with minimal advance warning or limited preparation time",
+              "translation_nl": "op korte termijn / op het laatste moment",
+              "example": "Hospital rotas must retain buffer capacity when specialist nurses are called away at short notice."
+            },
+            {
+              "phrase": "for the time being",
+              "category": "fixed_phrase",
+              "meaning_en": "temporarily under current circumstances until a lasting arrangement is finalised",
+              "translation_nl": "voorlopig / vooralsnog",
+              "example": "For the time being, the archival reading room will operate on reduced weekday hours during renovation."
+            },
+            {
+              "phrase": "as a last resort",
+              "category": "fixed_phrase",
+              "meaning_en": "only as a final fallback after every preferable remedy has been exhausted",
+              "translation_nl": "als laatste redmiddel",
+              "example": "Regulators treat licence revocation as a last resort when formal compliance notices fail."
+            },
+            {
+              "phrase": "in accordance with",
+              "category": "prep",
+              "meaning_en": "in strict conformity with a statutory rule, regulation, or contractual clause",
+              "translation_nl": "in overeenstemming met / conform",
+              "example": "All examination scripts are archived securely in accordance with national data-retention law."
+            },
+            {
+              "phrase": "on behalf of",
+              "category": "prep",
+              "meaning_en": "acting officially as the authorised representative for a person or institution",
+              "translation_nl": "namens",
+              "example": "The senior legal adviser signed the memorandum of understanding on behalf of the consortium."
+            },
+            {
+              "phrase": "with regard to",
+              "category": "prep",
+              "meaning_en": "concerning, addressing, or in relation to a particular clause or subject",
+              "translation_nl": "met betrekking tot",
+              "example": "The director requested clearer reporting guidelines with regard to cross-border travel reimbursements."
+            },
+            {
+              "phrase": "in spite of",
+              "category": "prep",
+              "meaning_en": "without being prevented, altered, or deterred by a stated obstacle",
+              "translation_nl": "ondanks",
+              "example": "In spite of prolonged supply delays, the engineering team delivered the bridge deck ahead of autumn."
+            },
+            {
+              "phrase": "prior to",
+              "category": "prep",
+              "meaning_en": "occurring earlier in time than a designated event, launch, or statutory deadline",
+              "translation_nl": "voorafgaand aan",
+              "example": "Candidates must submit a signed declaration of originality prior to the oral defence."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "c1_col_b2_l4_q1",
+              "type": "mcq",
+              "prompt": "Choose the accurate fixed phrase: 'Mandatory overtime should only be invoked ________ once voluntary shift swaps have been exhausted.'",
+              "options": [
+                "A. by and large",
+                "B. at short notice",
+                "C. for the time being",
+                "D. as a last resort"
+              ],
+              "points": 1,
+              "answer": "D",
+              "explanation": "'As a last resort' means only after all preferable alternatives have failed."
+            },
+            {
+              "id": "c1_col_b2_l4_q2",
+              "type": "mcq",
+              "prompt": "Select the formal prepositional phrase meaning 'acting as the authorised representative of': 'The dean accepted the regional innovation prize ________ the entire vocational faculty.'",
+              "options": [
+                "A. in accordance with",
+                "B. in spite of",
+                "C. on behalf of",
+                "D. prior to"
+              ],
+              "points": 1,
+              "answer": "C",
+              "explanation": "'On behalf of' denotes representing another individual, group, or institution."
+            },
+            {
+              "id": "c1_col_b2_l4_q3",
+              "type": "fill_blank",
+              "prompt": "Complete the formal prepositional phrase with TWO words: 'All procurement bids must be evaluated strictly ________ with municipal transparency rules.'",
+              "points": 1,
+              "answer": "in accordance",
+              "explanation": "'In accordance with' means in full conformity with an official rule or statute."
+            },
+            {
+              "id": "c1_col_b2_l4_q4",
+              "type": "fill_blank",
+              "prompt": "Complete the fixed phrase with TWO words: 'While preventive maintenance seems costly today, it reduces unscheduled downtime significantly in the ________.'",
+              "points": 1,
+              "answer": "long run",
+              "explanation": "'In the long run' means over an extended period rather than immediately."
+            },
+            {
+              "id": "c1_col_b2_l4_q5",
+              "type": "true_false",
+              "prompt": "True or False: The phrase 'prior than the deadline' is the standard formal English equivalent of 'before the deadline'.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "False",
+              "explanation": "'Prior' always collocates with 'to' ('prior to the deadline'), never 'than'."
+            }
+          ]
+        }
+      ],
+      "test": {
+        "id": "c1_colloc_test_b2",
+        "title": "Collocations Summative Test 1 — B2 Foundation",
+        "duration_minutes": 20,
+        "pass_pct": 70,
+        "ai_policy": "Two supervised collocation tests (B2 Foundation and C1 Academic Discourse) completed in class without reference tools or AI (pass threshold ≥ 70% on both).",
+        "questions": [
+          {
+            "id": "c1_col_tb2_q01",
+            "section_label": "Lesson 1 — Adjectives + Prepositions",
+            "type": "mcq",
+            "prompt": "Choose the accurate preposition: 'Applicants holding an accredited level-four diploma are eligible ________ the fast-track engineering stream.'",
+            "options": [
+              "A. for",
+              "B. to",
+              "C. with",
+              "D. on"
+            ],
+            "points": 1,
+            "answer": "A",
+            "explanation": "'Eligible for' is the standard collocation before a programme, entitlement, or grant."
+          },
+          {
+            "id": "c1_col_tb2_q02",
+            "section_label": "Lesson 1 — Adjectives + Prepositions",
+            "type": "fill_blank",
+            "prompt": "Complete the collocation with ONE preposition: 'Coastal municipalities remain heavily dependent ________ national flood-defence grants for major dyke upgrades.'",
+            "points": 1,
+            "answer": "on",
+            "accepted_answers": [
+              "upon"
+            ],
+            "explanation": "'Dependent on' (or formal 'dependent upon') expresses reliance on an external factor."
+          },
+          {
+            "id": "c1_col_tb2_q03",
+            "section_label": "Lesson 1 — Adjectives + Prepositions",
+            "type": "mcq",
+            "prompt": "Choose the accurate adjective-preposition collocation: 'Several senior nurses were ________ adopt the voice-transcription tool until privacy safeguards were proven.'",
+            "options": [
+              "A. capable of",
+              "B. reluctant to",
+              "C. familiar with",
+              "D. keen on"
+            ],
+            "points": 1,
+            "answer": "B",
+            "explanation": "'Reluctant to + bare infinitive' accurately expresses hesitation pending reassurance."
+          },
+          {
+            "id": "c1_col_tb2_q04",
+            "section_label": "Lesson 1 — Adjectives + Prepositions",
+            "type": "fill_blank",
+            "prompt": "Complete the collocation with ONE preposition: 'Before operating the diagnostic lathe, trainees must prove they are familiar ________ emergency cut-off switches.'",
+            "points": 1,
+            "answer": "with",
+            "explanation": "'Familiar with' denotes practical working knowledge of equipment or rules."
+          },
+          {
+            "id": "c1_col_tb2_q05",
+            "section_label": "Lesson 2 — Verbs + Prepositions",
+            "type": "mcq",
+            "prompt": "Select the accurate preposition: 'Every maritime subcontractor must comply ________ regional ballast-water regulations before docking.'",
+            "options": [
+              "A. to",
+              "B. on",
+              "C. with",
+              "D. for"
+            ],
+            "points": 1,
+            "answer": "C",
+            "explanation": "'Comply' strictly collocates with 'with'."
+          },
+          {
+            "id": "c1_col_tb2_q06",
+            "section_label": "Lesson 2 — Verbs + Prepositions",
+            "type": "fill_blank",
+            "prompt": "Complete the collocation with ONE preposition: 'The hospitality consultancy chose to specialise ________ zero-waste catering systems for conference venues.'",
+            "points": 1,
+            "answer": "in",
+            "explanation": "'Specialise in' (British English '-ise') denotes focusing expertise in a specific sub-field."
+          },
+          {
+            "id": "c1_col_tb2_q07",
+            "section_label": "Lesson 2 — Verbs + Prepositions",
+            "type": "mcq",
+            "prompt": "Choose the accurate verb-preposition pair: 'Early mentoring sessions demonstrably ________ higher completion rates among first-year apprentices.'",
+            "options": [
+              "A. apologise for",
+              "B. refrain from",
+              "C. comment on",
+              "D. contribute to"
+            ],
+            "points": 1,
+            "answer": "D",
+            "explanation": "'Contribute to' means to play a positive causal role in achieving an outcome."
+          },
+          {
+            "id": "c1_col_tb2_q08",
+            "section_label": "Lesson 2 — Verbs + Prepositions",
+            "type": "fill_blank",
+            "prompt": "Complete the collocation with ONE preposition: 'Small rural pharmacies stand to benefit ________ shared overnight logistics hubs.'",
+            "points": 1,
+            "answer": "from",
+            "explanation": "'Benefit from' denotes gaining a tangible advantage through a measure."
+          },
+          {
+            "id": "c1_col_tb2_q09",
+            "section_label": "Lesson 3 — Verb + Noun & Noun + Verb Collocations",
+            "type": "mcq",
+            "prompt": "Choose the accurate verb to complete the collocation: 'After six weeks of mediation, municipal planners and heritage groups finally ________ a compromise on facade glazing.'",
+            "options": [
+              "A. drew",
+              "B. reached",
+              "C. posed",
+              "D. raised"
+            ],
+            "points": 1,
+            "answer": "B",
+            "explanation": "'Reach a compromise' is the standard verb-noun collocation."
+          },
+          {
+            "id": "c1_col_tb2_q10",
+            "section_label": "Lesson 3 — Verb + Noun & Noun + Verb Collocations",
+            "type": "fill_blank",
+            "prompt": "Complete the verb-noun collocation with ONE verb: 'The charity partnered with technical colleges to ________ awareness of hearing protection in workshops.'",
+            "points": 1,
+            "answer": "raise",
+            "explanation": "'Raise awareness' is the idiomatic formal collocation."
+          },
+          {
+            "id": "c1_col_tb2_q11",
+            "section_label": "Lesson 3 — Verb + Noun & Noun + Verb Collocations",
+            "type": "mcq",
+            "prompt": "Choose the accurate verb to complete the noun-verb collocation: 'Independent audits demonstrated that hygiene ________ whenever outsourcing firms reduce inspection hours.'",
+            "options": [
+              "A. standards emerge",
+              "B. standards arise",
+              "C. standards decline",
+              "D. standards launch"
+            ],
+            "points": 1,
+            "answer": "C",
+            "explanation": "'Standards decline' is the accurate noun-verb collocation for deteriorating quality."
+          },
+          {
+            "id": "c1_col_tb2_q12",
+            "section_label": "Lesson 3 — Verb + Noun & Noun + Verb Collocations",
+            "type": "fill_blank",
+            "prompt": "Complete the verb-noun collocation with ONE verb: 'To qualify for certification, every solar installer must ________ a strict electrical safety requirement.'",
+            "points": 1,
+            "answer": "meet",
+            "explanation": "'Meet a requirement' is the natural verb-noun collocation."
+          },
+          {
+            "id": "c1_col_tb2_q13",
+            "section_label": "Lesson 4 — Fixed & Prepositional Phrases",
+            "type": "mcq",
+            "prompt": "Select the fixed phrase meaning 'with very little advance warning': 'The keynote panellist was unable to travel, so Dr Bakker agreed to chair the session ________.'",
+            "options": [
+              "A. by and large",
+              "B. in the long run",
+              "C. for the time being",
+              "D. at short notice"
+            ],
+            "points": 1,
+            "answer": "D",
+            "explanation": "'At short notice' means with minimal advance warning or preparation time."
+          },
+          {
+            "id": "c1_col_tb2_q14",
+            "section_label": "Lesson 4 — Fixed & Prepositional Phrases",
+            "type": "fill_blank",
+            "prompt": "Complete the formal prepositional phrase with ONE word: '________ to signing the final tenancy contract, the cooperative commissioned a full structural survey.'",
+            "points": 1,
+            "answer": "Prior",
+            "explanation": "'Prior to' means occurring before a specified event or statutory milestone."
+          },
+          {
+            "id": "c1_col_tb2_q15",
+            "section_label": "Lesson 4 — Fixed & Prepositional Phrases",
+            "type": "mcq",
+            "prompt": "Choose the formal prepositional phrase meaning 'concerning or in relation to': 'The ombudsman issued clear recommendations ________ automated debt-collection notices.'",
+            "options": [
+              "A. with regard to",
+              "B. in spite of",
+              "C. on behalf of",
+              "D. as a last resort"
+            ],
+            "points": 1,
+            "answer": "A",
+            "explanation": "'With regard to' formally introduces the specific topic or clause being addressed."
+          },
+          {
+            "id": "c1_col_tb2_q16",
+            "section_label": "Lesson 4 — Fixed & Prepositional Phrases",
+            "type": "fill_blank",
+            "prompt": "Complete the fixed phrase meaning 'temporarily under present circumstances' (3 words): 'For ________, external visitors must register at the south reception while the main foyer is refurbished.'",
+            "points": 1,
+            "answer": "the time being",
+            "explanation": "'For the time being' means temporarily until a permanent arrangement resumes."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c1_colloc_c1",
+      "portfolio_item_id": "c1_collocations",
+      "track": "C1 Academic",
+      "title": "Collocations Track 2 — C1 Academic Discourse",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "title": "Reporting Verbs & Academic Argumentation",
+          "collocations": [
+            {
+              "phrase": "advance an argument",
+              "category": "verb+noun",
+              "meaning_en": "to put forward and develop a reasoned analytical thesis supported by evidence",
+              "translation_nl": "een argument naar voren brengen",
+              "example": "In chapter three, the authors advance a persuasive argument for decentralising regional rail procurement."
+            },
+            {
+              "phrase": "challenge an assumption",
+              "category": "verb+noun",
+              "meaning_en": "to question an unexamined underlying belief upon which a theory or policy rests",
+              "translation_nl": "een aanname ter discussie stellen",
+              "example": "Recent longitudinal data challenge the widespread assumption that longer working weeks lift productivity."
+            },
+            {
+              "phrase": "lend weight to",
+              "category": "verb+noun",
+              "meaning_en": "to increase the credibility, authority, or evidentiary strength of a claim",
+              "translation_nl": "gewicht geven aan / kracht bijzetten",
+              "example": "Independent maritime insurance records lend weight to concerns over understaffed bridge watches."
+            },
+            {
+              "phrase": "cast doubt on",
+              "category": "verb+noun",
+              "meaning_en": "to raise justified scepticism concerning the reliability or accuracy of a finding",
+              "translation_nl": "twijfel zaaien over / in twijfel trekken",
+              "example": "Missing baseline calibrations cast serious doubt on the consultancy's claimed energy reductions."
+            },
+            {
+              "phrase": "reconcile differences",
+              "category": "verb+noun",
+              "meaning_en": "to align conflicting interpretations, datasets, or stakeholder priorities coherently",
+              "translation_nl": "verschillen overbruggen / verzoenen",
+              "example": "A follow-up meta-analysis attempted to reconcile differences between European and Canadian clinical trials."
+            },
+            {
+              "phrase": "attribute to",
+              "category": "verb+prep",
+              "meaning_en": "to identify a specific variable or event as the primary cause of a measured effect",
+              "translation_nl": "toeschrijven aan",
+              "example": "Hydrologists attribute the abrupt drop in groundwater levels to three consecutive dry summers."
+            },
+            {
+              "phrase": "contend with",
+              "category": "verb+prep",
+              "meaning_en": "to confront and address a persistent constraint, complexity, or counter-argument",
+              "translation_nl": "het hoofd bieden aan / te maken hebben met",
+              "example": "Vocational colleges must contend with rapid equipment turnover while balancing tight public budgets."
+            },
+            {
+              "phrase": "diverge from",
+              "category": "verb+prep",
+              "meaning_en": "to depart noticeably from an established consensus, trajectory, or benchmark",
+              "translation_nl": "afwijken van",
+              "example": "Nordic municipal tax models diverge sharply from centralised funding structures used elsewhere."
+            },
+            {
+              "phrase": "hinge on",
+              "category": "verb+prep",
+              "meaning_en": "to depend decisively on a single critical condition, verdict, or piece of proof",
+              "translation_nl": "afhangen van / draaien om",
+              "example": "The viability of the green-hydrogen corridor will hinge on affordable offshore electricity transmission."
+            },
+            {
+              "phrase": "stem from",
+              "category": "verb+prep",
+              "meaning_en": "to originate directly from an identifiable structural, historical, or institutional root",
+              "translation_nl": "voortkomen uit",
+              "example": "Many cross-border invoicing delays stem from incompatible national value-added tax classifications."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "c1_col_c1_l1_q1",
+              "type": "mcq",
+              "prompt": "Choose the accurate C1 argumentation collocation: 'Contradictory witness logs ________ the committee's initial timeline of the outage.'",
+              "options": [
+                "A. lent weight on",
+                "B. advanced argument to",
+                "C. cast doubt on",
+                "D. reconciled doubt from"
+              ],
+              "points": 1,
+              "answer": "C",
+              "explanation": "'Cast doubt on' means to raise serious scepticism about the reliability of a claim or record."
+            },
+            {
+              "id": "c1_col_c1_l1_q2",
+              "type": "mcq",
+              "prompt": "Select the verb-preposition pair meaning 'to depend decisively upon': 'Long-term adoption of circular packaging will ________ harmonised deposit-return rules across member states.'",
+              "options": [
+                "A. hinge on",
+                "B. diverge from",
+                "C. contend with",
+                "D. stem from"
+              ],
+              "points": 1,
+              "answer": "A",
+              "explanation": "'Hinge on' signals that an outcome depends critically on one decisive factor."
+            },
+            {
+              "id": "c1_col_c1_l1_q3",
+              "type": "fill_blank",
+              "prompt": "Complete the academic collocation with ONE verb: 'Fresh demographic evidence forced urban planners to ________ the assumption that commuter rail demand would fall permanently.'",
+              "points": 1,
+              "answer": "challenge",
+              "explanation": "'Challenge an assumption' is a hallmark C1 critical-reading and essay collocation."
+            },
+            {
+              "id": "c1_col_c1_l1_q4",
+              "type": "fill_blank",
+              "prompt": "Complete the reporting collocation with ONE preposition: 'Epidemiologists attribute the decline in respiratory admissions ________ stricter urban diesel restrictions.'",
+              "points": 1,
+              "answer": "to",
+              "explanation": "'Attribute X to Y' identifies Y as the cause of X."
+            },
+            {
+              "id": "c1_col_c1_l1_q5",
+              "type": "true_false",
+              "prompt": "True or False: Saying that 'two policy frameworks diverge from one another' means that they have become virtually identical in design.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "False",
+              "explanation": "'Diverge from' means to move apart or depart noticeably from a norm or counterpart — the opposite of becoming identical."
+            }
+          ]
+        },
+        {
+          "lesson_number": 2,
+          "title": "Hedging, Stance & Evaluative Collocations",
+          "collocations": [
+            {
+              "phrase": "diametrically opposed",
+              "category": "adv+adj",
+              "meaning_en": "completely contrary in fundamental principle, method, or policy conclusion",
+              "translation_nl": "diametraal tegenovergesteld",
+              "example": "The two expert submissions presented diametrically opposed interpretations of the competition statute."
+            },
+            {
+              "phrase": "inherently flawed",
+              "category": "adv+adj",
+              "meaning_en": "containing a built-in structural defect that prevents valid or equitable outcomes",
+              "translation_nl": "inherent gebrekkig",
+              "example": "Methodologists argued that ranking colleges purely on raw pass percentages is inherently flawed."
+            },
+            {
+              "phrase": "broadly consistent",
+              "category": "adv+adj",
+              "meaning_en": "largely aligned in central conclusions despite minor methodological variations",
+              "translation_nl": "in grote lijnen consistent",
+              "example": "Survey patterns in Utrecht were broadly consistent with benchmarks collected across Flanders."
+            },
+            {
+              "phrase": "prohibitively expensive",
+              "category": "adv+adj",
+              "meaning_en": "costing so much that practical deployment or public access becomes effectively impossible",
+              "translation_nl": "onbetaalbaar duur / financieel onhaalbaar",
+              "example": "Early desalination membranes proved prohibitively expensive for small agricultural cooperatives."
+            },
+            {
+              "phrase": "marginally significant",
+              "category": "adv+adj",
+              "meaning_en": "sitting right on the border of statistical or practical importance, requiring cautious claims",
+              "translation_nl": "marginaal significant",
+              "example": "Because the improvement in test speed was only marginally significant, the team extended the trial."
+            },
+            {
+              "phrase": "compelling evidence",
+              "category": "adj+noun",
+              "meaning_en": "persuasive, rigorously verified proof that strongly substantiates a conclusion",
+              "translation_nl": "overtuigend bewijs",
+              "example": "Ten years of clinical registries now offer compelling evidence for preventive blood-pressure screening."
+            },
+            {
+              "phrase": "tentative conclusion",
+              "category": "adj+noun",
+              "meaning_en": "a carefully hedged, provisional judgement offered pending fuller empirical verification",
+              "translation_nl": "voorlopige conclusie",
+              "example": "Until replicate cohorts complete year three, scholars can offer only a tentative conclusion."
+            },
+            {
+              "phrase": "negligible impact",
+              "category": "adj+noun",
+              "meaning_en": "an effect so slight that it makes practically no measurable difference",
+              "translation_nl": "verwaarloosbare invloed",
+              "example": "Minor font adjustments had a negligible impact on overall reading comprehension scores."
+            },
+            {
+              "phrase": "pronounced shift",
+              "category": "adj+noun",
+              "meaning_en": "a clear, unmistakable change in institutional behaviour, attitude, or market trend",
+              "translation_nl": "duidelijke verschuiving",
+              "example": "Trade statistics reveal a pronounced shift towards regional European component sourcing since 2022."
+            },
+            {
+              "phrase": "underlying premise",
+              "category": "adj+noun",
+              "meaning_en": "the foundational implicit assumption upon which an entire argument depends",
+              "translation_nl": "onderliggende premisse / uitgangspunt",
+              "example": "Critics questioned the underlying premise that automated grading saves instructor time overall."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "c1_col_c1_l2_q1",
+              "type": "mcq",
+              "prompt": "Choose the accurate adverb-adjective collocation: 'Custom subsea cable replacement proved ________ for an isolated island council operating on a modest tax base.'",
+              "options": [
+                "A. diametrically expensive",
+                "B. prohibitively expensive",
+                "C. broadly expensive",
+                "D. marginally expensive"
+              ],
+              "points": 1,
+              "answer": "B",
+              "explanation": "'Prohibitively expensive' is the exact C1 collocation for costs so steep they block adoption."
+            },
+            {
+              "id": "c1_col_c1_l2_q2",
+              "type": "mcq",
+              "prompt": "Select the adjective-noun collocation meaning 'an effect so small that it barely changes real-world outcomes':",
+              "options": [
+                "A. compelling evidence",
+                "B. pronounced shift",
+                "C. underlying premise",
+                "D. negligible impact"
+              ],
+              "points": 1,
+              "answer": "D",
+              "explanation": "'Negligible impact' precisely describes an effect too minor to have practical significance."
+            },
+            {
+              "id": "c1_col_c1_l2_q3",
+              "type": "fill_blank",
+              "prompt": "Complete the evaluative collocation with ONE adverb: 'The union's funding proposal and the ministry's privatisation plan are ________ opposed in both philosophy and governance.'",
+              "points": 1,
+              "answer": "diametrically",
+              "explanation": "'Diametrically opposed' means completely contrary in principle or aim."
+            },
+            {
+              "id": "c1_col_c1_l2_q4",
+              "type": "fill_blank",
+              "prompt": "Complete the academic collocation with ONE adjective: 'Before debating minor budget figures, the panel examined the ________ premise behind the regional merger.'",
+              "points": 1,
+              "answer": "underlying",
+              "explanation": "'Underlying premise' denotes the foundational assumption beneath an argument."
+            },
+            {
+              "id": "c1_col_c1_l2_q5",
+              "type": "true_false",
+              "prompt": "True or False: Describing an evaluation method as 'inherently flawed' signals that its weakness is structural rather than merely an accidental clerical error.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "True",
+              "explanation": "'Inherently flawed' indicates a fundamental, built-in defect in the design or concept itself."
+            }
+          ]
+        },
+        {
+          "lesson_number": 3,
+          "title": "Academic Nominalisations & Abstract Nouns",
+          "collocations": [
+            {
+              "phrase": "empirical validity",
+              "category": "adj+noun",
+              "meaning_en": "the degree to which research findings genuinely reflect verifiable real-world phenomena",
+              "translation_nl": "empirische validiteit",
+              "example": "Small convenience samples frequently weaken the empirical validity of consumer behaviour studies."
+            },
+            {
+              "phrase": "systemic inequality",
+              "category": "adj+noun",
+              "meaning_en": "entrenched disparity embedded across institutional policies, rules, or economic structures",
+              "translation_nl": "systemische ongelijkheid",
+              "example": "Housing economists analysed how zoning restrictions perpetuate systemic inequality across metropolitan regions."
+            },
+            {
+              "phrase": "methodological rigour",
+              "category": "adj+noun",
+              "meaning_en": "strict, disciplined adherence to sound research design, transparent controls, and verification",
+              "translation_nl": "methodologische nauwkeurigheid",
+              "example": "Journal editors commended the study for its methodological rigour and transparent error reporting."
+            },
+            {
+              "phrase": "conceptual clarity",
+              "category": "adj+noun",
+              "meaning_en": "precise definition and clear analytical distinction among core theoretical terms",
+              "translation_nl": "conceptuele helderheid",
+              "example": "Defining 'sustainability' narrowly at the outset gave the white paper exceptional conceptual clarity."
+            },
+            {
+              "phrase": "exert influence",
+              "category": "verb+noun",
+              "meaning_en": "to exercise measurable persuasive, regulatory, or economic power over decisions",
+              "translation_nl": "invloed uitoefenen",
+              "example": "Industry standards consortia often exert influence far beyond their formal legal remit."
+            },
+            {
+              "phrase": "warrant scrutiny",
+              "category": "verb+noun",
+              "meaning_en": "to justify close, critical examination because of high stakes or puzzling anomalies",
+              "translation_nl": "kritisch onderzoek rechtvaardigen",
+              "example": "Abrupt spikes in subcontracting expenditure certainly warrant scrutiny by the public audit office."
+            },
+            {
+              "phrase": "yield insights",
+              "category": "verb+noun",
+              "meaning_en": "to produce valuable, substantive analytical understanding from investigation or data",
+              "translation_nl": "inzichten opleveren",
+              "example": "Exit interviews with departing apprentices can yield insights that quantitative surveys overlook."
+            },
+            {
+              "phrase": "bridge the gap",
+              "category": "verb+noun",
+              "meaning_en": "to connect two separated fields, groups, or capability levels productively",
+              "translation_nl": "de kloof overbruggen",
+              "example": "Applied living labs help bridge the gap between academic robotics research and workshop practice."
+            },
+            {
+              "phrase": "consensus prevails",
+              "category": "noun+verb",
+              "meaning_en": "broad agreement dominates across a scholarly, regulatory, or professional community",
+              "translation_nl": "consensus overheerst",
+              "example": "Across European engineering boards, consensus prevails that lifelong upskilling must be co-funded."
+            },
+            {
+              "phrase": "tensions persist",
+              "category": "noun+verb",
+              "meaning_en": "unresolved structural, ethical, or operational frictions continue over an extended period",
+              "translation_nl": "spanningen blijven bestaan",
+              "example": "Even after the merger took effect, tensions persist between central compliance teams and local branches."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "c1_col_c1_l3_q1",
+              "type": "mcq",
+              "prompt": "Choose the accurate verb to complete the academic collocation: 'Cross-disciplinary workshops frequently ________ valuable insights into patient-safety bottlenecks.'",
+              "options": [
+                "A. exert",
+                "B. warrant",
+                "C. bridge",
+                "D. yield"
+              ],
+              "points": 1,
+              "answer": "D",
+              "explanation": "'Yield insights' is the formal academic collocation meaning to generate valuable analytical understanding."
+            },
+            {
+              "id": "c1_col_c1_l3_q2",
+              "type": "mcq",
+              "prompt": "Select the collocation that accurately completes the sentence: 'Unexplained delays in releasing public procurement contracts ________ from parliamentary auditors.'",
+              "options": [
+                "A. exert clarity",
+                "B. bridge rigour",
+                "C. warrant scrutiny",
+                "D. yield consensus"
+              ],
+              "points": 1,
+              "answer": "C",
+              "explanation": "'Warrant scrutiny' means to justify thorough, critical examination."
+            },
+            {
+              "id": "c1_col_c1_l3_q3",
+              "type": "fill_blank",
+              "prompt": "Complete the verb-noun collocation with ONE verb: 'Large institutional investors can ________ considerable influence over corporate emissions reporting.'",
+              "points": 1,
+              "answer": "exert",
+              "explanation": "'Exert influence' is the precise formal collocation (more exact than informal 'do' or 'make' influence)."
+            },
+            {
+              "id": "c1_col_c1_l3_q4",
+              "type": "fill_blank",
+              "prompt": "Complete the British-spelled academic collocation with ONE noun: 'External reviewers praised the thesis for its methodological ________ and balanced synthesis of sources.'",
+              "points": 1,
+              "answer": "rigour",
+              "explanation": "'Methodological rigour' uses British English '-our' spelling and denotes strict adherence to sound research design."
+            },
+            {
+              "id": "c1_col_c1_l3_q5",
+              "type": "true_false",
+              "prompt": "True or False: Saying that 'tensions persist' between two regulatory bodies means their disagreement was permanently settled last year.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "False",
+              "explanation": "'Tensions persist' means unresolved friction continues rather than having been resolved."
+            }
+          ]
+        },
+        {
+          "lesson_number": 4,
+          "title": "Academic Discourse Frames & Prepositional Phrases",
+          "collocations": [
+            {
+              "phrase": "to a large extent",
+              "category": "fixed_phrase",
+              "meaning_en": "substantially or predominantly, while acknowledging that other factors also contribute",
+              "translation_nl": "in grote mate",
+              "example": "Regional export resilience depends to a large extent on reliable inland waterway connections."
+            },
+            {
+              "phrase": "by the same token",
+              "category": "fixed_phrase",
+              "meaning_en": "for the very same logical reason when applying an argument to a parallel case",
+              "translation_nl": "om dezelfde reden / evenzo",
+              "example": "Transparency protects citizens; by the same token, clear procedures shield civil servants from unfair blame."
+            },
+            {
+              "phrase": "in the wake of",
+              "category": "fixed_phrase",
+              "meaning_en": "immediately following and directly shaped by a major disruption, reform, or crisis",
+              "translation_nl": "in de nasleep van",
+              "example": "In the wake of the 2022 energy shock, European municipalities accelerated district heat-pump rollouts."
+            },
+            {
+              "phrase": "be that as it may",
+              "category": "fixed_phrase",
+              "meaning_en": "conceding that the preceding claim may be accurate while pivoting to a decisive counterpoint",
+              "translation_nl": "hoe dat ook zij",
+              "example": "Retrofitting heritage depots is costly; be that as it may, demolishing sound masonry wastes embodied carbon."
+            },
+            {
+              "phrase": "irrespective of",
+              "category": "prep",
+              "meaning_en": "without allowing a particular status, background, or variable to alter the rule or outcome",
+              "translation_nl": "ongeacht",
+              "example": "Every candidate is assessed against identical C1 rubric criteria, irrespective of prior academic track."
+            },
+            {
+              "phrase": "in light of",
+              "category": "prep",
+              "meaning_en": "taking newly emerged evidence, audit findings, or contextual shifts into account",
+              "translation_nl": "in het licht van / gezien",
+              "example": "In light of revised coastal-erosion models, the provincial board updated its thirty-year dyke budget."
+            },
+            {
+              "phrase": "by virtue of",
+              "category": "prep",
+              "meaning_en": "as a direct consequence of holding a specified qualification, legal status, or attribute",
+              "translation_nl": "krachtens / op grond van",
+              "example": "Accredited assessors sit on the appeals panel by virtue of their statutory examination mandate."
+            },
+            {
+              "phrase": "conducive to",
+              "category": "adj+prep",
+              "meaning_en": "actively helping to create favourable conditions for a desired result or habit",
+              "translation_nl": "bevorderlijk voor",
+              "example": "Quiet, daylight-lit study rooms are far more conducive to sustained analytical reading than crowded lounges."
+            },
+            {
+              "phrase": "indicative of",
+              "category": "adj+prep",
+              "meaning_en": "serving as a telling sign, marker, or symptom of a broader underlying trend",
+              "translation_nl": "kenmerkend voor / een aanwijzing voor",
+              "example": "Rising vacancy durations across technical trades are indicative of a structural mismatch in training capacity."
+            },
+            {
+              "phrase": "tantamount to",
+              "category": "adj+prep",
+              "meaning_en": "virtually equivalent in practical effect or ethical gravity to another action",
+              "translation_nl": "gelijkstaand aan",
+              "example": "Withholding known safety faults during procurement is tantamount to wilful negligence."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "c1_col_c1_l4_q1",
+              "type": "mcq",
+              "prompt": "Choose the accurate C1 adjective-preposition collocation: 'Uninterrupted seminar blocks and formative feedback are highly ________ deep conceptual mastery.'",
+              "options": [
+                "A. conducive to",
+                "B. tantamount to",
+                "C. indicative of",
+                "D. irrespective of"
+              ],
+              "points": 1,
+              "answer": "A",
+              "explanation": "'Conducive to' means fostering favourable conditions for a positive outcome."
+            },
+            {
+              "id": "c1_col_c1_l4_q2",
+              "type": "mcq",
+              "prompt": "Select the discourse frame that concedes a previous point before introducing a decisive counter-consideration: 'Automated transcripts save hours of clerical work; ________, human editors remain indispensable for legal precision.'",
+              "options": [
+                "A. by the same token",
+                "B. be that as it may",
+                "C. in the wake of",
+                "D. by virtue of"
+              ],
+              "points": 1,
+              "answer": "B",
+              "explanation": "'Be that as it may' gracefully concedes the preceding point while pivoting to a stronger counterpoint."
+            },
+            {
+              "id": "c1_col_c1_l4_q3",
+              "type": "fill_blank",
+              "prompt": "Complete the academic collocation with ONE adjective: 'Ignoring repeated audit warnings is ________ to endorsing unsafe operational shortcuts.'",
+              "points": 1,
+              "answer": "tantamount",
+              "explanation": "'Tantamount to' means effectively equivalent in consequence or gravity."
+            },
+            {
+              "id": "c1_col_c1_l4_q4",
+              "type": "fill_blank",
+              "prompt": "Complete the formal prepositional phrase with TWO words: '________ of recent empirical findings on adolescent sleep, three regional colleges shifted morning lectures to nine o'clock.'",
+              "points": 1,
+              "answer": "In light",
+              "explanation": "'In light of' means taking new evidence or developments into careful consideration."
+            },
+            {
+              "id": "c1_col_c1_l4_q5",
+              "type": "true_false",
+              "prompt": "True or False: In academic prose, 'by the same token' is used to apply the exact same logical principle to a closely parallel case.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "True",
+              "explanation": "'By the same token' links two parallel claims justified by the identical underlying reasoning."
+            }
+          ]
+        }
+      ],
+      "test": {
+        "id": "c1_colloc_test_c1",
+        "title": "Collocations Summative Test 2 — C1 Academic Discourse",
+        "duration_minutes": 20,
+        "pass_pct": 70,
+        "ai_policy": "Two supervised collocation tests (B2 Foundation and C1 Academic Discourse) completed in class without reference tools or AI (pass threshold ≥ 70% on both).",
+        "questions": [
+          {
+            "id": "c1_col_tc1_q01",
+            "section_label": "Lesson 1 — Reporting Verbs & Academic Argumentation",
+            "type": "mcq",
+            "prompt": "Choose the accurate verb-noun collocation: 'Archival rainfall records from 1953 ________ to the geologists' warning about estuarine silt build-up.'",
+            "options": [
+              "A. cast doubt",
+              "B. reconcile differences",
+              "C. challenge assumptions",
+              "D. lend weight"
+            ],
+            "points": 1,
+            "answer": "D",
+            "explanation": "'Lend weight to' means to add persuasive evidentiary support to a claim or warning."
+          },
+          {
+            "id": "c1_col_tc1_q02",
+            "section_label": "Lesson 1 — Reporting Verbs & Academic Argumentation",
+            "type": "fill_blank",
+            "prompt": "Complete the verb-preposition collocation with ONE verb: 'Recurring scheduling delays largely ________ from a shortage of certified high-voltage inspectors.'",
+            "points": 1,
+            "answer": "stem",
+            "explanation": "'Stem from' identifies the root structural or historical origin of a problem."
+          },
+          {
+            "id": "c1_col_tc1_q03",
+            "section_label": "Lesson 1 — Reporting Verbs & Academic Argumentation",
+            "type": "mcq",
+            "prompt": "Select the verb-preposition pair meaning 'to deal with a persistent complexity or constraint': 'Public broadcasters must ________ shrinking licence revenue alongside rapid platform fragmentation.'",
+            "options": [
+              "A. attribute to",
+              "B. diverge from",
+              "C. contend with",
+              "D. hinge on"
+            ],
+            "points": 1,
+            "answer": "C",
+            "explanation": "'Contend with' means to face and manage persistent difficulties or competing pressures."
+          },
+          {
+            "id": "c1_col_tc1_q04",
+            "section_label": "Lesson 1 — Reporting Verbs & Academic Argumentation",
+            "type": "fill_blank",
+            "prompt": "Complete the academic collocation with ONE verb: 'In her keynote paper, Dr Osei managed to ________ an original argument linking urban tree canopies with retail footfall.'",
+            "points": 1,
+            "answer": "advance",
+            "explanation": "'Advance an argument' is the standard formal collocation for putting forward and developing a reasoned claim."
+          },
+          {
+            "id": "c1_col_tc1_q05",
+            "section_label": "Lesson 2 — Hedging, Stance & Evaluative Collocations",
+            "type": "mcq",
+            "prompt": "Choose the accurate evaluative collocation: 'Longitudinal hospital registries provide ________ that early physiotherapy lowers readmission rates.'",
+            "options": [
+              "A. compelling evidence",
+              "B. negligible impact",
+              "C. underlying premise",
+              "D. tentative conclusion"
+            ],
+            "points": 1,
+            "answer": "A",
+            "explanation": "'Compelling evidence' denotes persuasive, rigorously verified proof."
+          },
+          {
+            "id": "c1_col_tc1_q06",
+            "section_label": "Lesson 2 — Hedging, Stance & Evaluative Collocations",
+            "type": "fill_blank",
+            "prompt": "Complete the hedging collocation with ONE adverb: 'The pilot outcomes in Groningen were ________ consistent with the national benchmark, apart from minor seasonal variance.'",
+            "points": 1,
+            "answer": "broadly",
+            "explanation": "'Broadly consistent' hedges an evaluation precisely, indicating overall alignment despite minor differences."
+          },
+          {
+            "id": "c1_col_tc1_q07",
+            "section_label": "Lesson 2 — Hedging, Stance & Evaluative Collocations",
+            "type": "mcq",
+            "prompt": "Select the adjective-noun collocation indicating a clear, unmistakable change in institutional direction:",
+            "options": [
+              "A. negligible impact",
+              "B. pronounced shift",
+              "C. tentative conclusion",
+              "D. underlying premise"
+            ],
+            "points": 1,
+            "answer": "B",
+            "explanation": "'Pronounced shift' denotes a marked, clearly observable transition in policy or trend."
+          },
+          {
+            "id": "c1_col_tc1_q08",
+            "section_label": "Lesson 2 — Hedging, Stance & Evaluative Collocations",
+            "type": "fill_blank",
+            "prompt": "Complete the statistical hedging collocation with ONE adverb: 'Because the five-day trial produced only ________ significant gains, the institute declined to declare victory prematurely.'",
+            "points": 1,
+            "answer": "marginally",
+            "explanation": "'Marginally significant' describes a borderline statistical or practical effect."
+          },
+          {
+            "id": "c1_col_tc1_q09",
+            "section_label": "Lesson 3 — Academic Nominalisations & Abstract Nouns",
+            "type": "mcq",
+            "prompt": "Choose the accurate nominalised collocation: 'Separating 'skill shortage' from 'wage retention' gave the labour-market report much greater ________.'",
+            "options": [
+              "A. systemic inequality",
+              "B. empirical validity",
+              "C. conceptual clarity",
+              "D. methodological rigour"
+            ],
+            "points": 1,
+            "answer": "C",
+            "explanation": "'Conceptual clarity' denotes precise definition and clear separation of analytical categories."
+          },
+          {
+            "id": "c1_col_tc1_q10",
+            "section_label": "Lesson 3 — Academic Nominalisations & Abstract Nouns",
+            "type": "fill_blank",
+            "prompt": "Complete the verb-noun collocation with ONE verb: 'Joint workplace apprenticeships are specifically designed to ________ the gap between classroom instruction and industrial practice.'",
+            "points": 1,
+            "answer": "bridge",
+            "explanation": "'Bridge the gap' is the idiomatic collocation for linking two distinct domains productively."
+          },
+          {
+            "id": "c1_col_tc1_q11",
+            "section_label": "Lesson 3 — Academic Nominalisations & Abstract Nouns",
+            "type": "mcq",
+            "prompt": "Choose the accurate noun-verb collocation meaning 'widespread agreement dominates across a community':",
+            "options": [
+              "A. consensus prevails",
+              "B. tensions persist",
+              "C. scrutiny warrants",
+              "D. influence exerts"
+            ],
+            "points": 1,
+            "answer": "A",
+            "explanation": "'Consensus prevails' accurately expresses dominant scholarly or institutional agreement."
+          },
+          {
+            "id": "c1_col_tc1_q12",
+            "section_label": "Lesson 3 — Academic Nominalisations & Abstract Nouns",
+            "type": "fill_blank",
+            "prompt": "Complete the academic collocation with ONE adjective: 'Unbalanced sample selection severely compromised the ________ validity of the regional travel survey.'",
+            "points": 1,
+            "answer": "empirical",
+            "explanation": "'Empirical validity' refers to how faithfully findings capture verifiable real-world evidence."
+          },
+          {
+            "id": "c1_col_tc1_q13",
+            "section_label": "Lesson 4 — Academic Discourse Frames & Prepositional Phrases",
+            "type": "mcq",
+            "prompt": "Select the formal prepositional phrase meaning 'as a direct consequence of a specific qualification or legal status': 'The chair holds voting authority ________ her appointment under Article Nine.'",
+            "options": [
+              "A. in the wake of",
+              "B. by virtue of",
+              "C. irrespective of",
+              "D. to a large extent"
+            ],
+            "points": 1,
+            "answer": "B",
+            "explanation": "'By virtue of' expresses authority or status derived directly from a defined qualification or rule."
+          },
+          {
+            "id": "c1_col_tc1_q14",
+            "section_label": "Lesson 4 — Academic Discourse Frames & Prepositional Phrases",
+            "type": "fill_blank",
+            "prompt": "Complete the adjective-preposition collocation with ONE adjective: 'Persistent turnover among newly qualified teachers is ________ of excessive administrative workloads.'",
+            "points": 1,
+            "answer": "indicative",
+            "explanation": "'Indicative of' signals that an observable pattern points to a deeper underlying cause."
+          },
+          {
+            "id": "c1_col_tc1_q15",
+            "section_label": "Lesson 4 — Academic Discourse Frames & Prepositional Phrases",
+            "type": "mcq",
+            "prompt": "Choose the formal prepositional phrase meaning 'without taking a variable or background into account': 'Statutory safety inspections apply uniformly ________ enterprise size.'",
+            "options": [
+              "A. in light of",
+              "B. conducive to",
+              "C. tantamount to",
+              "D. irrespective of"
+            ],
+            "points": 1,
+            "answer": "D",
+            "explanation": "'Irrespective of' means regardless of a given characteristic, scale, or category."
+          },
+          {
+            "id": "c1_col_tc1_q16",
+            "section_label": "Lesson 4 — Academic Discourse Frames & Prepositional Phrases",
+            "type": "fill_blank",
+            "prompt": "Complete the discourse frame meaning 'immediately following and shaped by a major event' (2 words): 'In ________ of the harbour cyber-incident, maritime authorities mandated offline backup registers.'",
+            "points": 1,
+            "answer": "the wake",
+            "explanation": "'In the wake of' introduces developments occurring directly in the aftermath of a significant event."
+          }
+        ]
+      }
+    }
+  ]
+}

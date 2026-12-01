@@ -1,0 +1,350 @@
+{
+  "final_test": {
+    "pass_avg_pct": 70,
+    "min_skill_pct": 40,
+    "reading": {
+      "duration_minutes": 50,
+      "instructions_student": "Read both texts carefully and answer all 12 questions (6 questions per text). Pay close attention to implicit arguments, authorial tone, rhetorical nuance, and specific textual evidence. You may not use a dictionary, phone, laptop, translation tool, or AI assistant. Write your open responses clearly in formal Academic British English.",
+      "passages": [
+        {
+          "id": "c1_ft_p1",
+          "title": "The Architecture of Quiet Expertise: Rethinking Craft in Automated Institutions",
+          "source_type": "Academic Review Essay",
+          "text": "Across European hospitals, maritime bridges, and precision-engineering workshops, institutional leaders routinely celebrate algorithmic automation as a clean liberation from repetitive drudgery. Senior administrators frequently equate institutional progress with the swift removal of routine human effort from daily workflows. Underlying this enthusiasm sits an alluring division of labour: software should shoulder predictable operational routines so that human specialists can reserve their judgement for rare strategic dilemmas. Yet longitudinal ethnographies of high-reliability workplaces expose a sobering paradox. Mature professional judgement rarely develops in sterile isolation from mundane practice; rather, it is cultivated through thousands of unglamorous sensory encounters—detecting the faint tremor of a worn turbine bearing, sensing the hesitant cadence in a patient's breathing, or questioning a subtly anomalous instrument reading long before any automated threshold triggers an alarm.\n\nWorkplace researchers refer to this uncodified perceptual sensibility as tacit calibration. Unlike formal rules archived in operating manuals, tacit calibration requires continual friction with ordinary variation. When automated triage and decision-support tools quietly absorb every routine transaction while escalating only extreme edge failures to human overseers, organisations inadvertently dismantle the apprenticeship ladder that once forged seasoned experts. Novice practitioners spend years supervising sleek dashboards whose underlying mechanics they seldom manipulate directly, yet are suddenly expected to intervene decisively during rare, high-consequence malfunctions. Cognitive ergonomists aptly term this structural vulnerability the irony of supervisory automation: the more effortlessly a system handles everyday normality, the less prepared its human custodians become when normality fractures.\n\nDiagnosing this erosion is neither an exercise in romantic nostalgia for paper clipboards nor a wholesale indictment of computation. Rigorously validated digital systems demonstrably curb fatigue-induced calculation errors, accelerate diagnostic imaging, and relieve skilled staff of tedious clerical transcription. The conceptual fallacy lies in framing automation as a binary substitution of human labour rather than a deliberate socio-technical redesign. When workflow designers integrate software alongside active human practice, digital tools amplify institutional reliability instead of quietly hollowing it out. Forward-thinking institutions—including several Scandinavian surgical centres and precision-machining guilds—actively counter skill atrophy by scheduling calibrated manual intervals. Rotating clinicians and technicians through periodic unassisted diagnostic drills, live equipment walk-throughs, and structured peer debriefings preserves peripheral awareness without forfeiting the genuine safety advantages of digital assistance.\n\nSafeguarding quiet expertise therefore presents a challenge of institutional governance as much as software architecture. As long as procurement committees judge new platforms solely by immediate headcount reduction or unit throughput velocity, the gradual hollowing out of collective craft remains invisible on short-term productivity ledgers until an unprecedented disruption exposes the vacuum. Retaining resilient capability demands funding mentorship time, protecting hands-on apprenticeship tiers, and auditing how software alters human learning curves before deployment. True organisational maturity consists in asking not merely which operations a machine can execute more rapidly today, but which indispensable human capacities an institution cannot afford to let wither over the coming decade.",
+          "questions": [
+            {
+              "id": "c1_ft_p1_q01",
+              "type": "mcq",
+              "prompt": "According to paragraph 1, why is the conventional division between 'predictable operational routines' and 'rare strategic dilemmas' flawed?",
+              "options": [
+                "A. Because automated alarms invariably fail before experienced specialists can audit anomalous instrument readings on the bridge.",
+                "B. Because mature professional judgement develops through ongoing mundane sensory practice rather than separately from it.",
+                "C. Because senior administrators refuse to automate repetitive operational routines inside hospitals and precision workshops.",
+                "D. Because maritime and medical specialists lack the formal operating manuals needed to navigate rare strategic dilemmas."
+              ],
+              "points": 1,
+              "answer": "B",
+              "explanation": "Paragraph 1 states: 'Mature professional judgement rarely develops in sterile isolation from mundane practice; rather, it is cultivated through thousands of unglamorous sensory encounters—detecting the faint tremor of a worn turbine bearing, sensing the hesitant cadence in a patient's breathing, or questioning a subtly anomalous instrument reading long before any automated threshold triggers an alarm.'"
+            },
+            {
+              "id": "c1_ft_p1_q02",
+              "type": "mcq",
+              "prompt": "What mechanism produces what cognitive ergonomists call 'the irony of supervisory automation' in paragraph 2?",
+              "options": [
+                "A. Operating manuals grow so densely codified that senior supervisors seldom manage to revise them between operational cycles.",
+                "B. Automated triage tools conceal edge failures from human overseers instead of escalating malfunctions during extreme incidents.",
+                "C. Seasoned experts intentionally restrict novices to dashboard monitoring so that mechanical details stay closely guarded.",
+                "D. Software absorbs routine cases so smoothly that novices lose the hands-on exposure needed during rare malfunctions."
+              ],
+              "points": 1,
+              "answer": "D",
+              "explanation": "Paragraph 2 explains that when automated tools absorb every routine transaction, 'Novice practitioners spend years supervising sleek dashboards whose underlying mechanics they seldom manipulate directly, yet are suddenly expected to intervene decisively during rare, high-consequence malfunctions... the more effortlessly a system handles everyday normality, the less prepared its human custodians become when normality fractures.'"
+            },
+            {
+              "id": "c1_ft_p1_q03",
+              "type": "true_false",
+              "prompt": "True or False: In paragraph 3, the author argues that high-reliability institutions should reject digital computational tools altogether and revert to paper-based manual procedures.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "False",
+              "explanation": "Paragraph 3 explicitly rejects this position: 'Diagnosing this erosion is neither an exercise in romantic nostalgia for paper clipboards nor a wholesale indictment of computation. Rigorously validated digital systems demonstrably curb fatigue-induced calculation errors, accelerate diagnostic imaging, and relieve skilled staff of tedious clerical transcription.'"
+            },
+            {
+              "id": "c1_ft_p1_q04",
+              "type": "short_answer",
+              "prompt": "According to paragraph 3, identify two concrete activities scheduled during 'calibrated manual intervals' by Scandinavian surgical centres and precision-machining guilds to counter skill atrophy.",
+              "points": 1,
+              "answer": "Any two of: periodic unassisted diagnostic drills; live equipment walk-throughs; structured peer debriefings.",
+              "explanation": "Paragraph 3 states: 'Rotating clinicians and technicians through periodic unassisted diagnostic drills, live equipment walk-throughs, and structured peer debriefings preserves peripheral awareness without forfeiting the genuine safety advantages of digital assistance.'"
+            },
+            {
+              "id": "c1_ft_p1_q05",
+              "type": "mcq",
+              "prompt": "What governance weakness does the author diagnose in procurement committees in paragraph 4?",
+              "options": [
+                "A. Judging platforms solely by headcount cuts or throughput speed hides the slow erosion of craft until disruption hits.",
+                "B. Funding hands-on apprenticeship tiers and mentorship time drains budgets needed to deploy reliable digital tools.",
+                "C. Auditing how new software alters human learning curves delays routine productivity reporting across departments.",
+                "D. Delegating procurement oversight to precision-machining guilds blocks hospitals from adopting diagnostic imaging."
+              ],
+              "points": 1,
+              "answer": "A",
+              "explanation": "Paragraph 4 observes: 'As long as procurement committees judge new platforms solely by immediate headcount reduction or unit throughput velocity, the gradual hollowing out of collective craft remains invisible on short-term productivity ledgers until an unprecedented disruption exposes the vacuum.'"
+            },
+            {
+              "id": "c1_ft_p1_q06",
+              "type": "short_answer",
+              "prompt": "In your own words (1–2 sentences), explain the contrast the author draws in the closing sentence between short-term automation thinking and true organisational maturity.",
+              "points": 1,
+              "answer": "Short-term thinking asks only which tasks machines can perform faster right now, whereas true organisational maturity asks which essential human capacities an institution must protect from eroding over the next decade.",
+              "explanation": "Paragraph 4 concludes: 'True organisational maturity consists in asking not merely which operations a machine can execute more rapidly today, but which indispensable human capacities an institution cannot afford to let wither over the coming decade.'"
+            }
+          ]
+        },
+        {
+          "id": "c1_ft_p2",
+          "title": "Beyond the Metric Mirage: Why Public Trust Resists Pure Quantification",
+          "source_type": "Broadsheet Editorial Commentary",
+          "text": "Whenever public confidence in state schools, municipal clinics, or regional rail networks falters, the administrative reflex across Europe has become strikingly predictable: commission another league table. Behind this managerial orthodoxy rests a seductive premise—that translating intricate civic services into crisp numerical scores renders complex institutions transparent and democratically answerable. In measured doses, comparative statistics undeniably expose chronic regional disparities and entrenched complacency that polite official reassurance once concealed. Public reporting therefore began as a genuinely emancipatory promise: equipping taxpayers, parents, and local journalists with verifiable facts rather than vague departmental assurances. Yet an unmistakable public fatigue is now gathering momentum. Paradoxically, the more exhaustively public institutions are ranked, audited, and colour-coded across glossy online portals, the less ordinary citizens appear to trust the reassuring numbers displayed on the dashboard.\n\nEconomists and organisational sociologists have long explained why relentless quantification quietly undermines its own authority. The moment a single proxy indicator—whether emergency-department clearance times, vocational examination pass velocity, or helpline resolution speed—becomes the decisive mechanism governing institutional funding or ministerial commendation, organisational energy pivots away from the underlying public mission towards flattering the score. Waiting lists are tidied through creative administrative reclassification; broad curricula narrow strictly to material suited to standardised marking grids; intricate human cases requiring patient deliberation become statistical liabilities quietly deflected to other agencies. Far from mirroring institutional reality neutrally, the headline metric systematically reshapes and distorts the very civic service it purported to evaluate.\n\nAdvocates of quantitative oversight reasonably warn that abandoning measurement altogether would merely invite a return to cosy self-policing and opaque institutional patronage. No serious commentator feels nostalgic for bygone administrative regimes where glaring regional inequalities or persistent clinical failings went entirely unrecorded for decades. The editorial dilemma, however, is hardly a stark choice between uncritical devotion to spreadsheets and unverified professional intuition. Rather, democratic accountability depends on recognising clearly what numerical indicators can—and cannot—legitimately accomplish. Properly deployed, public metrics function best as diagnostic smoke detectors: early warning signals prompting grounded inquiry, candid frontline dialogue, and contextual investigation, rather than automated verdicts pronounced remotely from distant ministerial offices.\n\nRebuilding durable civic trust therefore calls for pairing lean, genuinely intelligible data with visible institutional humility. Citizens seldom demand miraculous perfection from financially stretched hospitals, colleges, or transport authorities; what genuinely alienates them is the yawning gulf between polished annual summaries boasting ninety-nine per cent target compliance and their own lived encounters with hurried, impersonal treatment. No glossy bar chart can reassure a commuter stranded on an unstaffed platform or a family navigating an automated clinic queue. Public bodies earn enduring legitimacy not by engineering ever more intricate performance indices, but by acknowledging difficult resource trade-offs openly, welcoming independent qualitative inspection, and trusting experienced frontline practitioners to exercise reasoned judgement whenever messy human circumstances refuse to fit neatly inside an administrative box.",
+          "questions": [
+            {
+              "id": "c1_ft_p2_q01",
+              "type": "mcq",
+              "prompt": "What central paradox concerning public accountability does the editorialist highlight in paragraph 1?",
+              "options": [
+                "A. Citizens rarely consult glossy online portals because comparative statistics remain too dense for non-specialists to interpret.",
+                "B. Comparative league tables consistently fail to uncover regional disparities or entrenched departmental complacency anywhere.",
+                "C. Expanding rankings, audits, and colour-coded dashboards coincides with declining rather than growing public trust.",
+                "D. State schools and regional rail operators have halted official reporting despite rising civic confidence in metrics."
+              ],
+              "points": 1,
+              "answer": "C",
+              "explanation": "Paragraph 1 observes: 'Paradoxically, the more exhaustively public institutions are ranked, audited, and colour-coded across glossy online portals, the less ordinary citizens appear to trust the reassuring numbers displayed on the dashboard.'"
+            },
+            {
+              "id": "c1_ft_p2_q02",
+              "type": "mcq",
+              "prompt": "According to paragraph 2, what happens once a single proxy indicator determines institutional funding or ministerial praise?",
+              "options": [
+                "A. Economists and organisational sociologists urge ministries to abolish standardised marking grids across all vocational colleges.",
+                "B. Organisational energy shifts from the core civic mission towards flattering the score, distorting service delivery.",
+                "C. Frontline practitioners gain extra administrative time to handle intricate human cases with greater patience and care.",
+                "D. Headline proxy indicators begin mirroring complex ground-level service realities more accurately and neutrally."
+              ],
+              "points": 1,
+              "answer": "B",
+              "explanation": "Paragraph 2 states: 'organisational energy pivots away from the underlying public mission towards flattering the score... Far from mirroring institutional reality neutrally, the headline metric systematically reshapes and distorts the very civic service it purported to evaluate.'"
+            },
+            {
+              "id": "c1_ft_p2_q03",
+              "type": "true_false",
+              "prompt": "True or False: In paragraph 3, the editorialist concedes that discarding quantitative measurement altogether could let serious regional inequalities and clinical failings go unrecorded.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "True",
+              "explanation": "Paragraph 3 concedes directly: 'Advocates of quantitative oversight reasonably warn that abandoning measurement altogether would merely invite a return to cosy self-policing and opaque institutional patronage. No serious commentator feels nostalgic for bygone administrative regimes where glaring regional inequalities or persistent clinical failings went entirely unrecorded for decades.'"
+            },
+            {
+              "id": "c1_ft_p2_q04",
+              "type": "short_answer",
+              "prompt": "Cite two concrete examples from paragraph 2 showing how public institutions distort their services to flatter a headline metric.",
+              "points": 1,
+              "answer": "Any two of: tidying waiting lists through creative administrative reclassification; narrowing broad curricula to material suited to standardised marking grids; deflecting intricate human cases requiring patience to other agencies.",
+              "explanation": "Paragraph 2 lists: 'Waiting lists are tidied through creative administrative reclassification; broad curricula narrow strictly to material suited to standardised marking grids; intricate human cases requiring patient deliberation become statistical liabilities quietly deflected to other agencies.'"
+            },
+            {
+              "id": "c1_ft_p2_q05",
+              "type": "mcq",
+              "prompt": "According to paragraph 4, what primarily alienates citizens from stretched public services?",
+              "options": [
+                "A. Independent qualitative inspectors criticising experienced frontline practitioners inside annual ministerial assessments.",
+                "B. Public transport authorities and clinics acknowledging difficult funding trade-offs openly during budget reviews.",
+                "C. Citizens demanding flawless performance from financially stretched hospitals, colleges, and rail networks.",
+                "D. The gulf between glossy reports claiming near-total compliance and citizens' lived encounters with hurried, impersonal care."
+              ],
+              "points": 1,
+              "answer": "D",
+              "explanation": "Paragraph 4 states: 'Citizens seldom demand miraculous perfection from financially stretched hospitals, colleges, or transport authorities; what genuinely alienates them is the yawning gulf between polished annual summaries boasting ninety-nine per cent target compliance and their own lived encounters with hurried, impersonal treatment.'"
+            },
+            {
+              "id": "c1_ft_p2_q06",
+              "type": "short_answer",
+              "prompt": "Explain briefly in your own words why the author compares public metrics to 'diagnostic smoke detectors' in paragraph 3.",
+              "points": 1,
+              "answer": "Because numerical metrics should act as early warning signs that prompt human investigation, frontline dialogue, and contextual inquiry rather than serving as automatic final judgements imposed from afar.",
+              "explanation": "Paragraph 3 states: 'Properly deployed, public metrics function best as diagnostic smoke detectors: early warning signals prompting grounded inquiry, candid frontline dialogue, and contextual investigation, rather than automated verdicts pronounced remotely from distant ministerial offices.'"
+            }
+          ]
+        }
+      ]
+    },
+    "listening": {
+      "duration_minutes": 40,
+      "instructions_student": "You will hear two extended English recordings: an academic keynote lecture (Part 1, questions 1 to 5) and a three-speaker panel debate (Part 2, questions 6 to 10). Each recording will be played TWICE automatically. Read the relevant questions carefully before each recording starts and answer all 10 questions. No phones, dictionaries, translation tools, or AI assistants are permitted.",
+      "audio_track_ids": [
+        "c1_final_l1",
+        "c1_final_l2"
+      ],
+      "questions": [
+        {
+          "id": "c1_ft_l1_q01",
+          "type": "mcq",
+          "audio_track_id": "c1_final_l1",
+          "prompt": "What deliberately uncomfortable thesis does Professor Alistair Grant advance near the start of his keynote lecture?",
+          "options": [
+            "A. Beyond a definable threshold, relentless hyper-optimisation renders complex systems catastrophically brittle.",
+            "B. Running regional transmission infrastructure at ninety-eight per cent utilisation ensures permanent institutional resilience.",
+            "C. Public administrators across Europe show insufficient regard for trimming spare capacity and cutting annual capital charges.",
+            "D. Merging overlapping technical teams consistently prevents localised faults from cascading during severe winter weather."
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "Professor Alistair Grant states: 'Yet today I want to advance a deliberately uncomfortable thesis: beyond a definable threshold, relentless hyper-optimisation does not strengthen complex systems—it renders them catastrophically brittle.'"
+        },
+        {
+          "id": "c1_ft_l1_q02",
+          "type": "mcq",
+          "audio_track_id": "c1_final_l1",
+          "prompt": "In Professor Grant's second European illustration, what caused national hospital wards to face acute antibiotic shortages?",
+          "options": [
+            "A. A week-long winter cold snap coinciding with low wind output across regional electricity transmission grids.",
+            "B. Hospital procurement boards rejecting a modest five-cent dose reduction offered by domestic antibiotic suppliers.",
+            "C. A ten-day maritime shipping bottleneck disrupting single-plant generic antibiotic chains holding ultra-lean stock.",
+            "D. Regulatory inspectors closing regional backup depots to eliminate annual transformer and warehousing charges."
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "Professor Alistair Grant explains: 'European hospital procurement consolidated generic antibiotics onto single lowest-cost production plants holding ultra-lean inventories. When a maritime bottleneck delayed shipments by barely ten days, a five-cent saving per dose left national hospital wards facing acute clinical shortages.'"
+        },
+        {
+          "id": "c1_ft_l1_q03",
+          "type": "true_false",
+          "audio_track_id": "c1_final_l1",
+          "prompt": "True or False: Professor Grant argues that sprawling, loosely coordinated state organisations are naturally safer than lean systems because bureaucratic overhead provides built-in resilience.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "Professor Alistair Grant explicitly rejects this: 'I am emphatically not advocating bureaucratic bloat, unscrutinised public spending, or nostalgia for sluggish state monopolies. Undisciplined slack merely inflates overhead without buying safety—sprawling, poorly coordinated organisations can easily be both wasteful and fragile at once.'"
+        },
+        {
+          "id": "c1_ft_l1_q04",
+          "type": "mcq",
+          "audio_track_id": "c1_final_l1",
+          "prompt": "Why, according to Professor Grant, do quarterly accounting incentives encourage managers to cut maintenance crews or close regional backup depots?",
+          "options": [
+            "A. Because routine unannounced stress-testing indicates that regional backup depots rarely stop faults from cascading.",
+            "B. Because ecological systems theory classifies routine maintenance crews and spare depots as bureaucratic inefficiency.",
+            "C. Because cross-trained technical teams incur far higher annual capital charges than external emergency contractors.",
+            "D. Because savings appear on dashboards immediately, whereas deferred systemic risk stays off the balance sheet."
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "Professor Alistair Grant states: 'Financial dashboards visibly reward managers who cut maintenance crews or close regional backup depots today, because savings register immediately. Conversely, the deferred risk of systemic breakdown sits invisibly off the balance sheet—typically landing on a successor's desk five years later.'"
+        },
+        {
+          "id": "c1_ft_l1_q05",
+          "type": "fill_blank",
+          "audio_track_id": "c1_final_l1",
+          "prompt": "Complete the exact two-word term Professor Grant uses for deliberate, audited buffers placed precisely at high-consequence choke points: __________.",
+          "points": 1,
+          "answer": "purposeful slack",
+          "explanation": "Professor Alistair Grant states: 'Mature institutional design therefore demands not blanket surplus everywhere, but purposeful slack—deliberate, audited buffers placed precisely at high-consequence choke points.'"
+        },
+        {
+          "id": "c1_ft_l2_q01",
+          "type": "mcq",
+          "audio_track_id": "c1_final_l2",
+          "prompt": "Why does Professor Marcus Reid compare open-source software to a 'rescued puppy'?",
+          "options": [
+            "A. Because municipalities must finance steep proprietary acquisition licences before deploying shared public codebases.",
+            "B. Because open-source platforms automatically receive round-the-clock patching commitments from major enterprise vendors.",
+            "C. Because acquisition costs nothing upfront, yet lifelong maintenance drains under-staffed public budgets.",
+            "D. Because regional hospitals prefer retaining volunteer programmers rather than funding in-house engineering teams."
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "Prof. Marcus Reid says: 'open-source software is free only the way a rescued puppy is free—acquisition costs nothing, while lifelong upkeep can drain your budget. Most regional hospitals and mid-sized councils simply lack in-house engineering teams capable of maintaining complex open codebases.'"
+        },
+        {
+          "id": "c1_ft_l2_q02",
+          "type": "mcq",
+          "audio_track_id": "c1_final_l2",
+          "prompt": "When the Moderator raises cybersecurity, what specific vulnerability in open-source ecosystems does Professor Reid warn about?",
+          "options": [
+            "A. Public platforms rely on obscure volunteer-run libraries where flaws sit unpatched because everyone assumes others watch.",
+            "B. Flagship open-source projects routinely prohibit independent security researchers from auditing core open-source codebases.",
+            "C. Inter-municipal maintenance cooperatives conceal critical patching delays behind closed proprietary data formats.",
+            "D. Boutique systems integrators refuse European auditing grants intended to pay core open-source library maintainers."
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "Prof. Marcus Reid explains: 'public platforms rely on dozens of obscure supporting libraries maintained by two exhausted volunteers in their spare time. Unpatched flaws can sit undetected for months precisely because everyone assumes somebody else is watching.'"
+        },
+        {
+          "id": "c1_ft_l2_q03",
+          "type": "true_false",
+          "audio_track_id": "c1_final_l2",
+          "prompt": "True or False: Doctor Elena Vance concedes that forcing overnight migration across fragile legacy hospital or payroll systems would invite operational chaos.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "Dr Elena Vance concedes explicitly: 'I'll also concede that forcing overnight migration across fragile legacy hospital or payroll systems would invite operational chaos.'"
+        },
+        {
+          "id": "c1_ft_l2_q04",
+          "type": "mcq",
+          "audio_track_id": "c1_final_l2",
+          "prompt": "Which policy principles do BOTH Doctor Elena Vance and Professor Marcus Reid endorse as a pragmatic middle ground?",
+          "options": [
+            "A. Abolishing commercial software licences across municipalities while banning boutique systems integrators.",
+            "B. Mandating open standards, enforceable data portability, and funded independent audits in public contracts.",
+            "C. Letting commercial vendors keep closed data formats in exchange for lower annual licensing renewals.",
+            "D. Relying strictly on unpaid volunteer maintainers to inspect legacy hospital and payroll platforms."
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "Dr Elena Vance calls to 'require open data standards and auditable interfaces on all new public contracts immediately', and Prof. Marcus Reid agrees: 'On mandatory open standards, enforceable portability clauses, and funded independent audits, I'd sign that charter tomorrow.'"
+        },
+        {
+          "id": "c1_ft_l2_q05",
+          "type": "short_answer",
+          "audio_track_id": "c1_final_l2",
+          "prompt": "What candid concession does Professor Marcus Reid make regarding commercial software vendors during the second half of the debate?",
+          "points": 1,
+          "answer": "He concedes that many commercial vendors deliberately obstruct data portability and exaggerate switching risks to protect recurring revenue, while closed code merely conceals flaws.",
+          "explanation": "Prof. Marcus Reid concedes: 'Equally candidly, Elena, commercial vendors aren't blameless either: many deliberately obstruct data portability and exaggerate switching risks to protect recurring revenue, while closed code merely conceals flaws.'"
+        }
+      ]
+    },
+    "writing": {
+      "duration_minutes": 55,
+      "word_range": "280–350 words",
+      "ai_policy": "Written individually under direct examination supervision (on paper or in a locked assessment environment). No phones, internet access, dictionaries, spellcheckers, translation tools, or AI assistants are permitted.",
+      "prompt_title": "Mandatory Digital Disconnection Policies and Workplace Autonomy",
+      "scenario": "Several European countries have enacted or proposed statutory 'right to disconnect' legislation restricting employers from contacting staff via email or messaging platforms outside contracted working hours. While proponents argue that enforceable digital boundaries safeguard cognitive recovery and prevent chronic burnout, critics contend that uniform statutory bans undermine flexible scheduling, cross-border coordination, and professional autonomy—particularly for skilled technical and knowledge workers. Write a structured academic essay (280–350 words) evaluating whether European governments should legislate mandatory digital disconnection policies or leave after-hours communication norms to sector-level workplace agreements.",
+      "requirements": [
+        "Open with concise contextual framing and an incisive, properly qualified academic thesis taking a clear position on statutory legislation versus sector-level workplace agreements.",
+        "Develop at least two cohesive analytical body paragraphs supporting your thesis with grounded institutional, economic, or psychological reasoning rather than personal anecdote.",
+        "Integrate a fair, steel-man counterargument representing the opposing perspective and provide a principled rebuttal or balanced policy synthesis.",
+        "Demonstrate C1 academic syntax and cohesion using authoritative topic sentences, varied multi-category cohesive devices, precise shell-noun referencing, complex subordination, and calibrated epistemic hedging.",
+        "Conclude with a concise synthesis of wider implications for European working life within 280–350 words, maintaining formal Academic British English register, orthography, and punctuation throughout."
+      ],
+      "rubric_id": "rubric_c1_final_writing"
+    },
+    "speaking": {
+      "duration_minutes": 15,
+      "format": "Individual complex topic presentation (4–5 minutes) followed by nuanced critical debate and unprepared follow-up questioning (8–10 minutes)",
+      "preparation_minutes": 10,
+      "part1_pitch": {
+        "instructions": "Select ONE of the three European policy and ethics debate cards below. You have 10 minutes of supervised preparation to note a maximum of 15 single English keywords or brief structural cues on paper (no full sentences, scripts, phones, dictionaries, or AI tools). Deliver a structured, analytical 4–5 minute individual presentation framing the central tension, weighing competing stakeholder perspectives, and defending a nuanced conclusion. Your presentation is followed immediately by 8–10 minutes of unscripted critical debate and probing follow-up questioning with your assessor.",
+        "cards": [
+          "Card A — Algorithmic Triage in Public Healthcare & Vocational Selection: European hospitals, colleges, and major employers increasingly deploy predictive software to screen applicants, prioritise clinical appointments, or identify training needs. Evaluate whether the efficiency gains of automated screening justify its deployment in high-stakes public decisions, weighing equity, transparency, and human accountability, and propose clear institutional guardrails.",
+          "Card B — Compulsory Civic or Ecological Service for Young Adults in Europe: Policy-makers periodically propose a paid six-month civic or climate service period for young adults—contributing to eldercare, coastal resilience, or local community renewal—to reinforce social cohesion across regional and socio-economic divides. Assess whether mandatory civic service fosters durable democratic solidarity or unduly restricts personal liberty and early vocational progression, defending a reasoned policy stance.",
+          "Card C — Sovereign Green Industrial Policy vs. Open Global Supply Chains: To accelerate decarbonisation and curb strategic vulnerability, European governments increasingly subsidise domestic clean-energy manufacturing, battery facilities, and vocational green-skills hubs while introducing carbon border adjustments. Analyse the economic, environmental, and geopolitical trade-offs between strategic industrial protection and open international trade, and argue how Europe should strike a sustainable balance."
+        ]
+      },
+      "part2_questions": [
+        "You advanced a clear primary stance—yet what is the strongest objection a principled critic would raise against your recommendation, and how would you qualify your argument in response?",
+        "In weighing competing stakeholder interests, which specific group bears the greatest hidden cost under your preferred model, and what safeguard or compensation would make that trade-off fair?",
+        "Suppose your proposal were piloted in a mid-sized Dutch municipality or vocational college operating under tight budget constraints. What single practical bottleneck would be most likely to undermine implementation?",
+        "Proponents of uniform European legislation argue it prevents uneven standards across borders, whereas critics warn it overrides local professional discretion. Where exactly should binding rules end and contextual judgement begin on this issue?",
+        "Public debate on contested policy topics often polarises rapidly into simplistic slogans online. How can technical specialists and vocational professionals communicate complex trade-offs candidly without eroding public trust?",
+        "Looking ten years ahead, what specific measurable evidence or unintended consequence would persuade you to revise the conclusion you defended today?"
+      ],
+      "assessor_notes": "Conduct this summative C1 speaking examination individually in a quiet room (15 minutes total following 10 minutes of supervised preparation). Inspect the candidate's preparation sheet beforehand to confirm it contains at most 15 single English keywords or brief phrases and zero scripted sentences; phones, dictionaries, and digital devices are strictly prohibited. Allow the candidate to complete their 4–5 minute analytical presentation uninterrupted (giving a discreet visual cue at 4:30 if pacing runs long). In Part 2 (8–10 minutes), open with 1–2 unscripted challenges targeting specific claims, assumptions, or omissions from the candidate's own talk, then draw 3–4 questions from the confidential Part 2 debate list to test diplomatic concession, spontaneous rebuttal, lexical precision, and sustained C1 fluency under constructive critical pressure. Score immediately across all five 20-point criteria of rubric_c1_final_speaking (Distinction 20p / Pass 14p / Below C1 8p / Fail 0p; Pass threshold: average ≥ 70% across all four exam skills, with a strict minimum floor of ≥ 40% per individual skill).",
+      "rubric_id": "rubric_c1_final_speaking"
+    }
+  }
+}

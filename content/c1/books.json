@@ -1,0 +1,234 @@
+{
+  "reading_list": [
+    {
+      "title": "Sapiens",
+      "author": "Yuval Noah Harari",
+      "approx_pages": 450,
+      "genre": "Non-fiction / macro-history & anthropology",
+      "public_domain_eu": false,
+      "public_domain_global": false,
+      "availability_note": "Borrow from your college media centre or local public library (print, e-book, or unabridged audiobook), or purchase a personal edition from a bookshop."
+    },
+    {
+      "title": "Homo Deus",
+      "author": "Yuval Noah Harari",
+      "approx_pages": 450,
+      "genre": "Non-fiction / futurism, technology & ethics",
+      "public_domain_eu": false,
+      "public_domain_global": false,
+      "availability_note": "Borrow from your college media centre or local public library (print, e-book, or unabridged audiobook), or purchase a personal copy from a bookshop."
+    },
+    {
+      "title": "Thinking, Fast and Slow",
+      "author": "Daniel Kahneman",
+      "approx_pages": 500,
+      "genre": "Non-fiction / cognitive psychology & behavioural economics",
+      "public_domain_eu": false,
+      "public_domain_global": false,
+      "availability_note": "Borrow from your college media centre or local public library, or purchase a paperback or e-book copy from a bookshop."
+    },
+    {
+      "title": "Atomic Habits",
+      "author": "James Clear",
+      "approx_pages": 320,
+      "genre": "Non-fiction / behavioural science & applied psychology",
+      "public_domain_eu": false,
+      "public_domain_global": false,
+      "availability_note": "Borrow from your college media centre or local public library (widely available in print, e-book, and audiobook editions), or purchase a personal copy from a bookshop."
+    },
+    {
+      "title": "Frankenstein",
+      "author": "Mary Shelley",
+      "approx_pages": 280,
+      "genre": "Classic Gothic & philosophical science fiction",
+      "public_domain_eu": true,
+      "public_domain_global": true,
+      "availability_note": "Free, legal digital editions (EPUB, PDF, HTML) are available via Project Gutenberg and Standard Ebooks, alongside free unabridged audio recordings on LibriVox."
+    },
+    {
+      "title": "The Picture of Dorian Gray",
+      "author": "Oscar Wilde",
+      "approx_pages": 250,
+      "genre": "Classic philosophical & Gothic literary fiction",
+      "public_domain_eu": true,
+      "public_domain_global": true,
+      "availability_note": "Free, legal digital editions (EPUB, PDF, HTML) are available via Project Gutenberg and Standard Ebooks, alongside free unabridged audio recordings on LibriVox."
+    },
+    {
+      "title": "The Souls of Black Folk",
+      "author": "W.E.B. Du Bois",
+      "approx_pages": 260,
+      "genre": "Classic non-fiction / sociology, history & critical essays",
+      "public_domain_eu": true,
+      "public_domain_global": true,
+      "availability_note": "Free, legal digital editions (EPUB, PDF, HTML) are available via Project Gutenberg and Standard Ebooks, alongside free unabridged audio recordings on LibriVox."
+    },
+    {
+      "title": "Jane Eyre",
+      "author": "Charlotte Brontë",
+      "approx_pages": 480,
+      "genre": "Classic literary fiction / Victorian Bildungsroman",
+      "public_domain_eu": true,
+      "public_domain_global": true,
+      "availability_note": "Free, legal digital editions (EPUB, PDF, HTML) are available via Project Gutenberg and Standard Ebooks, alongside free unabridged audio recordings on LibriVox."
+    }
+  ],
+  "book_assignments": [
+    {
+      "id": "c1_book1",
+      "book_number": 1,
+      "title": "Book Assignment 1 — Analytical Report & Mandatory Oral Defence",
+      "assessment_type": "written_plus_oral_defence",
+      "pass_pct": 70,
+      "ai_policy": "Independent 1,000–1,400-word written analytical report authenticated by a mandatory 5-minute live oral defence conducted without AI tools, phones, laptops, or prepared scripts. Your written analytical report is ONLY valid after completing and passing the mandatory 5-minute live oral defence; failing or omitting the oral defence invalidates the written report regardless of the written score. Submitting AI-generated prose or unattributed summaries as your own work constitutes academic fraud.",
+      "requires_oral_defence": true,
+      "student_instructions_md": "#### Selecting Your First C1 Work\n\nFor **Book Assignment 1**, choose one complete, unabridged English-language work of non-fiction or literary fiction from the recommended C1 Reading List above—or propose an equivalent C1 title (**minimum guideline: 250 pages**) and obtain your teacher's written approval before starting. You must read the entire original English text yourself rather than relying on abridged editions, online synopses, or screen adaptations.\n\n#### Writing the Analytical Report (1,000–1,400 Words)\n\nRather than submitting a chronological plot or chapter summary, produce a rigorous, thesis-driven **written analytical report of 1,000–1,400 words** (excluding title page and references) written in formal Academic British English. Structure your report around four purposeful sections:\n\n1. **Contextual Framing & Critical Thesis (~150–200 words):** Identify the work, author, publication context, and genre concisely, then advance a focused, arguable thesis evaluating the book's central intellectual claim, literary architecture, or ideological stance.\n2. **Thematic & Authorial Analysis (~450–600 words):** Examine how the author builds meaning across the entire work—analysing argument design, empirical methodology, and rhetorical framing (for non-fiction) or narrative focalisation, structural pacing, motif, and characterisation (for fiction). Integrate **at least four accurately cited short quotations** drawn from both halves of the book (including chapter or page references), unpacking how each quotation substantiates your interpretive argument.\n3. **Critical Limitations & Counter-Perspectives (~250–350 words):** Adopt analytical distance by identifying significant blind spots, unstated assumptions, ethical tensions, or methodological weaknesses in the text, weighing how an informed sceptic would challenge the author's premises.\n4. **Synthesis & Contemporary Relevance (~150–250 words):** Synthesise your critical verdict and evaluate what enduring insight—or cautionary lesson—the work offers to contemporary European society or your professional domain, followed by a brief citation of the edition read.\n\n#### Mandatory 5-Minute Live Oral Defence (Validity Gate)\n\nSubmitting the written report alone **cannot** earn a passing mark. Following submission, you will complete a **mandatory 5-minute one-to-one live oral defence** in English with your assessor:\n\n- **Zero external aids:** Phones, laptops, digital summaries, AI tools, and prepared spoken scripts are strictly prohibited during the defence.\n- **Authentication & critical challenge:** Your assessor will ask unannounced probing questions verifying your unaided reading across the full book (including late chapters, secondary figures, or specific quotations from your own submitted report) and challenging your analytical thesis spontaneously.\n- **Strict validity rule:** Your written analytical report is **only valid once you have completed and passed the mandatory 5-minute live oral defence**. Failing to demonstrate authentic independent mastery during the defence invalidates the written report regardless of the written marks awarded.\n\n#### Assessment Criteria (Pass ≥ 70/100)\n\nYour overall result out of 100 points is awarded using the official C1 Book Assignment 1 rubric in your Assessment Booklet across five equal 20-point criteria (minimum passing total: **70 points**, subject to passing the oral defence validity gate):\n\n- **Written Section — 60 points (Pass threshold: 42/60):**\n  - *Critical Thesis, Thematic Depth & Authorial Analysis (20 pts)*\n  - *Textual Evidence, Quotation Integration & Independent Interpretation (20 pts)*\n  - *Academic Structure, Cohesive Prose & British English Accuracy (20 pts)*\n- **Mandatory Oral Defence Section — 40 points (Pass threshold: 28/40; strict validity gate):**\n  - *Oral Verification of Independent Reading & Textual Recall (20 pts)*\n  - *Spontaneous Analytical Defence & C1 Spoken Command (20 pts)*",
+      "teacher_guide_md": "#### Administration Protocol & Authenticity Safeguards — Book Assignment 1\n\n1. **Pre-approval of C1 title:** Verify before reading commences that the chosen book is an unabridged English work at C1 complexity (guideline ≥ 250 pages of serious non-fiction or literary fiction). Record the edition details so page/chapter citations can be spot-checked.\n2. **Preventing recycled essays across attempts (1–4):** Anchor the 1,000–1,400-word written analytical report to **3 or 4 core prompts** selected from the universal analytical bank (`c1_bk1_uq01`–`c1_bk1_uq04`). For resits, require either a fresh analytical angle or an approved second C1 title so no draft can simply be patched.\n3. **Enforcing the mandatory 5-minute live oral defence (strict validity gate):** Conduct a one-to-one live defence in English within one week of report submission. Permit no phones, laptops, AI tools, or spoken scripts (only the assessor holds the submitted report for spot-checking). Administer **at least 2–3 unannounced probing questions** from `c1_bk1_uq05`–`c1_bk1_uq08`, always including one direct verification check on a specific quotation, chapter reference, or conceptual claim taken verbatim from the student's own submitted text.\n4. **Validity gate & fraud escalation:** Under `rubric_c1_book1`, the written analytical report is strictly **invalid** unless the candidate completes and passes the mandatory 5-minute oral defence (minimum **14/20** on each defence criterion, i.e., **28/40**). Even if the written section scores 60/60, a candidate who scores *Below C1* (8/20) or *Fail* (0/20) on oral verification cannot pass the assignment. Where answers contradict the written text or expose uncomprehended vocabulary/citations, document the discrepancy immediately and follow institutional examination-board fraud procedures.\n\n#### Grading & Calibration (`rubric_c1_book1` — 100 pts, Pass ≥ 70 pts)\n\nPoints listed alongside the universal bank (`15 pts` per written prompt; `10 pts` per defence probe) act as diagnostic weighting guides during marking. The official portfolio grade (0–100, pass ≥ 70) is always recorded via the five 20-point criteria of `rubric_c1_book1` (*Distinction* 20 / *Pass* 14 / *Below C1* 8 / *Fail* 0; 5 × 14 = 70):\n\n- **Written criteria (3 × 20 = 60 pts):** Penalise plot or chapter retelling heavily under Criterion 1; reward integrated textual evidence from both halves of the work under Criterion 2; verify formal Academic British English cohesion, syntax, and orthography under Criterion 3.\n- **Defence criteria (2 × 20 = 40 pts):** Criterion 4 authenticates unaided reading and personal authorship; Criterion 5 evaluates spontaneous analytical reformulation and C1 spoken command under unannounced questioning.",
+      "universal_questions": [
+        {
+          "id": "c1_bk1_uq01",
+          "prompt": "Identify the central thesis, intellectual problem, or thematic tension driving the work as a whole. Analyse how the book's overarching structure—its sequence of arguments, case studies, or narrative stages—reinforces or complicates that core idea.",
+          "focus": "Thesis & Structural Architecture",
+          "is_unprepared_probing": false,
+          "points": 15,
+          "assessor_guidance": "Verify that the report advances a genuinely arguable analytical thesis rather than summarising chapters chronologically, explaining precisely how structural sequencing shapes reader interpretation."
+        },
+        {
+          "id": "c1_bk1_uq02",
+          "prompt": "Evaluate the author's dominant rhetorical or literary strategy—such as evidence selection, framing metaphors, and tone (in non-fiction) or narrative focalisation, symbolism, and unreliable perspective (in fiction). How do these craft choices guide the reader's judgement?",
+          "focus": "Authorial Strategy & Rhetorical Craft",
+          "is_unprepared_probing": false,
+          "points": 15,
+          "assessor_guidance": "Look for disciplined C1 analysis of how the text persuades or positions its audience, anchored in specific stylistic or methodological details rather than vague praise."
+        },
+        {
+          "id": "c1_bk1_uq03",
+          "prompt": "Examine one major blind spot, methodological limitation, or unresolved ideological tension in the book. Present the strongest counter-perspective an informed critic might raise and assess how convincingly the text withstands that critique.",
+          "focus": "Critical Limitations & Counter-Perspective",
+          "is_unprepared_probing": false,
+          "points": 15,
+          "assessor_guidance": "Reward genuine critical distance and fair steel-man counterargument; superficial remarks such as 'some chapters felt long' do not meet C1 analytical depth."
+        },
+        {
+          "id": "c1_bk1_uq04",
+          "prompt": "Select two pivotal short quotations or episodes—one from the first half and one from the second half of the work—and unpack their exact contextual significance. Explain what enduring implication they hold for contemporary European society or professional practice.",
+          "focus": "Close Textual Evidence & Contemporary Synthesis",
+          "is_unprepared_probing": false,
+          "points": 15,
+          "assessor_guidance": "Confirm accurate chapter/page citations spanning both halves of the book, seamless quotation integration into academic prose, and substantiated contemporary synthesis."
+        },
+        {
+          "id": "c1_bk1_uq05",
+          "prompt": "Without consulting notes, recall one specific episode, empirical case study, or secondary figure from the final third of the book that you did not centre your introduction around. What exact role does it play in the author's closing argument or resolution?",
+          "focus": "Oral Defence: Late-Book Verification",
+          "is_unprepared_probing": true,
+          "points": 10,
+          "assessor_guidance": "Mandatory authentication probe targeting late-book comprehension beyond online summaries. Authentic readers recall concrete particulars and explain their function calmly."
+        },
+        {
+          "id": "c1_bk1_uq06",
+          "prompt": "In your written report you cited a specific quotation and used a distinct analytical term to interpret it. Reconstruct what happens immediately before and after that passage in the book, and explain in fresh spoken English why you chose that exact interpretation.",
+          "focus": "Oral Defence: Authorship & Citation Check",
+          "is_unprepared_probing": true,
+          "points": 10,
+          "assessor_guidance": "Select one quotation and one sophisticated analytical phrase directly from the candidate's submitted report. Inability to unpack own phrasing or passage context signals non-authorship."
+        },
+        {
+          "id": "c1_bk1_uq07",
+          "prompt": "Suppose a sceptical reviewer argued the exact opposite of your main thesis—claiming the author's conclusion is misleading or morally flawed. Concede whatever merit exists in that objection, then mount a concise spontaneous rebuttal using evidence from the text.",
+          "focus": "Oral Defence: Spontaneous Counter-Interpretation",
+          "is_unprepared_probing": true,
+          "points": 10,
+          "assessor_guidance": "Tests spontaneous C1 argumentation and register control under critical pressure; candidates relying on memorised report sentences struggle to pivot diplomatically."
+        },
+        {
+          "id": "c1_bk1_uq08",
+          "prompt": "If you had to cut one entire section, subplot, or argument from the book without destroying its core purpose—or defend why no major part can be removed—which specific passage would you choose, and what trade-off would follow?",
+          "focus": "Oral Defence: Structural Evaluation",
+          "is_unprepared_probing": true,
+          "points": 10,
+          "assessor_guidance": "High-value AI-resistant probe requiring holistic command of the entire book's architecture and spontaneous evaluative reasoning in fluent C1 English."
+        }
+      ],
+      "rubric_id": "rubric_c1_book1"
+    },
+    {
+      "id": "c1_book2",
+      "book_number": 2,
+      "title": "Book Assignment 2 — Live Critical Presentation & Unprepared Q&A",
+      "assessment_type": "speaking_rubric",
+      "pass_pct": 70,
+      "ai_policy": "Live 8–10 minute unscripted critical presentation supported by minimalist visual slides (maximum 8 words per slide; strictly no verbatim notes or script-reading), followed immediately by a mandatory 5-minute unprepared critical Q&A in English without phones, notes, or AI tools.",
+      "requires_oral_defence": false,
+      "student_instructions_md": "#### Selecting Your Second C1 Work\n\nFor **Book Assignment 2**, select a **second** complete, unabridged English-language work (different from your first book) from the recommended C1 Reading List—or seek teacher approval for another substantial C1 non-fiction or literary work (**minimum guideline: 250 pages**). Where possible, choose a genre that contrasts with your first book (for instance, pairing analytical non-fiction with classic literary fiction) to broaden your C1 reading repertoire.\n\n#### Preparing Your Live Critical Presentation (8–10 Minutes)\n\nDeliver a structured, intellectually rigorous **8–10 minute live presentation** in formal Academic British English. Your talk must operate as a **critical appraisal**, not a retelling of events or chapter headings:\n\n1. **Opening Hook & Critical Framing (~1.5 minutes):** Introduce the work and author briefly, then establish an incisive central question or evaluative thesis guiding your presentation.\n2. **Analysis of Craft, Themes & Evidence (~4.5 minutes):** Examine two or three core themes, arguments, or literary techniques across the full span of the book, grounding every point in concrete scenes, case studies, or short verbatim moments from both halves of the text.\n3. **Balanced Critique & Blind Spots (~2 minutes):** Weigh the work's chief intellectual or artistic achievements against one substantive limitation, bias, or unresolved tension.\n4. **Contemporary Relevance & Closing Verdict (~1–2 minutes):** Connect the book's insights to contemporary European society, ethics, or your vocational field, concluding with a memorable, qualified judgement.\n\n#### Visual Discipline & Unscripted Delivery Rules\n\n- **Minimalist slides only:** Use clean, uncluttered visual slides featuring purposeful imagery, diagrams, or brief quotations (**maximum 8 words of body text per slide**). Dense bullet lists or paragraphs projected on screen are strictly forbidden.\n- **No script-reading:** Deliver your presentation genuinely unscripted without reading from printed manuscripts, presenter-view notes, or phones. You may hold at most **one small A6 index card bearing up to 15 single English keywords** (no full sentences), inspected by your assessor beforehand.\n- **Pacing & presence:** Practise aloud in advance to land confidently within the **8–10 minute window**, using deliberate pauses, crisp verbal signposting, and sustained eye contact.\n\n#### Mandatory 5-Minute Unprepared Critical Q&A\n\nImmediately after your closing remark, engage in a **5-minute live critical Q&A** with your assessor (and peers, if conducted in a seminar setting). Questions are unannounced and probe specific episodes beyond your slides, alternative interpretations, comparative links with your first C1 book, and practical applications—requiring calm, nuanced, spontaneous C1 responses.\n\n#### Assessment Criteria (Pass ≥ 70/100)\n\nYour live performance is assessed out of 100 points using the official C1 Book Assignment 2 rubric in your Assessment Booklet across five equal 20-point criteria (Pass threshold: **≥ 70 points**):\n\n- **Critical Evaluation, Intellectual Framing & Textual Mastery (20 pts)**\n- **Presentation Structure, Signposting & Audience Engagement (20 pts)**\n- **Spontaneous Critical Discussion & Probing Responses (20 pts)**\n- **C1 Lexical Precision, Academic Register & Grammatical Control (20 pts)**\n- **Fluency, Prosody & Intelligibility (20 pts)**",
+      "teacher_guide_md": "#### Administration Protocol — Live Critical Book Presentation & Unprepared Q&A\n\n1. **Pre-approval & diversity check:** Confirm the candidate has selected a second distinct unabridged C1 work (guideline ≥ 250 pages). Encourage contrasting genres across Book 1 and Book 2 (e.g., macro-history/psychology paired with philosophical fiction).\n2. **Pre-presentation slide & cue-card inspection:** Inspect slides and any A6 cue card before the timer begins. Slides must remain strictly minimalist (≤ 8 body words per slide; no wall-of-text bullet scripts); presenter-view notes, manuscripts, and phones are prohibited; an optional A6 card may contain at most 15 single keywords. Stop any candidate reading verbatim from a script and instruct them to continue unscripted.\n3. **Live delivery (8–10 min) & mandatory unprepared Q&A (5 min):** Allow the candidate to complete the 8–10 minute critical presentation uninterrupted (giving a discreet visual cue at 9:30). Immediately follow with a **5-minute unscripted critical Q&A** using **at least 3 unannounced probes** drawn from `c1_bk2_uq05`–`c1_bk2_uq08` (supplemented by `c1_bk2_uq01`–`c1_bk2_uq04` if core analytical dimensions were omitted during the talk) plus direct follow-up challenges targeting claims made live.\n4. **Authenticity & depth safeguard:** If the talk remains predominantly chronological plot or chapter summary, steer the Q&A directly towards late-book details, uncited secondary figures, and sceptical counter-interpretations. Candidates unable to move beyond prepared talking points or verify specific second-half details may score at most *Below C1* (8/20) on Criteria 1 and 3.\n\n#### Grading & Calibration (`rubric_c1_book2` — 100 pts, Pass ≥ 70 pts)\n\nDiagnostic question points (`5 pts` per bank item) assist tracking during the seminar; the official mark (0–100, pass ≥ 70) is scored exclusively on the five 20-point criteria of `rubric_c1_book2` (*Distinction* 20 / *Pass* 14 / *Below C1* 8 / *Fail* 0; 5 × 14 = 70):\n\n- **Criteria 1 & 2 (40 pts):** Distinguish genuine critical framing and uncluttered signposted delivery from textbook summary or slide-dependent recitation.\n- **Criterion 3 (20 pts):** Reward poised listening, diplomatic concession, fresh textual evidence recalled on the spot, and intellectual agility during the 5-minute Q&A.\n- **Criteria 4 & 5 (40 pts):** Evaluate sustained C1 analytical lexis, idiomatic collocations, complex spoken syntax, natural tempo, and clear articulation.",
+      "universal_questions": [
+        {
+          "id": "c1_bk2_uq01",
+          "prompt": "Distil the central intellectual problem or literary conflict of this book in sixty seconds without lapsing into chronological plot summary, and explain why that premise warrants critical attention today.",
+          "focus": "Intellectual Premise & Critical Framing",
+          "is_unprepared_probing": false,
+          "points": 5,
+          "assessor_guidance": "Evaluates whether the candidate can frame an analytical thesis immediately rather than narrating 'first X happens, then Y happens'."
+        },
+        {
+          "id": "c1_bk2_uq02",
+          "prompt": "Analyse how the author's structural choices, evidence selection, or narrative perspective shape the reader's sympathies and conclusions across the course of the work.",
+          "focus": "Authorial Craft & Persuasive Design",
+          "is_unprepared_probing": false,
+          "points": 5,
+          "assessor_guidance": "Look for concrete commentary on rhetorical architecture, framing metaphors, or focalisation backed by identifiable chapters or episodes."
+        },
+        {
+          "id": "c1_bk2_uq03",
+          "prompt": "Examine one pivotal turning point, chapter, or empirical case study from the book and demonstrate why removing or altering it would fundamentally change the work's meaning.",
+          "focus": "Pivotal Episode & Structural Weight",
+          "is_unprepared_probing": false,
+          "points": 5,
+          "assessor_guidance": "Verifies close reading and analytical reasoning about cause, consequence, and thematic cohesion across the whole text."
+        },
+        {
+          "id": "c1_bk2_uq04",
+          "prompt": "Offer a balanced critical verdict: weigh one compelling intellectual or artistic achievement of the book against one substantial limitation, bias, or blind spot, connecting your assessment to contemporary society or your professional field.",
+          "focus": "Balanced Evaluation & Contemporary Relevance",
+          "is_unprepared_probing": false,
+          "points": 5,
+          "assessor_guidance": "Reward calibrated C1 evaluative language and substantiated trade-offs rather than generic B2 adjectives such as 'interesting' or 'important'."
+        },
+        {
+          "id": "c1_bk2_uq05",
+          "prompt": "Tell me about a secondary character, minor counter-example, or complication in the final chapters that did not appear on your slides. How does that detail qualify or complicate your main presentation thesis?",
+          "focus": "Unprepared Q&A: Late-Book Verification",
+          "is_unprepared_probing": true,
+          "points": 5,
+          "assessor_guidance": "Crucial unprepared authentication check: confirms genuine reading of the entire work and ability to integrate fresh textual detail spontaneously."
+        },
+        {
+          "id": "c1_bk2_uq06",
+          "prompt": "A sharp critic might argue that the author oversimplifies complex realities—or manipulates the reader emotionally—to land an appealing conclusion. How far would you concede that objection, and how would you defend the book against it?",
+          "focus": "Unprepared Q&A: Sceptical Rebuttal",
+          "is_unprepared_probing": true,
+          "points": 5,
+          "assessor_guidance": "Tests diplomatic C1 concession, nuanced counter-reasoning, and composure under unscripted intellectual challenge."
+        },
+        {
+          "id": "c1_bk2_uq07",
+          "prompt": "Compare the book you presented today with the work you analysed for Book Assignment 1. Where do the two authors converge or clash in their view of human behaviour, ethics, or institutional power?",
+          "focus": "Unprepared Q&A: Cross-Textual Synthesis",
+          "is_unprepared_probing": true,
+          "points": 5,
+          "assessor_guidance": "High-order spontaneous synthesis impossible to script via isolated summaries; rewards comparative academic lexis and genuine memory of both works."
+        },
+        {
+          "id": "c1_bk2_uq08",
+          "prompt": "Imagine advising a sceptical colleague or policy-maker who has no time to read this book. Which single contested insight would you recommend they act on—and what caveat would you attach so they do not misapply it?",
+          "focus": "Unprepared Q&A: Audience Adaptation & Caveat",
+          "is_unprepared_probing": true,
+          "points": 5,
+          "assessor_guidance": "Assesses C1 pragmatic flexibility, epistemic hedging, and capacity to translate complex reading into responsible real-world judgement."
+        }
+      ],
+      "rubric_id": "rubric_c1_book2"
+    }
+  ]
+}

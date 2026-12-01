@@ -1,0 +1,73 @@
+{
+  "schema_version": "2.0.0",
+  "level_id": "c1",
+  "cefr_code": "C1",
+  "name": "Perfectionist",
+  "title": "Level C1 — Perfectionist",
+  "progression_label": "C1 → C2",
+  "instruction_language_mode": "en_academic",
+  "instruction_language_note": "Full academic and professional British English immersion across all seminar sessions, independent studio workshops, written coursework, assessments, and live oral defences.",
+  "lesson_structure": {
+    "total_minutes": 135,
+    "plenary_minutes": 50,
+    "independent_minutes": 85
+  },
+  "curriculum_overview": {
+    "intro_md": "### Vision & Positioning of Level C1 (*Perfectionist*)\n\nLevel **C1 — Perfectionist** bridges independent fluency (CEFR B2) and advanced academic and professional autonomy (CEFR C1), establishing a rigorous progression route towards **C2 (Proficiency)**. Authored as a 100% original, open-licensed curriculum (CC BY-SA 4.0) for ambitious senior vocational learners — including bilingual tracks, international programmes, and advanced level-4 cohorts — it equips students to analyse complex arguments, contribute persuasively to specialist debate, and succeed in international workplaces or higher professional education.\n\n### Seminar-Studio Structure (50/85 Model) & Immersion Standard\n\nEach **135-minute** session combines **50 minutes of plenary seminar instruction** (close reading, cohesive architecture, editorial rhetoric, stagecraft, and structured peer critique) with **85 minutes of independent studio time** dedicated to portfolio drafting and targeted tutor coaching. Academic and professional British English is maintained exclusively across every seminar, tutorial, peer review, and assessment.\n\n### Portfolio Architecture, Pass Threshold & Progression Rules\n\nThe Level C1 portfolio comprises **nine mandatory components**, each requiring at least **70%** (maximum **4 attempts** per test or assessment):\n\n- **Academic Writing I (Essay & Cohesive Devices):** Four seminars on thesis precision, five-category cohesive devices, clause syntax, shell nouns, and hedging, assessed via a four-task process portfolio and a supervised in-class academic essay (280–350 words).\n- **Academic Writing II (Opinion & Newspaper Article):** Four editorial workshops on broadsheet voice, headlines, leads, steel-man rebuttal, and concision, assessed via a supervised opinion or newspaper article (260–320 words).\n- **TEDxTalk Presentation (12 minutes):** Three rhetoric and stagecraft workshops culminating in a live unscripted 12-minute presentation (±30 seconds) and critical Q&A.\n- **Vocabulary Perfectionist:** Ten academic vocabulary units across Track A and Track B (150 items), verified through two supervised tests (both ≥ 70%).\n- **Collocations (B2 Foundation & C1 Deepening):** Two four-lesson modules targeting academic and workplace word partnerships, each concluded by a supervised test (both ≥ 70%).\n- **Grammar Perfectionist:** Four advanced grammar units (future nuance, conditional inversion, mixed conditionals, impersonal passives) concluded by one supervised test (≥ 70%).\n- **CEFR Skills Training C1:** Fourteen thematic units integrating demanding reading texts, original multi-voice listening recordings, analytical speaking, and structured writing, verified through three supervised subtests covering Units 1–4, Units 5–9, and Units 10–14 (each ≥ 70%).\n- **Book Assignment 1 & Book Assignment 2:** Two self-selected C1 non-fiction or literary works assessed via title-independent formats: a written analytical report validated by a mandatory 5-minute live oral defence (Book 1) and a live critical presentation with spontaneous questioning (Book 2).\n\n### Academic Integrity, AI-Proof Verification & Final Exam C1\n\nWhilst generative AI may support private self-study, every formal assessment verifies wholly unaided mastery under direct supervision without AI tools, translators, spellcheckers, or phones. Book Assignment 1's written analysis remains invalid unless the mandatory 5-minute live oral defence is completed and passed. After at least **10 weeks** on Level C1 and completion of all nine portfolio items, learners may sit the four-skill **Final Exam C1** (*Reading, Listening, Writing, and Speaking*). Progression towards C2 requires a **mean score of at least 70%** across all four skills, with a strict **40% floor** per skill (inclusive: ≥ 40%). The four-period schedule (**Modules A & B** through **Modules G & H**) sets a balanced annual pace, whilst high-performing students may accelerate after week 10.",
+    "cefr_can_do": {
+      "listening": "Can follow extended academic lectures, multi-speaker panel debates, and specialist professional briefings on complex or unfamiliar subjects, identifying implicit attitudes, subtle qualifications, and logical connections even when these are not explicitly signposted.",
+      "reading": "Can read demanding academic essays, broadsheet opinion articles, policy analyses, and full-length non-fiction or literary works independently, discerning nuanced rhetorical stance, structural irony, and underlying assumptions.",
+      "writing": "Can produce clear, tightly structured, and persuasively argued academic essays (280–350 words) and broadsheet opinion articles (260–320 words) on complex public issues, deploying varied cohesive devices, formal hedging, precise collocations, and consistent British English register.",
+      "speaking": "Can deliver an unscripted, logically signposted 12-minute public talk or critical book presentation on an abstract or specialised theme, integrating counter-perspectives, rhetorical emphasis, and controlled pacing to reach a resonant conclusion.",
+      "interaction": "Can participate fluently, spontaneously, and diplomatically in academic seminars, live oral book defences, and critical Q&A sessions, responding concisely to sceptical probing, qualifying positions with evidence, and sustaining composure under scrutiny."
+    },
+    "period_planning": [
+      {
+        "period": 1,
+        "modules_label": "Modules A & B",
+        "weeks": "Weeks 1–10",
+        "focus": "Complete Academic Writing I (four essay and cohesion workshops plus supervised final essay), Vocabulary Track A (Units 1–5 and Test 1), Collocations B2 Foundation (Lessons 1–4 and Test 1), launch Grammar Perfectionist (Units 1–2), and complete CEFR Skills Units 1–4 with Subtest 1.",
+        "portfolio_targets": [
+          "c1_academic_writing_1",
+          "c1_vocab",
+          "c1_collocations",
+          "c1_skills"
+        ]
+      },
+      {
+        "period": 2,
+        "modules_label": "Modules C & D",
+        "weeks": "Weeks 11–20",
+        "focus": "Complete Academic Writing II (four editorial journalism workshops plus supervised opinion or newspaper article), finish Grammar Perfectionist (Units 3–4 and comprehensive grammar test), complete Book Assignment 1 (written analytical report plus mandatory 5-minute live oral defence), and advance through CEFR Skills Units 5–7.",
+        "portfolio_targets": [
+          "c1_academic_writing_2",
+          "c1_grammar",
+          "c1_book1",
+          "c1_skills"
+        ]
+      },
+      {
+        "period": 3,
+        "modules_label": "Modules E & F",
+        "weeks": "Weeks 21–30",
+        "focus": "Develop, rehearse, and deliver the live unscripted 12-minute TEDxTalk Presentation with critical Q&A, complete Vocabulary Track B (Units 6–10 and Test 2) and Collocations C1 Deepening (Lessons 1–4 and Test 2), and complete CEFR Skills Units 8–10 including Subtest 2 (Units 5–9).",
+        "portfolio_targets": [
+          "c1_tedxtalk",
+          "c1_vocab",
+          "c1_collocations",
+          "c1_skills"
+        ]
+      },
+      {
+        "period": 4,
+        "modules_label": "Modules G & H",
+        "weeks": "Weeks 31–40",
+        "focus": "Complete CEFR Skills Units 11–14 and Subtest 3 (Units 10–14), deliver Book Assignment 2 (live critical presentation and probing Q&A), resolve any outstanding resits, and sit the four-skill Final Exam C1 for progression towards C2.",
+        "portfolio_targets": [
+          "c1_skills",
+          "c1_book2"
+        ]
+      }
+    ]
+  }
+}

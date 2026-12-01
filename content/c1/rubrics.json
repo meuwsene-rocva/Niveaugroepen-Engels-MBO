@@ -1,0 +1,1005 @@
+{
+  "rubrics": [
+    {
+      "id": "rubric_c1_academic_writing_1",
+      "title": "Assessment Rubric — Academic Writing I (Supervised Academic Essay)",
+      "linked_item_id": "c1_academic_writing_1",
+      "total_points": 100,
+      "criteria": [
+        {
+          "name": "Argumentation, Thesis Precision & Task Fulfilment",
+          "section": "general",
+          "max_points": 25,
+          "bands": [
+            {
+              "points": 25,
+              "label": "Distinction (C1+/C2)",
+              "description": "Advances an incisive, properly qualified academic thesis within 280–350 words; develops every aspect of the prompt systematically, integrating nuanced evidence and a substantive counterargument with clear analytical synthesis."
+            },
+            {
+              "points": 18,
+              "label": "Pass (C1)",
+              "description": "Presents a clear, defensible thesis and addresses all prompt requirements coherently within or very close to 280–350 words; includes relevant supporting reasons and acknowledges an opposing viewpoint, though analysis in one paragraph may remain slightly uneven."
+            },
+            {
+              "points": 10,
+              "label": "Below C1 (B2)",
+              "description": "Thesis remains descriptive or overly general, one dimension of the prompt or counterargument is underdeveloped, or word count deviates substantially (below 250 or above 390 words), restricting depth of argument."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Fails to address the prompt, lacks a recognisable thesis or structured argument, or submits an unassessable fragment."
+            }
+          ]
+        },
+        {
+          "name": "Cohesion, Cohesive Devices & Paragraph Architecture",
+          "section": "general",
+          "max_points": 25,
+          "bands": [
+            {
+              "points": 25,
+              "label": "Distinction",
+              "description": "Each paragraph maintains strict thematic unity with an authoritative topic sentence; deploys cohesive devices from multiple semantic categories naturally alongside precise shell-noun referencing ('this disparity', 'such constraints') without mechanical repetition."
+            },
+            {
+              "points": 18,
+              "label": "Pass",
+              "description": "Clear essay architecture (introduction, unified body paragraphs, synthesis conclusion) with varied cohesive devices across categories and largely accurate reference chains; occasional slightly formulaic sentence-initial transitions."
+            },
+            {
+              "points": 10,
+              "label": "Below C1",
+              "description": "Paragraphing is loose or repetitive, relies heavily on basic B2 linkers ('and', 'but', 'also', 'firstly'), misuses a cohesive device's semantic function, or leaves ambiguous pronoun references ('this' without a noun)."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Lacks functional paragraph organisation or logical cohesion, preventing the reader from following the progression of ideas."
+            }
+          ]
+        },
+        {
+          "name": "Grammatical Range, Complex Syntax & Accuracy",
+          "section": "general",
+          "max_points": 20,
+          "bands": [
+            {
+              "points": 20,
+              "label": "Distinction",
+              "description": "Demonstrates assured control of complex C1 syntax — including subordinate clauses, prepositional linkers ('despite', 'owing to'), participial constructions, and impersonal structures — with virtually error-free accuracy and zero comma splices."
+            },
+            {
+              "points": 14,
+              "label": "Pass",
+              "description": "Uses a varied range of complex clauses and prepositional linkers accurately; isolated non-impeding slips in subordination, article use, or clause punctuation do not undermine formal academic clarity."
+            },
+            {
+              "points": 8,
+              "label": "Below C1",
+              "description": "Frequent syntactic errors in prepositional vs clausal linkers (e.g. 'despite' + finite clause), recurring comma splices with conjunctive adverbs ('however', 'therefore'), or reliance on simple repetitive clause patterns."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Pervasive grammatical breakdown obscures core propositions throughout the essay."
+            }
+          ]
+        },
+        {
+          "name": "Academic Lexis, Collocations & Register Control",
+          "section": "general",
+          "max_points": 15,
+          "bands": [
+            {
+              "points": 15,
+              "label": "Distinction",
+              "description": "Sustains an authoritative, objective academic register through precise C1 vocabulary, natural collocations, purposeful nominalisation, and calibrated epistemic hedging, with zero informal drift or literal L1 transfers."
+            },
+            {
+              "points": 10,
+              "label": "Pass",
+              "description": "Maintains appropriate academic register with solid C1 vocabulary, credible hedging, and generally idiomatic collocations; minor lapses in word choice or occasional slight overstatement do not disrupt tone."
+            },
+            {
+              "points": 5,
+              "label": "Below C1",
+              "description": "Relies on general B2 vocabulary, sweeping unhedged claims, contractions or conversational phrasing, or noticeable Dutch-to-English literalisms."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Vocabulary and register are wholly unsuited to academic prose, hindering comprehension."
+            }
+          ]
+        },
+        {
+          "name": "Mechanics, Orthography & British English Conventions",
+          "section": "general",
+          "max_points": 15,
+          "bands": [
+            {
+              "points": 15,
+              "label": "Distinction",
+              "description": "Virtually flawless orthography, consistent British English spelling conventions ('organisation', 'analyse', 'programme'), and meticulous punctuation around conjunctive adverbs, parentheticals, and subordinate clauses."
+            },
+            {
+              "points": 10,
+              "label": "Pass",
+              "description": "Predominantly accurate spelling and punctuation with consistent British English conventions; a few minor mechanical slips that do not distract an academic reader."
+            },
+            {
+              "points": 5,
+              "label": "Below C1",
+              "description": "Noticeable spelling inaccuracies in academic terms, inconsistent UK/US spelling, or frequent punctuation errors affecting sentence boundaries."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Severe orthographical and punctuation errors make substantial portions of the essay illegible or unintelligible."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rubric_c1_academic_writing_2",
+      "title": "Assessment Rubric — Academic Writing II (Supervised Opinion & Newspaper Article)",
+      "linked_item_id": "c1_academic_writing_2",
+      "total_points": 100,
+      "criteria": [
+        {
+          "name": "Editorial Angle, Stance & Task Fulfilment",
+          "section": "general",
+          "max_points": 25,
+          "bands": [
+            {
+              "points": 25,
+              "label": "Distinction (C1+/C2)",
+              "description": "Selects a sharp, topical broadsheet angle within 260–320 words; sustains an unmistakable, intellectually credible editorial stance anchored in concrete public-interest reasoning and fully fulfils every dimension of the brief."
+            },
+            {
+              "points": 18,
+              "label": "Pass (C1)",
+              "description": "Establishes a clear editorial stance and viable angle addressing the brief within or very close to 260–320 words; supporting arguments are relevant and engaging, though one example or implication could be sharper."
+            },
+            {
+              "points": 10,
+              "label": "Below C1 (B2)",
+              "description": "Reads like a generic school essay rather than a focused newspaper column, adopts an overly broad or shifting stance, or falls well outside the 260–320 word target (below 230 or above 360 words)."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Off-topic, lacks an identifiable editorial viewpoint, or fails to produce an assessable article."
+            }
+          ]
+        },
+        {
+          "name": "Headline Craft, Lead, Nut Graf & Article Architecture",
+          "section": "general",
+          "max_points": 25,
+          "bands": [
+            {
+              "points": 25,
+              "label": "Distinction",
+              "description": "Opens with a crisp, informative broadsheet headline and a compelling lead that pivots seamlessly into a focused nut graf; body paragraphs flow with journalistic pace towards a resonant closing kicker."
+            },
+            {
+              "points": 18,
+              "label": "Pass",
+              "description": "Includes an effective headline, recognisable lead, clear nut graf, logical short editorial paragraphs, and a purposeful ending, even if one transition or the closing line is slightly conventional."
+            },
+            {
+              "points": 10,
+              "label": "Below C1",
+              "description": "Headline is vague, overly long, or clickbait; lacks a clear nut graf bridging hook and thesis; uses dense essay-style blocks or closes with a formulaic 'In conclusion' summary."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "No recognisable newspaper article format, missing headline/lead structure, and incoherent paragraphing."
+            }
+          ]
+        },
+        {
+          "name": "Persuasive Rhetoric, Concession & Audience Engagement",
+          "section": "general",
+          "max_points": 20,
+          "bands": [
+            {
+              "points": 20,
+              "label": "Distinction",
+              "description": "Commands an authentic, authoritative broadsheet voice; integrates restrained rhetorical devices (antithesis, tricolon, concrete attribution) and executes a fair steel-man concession followed by a decisive rebuttal."
+            },
+            {
+              "points": 14,
+              "label": "Pass",
+              "description": "Engages an educated newspaper readership with purposeful persuasive framing and addresses an opposing viewpoint credibly before countering it; occasional slight rhetorical overemphasis or missed rebuttal opportunity."
+            },
+            {
+              "points": 8,
+              "label": "Below C1",
+              "description": "Slippages into tabloid sensationalism, exaggerated emotion, straw-man dismissal of critics, or overly dry bureaucratic detachment that weakens reader engagement."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Tone is wholly inappropriate for broadsheet journalism, with no credible persuasion or acknowledgement of counter-perspectives."
+            }
+          ]
+        },
+        {
+          "name": "Lexical Precision, Idiomatic Collocations & Grammatical Control",
+          "section": "general",
+          "max_points": 15,
+          "bands": [
+            {
+              "points": 15,
+              "label": "Distinction",
+              "description": "Deploys vivid, precise journalistic lexis, natural C1 collocations, active verbs, and varied complex-to-punchy sentence structures with high grammatical accuracy throughout."
+            },
+            {
+              "points": 10,
+              "label": "Pass",
+              "description": "Uses varied C1 vocabulary and largely accurate complex clauses suited to editorial prose; minor grammatical slips or an occasional slightly flat phrase do not impede flow."
+            },
+            {
+              "points": 5,
+              "label": "Below C1",
+              "description": "Noticeable lexical repetition, Dutch-English false friends (e.g. 'actually' for 'currently', 'consequent' for 'consistent'), or recurring grammatical errors in tense, concord, or clause structure."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Severe lexical poverty and persistent grammatical errors prevent coherent journalistic expression."
+            }
+          ]
+        },
+        {
+          "name": "Concision, Style & British English Mechanics",
+          "section": "general",
+          "max_points": 15,
+          "bands": [
+            {
+              "points": 15,
+              "label": "Distinction",
+              "description": "Tight, deadwood-free prose demonstrating skilled editorial pacing, accurate use of colons, em-dashes, and quotation marks, and spotless British English orthography."
+            },
+            {
+              "points": 10,
+              "label": "Pass",
+              "description": "Generally concise and cleanly edited with consistent British English spelling and accurate punctuation; a small number of wordy phrases or minor mechanical errors."
+            },
+            {
+              "points": 5,
+              "label": "Below C1",
+              "description": "Wordy bureaucratic padding, awkward punctuation (comma splices, misapplied dashes/colons), or inconsistent British/American spelling."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Unedited prose marred by pervasive spelling and punctuation failures."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rubric_c1_tedxtalk",
+      "title": "Assessment Rubric — TEDxTalk Presentation (Live 12-Minute Talk & Critical Q&A)",
+      "linked_item_id": "c1_tedxtalk",
+      "total_points": 100,
+      "criteria": [
+        {
+          "name": "Core Idea, Intellectual Depth & Narrative Arc",
+          "section": "general",
+          "max_points": 20,
+          "bands": [
+            {
+              "points": 20,
+              "label": "Distinction (C1+/C2)",
+              "description": "Centres on an original, intellectually compelling 'idea worth spreading' distilled into an unmistakable throughline; guides the audience seamlessly through hook, evidence, nuanced complication, and a resonant synthesis."
+            },
+            {
+              "points": 14,
+              "label": "Pass (C1)",
+              "description": "Presents a clear, well-researched central thesis structured across a coherent four-part narrative arc with audible signposting and relevant examples, even if one transition or nuance could be tightened."
+            },
+            {
+              "points": 8,
+              "label": "Below C1 (B2)",
+              "description": "Reads as a descriptive textbook report rather than a thesis-driven talk; throughline drifts across loosely linked subtopics or omits serious consideration of trade-offs."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Lacks a coherent central idea, observable structure, or substantive C1-level content."
+            }
+          ]
+        },
+        {
+          "name": "Rhetorical Craft, Persuasion & Visual Discipline",
+          "section": "general",
+          "max_points": 20,
+          "bands": [
+            {
+              "points": 20,
+              "label": "Distinction",
+              "description": "Weaves ethos, humanised logos, and grounded pathos effortlessly alongside audible rhetorical craft (triads, anaphora, contrast); visuals are strictly minimalist (clean images/data, ≤8 words per slide) and amplify spoken points."
+            },
+            {
+              "points": 14,
+              "label": "Pass",
+              "description": "Uses credible evidence and deliberate rhetorical framing to hold audience attention; slides remain largely uncluttered and supportive rather than functioning as a reading script."
+            },
+            {
+              "points": 8,
+              "label": "Below C1",
+              "description": "Relies on flat enumeration with minimal persuasive framing, or displays dense text-heavy slides that compete with the speaker's voice."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "No effective rhetorical design; slides are absent when needed, chaotic, or used as a verbatim wall-of-text script."
+            }
+          ]
+        },
+        {
+          "name": "Unscripted Delivery, Pacing (12 min ±30s) & Prosody",
+          "section": "general",
+          "max_points": 20,
+          "bands": [
+            {
+              "points": 20,
+              "label": "Distinction",
+              "description": "Delivered wholly unscripted without reading notes; lands precisely within the 11:30–12:30 timing window with assured vocal modulation, purposeful strategic pauses, grounded posture, and inclusive eye contact."
+            },
+            {
+              "points": 14,
+              "label": "Pass",
+              "description": "Delivered genuinely unscripted (glancing only briefly at minimalist keyword cues if used) within or within 15 seconds of the 11:30–12:30 window; steady conversational pace, clear prosody, and consistent audience engagement."
+            },
+            {
+              "points": 8,
+              "label": "Below C1",
+              "description": "Noticeable reliance on memorised robotic recitation or frequent note-reading, monotonous delivery, or timing falls clearly outside the window (under 10:45 or over 13:15)."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Reads extensively from a full written script or slides, abandons the talk early, or fails to meet basic live-delivery conditions."
+            }
+          ]
+        },
+        {
+          "name": "C1 Spoken Accuracy, Academic Lexis & Articulation",
+          "section": "general",
+          "max_points": 20,
+          "bands": [
+            {
+              "points": 20,
+              "label": "Distinction",
+              "description": "Commands sophisticated spoken syntax, natural academic and public-speaking collocations, and crisp articulation with near-native control of word stress, sentence rhythm, and register."
+            },
+            {
+              "points": 14,
+              "label": "Pass",
+              "description": "Speaks accurately with varied C1 vocabulary and clear, effortless intelligibility; isolated self-corrected slips in grammar or pronunciation never obscure meaning."
+            },
+            {
+              "points": 8,
+              "label": "Below C1",
+              "description": "Recurring grammatical errors in complex clauses, limited B2 spoken vocabulary with noticeable filler words, or pronunciation inaccuracies requiring listener effort."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Frequent grammatical and pronunciation breakdowns impede comprehension throughout the presentation."
+            }
+          ]
+        },
+        {
+          "name": "Critical Q&A Composure, Responsiveness & Intellectual Agility",
+          "section": "general",
+          "max_points": 20,
+          "bands": [
+            {
+              "points": 20,
+              "label": "Distinction",
+              "description": "Handles probing, sceptical, and unexpected questions with poised diplomacy; listens attentively, acknowledges valid tensions honestly, answers concisely with concrete evidence, and reconnects smoothly to the core throughline."
+            },
+            {
+              "points": 14,
+              "label": "Pass",
+              "description": "Responds directly, coherently, and calmly to critical follow-up questions, defending or qualifying claims appropriately with only occasional brief hesitation."
+            },
+            {
+              "points": 8,
+              "label": "Below C1",
+              "description": "Struggles to move beyond prepared talking points, gives evasive or overly brief answers to sceptical probes, or becomes defensive under questioning."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Unable to sustain spontaneous C1 interaction during the critical Q&A or refuses to engage with assessor questions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rubric_c1_book1",
+      "title": "Assessment Rubric — Book Assignment 1 (Written Analytical Report & Mandatory 5-Minute Oral Defence)",
+      "linked_item_id": "c1_book1",
+      "total_points": 100,
+      "criteria": [
+        {
+          "name": "Critical Thesis, Thematic Depth & Authorial Analysis",
+          "section": "written",
+          "max_points": 20,
+          "bands": [
+            {
+              "points": 20,
+              "label": "Distinction (C1+/C2)",
+              "description": "Articulates an original, tightly focused critical thesis evaluating the work's central argument, narrative craft, ideological framing, or methodological limitations well beyond surface plot or chapter summary."
+            },
+            {
+              "points": 14,
+              "label": "Pass (C1)",
+              "description": "Develops a clear analytical viewpoint on the book's core themes, structure, and authorial choices, supporting judgements with sound reasoning rather than mere retelling."
+            },
+            {
+              "points": 8,
+              "label": "Below C1 (B2)",
+              "description": "Predominantly descriptive plot or chapter summary with superficial thematic commentary and limited critical distance."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "No recognisable critical analysis, off-topic submission, or no valid written report submitted."
+            }
+          ]
+        },
+        {
+          "name": "Textual Evidence, Quotation Integration & Independent Interpretation",
+          "section": "written",
+          "max_points": 20,
+          "bands": [
+            {
+              "points": 20,
+              "label": "Distinction",
+              "description": "Integrates well-chosen, accurately cited quotations and specific scenes/chapters seamlessly into analytical prose, unpacking how textual detail proves each interpretive claim."
+            },
+            {
+              "points": 14,
+              "label": "Pass",
+              "description": "Supports claims consistently with specific references and relevant quotations from across the book, explaining their significance accurately."
+            },
+            {
+              "points": 8,
+              "label": "Below C1",
+              "description": "References remain vague or confined to opening chapters, quotations are dropped in without contextual analysis, or factual inaccuracies appear."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Lacks verifiable textual evidence demonstrating independent reading of the chosen C1 work."
+            }
+          ]
+        },
+        {
+          "name": "Academic Structure, Cohesive Prose & British English Accuracy",
+          "section": "written",
+          "max_points": 20,
+          "bands": [
+            {
+              "points": 20,
+              "label": "Distinction",
+              "description": "Exemplary academic report architecture with sophisticated cohesion, precise analytical lexis, complex error-free syntax, and consistent British English orthography."
+            },
+            {
+              "points": 14,
+              "label": "Pass",
+              "description": "Well-organised report using formal academic register, varied C1 vocabulary, and accurate grammar and spelling with only isolated minor slips."
+            },
+            {
+              "points": 8,
+              "label": "Below C1",
+              "description": "Loose section organisation, informal register lapses, repetitive B2 phrasing, or recurring grammatical and mechanical inaccuracies."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Poor organisation and pervasive language errors render the analytical report unintelligible."
+            }
+          ]
+        },
+        {
+          "name": "Oral Verification of Independent Reading & Textual Recall",
+          "section": "defence",
+          "max_points": 20,
+          "bands": [
+            {
+              "points": 20,
+              "label": "Distinction",
+              "description": "Conclusively authenticates unaided reading and full authorship during the mandatory 5-minute live oral defence by recalling specific chapters, subtle turning points, and exact interpretive choices without hesitation."
+            },
+            {
+              "points": 14,
+              "label": "Pass",
+              "description": "Clearly confirms independent reading and personal authorship during the mandatory 5-minute live oral defence by explaining specific textual episodes and reasoning accurately; satisfies the validity gate for the written report."
+            },
+            {
+              "points": 8,
+              "label": "Below C1",
+              "description": "Gives vague, contradictory, or generic answers when probed on details in their own written report, raising doubt about independent mastery. Note: failing the mandatory 5-minute live oral defence invalidates the written analytical report, preventing a passing grade regardless of written marks."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Cannot verify basic knowledge of the book or authorship of the submitted text, or fails to complete the mandatory 5-minute live oral defence. Strictly invalidates the entire written analytical report; no pass can be awarded until a valid defence is passed."
+            }
+          ]
+        },
+        {
+          "name": "Spontaneous Analytical Defence & C1 Spoken Command",
+          "section": "defence",
+          "max_points": 20,
+          "bands": [
+            {
+              "points": 20,
+              "label": "Distinction",
+              "description": "Defends, qualifies, and extends written arguments spontaneously against challenging unannounced assessor probes with fluent, idiomatic C1 academic speech and crisp articulation."
+            },
+            {
+              "points": 14,
+              "label": "Pass",
+              "description": "Engages directly with unannounced critical questions during the mandatory 5-minute live oral defence, sustaining coherent C1 spoken register, accurate grammar, and clear intelligibility; confirms validity of the written report."
+            },
+            {
+              "points": 8,
+              "label": "Below C1",
+              "description": "Relies on memorised phrases from the report, struggles to reformulate ideas spontaneously, or drops into hesitant B2 speech. Note: the written analytical report remains invalid unless the mandatory 5-minute live oral defence is completed and passed."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Unable to conduct a live oral defence in English or absent from the mandatory 5-minute oral defence; renders the written analytical report invalid and results in an automatic overall fail."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rubric_c1_book2",
+      "title": "Assessment Rubric — Book Assignment 2 (Live Critical Book Presentation & Discussion)",
+      "linked_item_id": "c1_book2",
+      "total_points": 100,
+      "criteria": [
+        {
+          "name": "Critical Evaluation, Intellectual Framing & Textual Mastery",
+          "section": "general",
+          "max_points": 20,
+          "bands": [
+            {
+              "points": 20,
+              "label": "Distinction (C1+/C2)",
+              "description": "Delivers a rigorous, original critical appraisal of the book's thesis, literary or rhetorical strategy, and wider cultural or vocational relevance, supported by sharp textual moments and balanced critique."
+            },
+            {
+              "points": 14,
+              "label": "Pass (C1)",
+              "description": "Moves decisively beyond plot summary to evaluate key themes, authorial choices, and strengths or blind spots using specific episodes and evidence from across the book."
+            },
+            {
+              "points": 8,
+              "label": "Below C1 (B2)",
+              "description": "Devotes most of the presentation to chronological retelling with brief, unsubstantiated personal reactions or factual slips."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Demonstrates insufficient familiarity with the book or offers no critical framing."
+            }
+          ]
+        },
+        {
+          "name": "Presentation Structure, Signposting & Audience Engagement",
+          "section": "general",
+          "max_points": 20,
+          "bands": [
+            {
+              "points": 20,
+              "label": "Distinction",
+              "description": "Logical, tightly paced critical arc with crisp verbal signposting, sustained eye contact, and minimalist visual prompts; entirely free from verbatim script-reading."
+            },
+            {
+              "points": 14,
+              "label": "Pass",
+              "description": "Clear opening framing, coherent progression of critical points, and purposeful closing judgement delivered naturally with only minimal keyword glances."
+            },
+            {
+              "points": 8,
+              "label": "Below C1",
+              "description": "Unclear sequencing, abrupt jumps between ideas, heavy reliance on written notes or dense slides, or weak time management."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Unstructured delivery or continuous reading aloud from a prepared manuscript."
+            }
+          ]
+        },
+        {
+          "name": "Spontaneous Critical Discussion & Probing Responses",
+          "section": "general",
+          "max_points": 20,
+          "bands": [
+            {
+              "points": 20,
+              "label": "Distinction",
+              "description": "Responds to demanding, unscripted assessor probes with nuance and agility, weighing alternative interpretations and citing fresh textual evidence on the spot."
+            },
+            {
+              "points": 14,
+              "label": "Pass",
+              "description": "Answers spontaneous follow-up questions directly and thoughtfully, justifying critical judgements with concrete references to the text."
+            },
+            {
+              "points": 8,
+              "label": "Below C1",
+              "description": "Offers brief, generic, or repetitive responses when pressed beyond prepared material, requiring repeated assessor prompting."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Unable to engage in spontaneous English discussion about the book."
+            }
+          ]
+        },
+        {
+          "name": "C1 Lexical Precision, Academic Register & Grammatical Control",
+          "section": "general",
+          "max_points": 20,
+          "bands": [
+            {
+              "points": 20,
+              "label": "Distinction",
+              "description": "Commands nuanced analytical and literary/evaluative lexis, idiomatic C1 collocations, and complex spoken syntax with high accuracy and sustained formal-academic register."
+            },
+            {
+              "points": 14,
+              "label": "Pass",
+              "description": "Uses varied C1 vocabulary and largely accurate complex sentences suited to critical appraisal; occasional self-corrected slips do not disrupt register."
+            },
+            {
+              "points": 8,
+              "label": "Below C1",
+              "description": "Relies on general B2 adjectives ('interesting', 'good', 'important'), informal phrasing, or frequent grammatical errors in tense and subordination."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Severely restricted vocabulary and pervasive grammatical breakdown obstruct critical expression."
+            }
+          ]
+        },
+        {
+          "name": "Fluency, Prosody & Intelligibility",
+          "section": "general",
+          "max_points": 20,
+          "bands": [
+            {
+              "points": 20,
+              "label": "Distinction",
+              "description": "Effortless, assured spoken fluency with natural tempo, expressive intonation for critical emphasis, and crystal-clear articulation throughout."
+            },
+            {
+              "points": 14,
+              "label": "Pass",
+              "description": "Maintains smooth, comprehensible flow with appropriate stress and pacing; brief natural thinking pauses do not hinder listener comprehension."
+            },
+            {
+              "points": 8,
+              "label": "Below C1",
+              "description": "Frequent hesitations, false starts, monotone delivery, or pronunciation slips that strain intelligibility."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Fragmented speech or pervasive pronunciation difficulties prevent effective communication."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rubric_c1_final_writing",
+      "title": "Assessment Rubric — Final Exam C1 Writing (Supervised Academic Essay)",
+      "linked_item_id": "c1_final_writing",
+      "total_points": 100,
+      "criteria": [
+        {
+          "name": "Task Fulfilment, Thesis & Analytical Depth",
+          "section": "general",
+          "max_points": 25,
+          "bands": [
+            {
+              "points": 25,
+              "label": "Distinction (C1+/C2)",
+              "description": "Fully satisfies every prompt requirement within 280–350 words; advances a sharp, original, properly hedged thesis supported by layered reasoning, concrete implications, and a principled counterargument."
+            },
+            {
+              "points": 18,
+              "label": "Pass (C1)",
+              "description": "Addresses all aspects of the exam prompt coherently within or very close to 280–350 words with a clear thesis, relevant arguments, and a recognisable counter-perspective, though one analytical step could go deeper."
+            },
+            {
+              "points": 10,
+              "label": "Below C1 (B2)",
+              "description": "Partially addresses the prompt, presents a vague or one-sided position without serious counterargument, or deviates sharply from 280–350 words (below 250 or above 390 words)."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Off-topic, fails to answer the exam prompt, or submits an unassessable fragment well below minimum length."
+            }
+          ]
+        },
+        {
+          "name": "Coherence, Cohesion & Academic Discourse Architecture",
+          "section": "general",
+          "max_points": 25,
+          "bands": [
+            {
+              "points": 25,
+              "label": "Distinction",
+              "description": "Seamless macro- and micro-organisation: unified paragraphs, incisive topic sentences, organically integrated multi-category cohesive devices, precise shell-noun referencing, and a synthesising conclusion."
+            },
+            {
+              "points": 18,
+              "label": "Pass",
+              "description": "Clear essay architecture with logical paragraph progression, varied cohesive devices, and largely clear referencing; occasional predictable transition placement."
+            },
+            {
+              "points": 10,
+              "label": "Below C1",
+              "description": "Uneven paragraph unity, repetitive B2 linking words, misapplied discourse markers, or vague reference chains that weaken logical flow."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Disorganised prose lacking functional paragraphing or coherent logical progression."
+            }
+          ]
+        },
+        {
+          "name": "Grammatical Range, Complex Clauses & Accuracy",
+          "section": "general",
+          "max_points": 20,
+          "bands": [
+            {
+              "points": 20,
+              "label": "Distinction",
+              "description": "Sustains wide C1 grammatical flexibility — complex subordination, conditional inversion, mixed conditionals, impersonal passives, and prepositional linkers — with virtually error-free execution."
+            },
+            {
+              "points": 14,
+              "label": "Pass",
+              "description": "Demonstrates confident control of complex clause structures and C1 grammar with only occasional minor slips that never obscure meaning."
+            },
+            {
+              "points": 8,
+              "label": "Below C1",
+              "description": "Recurring errors in complex syntax, conditional or passive forms, or comma splices; tends to fall back on safer B2 sentence patterns."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Pervasive grammatical errors prevent reliable comprehension across the essay."
+            }
+          ]
+        },
+        {
+          "name": "Academic Vocabulary, Collocations & Formal Register",
+          "section": "general",
+          "max_points": 15,
+          "bands": [
+            {
+              "points": 15,
+              "label": "Distinction",
+              "description": "Deploys sophisticated academic vocabulary, idiomatic C1 collocations, accurate nominalisation, and disciplined epistemic hedging throughout, maintaining impeccable formal register."
+            },
+            {
+              "points": 10,
+              "label": "Pass",
+              "description": "Maintains appropriate academic register with varied C1 vocabulary and largely natural collocations; minor lapses in lexical precision or hedging do not disrupt tone."
+            },
+            {
+              "points": 5,
+              "label": "Below C1",
+              "description": "Limited B2 lexical range, colloquialisms or contractions, unhedged absolutes, or intrusive literal L1 expressions."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Inadequate vocabulary and inappropriate register prevent expression of C1 academic ideas."
+            }
+          ]
+        },
+        {
+          "name": "Orthography, Punctuation & Editorial Polish",
+          "section": "general",
+          "max_points": 15,
+          "bands": [
+            {
+              "points": 15,
+              "label": "Distinction",
+              "description": "Consistently accurate British English spelling, flawless clause and conjunctive-adverb punctuation, and polished self-edited presentation throughout the 280–350 word text."
+            },
+            {
+              "points": 10,
+              "label": "Pass",
+              "description": "Predominantly accurate British English orthography and punctuation with only isolated minor slips that do not distract the reader."
+            },
+            {
+              "points": 5,
+              "label": "Below C1",
+              "description": "Frequent spelling errors in academic vocabulary, mixed UK/US conventions, or punctuation slips blurring sentence boundaries."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Severe spelling and punctuation breakdowns render substantial parts of the exam script unreadable."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rubric_c1_final_speaking",
+      "title": "Assessment Rubric — Final Exam C1 Speaking (Complex Topic Presentation & Nuanced Debate)",
+      "linked_item_id": "c1_final_speaking",
+      "total_points": 100,
+      "criteria": [
+        {
+          "name": "Analytical Content, Argumentation & Structural Control",
+          "section": "general",
+          "max_points": 20,
+          "bands": [
+            {
+              "points": 20,
+              "label": "Distinction (C1+/C2)",
+              "description": "Frames a complex public or professional issue incisively, weighs competing stakeholder perspectives systematically, and reaches a nuanced, well-substantiated conclusion within time."
+            },
+            {
+              "points": 14,
+              "label": "Pass (C1)",
+              "description": "Presents a clear, logically signposted argument covering key dimensions of the prompt with relevant examples and a reasoned closing stance."
+            },
+            {
+              "points": 8,
+              "label": "Below C1 (B2)",
+              "description": "Remains largely descriptive or one-sided, loses structural thread mid-presentation, or struggles to sustain analytical depth across the allotted time."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Off-topic, extremely brief, or fails to produce a coherent spoken argument."
+            }
+          ]
+        },
+        {
+          "name": "Debate Interaction, Concession & Spontaneous Rebuttal",
+          "section": "general",
+          "max_points": 20,
+          "bands": [
+            {
+              "points": 20,
+              "label": "Distinction",
+              "description": "Navigates nuanced debate effortlessly: acknowledges counter-arguments diplomatically, qualifies or rebuts challenges immediately with fresh reasoning, and advances the dialogue constructively."
+            },
+            {
+              "points": 14,
+              "label": "Pass",
+              "description": "Responds directly and coherently to unexpected assessor challenges, conceding valid points where warranted and defending a reasoned stance without losing composure."
+            },
+            {
+              "points": 8,
+              "label": "Below C1",
+              "description": "Gives brief, defensive, or repetitive replies to debate challenges, struggling to adapt arguments spontaneously or requiring frequent prompting."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Unable to participate meaningfully in spontaneous C1 debate interaction."
+            }
+          ]
+        },
+        {
+          "name": "Spoken Fluency, Cohesion & Discourse Management",
+          "section": "general",
+          "max_points": 20,
+          "bands": [
+            {
+              "points": 20,
+              "label": "Distinction",
+              "description": "Speaks effortlessly at natural pace using sophisticated spoken discourse markers, hedging, and seamless self-reformulation; pauses occur strictly for conceptual precision or emphasis."
+            },
+            {
+              "points": 14,
+              "label": "Pass",
+              "description": "Maintains sustained, fluent C1 speech with clear verbal signposting and effective paraphrasing around occasional lexical searches."
+            },
+            {
+              "points": 8,
+              "label": "Below C1",
+              "description": "Noticeable hesitation, over-reliance on basic fillers, or choppy transitions whenever ideas become abstract or contested."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Extended breakdowns and fragmented phrasing prevent sustained spoken discourse."
+            }
+          ]
+        },
+        {
+          "name": "Grammatical Complexity & Lexical Precision",
+          "section": "general",
+          "max_points": 20,
+          "bands": [
+            {
+              "points": 20,
+              "label": "Distinction",
+              "description": "Demonstrates consistent, idiomatic command of complex spoken syntax, precise academic/professional collocations, and exact register shifts with negligible error."
+            },
+            {
+              "points": 14,
+              "label": "Pass",
+              "description": "Deploys a strong C1 lexical repertoire and varied complex clauses accurately; isolated non-systematic slips are often self-corrected and never obscure meaning."
+            },
+            {
+              "points": 8,
+              "label": "Below C1",
+              "description": "Limited B2 vocabulary with recurring imprecise word choice, literal L1 transfers, or frequent grammatical inaccuracies under spontaneous pressure."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Severe lexical and grammatical limitations impede intelligible expression of complex ideas."
+            }
+          ]
+        },
+        {
+          "name": "Pronunciation, Intonation & Persuasive Delivery",
+          "section": "general",
+          "max_points": 20,
+          "bands": [
+            {
+              "points": 20,
+              "label": "Distinction",
+              "description": "Crisp, effortlessly intelligible articulation with subtle, purposeful use of pitch, contrastive stress, and rhythmic pacing to convey stance, irony, or concession."
+            },
+            {
+              "points": 14,
+              "label": "Pass",
+              "description": "Clear pronunciation and natural intonation patterns throughout; any slight L1 accent feature never requires extra listener effort."
+            },
+            {
+              "points": 8,
+              "label": "Below C1",
+              "description": "Monotone delivery, misplaced word stress on academic terms, or pronunciation slips that occasionally require clarification."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Pervasive pronunciation barriers prevent reliable comprehension during presentation and debate."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

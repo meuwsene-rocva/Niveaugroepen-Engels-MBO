@@ -1,0 +1,991 @@
+{
+  "grammar_units": [
+    {
+      "id": "c1_g01",
+      "portfolio_item_id": "c1_grammar",
+      "part": "Grammar Perfectionist",
+      "topic": "Future Tenses (Revision & Nuance)",
+      "explanation_en_md": "##### 1. Precision in Future Reference\n\nAt CEFR C1, expressing future time is less about memorising isolated rules and more about signalling **epistemic stance** (how certain a claim is), **institutional formality**, and **temporal perspective** (whether an event is viewed in progress, already completed, or imminent relative to another future benchmark).\n\n| Form | Primary C1 Function | Academic / Professional Example |\n|---|---|---|\n| `will` + infinitive | Formal predictions, reasoned projections, spontaneous commitments | *The proposed levy will reduce peak congestion within two quarters.* |\n| `be going to` + infinitive | Prior strategic intentions; predictions grounded in visible present evidence | *Given the current deficit, the authority is going to revise its capital budget.* |\n| Present Continuous | Confirmed institutional or interpersonal arrangements | *The advisory panel is convening in Utrecht on Thursday morning.* |\n| Present Simple | Fixed official schedules; subordinate time and condition clauses | *Once the audit concludes, the board publishes its formal response.* |\n| Future Continuous (`will be + -ing`) | Action in progress at a future point; routine developments; tactful enquiries | *At this time next month, researchers will be analysing the longitudinal dataset.* |\n| Future Perfect Simple (`will have + p.p.`) | Action completed **prior to** a specified future deadline | *By December, the consortium will have installed four hundred smart meters.* |\n| Future Perfect Continuous (`will have been + -ing`) | Continuous duration leading up to a future reference point | *In September, Dr Patel will have been chairing the ethics committee for six years.* |\n\n##### 2. Formal C1 Institutional Expressions & Imminence\n\nAcademic and policy prose frequently replaces informal *going to* with more precise modalised constructions:\n\n- **`be to` + infinitive** expresses official instructions, formal schedules, or press-style announcements: *All accredited centres are to submit compliance dossiers before 30 June.*\n- **`be due to` + infinitive** indicates a formally timetabled or contractually expected event: *The revised procurement framework is due to take effect next quarter.*\n- **`be bound to` / `be certain to` + infinitive** conveys high epistemic certainty based on logic or evidence: *Unchecked data fragmentation is bound to impede cross-departmental oversight.*\n- **`be on the verge of` / `be on the brink of` + `-ing` / noun** marks acute imminence: *The pilot programme is on the verge of achieving financial break-even.*\n\n##### 3. Time Clauses & Future-in-the-Past\n\n1. **No `will` in subordinate time clauses:** After *when, once, until, as soon as, before, after,* and *by the time*, use the **Present Simple** (or **Present Perfect** to stress prior completion): *We will disseminate the summary once the external reviewers **have verified** the calculations.*\n2. **Future-in-the-Past:** When reporting past plans, projections, or unfulfilled arrangements from a past vantage point, shift the auxiliary into the past: *`was/were going to`*, *`would + infinitive`*, or the formal *`was/were to + infinitive`*. Use **`was/were to have + past participle`** specifically when an officially scheduled event did **not** materialise: *The symposium was to have opened on Monday, but severe weather forced a postponement.*",
+      "examples": [
+        "By the end of the current parliamentary term, the ministry will have phased out legacy paper licensing.",
+        "At ten o'clock tomorrow, the accreditation panel will be interviewing shortlisted vocational coordinators.",
+        "The European working group is due to publish its updated digital accessibility guidelines next spring.",
+        "All grant recipients are to retain original invoices for audit inspection for a minimum of five years.",
+        "Once the engineering department has calibrated the sensors, field trials will commence immediately.",
+        "The merger was to have been ratified in October, yet unresolved regulatory objections delayed signing."
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "The secretariat will circulate the final minutes as soon as the chair will approve them.",
+          "right": "The secretariat will circulate the final minutes as soon as the chair approves / has approved them.",
+          "why": "Subordinate time clauses introduced by 'as soon as', 'when', 'once', or 'until' take Present Simple or Present Perfect rather than 'will'."
+        },
+        {
+          "wrong": "By Friday afternoon, the analysts will finish reviewing every single submission.",
+          "right": "By Friday afternoon, the analysts will have finished reviewing every single submission.",
+          "why": "'By + future deadline' establishes a retrospective boundary requiring the Future Perfect ('will have + past participle') to express prior completion."
+        },
+        {
+          "wrong": "Next April, our institute will have been owning the harbourside annex for twenty years.",
+          "right": "Next April, our institute will have owned the harbourside annex for twenty years.",
+          "why": "Stative verbs such as 'own', 'know', and 'belong' are not used in the Future Perfect Continuous; use the Future Perfect Simple instead."
+        },
+        {
+          "wrong": "The delegation was to open the exhibition yesterday, though rail disruption prevented them from arriving.",
+          "right": "The delegation was to have opened the exhibition yesterday, though rail disruption prevented them from arriving.",
+          "why": "When an officially arranged past plan explicitly failed to happen, formal C1 prose uses 'was/were to have + past participle'."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1_gram_u01_q1",
+          "type": "mcq",
+          "prompt": "Choose the most accurate C1 completion: 'By the time the revised curriculum launches in September, the working party ________ more than forty stakeholder consultations.'",
+          "options": [
+            "A. will have conducted",
+            "B. will be conducting",
+            "C. is conducting",
+            "D. conducts"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "'By the time' followed by a Present Simple future marker requires the Future Perfect Simple ('will have conducted') to indicate completion prior to September."
+        },
+        {
+          "id": "c1_gram_u01_q2",
+          "type": "mcq",
+          "prompt": "Which sentence uses the Future Continuous to make a tactful, non-imposing professional enquiry?",
+          "options": [
+            "A. Will you finish the budget memorandum before lunch today?",
+            "B. Will you be attending the regional quality forum in Rotterdam next week?",
+            "C. Are you going to submit the revised appendix tomorrow morning?",
+            "D. Will you have reviewed every draft before the committee sits?"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "'Will you be + -ing' asks politely about a colleague's existing plans without sounding like a direct request or pressure."
+        },
+        {
+          "id": "c1_gram_u01_q3",
+          "type": "mcq",
+          "prompt": "Select the formal expression that best fits an official institutional directive: 'All laboratory supervisors ________ updated safety logs prior to the annual inspection.'",
+          "options": [
+            "A. are bound to submit",
+            "B. are on the verge of submitting",
+            "C. are to submit",
+            "D. will have been submitting"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "'Be to + infinitive' ('are to submit') is the standard formal structure for official directives and binding institutional obligations."
+        },
+        {
+          "id": "c1_gram_u01_q4",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence using the Future Perfect Continuous of the verb in brackets: 'By next March, the municipality ________ (monitor) urban air quality across twelve districts for an entire decade.'",
+          "points": 1,
+          "answer": "will have been monitoring",
+          "explanation": "Duration ('for an entire decade') extending up to a specified future point ('By next March') requires the Future Perfect Continuous: 'will have been monitoring'."
+        },
+        {
+          "id": "c1_gram_u01_q5",
+          "type": "fill_blank",
+          "prompt": "Complete the subordinate time clause accurately using the verb in brackets: 'No funding will be released until the steering committee ________ (verify) the updated procurement schedule.'",
+          "points": 1,
+          "answer": "has verified",
+          "accepted_answers": [
+            "verifies"
+          ],
+          "explanation": "After 'until' in future reference, English requires Present Perfect ('has verified', emphasising completion) or Present Simple ('verifies'), never 'will verify'."
+        },
+        {
+          "id": "c1_gram_u01_q6",
+          "type": "true_false",
+          "prompt": "True or False: In formal academic writing, 'The policy is bound to encounter initial resistance' expresses a high degree of certainty based on logical judgement.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "'Be bound to + infinitive' conveys strong epistemic certainty that an outcome is practically inevitable."
+        },
+        {
+          "id": "c1_gram_u01_q7",
+          "type": "true_false",
+          "prompt": "True or False: The sentence 'This time next Thursday, the delegates will have been arriving at the conference venue' is the most natural way to describe an event in progress at that moment.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "An action in progress at a specific future moment ('This time next Thursday') takes the Future Continuous ('will be arriving'), not the Future Perfect Continuous."
+        },
+        {
+          "id": "c1_gram_u01_q8",
+          "type": "short_answer",
+          "prompt": "Rewrite the sentence using 'due to' so it reads in formal academic British English without changing the meaning: 'The independent commission expects to publish its transport white paper in November.'",
+          "points": 2,
+          "answer": "The independent commission is due to publish its transport white paper in November.",
+          "accepted_answers": [
+            "The transport white paper is due to be published by the independent commission in November."
+          ],
+          "explanation": "'Be due to + infinitive' expresses an officially scheduled expectation succinctly in formal prose."
+        }
+      ],
+      "deepening_exercises": [
+        {
+          "id": "c1_gram_u01_dq1",
+          "type": "mcq",
+          "prompt": "Which sentence most accurately expresses an officially scheduled past event that was ultimately cancelled?",
+          "options": [
+            "A. The bilateral accord was signed in Geneva before the envoy fell ill.",
+            "B. The bilateral accord would sign in Geneva, had the envoy remained well.",
+            "C. The bilateral accord is due to be signed in Geneva prior to the envoy's illness.",
+            "D. The bilateral accord was to have been signed in Geneva, but diplomatic deadlock intervened."
+          ],
+          "points": 2,
+          "answer": "D",
+          "explanation": "'Was to have been + past participle' combines passive voice with the unfulfilled future-in-the-past structure."
+        },
+        {
+          "id": "c1_gram_u01_dq2",
+          "type": "fill_blank",
+          "prompt": "Complete the academic sentence with a three-word phrase meaning 'imminently about to': 'Following three promising clinical trials, the laboratory is ________ of securing European regulatory clearance.'",
+          "points": 2,
+          "answer": "on the verge",
+          "accepted_answers": [
+            "on the brink"
+          ],
+          "explanation": "'Be on the verge of + -ing' (or 'on the brink of', though 'verge' is more neutral/positive here) expresses imminent attainment."
+        },
+        {
+          "id": "c1_gram_u01_dq3",
+          "type": "short_answer",
+          "prompt": "Explain briefly (in 1–2 sentences) the pragmatic difference between (1) 'Will the director attend the briefing?' and (2) 'Will the director be attending the briefing?'",
+          "points": 2,
+          "answer": "Sentence (1) can sound like a direct enquiry about willingness or a subtle request, whereas sentence (2) neutrally asks whether attendance is already part of the director's scheduled plans.",
+          "explanation": "At C1, Future Continuous ('will be + -ing') removes the volitional overtone of bare 'will', rendering workplace enquiries more diplomatic and matter-of-fact."
+        }
+      ]
+    },
+    {
+      "id": "c1_g02",
+      "portfolio_item_id": "c1_grammar",
+      "part": "Grammar Perfectionist",
+      "topic": "Conditional Sentences (0–3 & Inversion)",
+      "explanation_en_md": "##### 1. Beyond Mechanical Conditional Patterns (Types 0–3)\n\nAt C1 level, conditional sentences rarely restrict themselves to bare *will* or *would*. Writers select modal verbs (*should, could, might, ought to*) and formal clause structures to calibrate probability, politeness, and logical necessity.\n\n| Type | Standard Form | C1 Formal Inversion (Omit `if`) | Pragmatic Function |\n|---|---|---|---|\n| Zero | `If` + Present Simple, Present Simple | *(not normally inverted)* | General scientific, legal, or institutional truths |\n| First | `If` + Present Simple, `will/may/can/should` + inf. | **`Should` + subject + bare inf., ...** | Plausible future condition; formal contingency |\n| Second | `If` + Past Simple / `were`, `would/could/might` + inf. | **`Were` + subject + `to`-inf. / complement, ...** | Hypothetical, remote, or counterfactual present/future |\n| Third | `If` + Past Perfect, `would/could/might have` + p.p. | **`Had` + subject + past participle, ...** | Counterfactual reflection on past outcomes |\n\n##### 2. Formal C1 Inverted Conditionals\n\nIn academic essays, policy briefs, and legal correspondence, omitting *if* and fronting the auxiliary `Should`, `Were`, or `Had` elevates register and tightens textual cohesion:\n\n- **First Conditional Inversion (`Should`):** *Should any discrepancy emerge during verification, the coordinator will notify the panel immediately.*\n- **Second Conditional Inversion (`Were ... to`):** *Were the authority to abolish the subsidy prematurely, regional transit usage would contract sharply.*\n- **Third Conditional Inversion (`Had`):** *Had the engineering team conducted stress tests earlier, the structural fault would have been averted.*\n\n**Crucial Negative Rule:** Never contract `not` onto the fronted auxiliary in an inverted conditional. Place `not` directly after the subject: *Had the consortium **not** secured bridging finance...* (NEVER *Hadn't the consortium secured...*).\n\n##### 3. Advanced Conditional Linkers & Nominal Substitutes\n\n- **`provided (that)` / `providing (that)` / `on condition that`**: specify a strict prerequisite (*Funding will be renewed provided that quarterly targets are met*).\n- **`unless`** (= *if ... not* / *except under the condition that*): avoid illogical double negation; do not use *unless* for counterfactual Type 3 wishes.\n- **`supposing (that)` / `assuming (that)`**: introduce a hypothetical premise for analytical discussion.\n- **`but for` + noun phrase**: compactly replaces *if it were not for* or *if it had not been for* (*But for timely intervention by independent auditors, the deficit would have doubled*).\n- **`otherwise`**: states the consequence if the preceding condition is not fulfilled (*The clause must be clarified; otherwise, conflicting interpretations will persist*).",
+      "examples": [
+        "Should the review panel require supplementary financial records, our office will dispatch them within forty-eight hours.",
+        "Were universities to abandon written examinations entirely, verifying individual authorship would become considerably harder.",
+        "Had the project board not underestimated regulatory lead times, the facility would have opened on schedule.",
+        "But for the swift intervention of regional grid operators, the voltage surge would have disabled three substations.",
+        "Accreditation remains valid for four years, provided that institutions submit an annual quality assurance review.",
+        "Unless decisive conservation measures are enacted promptly, coastal marshlands will lose much of their natural flood capacity."
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "If the ministry would allocate additional funding, rural clinics could expand diagnostic hours.",
+          "right": "If the ministry allocated / were to allocate additional funding, rural clinics could expand diagnostic hours.",
+          "why": "Do not place 'would' inside a standard hypothetical 'if'-clause; use Past Simple or 'were to + infinitive'."
+        },
+        {
+          "wrong": "Hadn't the auditors flagged the irregular invoices, the error would have gone unnoticed.",
+          "right": "Had the auditors not flagged the irregular invoices, the error would have gone unnoticed.",
+          "why": "Negative inverted conditionals cannot contract 'not' with the fronted auxiliary; 'not' must follow the subject."
+        },
+        {
+          "wrong": "Were the committee reject the amendment, negotiations would stall indefinitely.",
+          "right": "Were the committee to reject the amendment, negotiations would stall indefinitely.",
+          "why": "When inverting a Second Conditional containing a main verb, 'Were + subject' must be followed by a full 'to-infinitive' ('to reject')."
+        },
+        {
+          "wrong": "We will proceed with the tender unless the legal department does not raise formal objections.",
+          "right": "We will proceed with the tender unless the legal department raises formal objections.",
+          "why": "'Unless' already carries negative force ('if ... not'); adding 'does not' creates a logical double negative that reverses the intended meaning."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1_gram_u02_q1",
+          "type": "mcq",
+          "prompt": "Choose the grammatically accurate formal inverted conditional: '________ the regulator to impose a cap on algorithmic trading, market volatility might diminish.'",
+          "options": [
+            "A. Should",
+            "B. Were",
+            "C. Had",
+            "D. Would"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "Second Conditional inversion with a full to-infinitive ('to impose') paired with 'might + bare infinitive' requires 'Were'."
+        },
+        {
+          "id": "c1_gram_u02_q2",
+          "type": "mcq",
+          "prompt": "Identify the sentence that uses negative conditional inversion accurately:",
+          "options": [
+            "A. Weren't the policy revised, compliance rates would stagnate.",
+            "B. Shouldn't you require further assistance, please contact the desk.",
+            "C. Had the trustees not intervened promptly, the endowment would have suffered severe losses.",
+            "D. Hadn't the trustees intervened promptly, the endowment would have suffered severe losses."
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "In negative inverted conditionals, 'not' stays uncontracted after the subject ('Had the trustees not intervened...')."
+        },
+        {
+          "id": "c1_gram_u02_q3",
+          "type": "mcq",
+          "prompt": "Select the best linker to replace the underlined idea ('if it had not been for'): '________ the decisive contribution of volunteer translators, the archive would have remained inaccessible.'",
+          "options": [
+            "A. Provided that",
+            "B. Supposing",
+            "C. Otherwise",
+            "D. But for"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "'But for + noun phrase' is the concise formal equivalent of 'If it had not been for' (or 'If it were not for')."
+        },
+        {
+          "id": "c1_gram_u02_q4",
+          "type": "fill_blank",
+          "prompt": "Complete the formal First Conditional inversion with ONE word: '________ any participant experience technical difficulties during the online assessment, an invigilator will record an incident log.'",
+          "points": 1,
+          "answer": "Should",
+          "explanation": "'Should + subject + bare infinitive' ('Should any participant experience...') forms a formal inverted First Conditional."
+        },
+        {
+          "id": "c1_gram_u02_q5",
+          "type": "fill_blank",
+          "prompt": "Complete the negative Third Conditional inversion using the verb in brackets (2 words): 'Had the researchers ________ (not / overlook) that statistical anomaly, they would have revised their model immediately.'",
+          "points": 1,
+          "answer": "not overlooked",
+          "explanation": "Negative Third Conditional inversion takes 'Had + subject + not + past participle' ('Had the researchers not overlooked...')."
+        },
+        {
+          "id": "c1_gram_u02_q6",
+          "type": "true_false",
+          "prompt": "True or False: In 'Should the negotiations collapse, the trade association would have issued an emergency statement', the verb tenses across both clauses are correctly matched.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "'Should + subject + bare infinitive' introduces a plausible future condition (First Conditional) and pairs with 'will / may / can + infinitive', not past counterfactual 'would have issued'."
+        },
+        {
+          "id": "c1_gram_u02_q7",
+          "type": "true_false",
+          "prompt": "True or False: 'On condition that' and 'provided that' are formal conditional linkers used to specify a strict requirement that must be met.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "Both 'on condition that' and 'provided that' express a binding prerequisite in formal, legal, and academic discourse."
+        },
+        {
+          "id": "c1_gram_u02_q8",
+          "type": "short_answer",
+          "prompt": "Transform this standard conditional into a formal C1 inverted conditional (omitting 'if'): 'If the municipality were to subsidise cargo bicycles, last-mile delivery emissions could fall noticeably.'",
+          "points": 2,
+          "answer": "Were the municipality to subsidise cargo bicycles, last-mile delivery emissions could fall noticeably.",
+          "explanation": "Omit 'If' and move 'Were' to initial position before the subject and to-infinitive: 'Were the municipality to subsidise...'."
+        }
+      ],
+      "deepening_exercises": [
+        {
+          "id": "c1_gram_u02_dq1",
+          "type": "mcq",
+          "prompt": "Which sentence demonstrates accurate C1 usage of 'if' + 'should' to convey a polite, tentative contingency?",
+          "options": [
+            "A. If you should require any clarification regarding the rubric, please consult the course handbook.",
+            "B. If you should have required clarification yesterday, you would ask the coordinator.",
+            "C. If the figures should be declining last year, the treasury would intervene.",
+            "D. Should if you require clarification, please consult the course handbook."
+          ],
+          "points": 2,
+          "answer": "A",
+          "explanation": "'If + subject + should + bare infinitive' is a valid formal variant of First Conditional (and its inverted counterpart omits 'if': 'Should you require...')."
+        },
+        {
+          "id": "c1_gram_u02_dq2",
+          "type": "fill_blank",
+          "prompt": "Complete the formal conditional sentence with TWO words meaning 'if it had not been for': '________ the prompt intervention of the ethics board, the flawed trial would have proceeded.'",
+          "points": 2,
+          "answer": "But for",
+          "explanation": "'But for + noun phrase' is the concise two-word formal equivalent of 'If it had not been for'."
+        },
+        {
+          "id": "c1_gram_u02_dq3",
+          "type": "short_answer",
+          "prompt": "Transform the sentence into a single formal sentence using Third Conditional inversion: 'Because the logistics director did not diversify suppliers in time, the factory halted production for three weeks.'",
+          "points": 2,
+          "answer": "Had the logistics director diversified suppliers in time, the factory would not have halted production for three weeks.",
+          "explanation": "Invert the counterfactual past condition ('Had the logistics director diversified...') and reverse the polarity of the actual past outcome ('would not have halted')."
+        }
+      ]
+    },
+    {
+      "id": "c1_g03",
+      "portfolio_item_id": "c1_grammar",
+      "part": "Grammar Perfectionist",
+      "topic": "Mixed Conditionals",
+      "explanation_en_md": "##### 1. Why Mixed Conditionals Matter in Analytical Discourse\n\nPure Second Conditionals stay wholly in the present/future, and pure Third Conditionals stay wholly in the past. Real academic analysis, however, frequently traces **how a past decision shapes present reality**, or **how a permanent present characteristic explains a past outcome**. Mixed conditionals decouple the time frame of the condition from the time frame of the result.\n\n| Pattern | Condition (`if`-clause / Inverted) | Result (Main Clause) | Time Relationship |\n|---|---|---|---|\n| **Mixed Type A** | `If` + Past Perfect / `Had` + S + p.p. | `would / could / might` + bare infinitive | **Unreal past action → Present consequence** |\n| **Mixed Type B** | `If` + Past Simple (`were`) / `Were` + S + ... | `would / could / might have` + past participle | **Unreal permanent/present state → Past consequence** |\n| *(Contrast: Pure 2nd)* | `If` + Past Simple (`were`) | `would` + bare infinitive | Unreal present/future → Unreal present/future |\n| *(Contrast: Pure 3rd)* | `If` + Past Perfect | `would have` + past participle | Unreal past → Unreal past |\n\n##### 2. Mixed Type A: Past Condition → Present Result\n\nUse Mixed Type A to evaluate the **ongoing present-day consequences** of an action that did or did not occur in the past. Present time signals such as *now, today, currently,* or *still* often anchor the main clause:\n\n- *If regional planners **had upgraded** the rail junction in 2015, commuters **would not face** daily bottlenecks today.*\n- *Inverted C1 form:* **Had** *regional planners upgraded the rail junction in 2015, commuters* **would not be facing** *daily bottlenecks today.*\n\n##### 3. Mixed Type B: Present/Permanent Condition → Past Result\n\nUse Mixed Type B when an enduring trait, structural weakness, or general state of affairs (still true now) explains why a specific **past** event unfolded as it did:\n\n- *If the organisation **were** less bureaucratic, it **would have approved** the emergency grant last month.*\n- *Inverted C1 form:* **Were** *the organisation less bureaucratic, it* **would have approved** *the emergency grant last month.*\n\n##### 4. Modal Nuance & Progressive Aspect\n\n- Choose **`would`** for a confident hypothetical outcome, **`could`** for hypothetical ability or feasibility, and **`might`** for a hedged, tentative consequence.\n- Use **`would be + -ing`** in Mixed Type A when the present consequence is an ongoing process right now: *Had we signed the lease earlier, we **would be operating** from the new campus already.*",
+      "examples": [
+        "If the consortium had adopted open data standards five years ago, municipal departments would share records effortlessly today.",
+        "Had the university not expanded its scholarship endowment, far fewer first-generation students would be enrolled this term.",
+        "If Dr Albers were not fluent in Mandarin, she could not have negotiated the Shenzhen research partnership last autumn.",
+        "Were our coastal infrastructure less resilient, last winter's storm surge would have inundated the port district.",
+        "Had the previous administration ratified the emissions accord, domestic manufacturers might now enjoy preferential export tariffs.",
+        "If the editorial team did not scrutinise every statistical claim so rigorously, several flawed charts would have slipped into last week's issue."
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "If the company had invested in cybersecurity last year, its servers would not have been vulnerable today.",
+          "right": "If the company had invested in cybersecurity last year, its servers would not be vulnerable today.",
+          "why": "The time marker 'today' indicates a present ongoing consequence (Mixed Type A), so the main clause takes 'would not be', not 'would not have been'."
+        },
+        {
+          "wrong": "If the analyst had been more cautious by nature, she would not have endorsed that speculative forecast yesterday.",
+          "right": "If the analyst were more cautious by nature, she would not have endorsed that speculative forecast yesterday.",
+          "why": "'By nature' describes a permanent character trait still true in the present (Mixed Type B), so the 'if'-clause uses Past Simple/subjunctive 'were', not Past Perfect."
+        },
+        {
+          "wrong": "Had the city council would build more cycle lanes earlier, traffic congestion would be lower now.",
+          "right": "Had the city council built more cycle lanes earlier, traffic congestion would be lower now.",
+          "why": "Never place 'would' inside the conditional clause; Past Perfect inversion uses 'Had + subject + past participle'."
+        },
+        {
+          "wrong": "Were the legislation more transparent, the tribunal would reach a faster verdict two years ago.",
+          "right": "Were the legislation more transparent, the tribunal would have reached a faster verdict two years ago.",
+          "why": "'Two years ago' anchors the result firmly in the past (Mixed Type B), requiring 'would have + past participle'."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1_gram_u03_q1",
+          "type": "mcq",
+          "prompt": "Choose the accurate Mixed Conditional completion: 'If the hospital had digitised patient histories in 2018, clinicians ________ far quicker access to diagnostic trends today.'",
+          "options": [
+            "A. will have",
+            "B. would have had",
+            "C. would have",
+            "D. had"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "A counterfactual past action ('had digitised in 2018') linked to a present consequence ('today') forms Mixed Type A: 'would have' + object."
+        },
+        {
+          "id": "c1_gram_u03_q2",
+          "type": "mcq",
+          "prompt": "Select the option that correctly expresses a permanent present trait causing a past result (Mixed Type B): 'If Professor Lindholm ________ less sceptical of unverified models, he would have backed the start-up's proposal last spring.'",
+          "options": [
+            "A. would be",
+            "B. has been",
+            "C. will be",
+            "D. were"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "An enduring trait ('less sceptical') paired with a past counterfactual result ('would have backed last spring') takes 'were' in the conditional clause."
+        },
+        {
+          "id": "c1_gram_u03_q3",
+          "type": "mcq",
+          "prompt": "Which sentence combines formal C1 inversion with a grammatically sound Mixed Type A conditional?",
+          "options": [
+            "A. Had the treasury capped energy tariffs last winter, small bakeries would not be struggling with debt now.",
+            "B. Were the treasury capped energy tariffs last winter, small bakeries would not struggle now.",
+            "C. Had the treasury capped energy tariffs last winter, small bakeries will not struggle now.",
+            "D. Should the treasury have capped energy tariffs last winter, small bakeries would not be struggling now."
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "'Had + subject + past participle' (past condition) paired with 'would not be struggling now' (present continuous consequence) is an exemplary inverted Mixed Type A conditional."
+        },
+        {
+          "id": "c1_gram_u03_q4",
+          "type": "fill_blank",
+          "prompt": "Complete the Mixed Type A main clause using the verb in brackets: 'If the municipality had preserved the historic tram corridor, commuters ________ (enjoy) a direct zero-emission link to the harbour right now.'",
+          "points": 1,
+          "answer": "would enjoy",
+          "accepted_answers": [
+            "could enjoy",
+            "would be enjoying",
+            "could be enjoying"
+          ],
+          "explanation": "Past unreal condition ('had preserved') + present marker ('right now') takes 'would/could + bare infinitive' (or progressive 'would/could be enjoying')."
+        },
+        {
+          "id": "c1_gram_u03_q5",
+          "type": "fill_blank",
+          "prompt": "Complete the Mixed Type B main clause using the verb in brackets: 'Were the organisation genuinely committed to transparency, it ________ (not / conceal) the internal audit report last November.'",
+          "points": 1,
+          "answer": "would not have concealed",
+          "accepted_answers": [
+            "wouldn't have concealed"
+          ],
+          "explanation": "A permanent present unreal state ('Were the organisation genuinely committed...') resulting in a counterfactual past outcome ('last November') requires 'would not have concealed'."
+        },
+        {
+          "id": "c1_gram_u03_q6",
+          "type": "true_false",
+          "prompt": "True or False: The sentence 'Had the maritime authority enforced stricter hull inspections in the 1990s, insurers would face lower liability claims today' is a valid Mixed Type A conditional.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "It correctly pairs an inverted past unreal condition ('Had ... enforced in the 1990s') with a present unreal result ('would face ... today')."
+        },
+        {
+          "id": "c1_gram_u03_q7",
+          "type": "true_false",
+          "prompt": "True or False: In Mixed Type B conditionals, the main clause always uses 'would + bare infinitive' because the condition refers to the present.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "Mixed Type B links a present/permanent condition to a past consequence, so its main clause requires 'would/could/might have + past participle'."
+        },
+        {
+          "id": "c1_gram_u03_q8",
+          "type": "short_answer",
+          "prompt": "Combine these two factual statements into ONE Mixed Type A conditional sentence: 'The vocational college did not install solar storage batteries three years ago. Consequently, its electricity expenditure remains unusually high today.'",
+          "points": 2,
+          "answer": "If the vocational college had installed solar storage batteries three years ago, its electricity expenditure would not remain unusually high today.",
+          "accepted_answers": [
+            "Had the vocational college installed solar storage batteries three years ago, its electricity expenditure would not remain unusually high today.",
+            "If the vocational college had installed solar storage batteries three years ago, its electricity expenditure would be lower today.",
+            "Had the vocational college installed solar storage batteries three years ago, its electricity expenditure would be lower today."
+          ],
+          "explanation": "Express the past counterfactual action with Past Perfect ('had installed') and the present counterfactual consequence with 'would (not) + bare infinitive'."
+        }
+      ],
+      "deepening_exercises": [
+        {
+          "id": "c1_gram_u03_dq1",
+          "type": "mcq",
+          "prompt": "Which sentence best captures the nuance of an ongoing present structural weakness explaining a missed opportunity last quarter?",
+          "options": [
+            "A. Had the supply chain been inflexible, the plant would miss its delivery window last quarter.",
+            "B. Were the supply chain less rigid, the plant could have absorbed the sudden port strike last quarter.",
+            "C. If the supply chain is less rigid, the plant would have absorbed the port strike last quarter.",
+            "D. Were the supply chain not to absorb the strike, it would be less rigid last quarter."
+          ],
+          "points": 2,
+          "answer": "B",
+          "explanation": "'Were the supply chain less rigid' (inverted ongoing state) + 'could have absorbed ... last quarter' (past counterfactual feasibility) cleanly conveys Mixed Type B."
+        },
+        {
+          "id": "c1_gram_u03_dq2",
+          "type": "fill_blank",
+          "prompt": "Complete the inverted Mixed Type A conditional using the verb in brackets (3 words): 'Had the founder not insisted on open-source licensing in 2016, thousands of public hospitals ________ (pay) steep proprietary fees today.'",
+          "points": 2,
+          "answer": "would be paying",
+          "accepted_answers": [
+            "might be paying",
+            "could be paying"
+          ],
+          "explanation": "The progressive form 'would be paying' emphasises an ongoing current financial burden resulting from a counterfactual past decision."
+        },
+        {
+          "id": "c1_gram_u03_dq3",
+          "type": "short_answer",
+          "prompt": "Rewrite this Mixed Type B sentence using formal C1 inversion (omitting 'if'): 'If our regulatory framework were not so fragmented across provinces, the cross-border rail corridor would have been finalised years ago.'",
+          "points": 2,
+          "answer": "Were our regulatory framework not so fragmented across provinces, the cross-border rail corridor would have been finalised years ago.",
+          "explanation": "Front 'Were' before the subject and keep 'not' uncontracted directly after the subject ('Were our regulatory framework not...')."
+        }
+      ]
+    },
+    {
+      "id": "c1_g04",
+      "portfolio_item_id": "c1_grammar",
+      "part": "Grammar Perfectionist",
+      "topic": "Passive vs. Active & Impersonal Passive",
+      "explanation_en_md": "##### 1. Strategic Voice Selection in Academic Prose\n\nNeither active nor passive voice is inherently superior; C1 writers alternate between them purposefully to manage **information flow** (placing known/given information in subject position and new information at the end) and **accountability**:\n\n- **Prefer Active Voice** when naming the responsible agent clarifies accountability, strengthens argument, or removes wordiness: *The supervisory board rejected the merger on competition grounds.*\n- **Prefer Passive Voice** when describing standardised research procedures, when the agent is unknown, institutional, or self-evident, or when keeping the analytical topic in theme position: *Water samples were collected at six-hour intervals and analysed for microplastic concentration.*\n\n##### 2. Complex C1 Passive Constructions\n\n| Structure | Form | Academic Example |\n|---|---|---|\n| Modal / Perfect Passive | `modal` + `be` / `have been` + p.p. | *The discrepancy ought to have been flagged during initial screening.* |\n| Ditransitive (Double-Object) | Indirect object promoted to subject | *All respondents were guaranteed strict anonymity before interviews began.* |\n| Passive Gerund / Infinitive | `being` + p.p. / `to be` + p.p. / `to have been` + p.p. | *Institutions resent being scrutinised without transparent criteria.* |\n| Formal Causative (`have`) | `have` + object + past participle | *The ministry had the baseline figures audited by an independent firm.* |\n\nNote the preposition distinction: use **`by`** for the conscious agent (*verified **by** external statisticians*), and **`with`** for an instrument, material, or ingredient (*sealed **with** biodegradable resin*).\n\n##### 3. Impersonal Reporting Passives & Personal Passive Raising\n\nAcademic discourse relies heavily on reporting verbs (*acknowledge, allege, assume, believe, consider, estimate, report, think, understand*) to hedge claims and attribute consensus objectively. Master both parallel constructions:\n\n1. **Anticipatory `It` Impersonal Passive:** `It` + passive reporting verb + `that`-clause  \n   *It is widely acknowledged that early vocational mentoring improves retention.*\n2. **Personal Passive Raising (Subject + passive reporting verb + infinitive):**  \n   - **Present / general reference (`to` + bare infinitive):** *Early vocational mentoring is widely acknowledged **to improve** retention.*\n   - **Ongoing action (`to be` + `-ing`):** *Regional wage disparities are estimated **to be narrowing** gradually.*\n   - **Earlier / completed action (`to have` + p.p.):** *The archive is thought **to have survived** the 1945 fire intact.*\n   - **Earlier passive action (`to have been` + p.p.):** *Several clauses are alleged **to have been altered** without parliamentary consent.*",
+      "examples": [
+        "Survey data were anonymised prior to statistical modelling so that individual respondents could not be identified.",
+        "It is generally accepted that transparent peer review strengthens public confidence in empirical research.",
+        "Long-term urban tree planting is widely believed to mitigate summer heat-island effects across dense neighbourhoods.",
+        "The prototype battery is reported to be undergoing endurance testing under sub-zero conditions in northern Sweden.",
+        "The medieval ledger is thought to have been compiled by guild accountants in the late fourteenth century.",
+        "Before signing the international contract, the cooperative had every liability clause scrutinised by maritime counsel."
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "Since January, three new quality safeguards have implemented across regional examination centres.",
+          "right": "Since January, three new quality safeguards have been implemented across regional examination centres.",
+          "why": "Present Perfect Passive always requires the auxiliary 'been' between 'have/has' and the past participle."
+        },
+        {
+          "wrong": "It is widely believed the new tariff to slow down cross-border manufacturing.",
+          "right": "It is widely believed that the new tariff will slow down cross-border manufacturing. / The new tariff is widely believed to slow down cross-border manufacturing.",
+          "why": "Do not blend the two impersonal passive patterns: anticipatory 'It' takes a finite 'that'-clause, whereas the infinitive pattern promotes the real subject to initial position."
+        },
+        {
+          "wrong": "The forged correspondence is now believed to be written in the early nineteenth century.",
+          "right": "The forged correspondence is now believed to have been written in the early nineteenth century.",
+          "why": "When the reported action happened earlier than the reporting verb ('is now believed'), personal passive raising requires the perfect passive infinitive ('to have been written')."
+        },
+        {
+          "wrong": "Each archival parchment was carefully cleaned by a soft dry brush before digitisation.",
+          "right": "Each archival parchment was carefully cleaned with a soft dry brush before digitisation.",
+          "why": "Use 'with' to introduce the tool or instrument used to perform an action, reserving 'by' for the human or institutional agent."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1_gram_u04_q1",
+          "type": "mcq",
+          "prompt": "Choose the accurate personal passive raising structure for a past event: 'Historians think that the harbour charter was drafted in 1342.' → 'The harbour charter is thought ________ in 1342.'",
+          "options": [
+            "A. to draft",
+            "B. to be drafted",
+            "C. having been drafted",
+            "D. to have been drafted"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "Because drafting occurred centuries before the present belief ('is thought') and the charter received the action, use the perfect passive infinitive: 'to have been drafted'."
+        },
+        {
+          "id": "c1_gram_u04_q2",
+          "type": "mcq",
+          "prompt": "Which sentence demonstrates the cleanest academic choice of active voice to preserve accountability and concision?",
+          "options": [
+            "A. The regional oversight board revoked the operator's licence after three safety breaches.",
+            "B. The revoking of the operator's licence was carried out by the regional oversight board after three safety breaches.",
+            "C. It was decided by the regional oversight board that the licence would be revoked by them.",
+            "D. After three safety breaches, a licence revocation was been issued by the regional oversight board."
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "When the institutional agent ('the regional oversight board') is central to accountability, direct active voice is clearer and far more concise than awkward nominalised passives."
+        },
+        {
+          "id": "c1_gram_u04_q3",
+          "type": "mcq",
+          "prompt": "Complete the sentence with the correct passive gerund form: 'Senior researchers understandably object to ________ without prior consultation on methodological revisions.'",
+          "options": [
+            "A. side-lining",
+            "B. being side-lined",
+            "C. be side-lined",
+            "D. have side-lined"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "The preposition 'to' in 'object to' takes a gerund ('-ing'), and because the researchers receive the action, the passive gerund 'being side-lined' is required."
+        },
+        {
+          "id": "c1_gram_u04_q4",
+          "type": "fill_blank",
+          "prompt": "Complete the personal passive raising sentence for an ongoing current process (3 words): 'Analysts estimate that global demand for recycled copper is rising steadily.' → 'Global demand for recycled copper is estimated ________ steadily.'",
+          "points": 1,
+          "answer": "to be rising",
+          "explanation": "Ongoing actions reported in the present take the continuous infinitive ('to be + -ing'): 'is estimated to be rising'."
+        },
+        {
+          "id": "c1_gram_u04_q5",
+          "type": "fill_blank",
+          "prompt": "Complete the formal causative sentence using the words in brackets (4 words): 'Before publishing its sustainability report, the bank ________ (its figures / verify) by an external accounting practice.'",
+          "points": 1,
+          "answer": "had its figures verified",
+          "explanation": "Formal institutional commissioning uses 'have + object + past participle': 'had its figures verified'."
+        },
+        {
+          "id": "c1_gram_u04_q6",
+          "type": "true_false",
+          "prompt": "True or False: The sentence 'It is alleged the contractor to have submitted falsified safety certificates' is grammatically standard in C1 academic English.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "Anticipatory 'It is alleged' must take a finite 'that'-clause ('It is alleged that the contractor submitted...'), whereas 'to have submitted' requires raising 'The contractor' to subject position."
+        },
+        {
+          "id": "c1_gram_u04_q7",
+          "type": "true_false",
+          "prompt": "True or False: In 'Every candidate was allocated twenty minutes for structured preparation', promoting the indirect object ('Every candidate') to subject position is a standard ditransitive passive.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "Verbs taking two objects ('allocate someone something', 'award', 'grant', 'offer') frequently promote the recipient to subject position in English."
+        },
+        {
+          "id": "c1_gram_u04_q8",
+          "type": "short_answer",
+          "prompt": "Rewrite this active sentence using personal passive raising (starting with 'The revised subsidy scheme'): 'Economists widely consider that the revised subsidy scheme incentivises energy retrofitting.'",
+          "points": 2,
+          "answer": "The revised subsidy scheme is widely considered to incentivise energy retrofitting.",
+          "explanation": "Promote the subject of the 'that'-clause ('The revised subsidy scheme'), keep the passive reporting verb ('is widely considered'), and convert the verb to a to-infinitive ('to incentivise')."
+        }
+      ],
+      "deepening_exercises": [
+        {
+          "id": "c1_gram_u04_dq1",
+          "type": "mcq",
+          "prompt": "Select the sentence that uses a passive perfect infinitive accurately after a modal verb to criticise a past institutional omission:",
+          "options": [
+            "A. The procurement anomaly ought to be investigated before the contract expired last year.",
+            "B. The procurement anomaly should have investigated before the contract expired last year.",
+            "C. The procurement anomaly ought to have been investigated before the contract expired last year.",
+            "D. The procurement anomaly must be having investigated before the contract expired last year."
+          ],
+          "points": 2,
+          "answer": "C",
+          "explanation": "'Ought to have been + past participle' accurately expresses an unfulfilled past passive obligation."
+        },
+        {
+          "id": "c1_gram_u04_dq2",
+          "type": "fill_blank",
+          "prompt": "Complete the personal passive raising sentence (3 words): 'Investigators believe that two archival files were accidentally deleted during last month's migration.' → 'Two archival files are believed ________ accidentally deleted during last month's migration.'",
+          "points": 2,
+          "answer": "to have been",
+          "explanation": "When reporting an earlier passive event, use 'to have been' before the past participle ('are believed to have been accidentally deleted')."
+        },
+        {
+          "id": "c1_gram_u04_dq3",
+          "type": "short_answer",
+          "prompt": "Rewrite this sentence twice — first with anticipatory 'It' and second with personal passive raising: 'Critics allege that the pharmaceutical firm concealed unfavourable trial results in 2021.'",
+          "points": 2,
+          "answer": "1. It is alleged that the pharmaceutical firm concealed unfavourable trial results in 2021. 2. The pharmaceutical firm is alleged to have concealed unfavourable trial results in 2021.",
+          "explanation": "The finite 'that'-clause keeps the Past Simple ('concealed'), while personal passive raising encodes the earlier past time with the perfect infinitive ('to have concealed')."
+        }
+      ]
+    }
+  ],
+  "grammar_tests": [
+    {
+      "id": "c1_grammar_final",
+      "portfolio_item_id": "c1_grammar",
+      "subtest_index": 1,
+      "title": "Grammar Perfectionist — Controlled C1 Final Test",
+      "topics_covered": [
+        "Future Tenses (Revision & Nuance)",
+        "Conditional Sentences (0–3 & Inversion)",
+        "Mixed Conditionals",
+        "Passive vs. Active & Impersonal Passive"
+      ],
+      "duration_minutes": 35,
+      "pass_pct": 70,
+      "ai_policy": "Controlled in-class C1 grammar final test completed without dictionaries, notes, or AI tools (pass threshold ≥ 70%).",
+      "questions": [
+        {
+          "id": "c1_gram_ft_q01",
+          "section_label": "Section 1 — Future Tenses (Revision & Nuance)",
+          "type": "mcq",
+          "prompt": "Choose the most accurate completion: 'By the close of the financial year, the cooperative ________ over eighty per cent of its delivery fleet to electric vehicles.'",
+          "options": [
+            "A. will have transitioned",
+            "B. will be transitioning",
+            "C. is transitioning",
+            "D. transitions"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "'By the close of the financial year' requires the Future Perfect Simple ('will have transitioned') for completion before a future deadline."
+        },
+        {
+          "id": "c1_gram_ft_q02",
+          "section_label": "Section 1 — Future Tenses (Revision & Nuance)",
+          "type": "mcq",
+          "prompt": "Which sentence expresses an official institutional rule or formal arrangement using the appropriate C1 structure?",
+          "options": [
+            "A. Candidates are on the brink of showing photo identification at the examination hall.",
+            "B. Candidates are to present valid photo identification before entering the examination hall.",
+            "C. Candidates will have been presenting valid photo identification at the entrance.",
+            "D. Candidates are bound to have presented valid photo identification before entering."
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "'Be to + infinitive' ('are to present') is the idiomatic formal structure for official regulations and binding instructions."
+        },
+        {
+          "id": "c1_gram_ft_q03",
+          "section_label": "Section 1 — Future Tenses (Revision & Nuance)",
+          "type": "mcq",
+          "prompt": "Choose the option that avoids a subordinate time-clause error: 'The research grant will be disbursed as soon as the ethics committee ________ the revised consent protocol.'",
+          "options": [
+            "A. will endorse",
+            "B. would endorse",
+            "C. has endorsed",
+            "D. is going to endorse"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "After 'as soon as', English uses Present Perfect ('has endorsed') or Present Simple, never 'will' or 'going to'."
+        },
+        {
+          "id": "c1_gram_ft_q04",
+          "section_label": "Section 1 — Future Tenses (Revision & Nuance)",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence using the Future Perfect Continuous of the verb in brackets: 'Come October, Dr Vermeulen ________ (direct) the regional maritime archive for fifteen years.'",
+          "points": 1,
+          "answer": "will have been directing",
+          "explanation": "Continuous duration ('for fifteen years') measured up to a future time reference ('Come October') requires 'will have been directing'."
+        },
+        {
+          "id": "c1_gram_ft_q05",
+          "section_label": "Section 1 — Future Tenses (Revision & Nuance)",
+          "type": "fill_blank",
+          "prompt": "Complete the unfulfilled past official plan using the verb in brackets (4 words): 'The summit ________ (take) place in Antwerp, but unexpected security constraints forced a relocation.'",
+          "points": 1,
+          "answer": "was to have taken",
+          "explanation": "'Was to have + past participle' ('was to have taken') expresses an officially arranged past event that did not occur."
+        },
+        {
+          "id": "c1_gram_ft_q06",
+          "section_label": "Section 1 — Future Tenses (Revision & Nuance)",
+          "type": "short_answer",
+          "prompt": "Rewrite this sentence in formal C1 British English using 'bound to': 'It is practically certain that abrupt subsidy cuts will trigger public debate.'",
+          "points": 2,
+          "answer": "Abrupt subsidy cuts are bound to trigger public debate.",
+          "explanation": "'Be bound to + infinitive' conveys logical certainty cleanly without wordy introductory clauses."
+        },
+        {
+          "id": "c1_gram_ft_q07",
+          "section_label": "Section 2 — Conditional Sentences (0–3 & Inversion)",
+          "type": "mcq",
+          "prompt": "Select the accurate inverted conditional: '________ the statutory auditor to uncover material misstatements, the board would be obliged to restate earnings.'",
+          "options": [
+            "A. Should",
+            "B. Had",
+            "C. Would",
+            "D. Were"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "Second Conditional inversion uses 'Were + subject + to-infinitive' ('Were the statutory auditor to uncover...')."
+        },
+        {
+          "id": "c1_gram_ft_q08",
+          "section_label": "Section 2 — Conditional Sentences (0–3 & Inversion)",
+          "type": "mcq",
+          "prompt": "Choose the grammatically correct negative Third Conditional inversion:",
+          "options": [
+            "A. Had the oversight panel not requested independent raw data, the coding flaw would have escaped detection.",
+            "B. Hadn't the oversight panel requested independent raw data, the coding flaw would have escaped detection.",
+            "C. Were the oversight panel not requested independent raw data, the coding flaw would have escaped detection.",
+            "D. Should the oversight panel not have requested independent raw data, the coding flaw would escape detection."
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "Third Conditional negative inversion keeps 'not' uncontracted directly after the subject: 'Had the oversight panel not requested...'."
+        },
+        {
+          "id": "c1_gram_ft_q09",
+          "section_label": "Section 2 — Conditional Sentences (0–3 & Inversion)",
+          "type": "mcq",
+          "prompt": "Which sentence uses 'unless' accurately without illogical double negation?",
+          "options": [
+            "A. Unless the consortium does not secure financing by June, construction will be postponed.",
+            "B. Unless the consortium secures financing by June, construction will be postponed.",
+            "C. Construction will proceed smoothly unless the consortium secures financing by June.",
+            "D. Unless the consortium had not secured financing, construction would have stopped."
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "'Unless' means 'if ... not'; option B logically states that if financing is not secured by June, construction will be postponed."
+        },
+        {
+          "id": "c1_gram_ft_q10",
+          "section_label": "Section 2 — Conditional Sentences (0–3 & Inversion)",
+          "type": "fill_blank",
+          "prompt": "Complete the formal First Conditional inversion with ONE word: '________ any applicant wish to appeal the assessment decision, a written submission must arrive within ten working days.'",
+          "points": 1,
+          "answer": "Should",
+          "explanation": "'Should + subject + bare infinitive' ('Should any applicant wish...') is the formal inverted equivalent of 'If any applicant wishes/should wish...'."
+        },
+        {
+          "id": "c1_gram_ft_q11",
+          "section_label": "Section 2 — Conditional Sentences (0–3 & Inversion)",
+          "type": "fill_blank",
+          "prompt": "Complete the formal nominal conditional with TWO words: '________ the decisive intervention of coastal engineers, the winter storm would have breached the outer dyke.'",
+          "points": 1,
+          "answer": "But for",
+          "explanation": "'But for + noun phrase' concisely replaces 'If it had not been for'."
+        },
+        {
+          "id": "c1_gram_ft_q12",
+          "section_label": "Section 2 — Conditional Sentences (0–3 & Inversion)",
+          "type": "short_answer",
+          "prompt": "Rewrite this sentence using formal C1 inversion (omitting 'if'): 'If the parliament had not ratified the maritime treaty in 2019, cross-border inspections would have remained inconsistent.'",
+          "points": 2,
+          "answer": "Had the parliament not ratified the maritime treaty in 2019, cross-border inspections would have remained inconsistent.",
+          "explanation": "Omit 'If', front 'Had', and place 'not' directly after the subject ('Had the parliament not ratified...')."
+        },
+        {
+          "id": "c1_gram_ft_q13",
+          "section_label": "Section 3 — Mixed Conditionals",
+          "type": "mcq",
+          "prompt": "Choose the correct Mixed Type A completion: 'If the regional grid had installed battery storage five years ago, local factories ________ acute peak-hour surcharges today.'",
+          "options": [
+            "A. will not face",
+            "B. would not have faced",
+            "C. would not be facing",
+            "D. did not face"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "A past counterfactual condition ('had installed five years ago') causing an ongoing present consequence ('today') takes 'would not be facing' (or 'would not face')."
+        },
+        {
+          "id": "c1_gram_ft_q14",
+          "section_label": "Section 3 — Mixed Conditionals",
+          "type": "mcq",
+          "prompt": "Choose the accurate Mixed Type B sentence (permanent present characteristic → past result):",
+          "options": [
+            "A. If our compliance unit had been less meticulous by principle, it would overlook that anomaly last Tuesday.",
+            "B. If our compliance unit is less meticulous by principle, it would have overlooked that anomaly last Tuesday.",
+            "C. Were our compliance unit less meticulous by principle, it would overlook that anomaly last Tuesday.",
+            "D. Were our compliance unit less meticulous by principle, it would have overlooked that anomaly last Tuesday."
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "Inverted ongoing state ('Were our compliance unit less meticulous') + past counterfactual consequence ('would have overlooked ... last Tuesday') is accurate Mixed Type B."
+        },
+        {
+          "id": "c1_gram_ft_q15",
+          "section_label": "Section 3 — Mixed Conditionals",
+          "type": "mcq",
+          "prompt": "Which verb form completes this Mixed Type A conditional accurately? '________ the institute diversified its research funding in 2020, it would enjoy far greater autonomy now.'",
+          "options": [
+            "A. Had",
+            "B. Were",
+            "C. Should",
+            "D. Did"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "'Had + subject + past participle' ('Had the institute diversified') expresses the counterfactual past condition linked to the present result ('would enjoy ... now')."
+        },
+        {
+          "id": "c1_gram_ft_q16",
+          "section_label": "Section 3 — Mixed Conditionals",
+          "type": "fill_blank",
+          "prompt": "Complete the Mixed Type A main clause using the verb in brackets (3 words): 'Had the municipality not sold its district heating network in 2012, households ________ (currently / benefit) from stable public tariffs.'",
+          "points": 1,
+          "answer": "would currently benefit",
+          "accepted_answers": [
+            "could currently benefit",
+            "might currently benefit"
+          ],
+          "explanation": "Past unreal condition ('Had ... not sold') + present adverb ('currently') requires 'would/could/might + currently + bare infinitive'."
+        },
+        {
+          "id": "c1_gram_ft_q17",
+          "section_label": "Section 3 — Mixed Conditionals",
+          "type": "fill_blank",
+          "prompt": "Complete the Mixed Type B main clause using the verb in brackets: 'If the director were fluent in Dutch legal terminology, she ________ (not / need) an interpreter at yesterday's tribunal.'",
+          "points": 1,
+          "answer": "would not have needed",
+          "accepted_answers": [
+            "wouldn't have needed"
+          ],
+          "explanation": "Present unreal state ('were fluent') affecting a completed past event ('at yesterday's tribunal') requires 'would not have needed'."
+        },
+        {
+          "id": "c1_gram_ft_q18",
+          "section_label": "Section 3 — Mixed Conditionals",
+          "type": "short_answer",
+          "prompt": "Combine these two factual statements into ONE Mixed Type A conditional using formal inversion: 'The archive did not digitise its nitrate film reels in the 1990s. As a result, historians cannot examine those recordings today.'",
+          "points": 2,
+          "answer": "Had the archive digitised its nitrate film reels in the 1990s, historians could examine those recordings today.",
+          "accepted_answers": [
+            "Had the archive digitised its nitrate film reels in the 1990s, historians would be able to examine those recordings today."
+          ],
+          "explanation": "Invert the past counterfactual condition ('Had the archive digitised...') and link it to the present hypothetical ability ('could examine' / 'would be able to examine ... today')."
+        },
+        {
+          "id": "c1_gram_ft_q19",
+          "section_label": "Section 4 — Passive vs. Active & Impersonal Passive",
+          "type": "mcq",
+          "prompt": "Choose the accurate personal passive raising structure for a completed past action: 'Auditors suspect that several procurement records were altered prior to the merger.' → 'Several procurement records are suspected ________ prior to the merger.'",
+          "options": [
+            "A. to be altered",
+            "B. to have been altered",
+            "C. to alter",
+            "D. being altered"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "An earlier passive action ('were altered') raised after a present reporting passive ('are suspected') requires the perfect passive infinitive: 'to have been altered'."
+        },
+        {
+          "id": "c1_gram_ft_q20",
+          "section_label": "Section 4 — Passive vs. Active & Impersonal Passive",
+          "type": "mcq",
+          "prompt": "Select the grammatically sound impersonal passive sentence:",
+          "options": [
+            "A. It is widely assumed the digital curriculum to enhance independent study skills.",
+            "B. The digital curriculum is widely assumed that it enhances independent study skills.",
+            "C. It is widely assumed that the digital curriculum enhances independent study skills.",
+            "D. The digital curriculum is widely assumed enhancing independent study skills."
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "Anticipatory 'It is widely assumed' requires a finite 'that'-clause; mixing 'It' with an infinitive or a personal subject with a 'that'-clause is ungrammatical."
+        },
+        {
+          "id": "c1_gram_ft_q21",
+          "section_label": "Section 4 — Passive vs. Active & Impersonal Passive",
+          "type": "mcq",
+          "prompt": "Choose the correct preposition to introduce the physical instrument in a passive sentence: 'Every ceramic sample was coated ________ a heat-resistant glaze before kiln testing.'",
+          "options": [
+            "A. by",
+            "B. from",
+            "C. through",
+            "D. with"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "Materials, substances, and instruments used in passive processes take 'with', whereas 'by' introduces the human or institutional agent."
+        },
+        {
+          "id": "c1_gram_ft_q22",
+          "section_label": "Section 4 — Passive vs. Active & Impersonal Passive",
+          "type": "fill_blank",
+          "prompt": "Complete the personal passive raising sentence for a current ongoing trend (3 words): 'Economists report that cross-border freelance contracts are expanding rapidly.' → 'Cross-border freelance contracts are reported ________ rapidly.'",
+          "points": 1,
+          "answer": "to be expanding",
+          "explanation": "Present ongoing trends reported passively take the continuous infinitive ('to be expanding')."
+        },
+        {
+          "id": "c1_gram_ft_q23",
+          "section_label": "Section 4 — Passive vs. Active & Impersonal Passive",
+          "type": "fill_blank",
+          "prompt": "Complete the passive modal perfect structure using the words in brackets (5 words): 'That methodological limitation ________ (ought / acknowledge) in the executive summary before publication.'",
+          "points": 1,
+          "answer": "ought to have been acknowledged",
+          "explanation": "Past passive obligation after 'ought' uses 'ought to have been + past participle': 'ought to have been acknowledged'."
+        },
+        {
+          "id": "c1_gram_ft_q24",
+          "section_label": "Section 4 — Passive vs. Active & Impersonal Passive",
+          "type": "short_answer",
+          "prompt": "Transform this active sentence using personal passive raising (starting with 'The coastal barrier'): 'Engineers estimate that the coastal barrier has prevented over two billion euros in flood damage since 1998.'",
+          "points": 2,
+          "answer": "The coastal barrier is estimated to have prevented over two billion euros in flood damage since 1998.",
+          "explanation": "Raise 'The coastal barrier' to subject position, use 'is estimated', and preserve the earlier/perfect timeframe with the perfect infinitive ('to have prevented')."
+        }
+      ]
+    }
+  ]
+}
