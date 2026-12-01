@@ -1,0 +1,2119 @@
+{
+  "vocabulary_units": [
+    {
+      "id": "b2_v01",
+      "part": "Units 1–5",
+      "unit_number": 1,
+      "theme": "Workplace Innovation & Strategy",
+      "words": [
+        {
+          "word": "allocate",
+          "pos": "verb",
+          "definition_en": "to distribute resources, money, or time officially for a specific purpose",
+          "translation_nl": "toewijzen / verdelen",
+          "example": "The regional training board decided to allocate additional funding to the robotics laboratory."
+        },
+        {
+          "word": "benchmark",
+          "pos": "noun",
+          "definition_en": "an established standard against which quality, safety, or performance is measured",
+          "translation_nl": "ijkpunt / referentienorm",
+          "example": "Our hospitality department set a new benchmark for zero-waste catering across the province."
+        },
+        {
+          "word": "streamline",
+          "pos": "verb",
+          "definition_en": "to simplify a workplace system or procedure so that it runs faster and more efficiently",
+          "translation_nl": "stroomlijnen",
+          "example": "Introducing barcode scanners helped the warehouse team streamline order packing."
+        },
+        {
+          "word": "feasible",
+          "pos": "adj",
+          "definition_en": "practical and realistically achievable with the time, budget, and skills available",
+          "translation_nl": "haalbaar / uitvoerbaar",
+          "example": "Opening a student-run repair café on Friday afternoons proved financially feasible."
+        },
+        {
+          "word": "implement",
+          "pos": "verb",
+          "definition_en": "to put an approved plan, policy, or technical solution into active daily operation",
+          "translation_nl": "implementeren / uitvoeren",
+          "example": "Every partner company agreed to implement the updated apprenticeship mentoring checklist."
+        },
+        {
+          "word": "incentive",
+          "pos": "noun",
+          "definition_en": "a reward, benefit, or policy measure that encourages people to act in a desired way",
+          "translation_nl": "prikkel / stimulans",
+          "example": "Free commuter bicycle servicing gave staff a strong incentive to leave their cars at home."
+        },
+        {
+          "word": "stakeholder",
+          "pos": "noun",
+          "definition_en": "an individual, group, or organisation with a direct interest in the outcome of a project",
+          "translation_nl": "belanghebbende",
+          "example": "Before redesigning the workshop floor, every stakeholder had a chance to comment on the blueprint."
+        },
+        {
+          "word": "prototype",
+          "pos": "noun",
+          "definition_en": "an early working model of a product built to test design choices before full-scale production",
+          "translation_nl": "prototype",
+          "example": "The engineering apprentices presented a functioning prototype of their solar water purifier."
+        },
+        {
+          "word": "viable",
+          "pos": "adj",
+          "definition_en": "capable of operating successfully and remaining economically sound over the long term",
+          "translation_nl": "levensvatbaar",
+          "example": "Without reliable regional suppliers, the small packaging start-up would not remain commercially viable."
+        },
+        {
+          "word": "prioritise",
+          "pos": "verb",
+          "definition_en": "to rank tasks or objectives in order of urgency and tackle the most critical ones first",
+          "translation_nl": "prioriteren / voorrang geven",
+          "example": "During peak event weeks, coordinators must prioritise safety inspections over minor decorative tasks."
+        },
+        {
+          "word": "outsource",
+          "pos": "verb",
+          "definition_en": "to contract an external specialist firm to handle work previously carried out internally",
+          "translation_nl": "uitbesteden",
+          "example": "Many medium-sized Dutch firms outsource payroll administration to specialist accounting agencies."
+        },
+        {
+          "word": "adaptable",
+          "pos": "adj",
+          "definition_en": "able to adjust smoothly and constructively to changing schedules, tools, or client demands",
+          "translation_nl": "aanpassingsvaardig / flexibel",
+          "example": "Employers look for adaptable graduates who remain calm when project specifications change unexpectedly."
+        },
+        {
+          "word": "entrepreneurial",
+          "pos": "adj",
+          "definition_en": "showing commercial initiative and readiness to develop new services or take calculated risks",
+          "translation_nl": "ondernemend",
+          "example": "Her entrepreneurial mindset turned a college pop-up bakery into a thriving weekend business."
+        },
+        {
+          "word": "collaborative",
+          "pos": "adj",
+          "definition_en": "involving different individuals or departments working together constructively towards a shared aim",
+          "translation_nl": "samenwerkingsgericht",
+          "example": "The design studio adopted a collaborative approach so technicians and marketers met weekly."
+        },
+        {
+          "word": "take into account",
+          "pos": "phrase",
+          "definition_en": "to consider a particular fact, constraint, or viewpoint carefully before making a decision",
+          "translation_nl": "rekening houden met",
+          "example": "Project planners must take into account seasonal weather delays when setting outdoor construction dates."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2_v01_q1",
+          "type": "mcq",
+          "prompt": "Choose the best word to complete the sentence: 'By removing three unnecessary approval forms, the clinic managed to ________ its patient registration system.'",
+          "options": [
+            "A. allocate",
+            "B. prioritise",
+            "C. streamline",
+            "D. outsource"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "'Streamline' means simplifying a workflow so that it operates more swiftly and smoothly."
+        },
+        {
+          "id": "b2_v01_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 1: 'Before launching the app nationwide, our IT team tested a working ________ (starts with 'p' — early test model) with thirty volunteers.'",
+          "points": 1,
+          "answer": "prototype",
+          "explanation": "A 'prototype' is an early working version used to test functionality before full rollout."
+        },
+        {
+          "id": "b2_v01_q3",
+          "type": "mcq",
+          "prompt": "If a proposal is described as 'feasible', what does this indicate to the management team?",
+          "options": [
+            "A. It can realistically be carried out with the available resources.",
+            "B. It has already failed during early testing.",
+            "C. It requires external companies to handle every step.",
+            "D. It ignores the opinions of key partners and clients."
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "'Feasible' describes a plan that is practical and achievable within existing constraints."
+        },
+        {
+          "id": "b2_v01_q4",
+          "type": "true_false",
+          "prompt": "True or False: If a company decides to 'outsource' its IT helpline, it hires an external firm rather than running the helpline with its own staff.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "To 'outsource' means delegating a business function to an outside specialist contractor."
+        },
+        {
+          "id": "b2_v01_q5",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 1: 'Good team leaders know how to ________ (starts with 'p' — rank urgent tasks first; British spelling) when three deadlines fall in the same week.'",
+          "points": 1,
+          "answer": "prioritise",
+          "explanation": "'Prioritise' (British English '-ise') means arranging tasks in order of urgency and importance."
+        }
+      ]
+    },
+    {
+      "id": "b2_v02",
+      "part": "Units 1–5",
+      "unit_number": 2,
+      "theme": "Sustainable Urban Design",
+      "words": [
+        {
+          "word": "infrastructure",
+          "pos": "noun",
+          "definition_en": "the fundamental physical networks, such as railways, water pipes, and power grids, supporting a city",
+          "translation_nl": "infrastructuur",
+          "example": "Investing in reliable cycling infrastructure has encouraged thousands of residents to travel by bike."
+        },
+        {
+          "word": "pedestrianise",
+          "pos": "verb",
+          "definition_en": "to redesign a street or town square so that motor vehicles are restricted and walkers have priority",
+          "translation_nl": "autovrij maken",
+          "example": "Town councillors voted to pedestrianise the historic market square to improve air quality."
+        },
+        {
+          "word": "congestion",
+          "pos": "noun",
+          "definition_en": "heavy traffic build-up on roads or junctions that causes severe delays",
+          "translation_nl": "verkeersopstopping / congestie",
+          "example": "Expanding park-and-ride hubs near the motorway reduced morning congestion in the city centre."
+        },
+        {
+          "word": "retrofitting",
+          "pos": "noun",
+          "definition_en": "the upgrading of older buildings with modern heating, glazing, or energy-saving technology",
+          "translation_nl": "verduurzaming van bestaande gebouwen",
+          "example": "The housing association focused on retrofitting post-war apartment blocks with heat pumps."
+        },
+        {
+          "word": "affordable",
+          "pos": "adj",
+          "definition_en": "priced reasonably enough for households on modest incomes to buy or rent comfortably",
+          "translation_nl": "betaalbaar",
+          "example": "Planners reserved forty per cent of the new riverside estate for affordable starter flats."
+        },
+        {
+          "word": "density",
+          "pos": "noun",
+          "definition_en": "the number of homes, offices, or inhabitants concentrated within a given area of land",
+          "translation_nl": "bebouwingsdichtheid",
+          "example": "Higher residential density around tram stations helps keep public transport frequent and economical."
+        },
+        {
+          "word": "amenity",
+          "pos": "noun",
+          "definition_en": "a shared local facility or feature, such as a playground, clinic, or park, that enhances daily life",
+          "translation_nl": "voorziening",
+          "example": "Residents praised the community library as the most valued amenity in the newly built district."
+        },
+        {
+          "word": "revitalise",
+          "pos": "verb",
+          "definition_en": "to inject renewed economic vitality, safety, and appeal into a neglected neighbourhood",
+          "translation_nl": "nieuw leven inblazen / revitaliseren",
+          "example": "Opening craft workshops and public gardens helped revitalise the former harbour quarter."
+        },
+        {
+          "word": "zoning",
+          "pos": "noun",
+          "definition_en": "municipal land-use planning that determines whether an area is used for housing, retail, or industry",
+          "translation_nl": "bestemmingsplan / zonering",
+          "example": "Strict municipal zoning prevents noisy factories from operating right beside primary schools."
+        },
+        {
+          "word": "drainage",
+          "pos": "noun",
+          "definition_en": "engineered channels, pipes, or porous pavements that safely remove excess surface rainwater",
+          "translation_nl": "afwatering / drainage",
+          "example": "Replacing concrete courtyards with permeable tiles greatly improved neighbourhood drainage during heavy storms."
+        },
+        {
+          "word": "accessible",
+          "pos": "adj",
+          "definition_en": "designed so that everyone, including wheelchair users and older citizens, can reach and use it easily",
+          "translation_nl": "toegankelijk",
+          "example": "Every newly renovated railway station must feature step-free ramps so platforms are fully accessible."
+        },
+        {
+          "word": "compact",
+          "pos": "adj",
+          "definition_en": "built efficiently within a modest footprint so amenities remain within short walking distance",
+          "translation_nl": "compact",
+          "example": "Architects favour compact neighbourhood layouts that preserve surrounding farmland and woodland."
+        },
+        {
+          "word": "resilient",
+          "pos": "adj",
+          "definition_en": "able to withstand severe environmental pressures, such as flooding or heatwaves, and recover swiftly",
+          "translation_nl": "veerkrachtig / bestendig",
+          "example": "Shaded green corridors make urban squares far more resilient during prolonged summer heatwaves."
+        },
+        {
+          "word": "liveable",
+          "pos": "adj",
+          "definition_en": "safe, healthy, attractive, and well-serviced as a place for people to reside",
+          "translation_nl": "leefbaar",
+          "example": "Quiet side streets and clean air have made the canal district remarkably liveable for young families."
+        },
+        {
+          "word": "pave the way for",
+          "pos": "phrase",
+          "definition_en": "to create the essential conditions or agreements that enable a major future project to proceed",
+          "translation_nl": "de weg vrijmaken voor",
+          "example": "Upgrading the regional electricity grid will pave the way for zero-emission bus depots."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2_v02_q1",
+          "type": "mcq",
+          "prompt": "Choose the best word to complete the sentence: 'After summer cloudbursts flooded two underpasses, engineers redesigned the street ________ system.'",
+          "options": [
+            "A. density",
+            "B. zoning",
+            "C. congestion",
+            "D. drainage"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "'Drainage' refers to the system that channels away excess rainwater and prevents flooding."
+        },
+        {
+          "id": "b2_v02_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 2: 'Adding triple-glazed windows and modern insulation to 1960s flats is a classic example of ________ (starts with 'r' — upgrading older buildings).'",
+          "points": 1,
+          "answer": "retrofitting",
+          "explanation": "'Retrofitting' means fitting newer energy-efficient systems into existing older structures."
+        },
+        {
+          "id": "b2_v02_q3",
+          "type": "mcq",
+          "prompt": "What does a local council plan to do if it decides to 'pedestrianise' the High Street?",
+          "options": [
+            "A. Build a multi-storey car park beside the shops.",
+            "B. Restrict motor traffic so people on foot have priority.",
+            "C. Raise bus fares across the metropolitan region.",
+            "D. Divide the street into heavy industrial plots."
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "To 'pedestrianise' a street means converting it into a car-free or pedestrian-priority zone."
+        },
+        {
+          "id": "b2_v02_q4",
+          "type": "true_false",
+          "prompt": "True or False: A neighbourhood with heavy traffic jams every morning suffers from high 'amenity'.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "Heavy traffic jams are 'congestion'; an 'amenity' is a helpful public facility such as a park or library."
+        },
+        {
+          "id": "b2_v02_q5",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 2: 'Clean air, safe crossings, and tree-lined parks help keep high-density quarters pleasant and ________ (starts with 'l' — good to live in; British spelling).'",
+          "points": 1,
+          "answer": "liveable",
+          "explanation": "'Liveable' (British English spelling with '-e-') means comfortable, safe, and suitable for residents."
+        }
+      ]
+    },
+    {
+      "id": "b2_v03",
+      "part": "Units 1–5",
+      "unit_number": 3,
+      "theme": "Digital Ethics & Media Literacy",
+      "words": [
+        {
+          "word": "algorithm",
+          "pos": "noun",
+          "definition_en": "a step-by-step set of computational rules used by software to rank, filter, or recommend content",
+          "translation_nl": "algoritme",
+          "example": "A video platform's algorithm often promotes sensational clips because they hold viewers' attention longer."
+        },
+        {
+          "word": "disinformation",
+          "pos": "noun",
+          "definition_en": "false or distorted content intentionally created and circulated to mislead the public",
+          "translation_nl": "desinformatie",
+          "example": "Media literacy workshops teach vocational students how to recognise coordinated disinformation campaigns."
+        },
+        {
+          "word": "surveillance",
+          "pos": "noun",
+          "definition_en": "systematic monitoring of individuals, public spaces, or online behaviour by authorities or firms",
+          "translation_nl": "toezicht / surveillance",
+          "example": "Privacy advocates questioned whether constant facial-recognition surveillance in shopping centres is proportionate."
+        },
+        {
+          "word": "consent",
+          "pos": "noun",
+          "definition_en": "clear, freely given permission granted before personal information is collected or shared",
+          "translation_nl": "toestemming",
+          "example": "Under European data law, websites must obtain explicit user consent before activating tracking cookies."
+        },
+        {
+          "word": "transparent",
+          "pos": "adj",
+          "definition_en": "open and easy to inspect so that stakeholders can see how rules or automated systems work",
+          "translation_nl": "transparant / inzichtelijk",
+          "example": "Consumers expect technology companies to be transparent about how customer data trains automated tools."
+        },
+        {
+          "word": "manipulate",
+          "pos": "verb",
+          "definition_en": "to steer someone's emotions, purchases, or opinions unfairly through hidden or deceptive methods",
+          "translation_nl": "manipuleren",
+          "example": "Deceptive checkout pop-ups are designed to manipulate online shoppers into adding unwanted extras."
+        },
+        {
+          "word": "scrutinise",
+          "pos": "verb",
+          "definition_en": "to inspect a claim, photograph, or dataset thoroughly and critically for flaws or bias",
+          "translation_nl": "kritisch onderzoeken / onder de loep nemen",
+          "example": "Responsible editors scrutinise viral statistics before quoting them in a front-page report."
+        },
+        {
+          "word": "authentic",
+          "pos": "adj",
+          "definition_en": "genuine, original, and unedited rather than forged or artificially generated",
+          "translation_nl": "authentiek / echt",
+          "example": "Digital watermarks help photojournalists prove that an eyewitness image is authentic."
+        },
+        {
+          "word": "anonymous",
+          "pos": "adj",
+          "definition_en": "published or submitted without revealing the author's real name or personal identity",
+          "translation_nl": "anoniem",
+          "example": "The college offers an anonymous reporting portal so students can flag safety issues without fear."
+        },
+        {
+          "word": "censorship",
+          "pos": "noun",
+          "definition_en": "the official blocking, editing, or suppression of news, artworks, or public commentary",
+          "translation_nl": "censuur",
+          "example": "Journalists debated where lawful moderation of hate speech ends and unjustified censorship begins."
+        },
+        {
+          "word": "cybersecurity",
+          "pos": "noun",
+          "definition_en": "technical safeguards and staff practices that defend digital networks and records against attack",
+          "translation_nl": "cyberbeveiliging",
+          "example": "Every trainee completes an annual cybersecurity briefing covering phishing emails and two-factor sign-in."
+        },
+        {
+          "word": "accountable",
+          "pos": "adj",
+          "definition_en": "required to explain decisions publicly and accept consequences when rules are broken",
+          "translation_nl": "verantwoordelijk / aanspreekbaar",
+          "example": "Regulators argued that social networks must be held accountable for fraudulent advertisements on their feeds."
+        },
+        {
+          "word": "impartial",
+          "pos": "adj",
+          "definition_en": "fair and neutral, giving balanced attention to competing viewpoints without personal prejudice",
+          "translation_nl": "onpartijdig",
+          "example": "Public broadcasters aim to provide impartial coverage of regional elections."
+        },
+        {
+          "word": "fabricate",
+          "pos": "verb",
+          "definition_en": "to invent false quotes, credentials, or events deliberately in order to deceive others",
+          "translation_nl": "verzinnen / fabriceren",
+          "example": "The reporter was dismissed after investigators discovered he had tried to fabricate an eyewitness interview."
+        },
+        {
+          "word": "fact-check",
+          "pos": "verb",
+          "definition_en": "to verify whether statements, dates, and figures in an article match reliable primary evidence",
+          "translation_nl": "feiten controleren / factchecken",
+          "example": "Students are encouraged to fact-check dramatic headlines by consulting at least two independent newsrooms."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2_v03_q1",
+          "type": "mcq",
+          "prompt": "Choose the best word to complete the sentence: 'Before publishing the investigation, two senior editors had to ________ every financial figure in the leaked spreadsheet.'",
+          "options": [
+            "A. fabricate",
+            "B. scrutinise",
+            "C. manipulate",
+            "D. censor"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "'Scrutinise' means checking evidence closely and critically for accuracy."
+        },
+        {
+          "id": "b2_v03_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 3: 'An app may not record your location data without your informed ________ (starts with 'c' — explicit permission).'",
+          "points": 1,
+          "answer": "consent",
+          "explanation": "'Consent' is explicit, informed permission before data is collected or processed."
+        },
+        {
+          "id": "b2_v03_q3",
+          "type": "mcq",
+          "prompt": "Which adjective describes a journalist who reports both sides of a regional policy debate fairly and neutrally?",
+          "options": [
+            "A. authentic",
+            "B. accountable",
+            "C. anonymous",
+            "D. impartial"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "'Impartial' means unbiased and fair towards all parties in a debate."
+        },
+        {
+          "id": "b2_v03_q4",
+          "type": "true_false",
+          "prompt": "True or False: 'Disinformation' refers to an accidental spelling error made in good faith by a student writer.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "'Disinformation' is deliberately fabricated or distorted information spread with the intention to deceive."
+        },
+        {
+          "id": "b2_v03_q5",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a verb from Unit 3: 'Never ________ (starts with 'f' — invent falsely) survey answers for a research report; always record real data.'",
+          "points": 1,
+          "answer": "fabricate",
+          "explanation": "To 'fabricate' means to invent untrue facts, quotes, or research findings."
+        }
+      ]
+    },
+    {
+      "id": "b2_v04",
+      "part": "Units 1–5",
+      "unit_number": 4,
+      "theme": "Finance, Trade & Consumer Rights",
+      "words": [
+        {
+          "word": "inflation",
+          "pos": "noun",
+          "definition_en": "a sustained rise in general price levels that reduces how much a unit of currency can buy",
+          "translation_nl": "inflatie",
+          "example": "Sharp energy inflation forced local bakeries to review their wholesale pricing twice in one year."
+        },
+        {
+          "word": "tariff",
+          "pos": "noun",
+          "definition_en": "a government-imposed tax levied on particular categories of imported or exported goods",
+          "translation_nl": "invoertarief / douanerecht",
+          "example": "A new import tariff on steel parts increased production costs for European bicycle makers."
+        },
+        {
+          "word": "warranty",
+          "pos": "noun",
+          "definition_en": "a formal written guarantee promising repair or replacement if a product fails within a stated period",
+          "translation_nl": "garantie / garantiebewijs",
+          "example": "Keep the purchase invoice safely because the espresso machine carries a two-year warranty."
+        },
+        {
+          "word": "subsidy",
+          "pos": "noun",
+          "definition_en": "public money granted by a state or municipality to support a socially beneficial sector or lower costs",
+          "translation_nl": "subsidie",
+          "example": "Small workshops applied for a municipal subsidy to install rooftop solar panels."
+        },
+        {
+          "word": "revenue",
+          "pos": "noun",
+          "definition_en": "total gross income earned from sales, fees, or taxation before operating costs are subtracted",
+          "translation_nl": "omzet / inkomsten",
+          "example": "Online ticket bookings accounted for sixty per cent of the theatre's annual revenue."
+        },
+        {
+          "word": "expenditure",
+          "pos": "noun",
+          "definition_en": "the total money spent by a company, household, or government over a specified period",
+          "translation_nl": "uitgaven",
+          "example": "Careful energy monitoring helped the college cut annual heating expenditure by twelve per cent."
+        },
+        {
+          "word": "recession",
+          "pos": "noun",
+          "definition_en": "a prolonged economic downturn characterised by shrinking business activity and cautious spending",
+          "translation_nl": "recessie",
+          "example": "During a mild recession, families often postpone large purchases such as cars and home renovations."
+        },
+        {
+          "word": "insolvent",
+          "pos": "adj",
+          "definition_en": "lacking sufficient assets or cash flow to pay debts when they become legally due",
+          "translation_nl": "insolvent / betalingsonmachtig",
+          "example": "Customers received statutory protection when the online travel agency became insolvent."
+        },
+        {
+          "word": "reimburse",
+          "pos": "verb",
+          "definition_en": "to pay back someone for expenses they have personally covered on behalf of an employer or after a cancellation",
+          "translation_nl": "terugbetalen / vergoeden",
+          "example": "The company will reimburse second-class rail fares when interns submit their original travel receipts."
+        },
+        {
+          "word": "lucrative",
+          "pos": "adj",
+          "definition_en": "generating substantial financial profit or reliable long-term earnings",
+          "translation_nl": "lucratief / winstgevend",
+          "example": "Specialising in wind-turbine maintenance has become a lucrative career path for qualified technicians."
+        },
+        {
+          "word": "fluctuate",
+          "pos": "verb",
+          "definition_en": "to move upward and downward irregularly over time in response to supply, demand, or market news",
+          "translation_nl": "schommelen / fluctueren",
+          "example": "Raw coffee bean prices fluctuate considerably whenever drought affects major harvest regions."
+        },
+        {
+          "word": "redress",
+          "pos": "noun",
+          "definition_en": "formal compensation, repair, or legal remedy granted to consumers who have suffered unfair treatment",
+          "translation_nl": "schadeloosstelling / herstel",
+          "example": "European consumer boards help travellers seek swift redress when an airline refuses statutory care."
+        },
+        {
+          "word": "procurement",
+          "pos": "noun",
+          "definition_en": "the structured process of selecting suppliers and purchasing goods or services for an organisation",
+          "translation_nl": "inkoop / aanbesteding",
+          "example": "Public hospitals follow strict procurement rules to ensure fair competition among medical suppliers."
+        },
+        {
+          "word": "dispute",
+          "pos": "noun",
+          "definition_en": "a formal disagreement between parties over contract terms, pricing, or service quality",
+          "translation_nl": "geschil",
+          "example": "An independent ombudsman resolved the billing dispute between the tenant and the energy provider."
+        },
+        {
+          "word": "cut corners",
+          "pos": "phrase",
+          "definition_en": "to skip necessary procedures or use inferior materials in order to save time or money",
+          "translation_nl": "de kantjes ervan aflopen / bezuinigen op kwaliteit",
+          "example": "Reputable builders never cut corners on fire-resistant wiring simply to submit a cheaper quote."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2_v04_q1",
+          "type": "mcq",
+          "prompt": "Choose the best word to complete the sentence: 'When the train operator cancelled all evening services, it agreed to ________ passengers for their replacement bus tickets.'",
+          "options": [
+            "A. reimburse",
+            "B. dispute",
+            "C. subsidise",
+            "D. fluctuate"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "'Reimburse' means repaying expenses that someone has already paid out of pocket."
+        },
+        {
+          "id": "b2_v04_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 4: 'Before ordering new lab laptops, the college's ________ (starts with 'p' — official purchasing process) office compared bids from four vendors.'",
+          "points": 1,
+          "answer": "procurement",
+          "explanation": "'Procurement' is the formal process of sourcing and buying goods or services for an organisation."
+        },
+        {
+          "id": "b2_v04_q3",
+          "type": "mcq",
+          "prompt": "If a retailer is declared 'insolvent', what problem is it facing?",
+          "options": [
+            "A. It offers extended warranties on all electronics.",
+            "B. It has expanded into too many export markets.",
+            "C. It cannot pay its debts when they fall due.",
+            "D. It earns more revenue than its local competitors."
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "'Insolvent' describes a business or individual unable to meet financial obligations as they become due."
+        },
+        {
+          "id": "b2_v04_q4",
+          "type": "true_false",
+          "prompt": "True or False: Saying a contractor 'cut corners' is a compliment praising their careful craftsmanship.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "To 'cut corners' is negative: it means doing work hastily or cheaply by omitting essential standards."
+        },
+        {
+          "id": "b2_v04_q5",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 4: 'Because seasonal demand and fuel prices ________ (starts with 'f' — rise and fall irregularly), airlines update fare tables daily.'",
+          "points": 1,
+          "answer": "fluctuate",
+          "explanation": "'Fluctuate' means moving up and down unpredictably over time."
+        }
+      ]
+    },
+    {
+      "id": "b2_v05",
+      "part": "Units 1–5",
+      "unit_number": 5,
+      "theme": "Global Mobility & Logistics",
+      "words": [
+        {
+          "word": "freight",
+          "pos": "noun",
+          "definition_en": "commercial goods transported in large volumes by rail, sea, air, or road",
+          "translation_nl": "vracht / goederenvervoer",
+          "example": "Shifting long-distance freight from motorways to electric trains cuts carbon emissions sharply."
+        },
+        {
+          "word": "customs",
+          "pos": "noun",
+          "definition_en": "the official border authority responsible for checking imported goods and collecting duties",
+          "translation_nl": "douane",
+          "example": "Incomplete packing lists often delay commercial deliveries at customs checkpoints."
+        },
+        {
+          "word": "bottleneck",
+          "pos": "noun",
+          "definition_en": "a narrow point in a transport network or workflow where delays accumulate",
+          "translation_nl": "knelpunt / flessenhals",
+          "example": "Opening a second automated loading bay removed the afternoon bottleneck at the distribution depot."
+        },
+        {
+          "word": "dispatch",
+          "pos": "verb",
+          "definition_en": "to send out orders, parcels, or service vehicles swiftly to their destination",
+          "translation_nl": "verzenden / uitsturen",
+          "example": "Warehouse coordinators aim to dispatch all spare-parts orders received before three o'clock the same day."
+        },
+        {
+          "word": "transit",
+          "pos": "noun",
+          "definition_en": "the stage during which passengers or shipments are moving from origin to destination",
+          "translation_nl": "doorvoer / transport",
+          "example": "Temperature sensors monitor delicate vaccines continuously while they are in transit."
+        },
+        {
+          "word": "inventory",
+          "pos": "noun",
+          "definition_en": "a comprehensive record of all stock, components, and supplies currently held by a business",
+          "translation_nl": "voorraad / inventaris",
+          "example": "Real-time barcode tracking keeps the spare-parts inventory accurate across all three regional branches."
+        },
+        {
+          "word": "consignment",
+          "pos": "noun",
+          "definition_en": "a specific batch of goods packed and delivered together under one shipping document",
+          "translation_nl": "zending / lading",
+          "example": "Every pallet in the Antwerp consignment was inspected before the container doors were sealed."
+        },
+        {
+          "word": "clearance",
+          "pos": "noun",
+          "definition_en": "official permission allowing cargo or travellers to proceed past border or safety checks",
+          "translation_nl": "inklaring / vrijgave",
+          "example": "Submitting electronic invoices in advance sped up border clearance by nearly six hours."
+        },
+        {
+          "word": "intermodal",
+          "pos": "adj",
+          "definition_en": "combining two or more modes of transport, such as barge, rail, and lorry, using standard containers",
+          "translation_nl": "intermodaal",
+          "example": "The new intermodal terminal transfers sealed containers smoothly between river barges and freight trains."
+        },
+        {
+          "word": "corridor",
+          "pos": "noun",
+          "definition_en": "a strategic transport route linking major ports, cities, or manufacturing centres",
+          "translation_nl": "vervoerscorridor / hoofdroute",
+          "example": "Upgrading signalling along the Rhine-Alpine rail corridor improved reliability for cross-border operators."
+        },
+        {
+          "word": "traceable",
+          "pos": "adj",
+          "definition_en": "able to be tracked back accurately through every stage of sourcing, storage, and transport",
+          "translation_nl": "traceerbaar",
+          "example": "Food safety laws require every batch of dairy products to be fully traceable from farm to shelf."
+        },
+        {
+          "word": "perishable",
+          "pos": "adj",
+          "definition_en": "likely to spoil, melt, or lose freshness quickly unless refrigerated and moved promptly",
+          "translation_nl": "bederfelijk",
+          "example": "Cut flowers and fresh berries are highly perishable exports that depend on strict cold-chain planning."
+        },
+        {
+          "word": "disruption",
+          "pos": "noun",
+          "definition_en": "a sudden event, such as severe weather or an IT outage, that interrupts scheduled services",
+          "translation_nl": "verstoring / ontregeling",
+          "example": "Contingency plans allow logistics teams to reroute deliveries rapidly during winter rail disruption."
+        },
+        {
+          "word": "expedite",
+          "pos": "verb",
+          "definition_en": "to accelerate the handling, approval, or delivery of an urgent order or procedure",
+          "translation_nl": "bespoedigen",
+          "example": "The supplier arranged a direct courier to expedite replacement valves for the halted production line."
+        },
+        {
+          "word": "in bulk",
+          "pos": "phrase",
+          "definition_en": "purchased, stored, or transported in very large quantities rather than individual retail packs",
+          "translation_nl": "in grote hoeveelheden / in bulk",
+          "example": "Ordering recycled printer paper in bulk lowered both delivery emissions and unit costs."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2_v05_q1",
+          "type": "mcq",
+          "prompt": "Choose the best word to complete the sentence: 'Fresh seafood and cut flowers are ________ goods that require temperature-controlled vehicles.'",
+          "options": [
+            "A. compact",
+            "B. intermodal",
+            "C. traceable",
+            "D. perishable"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "'Perishable' describes food or organic items that spoil quickly if not kept cool and moved swiftly."
+        },
+        {
+          "id": "b2_v05_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 5: 'Because only one customs scanner was working, a serious ________ (starts with 'b' — narrow point causing delays) formed outside the port gate.'",
+          "points": 1,
+          "answer": "bottleneck",
+          "explanation": "A 'bottleneck' is a congested point that slows down an entire transport or production chain."
+        },
+        {
+          "id": "b2_v05_q3",
+          "type": "mcq",
+          "prompt": "What does a logistics coordinator mean by promising to 'expedite' an urgent hospital shipment?",
+          "options": [
+            "A. They will speed up its processing and delivery.",
+            "B. They will store the shipment until next month.",
+            "C. They will cancel the order due to customs rules.",
+            "D. They will divide the order into smaller retail boxes."
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "To 'expedite' means to accelerate an urgent process or shipment."
+        },
+        {
+          "id": "b2_v05_q4",
+          "type": "true_false",
+          "prompt": "True or False: An 'intermodal' freight journey uses two or more forms of transport—such as ship and rail—without unpacking the cargo container.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "'Intermodal' transport transfers standardised containers seamlessly across multiple transport modes."
+        },
+        {
+          "id": "b2_v05_q5",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 5: 'Every medical parcel carries a digital QR code so its route remains completely ________ (starts with 't' — able to be tracked) from factory to clinic.'",
+          "points": 1,
+          "answer": "traceable",
+          "explanation": "'Traceable' means capable of being tracked at every step of the supply chain."
+        }
+      ]
+    },
+    {
+      "id": "b2_v06",
+      "part": "Units 6–10",
+      "unit_number": 6,
+      "theme": "Public Health & Wellbeing",
+      "words": [
+        {
+          "word": "preventive",
+          "pos": "adj",
+          "definition_en": "intended to stop health problems or injuries from arising in the first place",
+          "translation_nl": "preventief",
+          "example": "Regular dental check-ups and workplace posture workshops are practical forms of preventive care."
+        },
+        {
+          "word": "sedentary",
+          "pos": "adj",
+          "definition_en": "characterised by long uninterrupted periods of sitting and minimal physical activity",
+          "translation_nl": "zittend / weinig actief",
+          "example": "Physiotherapists warn that a sedentary office routine increases the risk of lower-back stiffness."
+        },
+        {
+          "word": "ergonomic",
+          "pos": "adj",
+          "definition_en": "specifically engineered to fit the human body and minimise physical strain during work",
+          "translation_nl": "ergonomisch",
+          "example": "Adjusting monitor height and using an ergonomic chair helped ease her shoulder tension."
+        },
+        {
+          "word": "fatigue",
+          "pos": "noun",
+          "definition_en": "profound physical or mental tiredness caused by sustained effort, shift work, or poor sleep",
+          "translation_nl": "vermoeidheid / uitputting",
+          "example": "Mandatory rest breaks protect long-distance coach drivers against dangerous fatigue."
+        },
+        {
+          "word": "immunity",
+          "pos": "noun",
+          "definition_en": "the body's biological capacity to resist or fight off specific infectious diseases",
+          "translation_nl": "immuniteit / weerstand",
+          "example": "Seasonal vaccination strengthens immunity among healthcare apprentices working in care homes."
+        },
+        {
+          "word": "chronic",
+          "pos": "adj",
+          "definition_en": "continuing over a long period or recurring persistently, especially regarding an illness or pain",
+          "translation_nl": "chronisch",
+          "example": "Community nurses help older patients manage chronic conditions such as asthma and diabetes at home."
+        },
+        {
+          "word": "rehabilitation",
+          "pos": "noun",
+          "definition_en": "guided medical and physical therapy aimed at restoring strength and independence after injury",
+          "translation_nl": "revalidatie",
+          "example": "After knee surgery, six weeks of structured rehabilitation enabled the athlete to walk unaided."
+        },
+        {
+          "word": "epidemic",
+          "pos": "noun",
+          "definition_en": "a rapid, unusually widespread outbreak of an infectious illness within a region or population",
+          "translation_nl": "epidemie",
+          "example": "Public health institutes monitor winter flu figures closely to detect an early epidemic."
+        },
+        {
+          "word": "intervention",
+          "pos": "noun",
+          "definition_en": "a planned action by clinicians, coaches, or managers to address an emerging problem early",
+          "translation_nl": "interventie / ingreep",
+          "example": "Early intervention by the college counsellor helped the student recover from exam anxiety."
+        },
+        {
+          "word": "burnout",
+          "pos": "noun",
+          "definition_en": "severe emotional, mental, and physical exhaustion brought on by chronic workplace stress",
+          "translation_nl": "burn-out / overspannenheid",
+          "example": "Clear workload boundaries and supportive supervision significantly lower the risk of staff burnout."
+        },
+        {
+          "word": "alleviate",
+          "pos": "verb",
+          "definition_en": "to make pain, discomfort, or pressure less intense, even if the underlying cause remains",
+          "translation_nl": "verlichten / verzachten",
+          "example": "Short hourly stretching breaks can alleviate neck soreness during intensive computer work."
+        },
+        {
+          "word": "diagnose",
+          "pos": "verb",
+          "definition_en": "to identify the exact illness or technical cause of symptoms through clinical examination",
+          "translation_nl": "diagnosticeren",
+          "example": "Modern imaging scans allow doctors to diagnose minor stress fractures far more accurately."
+        },
+        {
+          "word": "hygiene",
+          "pos": "noun",
+          "definition_en": "cleanliness routines and sanitary standards that protect health and prevent contamination",
+          "translation_nl": "hygiëne",
+          "example": "Hospitality trainees must demonstrate rigorous hand hygiene before preparing chilled desserts."
+        },
+        {
+          "word": "detrimental",
+          "pos": "adj",
+          "definition_en": "causing gradual harm, weakness, or negative consequences to health or performance",
+          "translation_nl": "schadelijk / nadelig",
+          "example": "Chronic sleep deprivation has a detrimental impact on concentration and reaction times."
+        },
+        {
+          "word": "take its toll",
+          "pos": "phrase",
+          "definition_en": "to cause noticeable wear, exhaustion, or damage after continuing for a long time",
+          "translation_nl": "zijn tol eisen",
+          "example": "Working irregular night shifts for months eventually began to take its toll on the technician's energy."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2_v06_q1",
+          "type": "mcq",
+          "prompt": "Choose the best word to complete the sentence: 'Sitting at a screen for nine hours without standing is a classic ________ lifestyle that strains the spine.'",
+          "options": [
+            "A. preventive",
+            "B. sedentary",
+            "C. ergonomic",
+            "D. chronic"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "'Sedentary' describes work or habits involving extended sitting and very little physical movement."
+        },
+        {
+          "id": "b2_v06_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a verb from Unit 6: 'Warm compresses and gentle physiotherapy exercises helped ________ (starts with 'a' — make less severe) the patient's joint pain.'",
+          "points": 1,
+          "answer": "alleviate",
+          "explanation": "'Alleviate' means reducing the intensity of pain, stress, or discomfort."
+        },
+        {
+          "id": "b2_v06_q3",
+          "type": "mcq",
+          "prompt": "If excessive noise in an open workshop has a 'detrimental' effect on staff, what does it do?",
+          "options": [
+            "A. It speeds up post-injury rehabilitation.",
+            "B. It improves daily food hygiene standards.",
+            "C. It causes gradual harm to their health or focus.",
+            "D. It strengthens their physical immunity."
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "'Detrimental' means harmful or damaging."
+        },
+        {
+          "id": "b2_v06_q4",
+          "type": "true_false",
+          "prompt": "True or False: A 'chronic' health condition persists over a long period or keeps returning rather than clearing up after a single day.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "'Chronic' refers to a long-lasting or repeatedly recurring medical condition."
+        },
+        {
+          "id": "b2_v06_q5",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a noun from Unit 6: 'Following his shoulder operation, Lukas attended twice-weekly ________ (starts with 'r' — structured recovery therapy) sessions at the clinic.'",
+          "points": 1,
+          "answer": "rehabilitation",
+          "explanation": "'Rehabilitation' is the structured therapy process that restores mobility and function after injury."
+        }
+      ]
+    },
+    {
+      "id": "b2_v07",
+      "part": "Units 6–10",
+      "unit_number": 7,
+      "theme": "Law, Governance & Civic Debate",
+      "words": [
+        {
+          "word": "legislation",
+          "pos": "noun",
+          "definition_en": "a formal law or body of statutes debated and enacted by a parliament",
+          "translation_nl": "wetgeving",
+          "example": "Updated European safety legislation requires clearer battery-disposal labels on all consumer devices."
+        },
+        {
+          "word": "amendment",
+          "pos": "noun",
+          "definition_en": "an official modification or addition made to an existing bill, rule, or contract",
+          "translation_nl": "amendement / wijziging",
+          "example": "Council members approved a minor amendment extending student library hours during exam weeks."
+        },
+        {
+          "word": "jurisdiction",
+          "pos": "noun",
+          "definition_en": "the legally defined geographical area or subject matter over which a court or authority has power",
+          "translation_nl": "rechtsgebied / bevoegdheid",
+          "example": "Cross-border e-commerce complaints sometimes raise questions about which national court holds jurisdiction."
+        },
+        {
+          "word": "consensus",
+          "pos": "noun",
+          "definition_en": "broad, collective agreement achieved among members of a group after open deliberation",
+          "translation_nl": "consensus / overeenstemming",
+          "example": "After three constructive meetings, the student council reached a consensus on campus bike-parking rules."
+        },
+        {
+          "word": "referendum",
+          "pos": "noun",
+          "definition_en": "a direct public ballot allowing eligible citizens to vote yes or no on a specific policy question",
+          "translation_nl": "referendum / volksraadpleging",
+          "example": "Residents voted in a local referendum on whether to fund a new pedestrian bridge across the river."
+        },
+        {
+          "word": "enforce",
+          "pos": "verb",
+          "definition_en": "to make sure that laws, workplace regulations, or safety standards are actively obeyed",
+          "translation_nl": "handhaven",
+          "example": "Inspectors visit construction sites without warning to enforce scaffolding and harness regulations."
+        },
+        {
+          "word": "petition",
+          "pos": "noun",
+          "definition_en": "a formal written appeal signed by many supporters asking authorities to adopt or reconsider a measure",
+          "translation_nl": "petitie / verzoekschrift",
+          "example": "Over two thousand commuters signed a petition calling for an earlier regional train on Sundays."
+        },
+        {
+          "word": "liability",
+          "pos": "noun",
+          "definition_en": "legal obligation to bear financial responsibility for loss, injury, or breach of contract",
+          "translation_nl": "aansprakelijkheid",
+          "example": "Event organisers take out comprehensive insurance to cover public liability during outdoor festivals."
+        },
+        {
+          "word": "precedent",
+          "pos": "noun",
+          "definition_en": "an earlier judicial ruling or administrative decision used as a guiding benchmark in later cases",
+          "translation_nl": "precedent",
+          "example": "The court's ruling on flexible exam arrangements set an important precedent for vocational colleges."
+        },
+        {
+          "word": "mandate",
+          "pos": "noun",
+          "definition_en": "official authority conferred by voters or a governing body to carry out a specified policy",
+          "translation_nl": "mandaat / opdracht",
+          "example": "The newly elected works council received a clear mandate to review night-shift allowances."
+        },
+        {
+          "word": "constituent",
+          "pos": "noun",
+          "definition_en": "a resident who lives in an electoral area and is represented by an elected politician",
+          "translation_nl": "kiezer / inwoner van een kiesdistrict",
+          "example": "Every Friday morning, the local councillor holds open hours so any constituent can raise concerns."
+        },
+        {
+          "word": "ratify",
+          "pos": "verb",
+          "definition_en": "to give formal parliamentary or official approval to a treaty so that it takes legal effect",
+          "translation_nl": "ratificeren / bekrachtigen",
+          "example": "All twenty-seven member states had to ratify the cross-border rail agreement before it entered into force."
+        },
+        {
+          "word": "arbitrary",
+          "pos": "adj",
+          "definition_en": "decided on personal whim or chance rather than transparent, consistent rules or evidence",
+          "translation_nl": "willekeurig",
+          "example": "Clear grading rubrics ensure that assessment marks are fair and never appear arbitrary."
+        },
+        {
+          "word": "compelling",
+          "pos": "adj",
+          "definition_en": "powerfully persuasive because it rests on solid reasoning and convincing evidence",
+          "translation_nl": "overtuigend",
+          "example": "The apprentice presented a compelling argument for replacing single-use lab gloves with recyclable options."
+        },
+        {
+          "word": "abide by",
+          "pos": "phrase",
+          "definition_en": "to respect and consistently obey an official law, code of conduct, or binding agreement",
+          "translation_nl": "zich houden aan",
+          "example": "All accredited training providers must abide by national apprenticeship quality standards."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2_v07_q1",
+          "type": "mcq",
+          "prompt": "Choose the best word to complete the sentence: 'Because the penalty was issued without referencing any written policy, staff complained that the decision felt ________.'",
+          "options": [
+            "A. unanimous",
+            "B. enforceable",
+            "C. arbitrary",
+            "D. compelling"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "'Arbitrary' describes a decision made on personal whim rather than clear, objective rules."
+        },
+        {
+          "id": "b2_v07_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a noun from Unit 7: 'After lengthy debate, all four trade unions reached a ________ (starts with 'c' — broad general agreement) on the new apprenticeship pay scale.'",
+          "points": 1,
+          "answer": "consensus",
+          "explanation": "'Consensus' means general agreement shared by the members of a group."
+        },
+        {
+          "id": "b2_v07_q3",
+          "type": "mcq",
+          "prompt": "What does a national parliament do when it votes to 'ratify' an international climate treaty?",
+          "options": [
+            "A. It transfers jurisdiction to a municipal committee.",
+            "B. It rejects the agreement permanently.",
+            "C. It delays enforcement until a local petition is signed.",
+            "D. It formally approves the treaty so it becomes legally binding."
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "To 'ratify' means giving official formal approval to make a treaty legally binding."
+        },
+        {
+          "id": "b2_v07_q4",
+          "type": "true_false",
+          "prompt": "True or False: If all participants agree to 'abide by' the competition rules, they promise to follow those rules consistently.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "'Abide by' means accepting and obeying a rule, contract, or decision."
+        },
+        {
+          "id": "b2_v07_q5",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a noun from Unit 7: 'That landmark court judgement created a legal ________ (starts with 'p' — earlier ruling guiding future cases) for similar workplace claims.'",
+          "points": 1,
+          "answer": "precedent",
+          "explanation": "A 'precedent' is a previous official decision or court ruling that guides later cases."
+        }
+      ]
+    },
+    {
+      "id": "b2_v08",
+      "part": "Units 6–10",
+      "unit_number": 8,
+      "theme": "Science, Energy & Climate Action",
+      "words": [
+        {
+          "word": "mitigate",
+          "pos": "verb",
+          "definition_en": "to reduce the severity or harmful impact of a risk, hazard, or environmental threat",
+          "translation_nl": "beperken / verzachten",
+          "example": "Planting coastal salt marshes helps mitigate storm-surge damage along low-lying dikes."
+        },
+        {
+          "word": "decarbonise",
+          "pos": "verb",
+          "definition_en": "to transition energy, heating, or industrial processes away from carbon-emitting fossil fuels",
+          "translation_nl": "CO2-vrij maken / verduurzamen",
+          "example": "European steelmakers are testing green hydrogen furnaces to decarbonise heavy manufacturing."
+        },
+        {
+          "word": "biodiversity",
+          "pos": "noun",
+          "definition_en": "the rich variety of plant, insect, animal, and microbial life within a natural habitat",
+          "translation_nl": "biodiversiteit",
+          "example": "Leaving wildflower strips along farmland edges boosts local insect biodiversity."
+        },
+        {
+          "word": "ecosystem",
+          "pos": "noun",
+          "definition_en": "an interconnected natural community of living organisms and their physical surroundings",
+          "translation_nl": "ecosysteem",
+          "example": "Restoring shallow wetlands supports a balanced freshwater ecosystem that filters agricultural run-off."
+        },
+        {
+          "word": "hypothesis",
+          "pos": "noun",
+          "definition_en": "a clear, testable scientific proposition formulated to guide controlled experiments",
+          "translation_nl": "hypothese",
+          "example": "The laboratory team ran twelve cooling trials to test their hypothesis about battery lifespan."
+        },
+        {
+          "word": "empirical",
+          "pos": "adj",
+          "definition_en": "grounded in direct observation, measurement, and verifiable experiment rather than guesswork",
+          "translation_nl": "empirisch",
+          "example": "Policy advisers requested empirical data from three winter seasons before endorsing the heating design."
+        },
+        {
+          "word": "finite",
+          "pos": "adj",
+          "definition_en": "limited in total supply and capable of being exhausted if consumed indefinitely",
+          "translation_nl": "eindig / beperkt",
+          "example": "Recycling rare-earth metals from old electronics is essential because global mineral reserves are finite."
+        },
+        {
+          "word": "geothermal",
+          "pos": "adj",
+          "definition_en": "derived from natural thermal energy stored deep beneath the Earth's crust",
+          "translation_nl": "geothermisch / aardwarmte-",
+          "example": "Several Dutch greenhouse complexes now rely on geothermal wells to warm tomato crops in winter."
+        },
+        {
+          "word": "insulation",
+          "pos": "noun",
+          "definition_en": "protective material fitted into roofs, walls, or pipes to limit heat loss or sound transfer",
+          "translation_nl": "isolatie",
+          "example": "Upgrading roof insulation is often the quickest way to lower winter gas demand in older homes."
+        },
+        {
+          "word": "yield",
+          "pos": "noun",
+          "definition_en": "the measurable amount of electricity, crops, or material output generated by a system",
+          "translation_nl": "opbrengst",
+          "example": "Adjusting the tilt angle of rooftop solar arrays increased their annual energy yield by nine per cent."
+        },
+        {
+          "word": "deplete",
+          "pos": "verb",
+          "definition_en": "to draw down a natural reserve or resource steadily until dangerously little remains",
+          "translation_nl": "uitputten",
+          "example": "Unregulated groundwater pumping during dry summers can rapidly deplete regional aquifers."
+        },
+        {
+          "word": "reversible",
+          "pos": "adj",
+          "definition_en": "capable of being undone or restored to its original condition through appropriate action",
+          "translation_nl": "omkeerbaar",
+          "example": "Marine biologists warned that not all coral-reef damage is reversible once water temperatures stay high."
+        },
+        {
+          "word": "threshold",
+          "pos": "noun",
+          "definition_en": "a critical numerical boundary beyond which a system undergoes a noticeable shift or alert",
+          "translation_nl": "drempelwaarde / grens",
+          "example": "Automated floodgates close whenever river water rises above the official safety threshold."
+        },
+        {
+          "word": "anomaly",
+          "pos": "noun",
+          "definition_en": "an unusual measurement or pattern that departs significantly from the expected norm",
+          "translation_nl": "afwijking / anomalie",
+          "example": "Sensors flagged a sudden pressure anomaly in the turbine before any mechanical damage occurred."
+        },
+        {
+          "word": "phase out",
+          "pos": "phrase",
+          "definition_en": "to stop using an outdated fuel, substance, or device gradually according to a set timetable",
+          "translation_nl": "geleidelijk uitfaseren",
+          "example": "The municipality announced a five-year roadmap to phase out diesel delivery vans in the inner ring."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2_v08_q1",
+          "type": "mcq",
+          "prompt": "Choose the best word to complete the sentence: 'Rather than relying on speculation, the climate report presented ________ evidence gathered from forty coastal weather stations.'",
+          "options": [
+            "A. empirical",
+            "B. reversible",
+            "C. finite",
+            "D. geothermal"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "'Empirical' means supported by direct observation, measurement, and experiment."
+        },
+        {
+          "id": "b2_v08_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a verb from Unit 8: 'Overfishing can quickly ________ (starts with 'd' — use up almost completely) North Sea fish stocks if strict quotas are ignored.'",
+          "points": 1,
+          "answer": "deplete",
+          "explanation": "To 'deplete' means steadily exhausting a natural resource or supply."
+        },
+        {
+          "id": "b2_v08_q3",
+          "type": "mcq",
+          "prompt": "What does a municipal plan intend to do when it commits to 'phase out' gas boilers by 2035?",
+          "options": [
+            "A. Test a new scientific hypothesis in a lab.",
+            "B. Discontinue their use gradually over a planned period.",
+            "C. Double the yield of existing boilers immediately.",
+            "D. Measure anomalies in household roof insulation."
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "To 'phase out' means retiring a technology or material step by step over time."
+        },
+        {
+          "id": "b2_v08_q4",
+          "type": "true_false",
+          "prompt": "True or False: If a natural mineral reserve is described as 'finite', it will automatically replenish itself forever no matter how fast it is mined.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "'Finite' means strictly limited in quantity and capable of running out."
+        },
+        {
+          "id": "b2_v08_q5",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a noun from Unit 8: 'The monitoring software triggered an alert after detecting an unexpected temperature ________ (starts with 'a' — unusual deviation from the norm) in the storage tank.'",
+          "points": 1,
+          "answer": "anomaly",
+          "explanation": "An 'anomaly' is an irregular reading or phenomenon that differs sharply from normal behaviour."
+        }
+      ]
+    },
+    {
+      "id": "b2_v09",
+      "part": "Units 6–10",
+      "unit_number": 9,
+      "theme": "Culture, Heritage & Creative Industries",
+      "words": [
+        {
+          "word": "curate",
+          "pos": "verb",
+          "definition_en": "to select, arrange, and contextualise artworks, historic items, or media thoughtfully for an audience",
+          "translation_nl": "samenstellen / cureren",
+          "example": "Final-year media students were invited to curate a winter photography showcase at the town hall."
+        },
+        {
+          "word": "artefact",
+          "pos": "noun",
+          "definition_en": "an object of historical, archaeological, or cultural interest crafted by people in the past",
+          "translation_nl": "artefact / historisch voorwerp",
+          "example": "Museum conservators carefully cleaned a seventeenth-century ceramic artefact recovered from the harbour."
+        },
+        {
+          "word": "preservation",
+          "pos": "noun",
+          "definition_en": "the systematic care and protection of heritage buildings, archives, or traditions against decay",
+          "translation_nl": "behoud / conservering",
+          "example": "Specialised carpentry apprenticeships are vital for the preservation of historic Dutch windmills."
+        },
+        {
+          "word": "patronage",
+          "pos": "noun",
+          "definition_en": "financial sponsorship or institutional support given to artists, ensembles, or cultural venues",
+          "translation_nl": "mecenaat / steun",
+          "example": "Consistent municipal patronage enables regional youth orchestras to keep concert tickets affordable."
+        },
+        {
+          "word": "contemporary",
+          "pos": "adj",
+          "definition_en": "belonging to the present era or engaging with current social and artistic movements",
+          "translation_nl": "hedendaags / eigentijds",
+          "example": "The redesigned textile museum pairs nineteenth-century looms with contemporary fashion installations."
+        },
+        {
+          "word": "aesthetic",
+          "pos": "adj",
+          "definition_en": "relating to visual beauty, proportion, and artistic appeal in design or architecture",
+          "translation_nl": "esthetisch",
+          "example": "Interior designers balance practical lighting needs with an inviting aesthetic finish."
+        },
+        {
+          "word": "craftsmanship",
+          "pos": "noun",
+          "definition_en": "exceptional practical skill and careful attention to detail evident in finely made objects",
+          "translation_nl": "vakmanschap",
+          "example": "Visitors admired the precision craftsmanship of the hand-joined oak staircase."
+        },
+        {
+          "word": "repertoire",
+          "pos": "noun",
+          "definition_en": "the complete collection of plays, musical pieces, or techniques that a performer is trained to present",
+          "translation_nl": "repertoire",
+          "example": "The chamber choir added three modern European folk arrangements to its autumn repertoire."
+        },
+        {
+          "word": "copyright",
+          "pos": "noun",
+          "definition_en": "the legal right granting creators control over how their original works are copied or published",
+          "translation_nl": "auteursrecht",
+          "example": "Graphic design trainees check open licences carefully so they never infringe another photographer's copyright."
+        },
+        {
+          "word": "monument",
+          "pos": "noun",
+          "definition_en": "a protected historic structure or memorial erected to honour an important era, person, or event",
+          "translation_nl": "monument",
+          "example": "Before altering the facade of a listed monument, architects must obtain heritage approval."
+        },
+        {
+          "word": "interpret",
+          "pos": "verb",
+          "definition_en": "to explain, perform, or draw out the deeper meaning of an artwork, script, or historic site",
+          "translation_nl": "interpreteren / duiden",
+          "example": "Audio guides help international visitors interpret subtle symbolic details in Golden Age portraits."
+        },
+        {
+          "word": "immersive",
+          "pos": "adj",
+          "definition_en": "surrounding visitors with sound, light, or interactive staging so they feel deeply absorbed",
+          "translation_nl": "meeslepend / immersief",
+          "example": "The maritime museum launched an immersive exhibition recreating a nineteenth-century shipyard."
+        },
+        {
+          "word": "vernacular",
+          "pos": "adj",
+          "definition_en": "characteristic of local traditional building styles or everyday regional speech rather than formal models",
+          "translation_nl": "streekeigen / inheems",
+          "example": "Steep gabled brick facades are a distinctive feature of vernacular Dutch urban architecture."
+        },
+        {
+          "word": "commission",
+          "pos": "verb",
+          "definition_en": "to formally engage and fund an artist, composer, or designer to produce a specific new work",
+          "translation_nl": "opdracht geven tot",
+          "example": "The public transport authority decided to commission a local ceramicist to design murals for the new station."
+        },
+        {
+          "word": "stand the test of time",
+          "pos": "phrase",
+          "definition_en": "to retain lasting quality, relevance, and admiration across many generations",
+          "translation_nl": "de tand des tijds doorstaan",
+          "example": "Well-proportioned timber furniture made with traditional joinery can easily stand the test of time."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2_v09_q1",
+          "type": "mcq",
+          "prompt": "Choose the best word to complete the sentence: 'The gallery invited a young textile designer to ________ an exhibition exploring sustainable European wool.'",
+          "options": [
+            "A. interpret",
+            "B. preserve",
+            "C. ratify",
+            "D. curate"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "To 'curate' means selecting and organising works into a coherent exhibition or collection."
+        },
+        {
+          "id": "b2_v09_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a noun from Unit 9: 'Archaeologists catalogued every bronze ________ (starts with 'a' — historic human-made object; British spelling) discovered beneath the old bridge.'",
+          "points": 1,
+          "answer": "artefact",
+          "explanation": "'Artefact' (British English spelling with '-e-') is an object of historical or cultural significance made by humans."
+        },
+        {
+          "id": "b2_v09_q3",
+          "type": "mcq",
+          "prompt": "Which adjective describes an interactive museum gallery that surrounds visitors with spatial sound and projection so they feel inside the scene?",
+          "options": [
+            "A. aesthetic",
+            "B. contemporary",
+            "C. immersive",
+            "D. vernacular"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "'Immersive' describes a deeply engaging multi-sensory experience that surrounds the audience."
+        },
+        {
+          "id": "b2_v09_q4",
+          "type": "true_false",
+          "prompt": "True or False: If a city council decides to 'commission' a public sculpture, it formally hires an artist to create an original piece.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "To 'commission' means ordering and funding an original artistic or architectural work."
+        },
+        {
+          "id": "b2_v09_q5",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a noun from Unit 9: 'Respecting ________ (starts with 'c' — creator's exclusive legal right) means obtaining permission or using open-licensed images in student portfolios.'",
+          "points": 1,
+          "answer": "copyright",
+          "explanation": "'Copyright' legally protects creators' original works from unauthorised copying or reuse."
+        }
+      ]
+    },
+    {
+      "id": "b2_v10",
+      "part": "Units 6–10",
+      "unit_number": 10,
+      "theme": "Leadership, Negotiation & Conflict Resolution",
+      "words": [
+        {
+          "word": "mediate",
+          "pos": "verb",
+          "definition_en": "to intervene neutrally between disagreeing sides to help them reach a voluntary settlement",
+          "translation_nl": "bemiddelen",
+          "example": "A trained HR adviser stepped in to mediate between the daytime and evening hospitality shifts."
+        },
+        {
+          "word": "concession",
+          "pos": "noun",
+          "definition_en": "an adjustment or demand willingly surrendered during talks to make an agreement possible",
+          "translation_nl": "concessie / tegemoetkoming",
+          "example": "Offering flexible Friday training hours was a sensible concession that unlocked the contract talks."
+        },
+        {
+          "word": "delegate",
+          "pos": "verb",
+          "definition_en": "to entrust clearly defined tasks and authority to another qualified colleague or team member",
+          "translation_nl": "delegeren",
+          "example": "Experienced supervisors delegate routine stock checks so they can focus on mentoring new apprentices."
+        },
+        {
+          "word": "diplomatic",
+          "pos": "adj",
+          "definition_en": "skilled at managing delicate conversations calmly and respectfully without provoking hostility",
+          "translation_nl": "diplomatiek / tactvol",
+          "example": "Her diplomatic response calmed an upset client while still upholding company refund policy."
+        },
+        {
+          "word": "deadlock",
+          "pos": "noun",
+          "definition_en": "a standstill in negotiations where both sides refuse to move and progress halts completely",
+          "translation_nl": "impasse / patstelling",
+          "example": "Introducing an independent facilitator finally broke the three-week deadlock over shift rosters."
+        },
+        {
+          "word": "assertive",
+          "pos": "adj",
+          "definition_en": "stating opinions, limits, and requests firmly and clearly without becoming aggressive",
+          "translation_nl": "assertief",
+          "example": "An assertive intern explains politely when a workload is unrealistic instead of remaining silent."
+        },
+        {
+          "word": "empathy",
+          "pos": "noun",
+          "definition_en": "the capacity to listen attentively and genuinely understand another person's perspective or feelings",
+          "translation_nl": "empathie / inlevingsvermogen",
+          "example": "Showing empathy during customer complaints often turns a tense conversation into a constructive solution."
+        },
+        {
+          "word": "tactful",
+          "pos": "adj",
+          "definition_en": "carefully worded to avoid causing embarrassment or offence during sensitive discussions",
+          "translation_nl": "tactvol",
+          "example": "Giving tactful feedback in private helps trainees learn from errors without losing confidence."
+        },
+        {
+          "word": "reconcile",
+          "pos": "verb",
+          "definition_en": "to restore cooperation between opposing people or bring conflicting priorities into workable harmony",
+          "translation_nl": "verzoenen / in overeenstemming brengen",
+          "example": "Project managers often have to reconcile tight environmental targets with limited municipal budgets."
+        },
+        {
+          "word": "leverage",
+          "pos": "noun",
+          "definition_en": "practical bargaining strength or influence that helps a negotiator secure better terms",
+          "translation_nl": "invloed / onderhandelingsmacht",
+          "example": "Having two competing supplier quotes gave the purchasing team valuable leverage during price talks."
+        },
+        {
+          "word": "unanimous",
+          "pos": "adj",
+          "definition_en": "supported with complete agreement by every single member of a panel or voting group",
+          "translation_nl": "unaniem / eenstemmig",
+          "example": "The assessment committee reached a unanimous decision to award the regional innovation prize to the robotics class."
+        },
+        {
+          "word": "pragmatic",
+          "pos": "adj",
+          "definition_en": "focused on practical, workable outcomes rather than rigid abstract ideals",
+          "translation_nl": "pragmatisch",
+          "example": "The team leader took a pragmatic approach by piloting the new rota in one department first."
+        },
+        {
+          "word": "escalate",
+          "pos": "verb",
+          "definition_en": "to grow more intense or serious, or to pass an unresolved problem upward to senior management",
+          "translation_nl": "escaleren / opschalen",
+          "example": "Front-desk staff follow clear guidelines on when to escalate a formal complaint to the duty manager."
+        },
+        {
+          "word": "rapport",
+          "pos": "noun",
+          "definition_en": "a warm, trusting working relationship marked by ease of communication and mutual respect",
+          "translation_nl": "goede verstandhouding / klik",
+          "example": "Building strong rapport with international clients makes cross-border troubleshooting far smoother."
+        },
+        {
+          "word": "meet halfway",
+          "pos": "phrase",
+          "definition_en": "to make balanced compromises on both sides so that a mutually acceptable middle ground is reached",
+          "translation_nl": "elkaar halverwege tegemoetkomen",
+          "example": "Both departments agreed to meet halfway by sharing the workshop equipment on alternate mornings."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2_v10_q1",
+          "type": "mcq",
+          "prompt": "Choose the best word to complete the sentence: 'Rather than trying to handle every minor spreadsheet herself, the studio manager learned to ________ routine tasks to her assistants.'",
+          "options": [
+            "A. mediate",
+            "B. delegate",
+            "C. reconcile",
+            "D. escalate"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "To 'delegate' means assigning clearly defined tasks or responsibilities to capable team members."
+        },
+        {
+          "id": "b2_v10_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a noun from Unit 10: 'Neither side would alter its final offer, leaving the wage negotiations in a complete ________ (starts with 'd' — standstill with no progress).'",
+          "points": 1,
+          "answer": "deadlock",
+          "explanation": "A 'deadlock' occurs when opposing parties reach an impasse and neither side will compromise."
+        },
+        {
+          "id": "b2_v10_q3",
+          "type": "mcq",
+          "prompt": "If a committee's vote to adopt a new safety protocol is 'unanimous', what happened?",
+          "options": [
+            "A. Every single member of the committee voted in favour.",
+            "B. The discussion had to be escalated to a mediator.",
+            "C. Exactly half the members abstained from voting.",
+            "D. Only the senior chairperson approved the protocol."
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "'Unanimous' means supported by 100% of the participants without a single dissenting vote."
+        },
+        {
+          "id": "b2_v10_q4",
+          "type": "true_false",
+          "prompt": "True or False: Being 'assertive' in a workplace meeting means shouting over colleagues until they abandon their ideas.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "'Assertive' means expressing your stance clearly and confidently while remaining polite and respectful—never aggressive."
+        },
+        {
+          "id": "b2_v10_q5",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a noun from Unit 10: 'Active listening and clear follow-up quickly built genuine ________ (starts with 'r' — trusting working relationship) between the mentor and her trainees.'",
+          "points": 1,
+          "answer": "rapport",
+          "explanation": "'Rapport' refers to a smooth, trusting relationship grounded in mutual understanding."
+        }
+      ]
+    }
+  ],
+  "vocabulary_tests": [
+    {
+      "id": "b2_vt_p1",
+      "part": "Units 1–5",
+      "title": "Vocabulary Mastery Test 1 — Units 1–5",
+      "duration_minutes": 30,
+      "pass_pct": 70,
+      "ai_policy": "Two supervised in-class vocabulary tests (Units 1–5 and Units 6–10) without dictionaries, phones, or AI (both ≥70%).",
+      "questions": [
+        {
+          "id": "b2_vt_p1_q01",
+          "type": "mcq",
+          "section_label": "Unit 1 — Workplace Innovation & Strategy",
+          "prompt": "Before altering opening hours, the director consulted every key ________, including suppliers, staff representatives, and nearby shopkeepers.",
+          "options": [
+            "A. incentive",
+            "B. prototype",
+            "C. stakeholder",
+            "D. benchmark"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "A 'stakeholder' is any person or group affected by or holding an interest in an organisation's decisions."
+        },
+        {
+          "id": "b2_vt_p1_q02",
+          "type": "fill_blank",
+          "section_label": "Unit 1 — Workplace Innovation & Strategy",
+          "prompt": "After six months of planning, the logistics division is ready to ________ (starts with 'i' — put into active operation) the new digital shift planner.",
+          "points": 1,
+          "answer": "implement",
+          "explanation": "'Implement' means putting an agreed plan or system into practical operation."
+        },
+        {
+          "id": "b2_vt_p1_q03",
+          "type": "mcq",
+          "section_label": "Unit 1 — Workplace Innovation & Strategy",
+          "prompt": "Which adjective best describes a business model that can generate steady income and survive over the long term?",
+          "options": [
+            "A. viable",
+            "B. entrepreneurial",
+            "C. adaptable",
+            "D. collaborative"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "'Viable' means capable of succeeding and sustaining itself commercially over time."
+        },
+        {
+          "id": "b2_vt_p1_q04",
+          "type": "mcq",
+          "section_label": "Unit 2 — Sustainable Urban Design",
+          "prompt": "Opening artisan studios and green riverside paths helped ________ a dockland area that had stood empty for twenty years.",
+          "options": [
+            "A. pedestrianise",
+            "B. fluctuate",
+            "C. allocate",
+            "D. revitalise"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "'Revitalise' means restoring economic activity, attractiveness, and community life to a run-down district."
+        },
+        {
+          "id": "b2_vt_p1_q05",
+          "type": "fill_blank",
+          "section_label": "Unit 2 — Sustainable Urban Design",
+          "prompt": "Municipal ________ (starts with 'z' — official land-use rules) regulations specify that new residential towers cannot be built inside the protected green belt.",
+          "points": 1,
+          "answer": "zoning",
+          "explanation": "'Zoning' is the planning framework that assigns land areas to residential, commercial, industrial, or green uses."
+        },
+        {
+          "id": "b2_vt_p1_q06",
+          "type": "true_false",
+          "section_label": "Unit 2 — Sustainable Urban Design",
+          "prompt": "True or False: A city with 'resilient' flood defences and shaded squares is well equipped to cope with extreme weather and recover rapidly.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "'Resilient' describes systems or cities able to withstand shocks and recover quickly."
+        },
+        {
+          "id": "b2_vt_p1_q07",
+          "type": "mcq",
+          "section_label": "Unit 3 — Digital Ethics & Media Literacy",
+          "prompt": "Civil liberties groups warned that unchecked camera ________ in public squares could erode citizens' everyday privacy.",
+          "options": [
+            "A. censorship",
+            "B. surveillance",
+            "C. algorithm",
+            "D. cybersecurity"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "'Surveillance' refers to continuous systematic monitoring of individuals or public spaces."
+        },
+        {
+          "id": "b2_vt_p1_q08",
+          "type": "fill_blank",
+          "section_label": "Unit 3 — Digital Ethics & Media Literacy",
+          "prompt": "Because the company concealed how its scoring software worked, regulators demanded that its criteria become fully ________ (starts with 't' — open and clear to inspect).",
+          "points": 1,
+          "answer": "transparent",
+          "explanation": "'Transparent' means open, honest, and easy to verify."
+        },
+        {
+          "id": "b2_vt_p1_q09",
+          "type": "mcq",
+          "section_label": "Unit 3 — Digital Ethics & Media Literacy",
+          "prompt": "What does it mean if a museum specialist confirms that a handwritten letter is 'authentic'?",
+          "options": [
+            "A. It cannot be quoted because of censorship.",
+            "B. It is genuine and original rather than forged.",
+            "C. Its author chose to remain anonymous.",
+            "D. It has been altered by an automated algorithm."
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "'Authentic' means genuine, real, and verified as original."
+        },
+        {
+          "id": "b2_vt_p1_q10",
+          "type": "mcq",
+          "section_label": "Unit 4 — Finance, Trade & Consumer Rights",
+          "prompt": "To encourage regional workshops to install heat pumps, the provincial government introduced a thirty per cent capital ________.",
+          "options": [
+            "A. tariff",
+            "B. recession",
+            "C. dispute",
+            "D. subsidy"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "A 'subsidy' is financial support provided by a public authority to reduce costs or promote a policy goal."
+        },
+        {
+          "id": "b2_vt_p1_q11",
+          "type": "fill_blank",
+          "section_label": "Unit 4 — Finance, Trade & Consumer Rights",
+          "prompt": "Although annual sales ________ (starts with 'r' — total gross income) rose by eight per cent, higher energy costs kept net profits modest.",
+          "points": 1,
+          "answer": "revenue",
+          "explanation": "'Revenue' is the total income generated by a business before expenses are subtracted."
+        },
+        {
+          "id": "b2_vt_p1_q12",
+          "type": "true_false",
+          "section_label": "Unit 4 — Finance, Trade & Consumer Rights",
+          "prompt": "True or False: A 'tariff' is a written promise from a shop to repair a broken laptop free of charge for two years.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "A repair guarantee is a 'warranty'; a 'tariff' is a government tax levied on imported or exported goods."
+        },
+        {
+          "id": "b2_vt_p1_q13",
+          "type": "mcq",
+          "section_label": "Unit 5 — Global Mobility & Logistics",
+          "prompt": "Digital manifests submitted twenty-four hours before arrival accelerated customs ________ at the ferry terminal.",
+          "options": [
+            "A. clearance",
+            "B. inventory",
+            "C. corridor",
+            "D. disruption"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "'Clearance' is the official approval allowing goods to pass through border and customs checks."
+        },
+        {
+          "id": "b2_vt_p1_q14",
+          "type": "fill_blank",
+          "section_label": "Unit 5 — Global Mobility & Logistics",
+          "prompt": "The distribution centre will ________ (starts with 'd' — send out promptly) all urgent medical orders by electric van before midday.",
+          "points": 1,
+          "answer": "dispatch",
+          "explanation": "To 'dispatch' means to send off goods, parcels, or vehicles promptly."
+        },
+        {
+          "id": "b2_vt_p1_q15",
+          "type": "mcq",
+          "section_label": "Unit 5 — Global Mobility & Logistics",
+          "prompt": "Which noun refers to a specific batch of cargo shipped together under a single delivery document?",
+          "options": [
+            "A. a transit",
+            "B. a corridor",
+            "C. a consignment",
+            "D. a bottleneck"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "A 'consignment' is a designated batch of goods dispatched together under one shipping contract."
+        }
+      ]
+    },
+    {
+      "id": "b2_vt_p2",
+      "part": "Units 6–10",
+      "title": "Vocabulary Mastery Test 2 — Units 6–10",
+      "duration_minutes": 30,
+      "pass_pct": 70,
+      "ai_policy": "Two supervised in-class vocabulary tests (Units 1–5 and Units 6–10) without dictionaries, phones, or AI (both ≥70%).",
+      "questions": [
+        {
+          "id": "b2_vt_p2_q01",
+          "type": "mcq",
+          "section_label": "Unit 6 — Public Health & Wellbeing",
+          "prompt": "Installing height-adjustable workbenches was an ________ upgrade that sharply lowered wrist and neck complaints among assembly staff.",
+          "options": [
+            "A. sedentary",
+            "B. ergonomic",
+            "C. detrimental",
+            "D. chronic"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "'Ergonomic' equipment is designed to support healthy posture and reduce physical strain at work."
+        },
+        {
+          "id": "b2_vt_p2_q02",
+          "type": "fill_blank",
+          "section_label": "Unit 6 — Public Health & Wellbeing",
+          "prompt": "Driver-monitoring cameras alert hauliers when prolonged night driving causes dangerous ________ (starts with 'f' — deep physical or mental tiredness).",
+          "points": 1,
+          "answer": "fatigue",
+          "explanation": "'Fatigue' is severe physical or mental exhaustion that impairs alertness and safety."
+        },
+        {
+          "id": "b2_vt_p2_q03",
+          "type": "mcq",
+          "section_label": "Unit 6 — Public Health & Wellbeing",
+          "prompt": "What does an employer focus on when investing in 'preventive' occupational health workshops?",
+          "options": [
+            "A. Tracking regional seasonal epidemics.",
+            "B. Treating severe illnesses only after staff resign.",
+            "C. Diagnosing equipment faults inside a laboratory.",
+            "D. Stopping strain, injury, or stress before serious problems develop."
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "'Preventive' measures aim to stop health issues before they occur."
+        },
+        {
+          "id": "b2_vt_p2_q04",
+          "type": "mcq",
+          "section_label": "Unit 7 — Law, Governance & Civic Debate",
+          "prompt": "Before hosting a regional street market, the association checked its insurance policy to understand its legal ________ if a stall collapsed.",
+          "options": [
+            "A. liability",
+            "B. referendum",
+            "C. petition",
+            "D. amendment"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "'Liability' is legal and financial responsibility for harm, loss, or damage."
+        },
+        {
+          "id": "b2_vt_p2_q05",
+          "type": "fill_blank",
+          "section_label": "Unit 7 — Law, Governance & Civic Debate",
+          "prompt": "Safety inspectors have statutory authority to ________ (starts with 'e' — ensure people obey) protective-gear regulations on building sites.",
+          "points": 1,
+          "answer": "enforce",
+          "explanation": "To 'enforce' means making sure laws or workplace rules are actively followed."
+        },
+        {
+          "id": "b2_vt_p2_q06",
+          "type": "true_false",
+          "section_label": "Unit 7 — Law, Governance & Civic Debate",
+          "prompt": "True or False: A 'compelling' policy argument is weak, poorly researched, and easily dismissed by an audience.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "'Compelling' means strongly persuasive and backed by convincing logic or evidence."
+        },
+        {
+          "id": "b2_vt_p2_q07",
+          "type": "mcq",
+          "section_label": "Unit 8 — Science, Energy & Climate Action",
+          "prompt": "Expanding urban tree canopies and permeable parks can significantly ________ peak summer temperatures in densely built districts.",
+          "options": [
+            "A. diagnose",
+            "B. curate",
+            "C. mitigate",
+            "D. deplete"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "To 'mitigate' means reducing the severity or harmful impact of an environmental risk."
+        },
+        {
+          "id": "b2_vt_p2_q08",
+          "type": "fill_blank",
+          "section_label": "Unit 8 — Science, Energy & Climate Action",
+          "prompt": "Before drawing conclusions, the chemistry trainees formulated a clear ________ (starts with 'h' — testable scientific proposition) and designed a control trial.",
+          "points": 1,
+          "answer": "hypothesis",
+          "explanation": "A 'hypothesis' is a testable scientific explanation proposed before conducting experiments."
+        },
+        {
+          "id": "b2_vt_p2_q09",
+          "type": "mcq",
+          "section_label": "Unit 8 — Science, Energy & Climate Action",
+          "prompt": "Which term describes clean heating energy drawn from natural warmth deep beneath the Earth's surface?",
+          "options": [
+            "A. finite",
+            "B. empirical",
+            "C. reversible",
+            "D. geothermal"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "'Geothermal' refers to heat naturally generated and stored beneath the Earth's crust."
+        },
+        {
+          "id": "b2_vt_p2_q10",
+          "type": "mcq",
+          "section_label": "Unit 9 — Culture, Heritage & Creative Industries",
+          "prompt": "Judges at the national woodwork competition praised the apprentice's extraordinary ________, noting that every joint fitted without nails.",
+          "options": [
+            "A. craftsmanship",
+            "B. patronage",
+            "C. repertoire",
+            "D. monument"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "'Craftsmanship' refers to high technical mastery and meticulous attention to detail in handmade work."
+        },
+        {
+          "id": "b2_vt_p2_q11",
+          "type": "fill_blank",
+          "section_label": "Unit 9 — Culture, Heritage & Creative Industries",
+          "prompt": "Long-term architectural ________ (starts with 'p' — active protection against decay) ensures that eighteenth-century canal warehouses remain structurally sound.",
+          "points": 1,
+          "answer": "preservation",
+          "explanation": "'Preservation' is the ongoing care and protection of historic sites, objects, or cultural traditions."
+        },
+        {
+          "id": "b2_vt_p2_q12",
+          "type": "true_false",
+          "section_label": "Unit 9 — Culture, Heritage & Creative Industries",
+          "prompt": "True or False: Saying a classic architectural design has 'stood the test of time' means it remains admired and useful decades later.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "'Stand the test of time' means enduring in value, quality, and relevance over many years."
+        },
+        {
+          "id": "b2_vt_p2_q13",
+          "type": "mcq",
+          "section_label": "Unit 10 — Leadership, Negotiation & Conflict Resolution",
+          "prompt": "When two departments clashed over shared laboratory hours, the dean asked an impartial coach to ________ the discussion.",
+          "options": [
+            "A. delegate",
+            "B. ratify",
+            "C. mediate",
+            "D. escalate"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "To 'mediate' means stepping in neutrally to help two disagreeing parties find a mutually acceptable solution."
+        },
+        {
+          "id": "b2_vt_p2_q14",
+          "type": "fill_blank",
+          "section_label": "Unit 10 — Leadership, Negotiation & Conflict Resolution",
+          "prompt": "Rather than insisting on an idealised master plan that would take years, the coordinator proposed a ________ (starts with 'p' — practical and realistic) pilot scheme for next term.",
+          "points": 1,
+          "answer": "pragmatic",
+          "explanation": "'Pragmatic' means focusing on sensible, practical solutions that work in real conditions."
+        },
+        {
+          "id": "b2_vt_p2_q15",
+          "type": "mcq",
+          "section_label": "Unit 10 — Leadership, Negotiation & Conflict Resolution",
+          "prompt": "During supplier negotiations, offering a longer contract term in exchange for faster delivery is an example of making a ________.",
+          "options": [
+            "A. leverage",
+            "B. concession",
+            "C. deadlock",
+            "D. rapport"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "A 'concession' is a specific adjustment or compromise willingly granted to help close a negotiation."
+        }
+      ]
+    }
+  ],
+  "collocation_modules": []
+}

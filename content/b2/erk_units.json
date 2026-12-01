@@ -1,0 +1,2394 @@
+{
+  "erk_units": [
+    {
+      "id": "b2_erk_01",
+      "unit_number": 1,
+      "title": "Circular Craft: Repair Economies in Europe",
+      "theme": "Repair Vouchers, Modular Design & Skilled Vocational Trades",
+      "can_do_goal": "I can analyse economic arguments in feature articles and trade interviews about Europe's repair sector, weigh practical trade-offs in a structured discussion, and write a formal proposal supporting local vocational repair initiatives.",
+      "reading": {
+        "title": "Beyond Throwaway Culture: How Public Vouchers Are Reviving Europe's Repair Trades",
+        "source_type": "Economic feature article",
+        "text": "For nearly three decades, the economics of household goods across Europe followed a depressingly predictable pattern: as mass-produced appliances grew cheaper, hiring a skilled technician to mend a faulty motor or worn pump steadily became more expensive than buying a replacement. Hundreds of independent neighbourhood workshops closed their doors, not because craftspeople lacked expertise, but because sealed plastic casings and scarce spare parts tilted every calculation towards disposal.\n\nThat equation is finally beginning to shift. Across several European countries, national and regional governments have introduced targeted repair-voucher schemes that reimburse consumers for up to half of a certified workshop's labour bill. Rather than issuing vague environmental appeals, policymakers focused directly on price—the single barrier that deterred ordinary households from calling a cobbler, upholsterer, or appliance technician. Early evaluations from Austria and France show millions of repaired kettles, washing machines, bicycles, and work boots staying in circulation while keeping skilled spending inside local economies.\n\nYet financial vouchers alone cannot sustain a circular craft economy. Workshop owners point out that two structural obstacles still determine whether a repair makes commercial sense. First, manufacturers must design products with accessible fasteners and publish transparent repair documentation instead of gluing batteries and control boards into disposable shells. Second, regional colleges face an urgent demographic pinch: experienced diagnostic technicians are retiring faster than vocational programmes can train successors.\n\nEven so, trade associations remain cautiously upbeat. Young apprentices entering modern restoration workshops are no longer working solely with hand tools; they combine precision electronics diagnostics, digital inventory platforms, and direct client consultancy. If European design standards continue opening access to affordable spare parts while public incentives reward durability over waste, repair craft may shift from a shrinking nostalgic niche into one of the continent's most resilient skilled professions.",
+        "questions": [
+          {
+            "id": "b2_erk01_r_q1",
+            "type": "mcq",
+            "section_label": "Reading",
+            "prompt": "According to paragraph 1, why did many independent European repair workshops close over the past three decades?",
+            "options": [
+              "A. Cheap mass production, sealed designs, and scarce parts made replacement cheaper than repair.",
+              "B. Craftspeople no longer possessed the skills to service modern motors.",
+              "C. National governments banned workshops from stocking older spare parts.",
+              "D. Consumers refused to use electrical appliances for more than two years."
+            ],
+            "points": 1,
+            "answer": "A",
+            "explanation": "Paragraph 1 states that workshops closed 'not because craftspeople lacked expertise, but because sealed plastic casings and scarce spare parts tilted every calculation towards disposal' alongside cheaper mass-produced goods."
+          },
+          {
+            "id": "b2_erk01_r_q2",
+            "type": "mcq",
+            "section_label": "Reading",
+            "prompt": "What does the phrase 'tilted every calculation towards disposal' in paragraph 1 imply?",
+            "options": [
+              "A. Consumers carefully calculated how to recycle broken machinery.",
+              "B. Technicians overcharged clients intentionally to discourage repeat business.",
+              "C. The financial comparison consistently favoured throwing items away rather than fixing them.",
+              "D. Municipal councils taxed workshops according to the weight of discarded casings."
+            ],
+            "points": 1,
+            "answer": "C",
+            "explanation": "In context, 'tilted every calculation towards disposal' means cost and design factors repeatedly made discarding and replacing an item seem more economical than repairing it."
+          },
+          {
+            "id": "b2_erk01_r_q3",
+            "type": "true_false",
+            "section_label": "Reading",
+            "prompt": "True or False: According to paragraph 2, policymakers designed repair-voucher schemes to target repair prices directly rather than relying solely on environmental appeals.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "True",
+            "explanation": "Paragraph 2 explicitly notes: 'Rather than issuing vague environmental appeals, policymakers focused directly on price—the single barrier that deterred ordinary households'."
+          },
+          {
+            "id": "b2_erk01_r_q4",
+            "type": "mcq",
+            "section_label": "Reading",
+            "prompt": "How would you best describe the writer's overall tone in paragraphs 3 and 4?",
+            "options": [
+              "A. Wholly pessimistic about the survival of skilled manual trades.",
+              "B. Indifferent towards both government vouchers and product design.",
+              "C. Hostile towards regional vocational colleges and young apprentices.",
+              "D. Realistically optimistic, recognising structural hurdles alongside promising modernisation."
+            ],
+            "points": 1,
+            "answer": "D",
+            "explanation": "Paragraph 3 highlights two concrete hurdles (product design and retiring technicians), while paragraph 4 notes trade associations are 'cautiously upbeat' and highlights modern diagnostics and growing professional resilience."
+          },
+          {
+            "id": "b2_erk01_r_q5",
+            "type": "short_answer",
+            "section_label": "Reading",
+            "prompt": "According to paragraph 3, name the TWO structural obstacles (besides price) that still determine whether a repair makes commercial sense.",
+            "points": 1,
+            "answer": "Manufacturers' product design / lack of accessible fasteners and repair documentation, and a shortage of trained diagnostic technicians as experienced staff retire.",
+            "explanation": "Paragraph 3 identifies both obstacles: (1) manufacturers must design accessible products and publish documentation instead of gluing components, and (2) experienced diagnostic technicians are retiring faster than vocational colleges can train successors."
+          }
+        ]
+      },
+      "listening": {
+        "audio_track_id": "b2_erk_01_audio",
+        "instructions": "Listen to trade journalist Callum interviewing Petra, director of a regional commercial repair cooperative. Read questions 1 to 5 carefully before listening and answer every item based on what the speakers say.",
+        "questions": [
+          {
+            "id": "b2_erk01_l_q1",
+            "type": "mcq",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_01_audio",
+            "prompt": "According to Petra, what keeps first-time customers returning to the repair cooperative?",
+            "options": [
+              "A. Receiving free replacement dishwashers every four years.",
+              "B. Knowing upfront through transparent written quotes what the repair will cost.",
+              "C. Being motivated solely by environmental idealism.",
+              "D. Having domestic coffee machines repaired overnight."
+            ],
+            "points": 1,
+            "answer": "B",
+            "explanation": "Petra states: 'Sustainability brings them in, but transparent upfront quotes keep them loyal. Nobody wants a surprise bill exceeding a new appliance.'"
+          },
+          {
+            "id": "b2_erk01_l_q2",
+            "type": "mcq",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_01_audio",
+            "prompt": "What aspect of European modular-design rules still frustrates Petra's team?",
+            "options": [
+              "A. Motor seals still take more than six weeks to arrive.",
+              "B. National vouchers no longer cover half of labour fees.",
+              "C. Hospitality clients refuse to service industrial sewing equipment.",
+              "D. Some overseas brands lock diagnostic software behind expensive licences."
+            ],
+            "points": 1,
+            "answer": "D",
+            "explanation": "Petra explains that while spare-part waits fell from six weeks to under ten working days, 'a few overseas brands lock diagnostic software behind pricey licences, which remains deeply frustrating.'"
+          },
+          {
+            "id": "b2_erk01_l_q3",
+            "type": "true_false",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_01_audio",
+            "prompt": "True or False: Nearly forty per cent of the cooperative's workload now comes from restaurant upholstery and industrial sewing equipment.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "True",
+            "explanation": "Petra confirms: 'nearly forty per cent of our workload is restaurant upholstery and industrial sewing equipment'."
+          },
+          {
+            "id": "b2_erk01_l_q4",
+            "type": "mcq",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_01_audio",
+            "prompt": "How did Petra's cooperative respond to the shortage of qualified diagnostic technicians?",
+            "options": [
+              "A. By doubling paid apprentice places in partnership with regional vocational colleges.",
+              "B. By closing one hall to concentrate only on furniture.",
+              "C. By outsourcing complex electronics work to overseas factories.",
+              "D. By hiring retired electricians strictly on short summer contracts."
+            ],
+            "points": 1,
+            "answer": "A",
+            "explanation": "Petra says: 'We partnered with two regional vocational colleges and doubled our paid apprentice intake from four to eight trainees each autumn, pairing every newcomer with a senior craftsperson for eighteen months.'"
+          },
+          {
+            "id": "b2_erk01_l_q5",
+            "type": "fill_blank",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_01_audio",
+            "prompt": "National repair vouchers cover half of the cooperative's labour charge up to ______ euros per job.",
+            "points": 1,
+            "answer": "150",
+            "accepted_answers": [
+              "one hundred and fifty",
+              "a hundred and fifty"
+            ],
+            "explanation": "Petra states: 'National repair vouchers now cover half our labour fee up to one hundred and fifty euros'."
+          }
+        ]
+      },
+      "speaking": {
+        "task_format": "Structured policy debate in pairs (5–6 min)",
+        "prompt_md": "**Scenario:** Your regional municipal council is deciding how to spend **€250,000** in circular-economy funding over the next two years.\n\n- **Option A (Consumer Repair Vouchers):** Subsidise 50% of repair bills (up to €120) at certified local workshops for appliances, furniture, and bicycles.\n- **Option B (Vocational Repair Academy):** Fund modern diagnostic equipment and paid apprenticeship stipends across three regional technical colleges.\n\n**Task:** Work in pairs. Each speaker defends one option for 90 seconds using concrete economic and social arguments, then engage in a 3-minute negotiation to reach a justified compromise or allocation split. Challenge at least one assumption made by your partner.",
+        "useful_phrases": [
+          "While I appreciate the immediate appeal of vouchers, we cannot overlook...",
+          "From a long-term economic standpoint, investing in skilled capacity is more sustainable because...",
+          "That raises a valid point; however, without steady consumer demand...",
+          "Could we strike a workable compromise by allocating a proportion of the budget to...?",
+          "What evidence suggests that shoppers will actually change their habits once...?",
+          "To put it bluntly, cheaper replacement goods will continue winning unless...",
+          "Taking both perspectives into account, our strongest recommendation would be..."
+        ]
+      },
+      "writing": {
+        "prompt_md": "**Task:** Your vocational college is planning a new **Campus Circular Craft Hub** where students from technical, textile, and hospitality programmes service equipment for local small businesses. Write a **formal proposal email** to the **Regional Chamber of Commerce** asking them to endorse the project and co-fund diagnostic tools.\n\nAddress all four points clearly:\n- State your purpose and outline how the hub will operate alongside college courses.\n- Explain **two concrete benefits** for local businesses and apprentices (e.g. lower replacement costs, real client diagnostics).\n- Acknowledge **one practical challenge** (such as spare-part lead times or liability/insurance) and suggest how to manage it.\n- Propose a brief next step (such as a pilot meeting or workshop visit) and close formally.",
+        "word_range": "180–220 words",
+        "model_checklist": [
+          "Uses a formal email layout (clear subject line, formal salutation, structured paragraphs, formal sign-off without contractions).",
+          "Presents a clear project summary plus two persuasive, concrete benefits tailored to local employers.",
+          "Demonstrates B2 balance by anticipating one realistic operational hurdle and proposing a practical safeguard.",
+          "Employs formal cohesive devices (Furthermore, Nevertheless, Consequently, In light of this) and precise trade vocabulary.",
+          "Stays strictly within 180–220 words with consistent British English spelling and accurate grammar."
+        ]
+      }
+    },
+    {
+      "id": "b2_erk_02",
+      "unit_number": 2,
+      "title": "Smart Mobility & Commuter Behaviour",
+      "theme": "Multimodal Transport, Last-Kilometre Design & Employer Mobility Budgets",
+      "can_do_goal": "I can evaluate cause-and-effect arguments in transport policy briefs and workplace reviews, negotiate commuter solutions for diverse shift schedules, and write a structured advisory report.",
+      "reading": {
+        "title": "Why Faster Trains Alone Do Not Empty Motorways: Understanding the Last-Kilometre Barrier",
+        "source_type": "Urban transport policy brief",
+        "text": "Whenever regional authorities seek to ease motorway congestion, public debate usually centres on major infrastructure: laying extra rail track, ordering sleeker express trains, or expanding park-and-ride garages. Yet mobility researchers examining commuter behaviour across northern Europe repeatedly uncover a humbling truth: cutting ten minutes off an intercity train timetable rarely persuades drivers to surrender their car keys if the first and final two kilometres of the journey remain awkward.\n\nTransport planners call this friction the last-kilometre barrier. Many modern business parks, distribution warehouses, and vocational campuses sit on ring roads far from historic town-centre stations. Even when a regional train runs every quarter of an hour, commuters face an irritating gamble at the platform: waiting twenty minutes in freezing rain for an infrequent feeder bus, searching for an unvandalised shared bicycle, or hauling work gear along poorly lit dual carriageways. Confronted with that uncertainty, driving door to door feels rational—even when traffic crawls.\n\nBehavioural studies suggest that reliability and simplicity outweigh sheer speed. Employers who replaced flat petrol allowances with flexible mobility budgets—allowing staff to combine rail passes, leased e-bikes, and occasional car-sharing on a single digital card—recorded significantly higher uptake than firms offering free bus tickets alone. Crucially, eliminating manual monthly expense claims removed an administrative chore that quietly pushed busy employees back into private cars.\n\nHowever, analysts caution against designing green-commute policies solely around nine-to-five office workers. Healthcare nurses, early-shift warehouse crews, and field technicians often travel before dawn or transport heavy tools that public transit cannot easily accommodate. A genuinely smart mobility network therefore combines seamless station-to-workplace links with practical flexibility, recognising that sustainable travel habits take hold only when the cleaner option is also the least stressful one.",
+        "questions": [
+          {
+            "id": "b2_erk02_r_q1",
+            "type": "mcq",
+            "section_label": "Reading",
+            "prompt": "What main argument does the author advance in paragraph 1?",
+            "options": [
+              "A. Intercity rail services across northern Europe are currently too slow to compete.",
+              "B. Faster main-line trains rarely reduce car commuting if short access journeys remain inconvenient.",
+              "C. Building bigger park-and-ride garages completely solves motorway congestion.",
+              "D. Commuters refuse to use trains mainly because ticket prices fluctuate daily."
+            ],
+            "points": 1,
+            "answer": "B",
+            "explanation": "Paragraph 1 argues that 'cutting ten minutes off an intercity train timetable rarely persuades drivers to surrender their car keys if the first and final two kilometres of the journey remain awkward.'"
+          },
+          {
+            "id": "b2_erk02_r_q2",
+            "type": "mcq",
+            "section_label": "Reading",
+            "prompt": "Why does paragraph 2 describe commuting from a station to a business park as 'an irritating gamble'?",
+            "options": [
+              "A. Ticket inspectors impose unpredictable fines on ring-road bus routes.",
+              "B. Train companies frequently cancel services without notifying business parks.",
+              "C. Connecting buses, shared bikes, and safe walking routes can be unreliable or unavailable.",
+              "D. Employees must compete for limited parking spaces inside historic town centres."
+            ],
+            "points": 1,
+            "answer": "C",
+            "explanation": "Paragraph 2 explains commuters risk waiting twenty minutes for an infrequent feeder bus, hunting for an undamaged shared bike, or walking along poorly lit dual carriageways."
+          },
+          {
+            "id": "b2_erk02_r_q3",
+            "type": "mcq",
+            "section_label": "Reading",
+            "prompt": "What administrative detail in paragraph 3 unexpectedly boosted employee adoption of flexible mobility budgets?",
+            "options": [
+              "A. Requiring workers to submit receipts in person every Friday.",
+              "B. Banning private vehicles from company property altogether.",
+              "C. Removing the need to file manual monthly expense claims.",
+              "D. Offering higher petrol allowances to staff who carpooled."
+            ],
+            "points": 1,
+            "answer": "C",
+            "explanation": "Paragraph 3 states: 'Crucially, eliminating manual monthly expense claims removed an administrative chore that quietly pushed busy employees back into private cars.'"
+          },
+          {
+            "id": "b2_erk02_r_q4",
+            "type": "true_false",
+            "section_label": "Reading",
+            "prompt": "True or False: The policy brief claims that standard nine-to-five commuter incentives work equally well for early-shift warehouse staff and field technicians.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "False",
+            "explanation": "Paragraph 4 explicitly warns against designing policies solely around nine-to-five office workers, noting early-shift crews and technicians travel before dawn or carry heavy tools."
+          },
+          {
+            "id": "b2_erk02_r_q5",
+            "type": "fill_blank",
+            "section_label": "Reading",
+            "prompt": "According to paragraph 3, behavioural studies indicate that ______ and simplicity outweigh sheer speed in shaping commuter choices.",
+            "points": 1,
+            "answer": "reliability",
+            "explanation": "Paragraph 3 begins: 'Behavioural studies suggest that reliability and simplicity outweigh sheer speed.'"
+          }
+        ]
+      },
+      "listening": {
+        "audio_track_id": "b2_erk_02_audio",
+        "instructions": "Listen to transport planner Tessa and logistics supervisor Kieran reviewing a six-month regional commuter mobility trial across a harbour industrial estate. Read questions 1 to 5 before you listen.",
+        "questions": [
+          {
+            "id": "b2_erk02_l_q1",
+            "type": "mcq",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_02_audio",
+            "prompt": "What was Kieran's initial attitude towards the mobility-card pilot when Tessa first proposed it?",
+            "options": [
+              "A. Sceptical about combining rail, e-bikes, and park-and-ride hubs on one card.",
+              "B. Enthusiastic because he disliked managing the north car park.",
+              "C. Concerned that office workers would abuse shared electric bikes.",
+              "D. Convinced that all three thousand estate workers would switch immediately."
+            ],
+            "points": 1,
+            "answer": "A",
+            "explanation": "Kieran admits upfront: 'I was sceptical when you pitched one card combining regional rail, shared electric bikes, and park-and-ride hubs for three thousand estate workers.'"
+          },
+          {
+            "id": "b2_erk02_l_q2",
+            "type": "mcq",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_02_audio",
+            "prompt": "Why did uptake among early-morning warehouse crews reach only eleven per cent?",
+            "options": [
+              "A. The mobility card was not valid on regional trains before noon.",
+              "B. They preferred filling in monthly petrol spreadsheets.",
+              "C. Warehouse managers forbade shift staff from using shared bikes.",
+              "D. Their first shift begins before the station feeder bus starts running, and the road is unlit."
+            ],
+            "points": 1,
+            "answer": "D",
+            "explanation": "Kieran explains: 'Our first freight shift begins at half past five, while the station feeder bus starts at quarter past six. Nobody cycles four kilometres along an unlit ring road in winter rain.'"
+          },
+          {
+            "id": "b2_erk02_l_q3",
+            "type": "true_false",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_02_audio",
+            "prompt": "True or False: Tessa defends her original transport model and insists early-morning shift patterns were already accounted for.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "False",
+            "explanation": "Tessa accepts Kieran's point candidly: 'Fair criticism—we only modelled standard nine-to-five commuter peaks.'"
+          },
+          {
+            "id": "b2_erk02_l_q4",
+            "type": "mcq",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_02_audio",
+            "prompt": "What two adjustments does Kieran recommend to win over shift teams and technicians from September?",
+            "options": [
+              "A. Building a multi-storey car park and extending train timetables until midnight.",
+              "B. Running two early electric minibuses and installing heated equipment lockers on site.",
+              "C. Paying higher fuel bonuses and supplying raincoats for cyclists.",
+              "D. Moving warehouse shifts to nine o'clock and removing parking permits."
+            ],
+            "points": 1,
+            "answer": "B",
+            "explanation": "Kieran recommends: 'Run two dedicated electric minibuses at five o'clock and half past five from the suburban car park, and install heated equipment lockers inside our changing block.'"
+          },
+          {
+            "id": "b2_erk02_l_q5",
+            "type": "fill_blank",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_02_audio",
+            "prompt": "Among daytime dispatch and office staff, solo car commutes dropped by ______ per cent during the pilot.",
+            "points": 1,
+            "answer": "28",
+            "accepted_answers": [
+              "twenty-eight",
+              "twenty eight"
+            ],
+            "explanation": "Kieran reports: 'Solo car commutes fell by twenty-eight per cent, and our north car park stopped spilling onto residential streets.'"
+          }
+        ]
+      },
+      "speaking": {
+        "task_format": "Workplace committee consultation (5–6 min)",
+        "prompt_md": "**Scenario:** Your employer—a regional logistics and technical services company with 450 staff—wants to reduce solo car commuting by 25% over the next year without alienating early-shift workers.\n\n- **Role A (Sustainability & HR Officer):** Present a draft commuter package (flexible mobility card, covered e-bike charging, slight parking-permit fee for staff living under 5 km away) and respond constructively to operational concerns.\n- **Role B (Shift Team Representative):** Raise realistic objections from early-morning crews and technicians carrying tools, and push for practical adaptations (shuttle timing, lockers, exemption rules) before endorsing the plan.\n\n**Goal:** Reach a mutually agreed three-point action plan within 5 minutes.",
+        "useful_phrases": [
+          "On paper, the mobility card looks promising, yet on early shifts...",
+          "That is a fair challenge—what adjustment would make the scheme genuinely workable for your crew?",
+          "If we introduce a parking fee without providing a reliable alternative first, staff will feel penalised.",
+          "One practical compromise might be exempting employees whose shift starts before...",
+          "Have we considered the hidden cost of building extra parking versus funding a shuttle?",
+          "To address the equipment issue, we could pilot secure lockers in the changing block.",
+          "Before we roll this out permanently, let us agree on clear metrics for a three-month trial."
+        ]
+      },
+      "writing": {
+        "prompt_md": "**Task:** Your vocational college campus is experiencing severe morning traffic congestion and overcrowded bicycle racks near the main entrance. Write a **formal advisory report** to the **Campus Facilities Director** recommending practical improvements to student and staff commuting.\n\nStructure your report with clear headings:\n- **Introduction:** Briefly state the aim of the report and the current mobility bottlenecks.\n- **Key Findings:** Highlight **two root causes** (e.g. poor bus-train connections, unsafe cycle approaches, or lack of wet-weather storage).\n- **Recommendations:** Propose **two realistic, cost-conscious measures** and explain how each will change commuter behaviour.\n- **Conclusion:** Summarise the expected impact over one academic term.",
+        "word_range": "180–220 words",
+        "model_checklist": [
+          "Uses clear formal report headings (Introduction, Key Findings, Recommendations, Conclusion).",
+          "Maintains an objective, formal register throughout (impersonal constructions, zero slang or contractions).",
+          "Links causes directly to feasible, realistic solutions rather than vague wishes.",
+          "Uses precise B2 transport and advisory lexis (congestion, feeder service, uptake, feasible, mitigate).",
+          "Fits within 180–220 words with accurate British English spelling and punctuation."
+        ]
+      }
+    },
+    {
+      "id": "b2_erk_03",
+      "unit_number": 3,
+      "title": "Algorithmic Feeds & Critical Media Consumption",
+      "theme": "Recommendation Engines, Outrage Economics & Lateral Verification",
+      "can_do_goal": "I can identify implicit bias and persuasive framing in media commentary and podcasts, evaluate verification habits in debate, and write a balanced opinion article on critical digital literacy.",
+      "reading": {
+        "title": "Designed to Provoke: Navigating Outrage Economics in Everyday News Feeds",
+        "source_type": "Editorial commentary",
+        "text": "Most people like to imagine they choose what to read or watch online with cool independence. In reality, the short-video feeds and news aggregators that fill our morning commutes are engineered around a much narrower commercial metric: sustained attention. Because platform advertising revenue depends on keeping eyes glued to screens for a few extra seconds, recommendation algorithms systematically amplify whichever clips spark immediate emotional reaction—and nothing holds human attention quite like indignation, fear, or smug certainty.\n\nJournalism scholars describe this business dynamic as outrage economics. A carefully reported investigation weighing competing viewpoints invites quiet reflection, which rarely triggers frantic sharing or furious comment threads. By contrast, a twenty-second clip ripped from a longer parliamentary hearing or workplace dispute—paired with a sensational caption—provokes instant replies from both ardent supporters and critics. Ironically, even conscientious users who leave an angry comment pointing out a factual error unwittingly signal to the algorithm that the post deserves wider distribution across thousands of unfamiliar screens.\n\nThe deeper civic danger is not merely that individuals fall for an occasional fabricated headline, but that relentless exposure to polarised snippets gradually breeds cynicism. When every complex public issue appears reduced to shouting matches between caricatures, busy citizens either retreat into passive apathy or withdraw exclusively into digital echo chambers that confirm what they already suspect.\n\nReclaiming critical judgement does not require abandoning digital media altogether; rather, it demands replacing automatic scrolling with small deliberate habits. Checking who funds an unfamiliar channel, tracing dramatic quotes back to their original recording, and resisting the urge to share breaking claims during the first chaotic hour dramatically lowers the risk of amplifying distortion. Platforms may eventually face stricter European transparency rules, yet an alert, sceptical reader remains the single most dependable filter we possess.",
+        "questions": [
+          {
+            "id": "b2_erk03_r_q1",
+            "type": "mcq",
+            "section_label": "Reading",
+            "prompt": "Why does the author mention users who leave angry comments correcting an inaccurate clip in paragraph 2?",
+            "options": [
+              "A. To praise them for stopping misinformation before it spreads.",
+              "B. To show that arguing beneath misleading posts accidentally boosts their algorithmic reach.",
+              "C. To prove that parliamentary hearings should never be filmed.",
+              "D. To suggest that comment sections always clarify missing context."
+            ],
+            "points": 1,
+            "answer": "B",
+            "explanation": "Paragraph 2 points out: 'Ironically, even users who leave an angry comment pointing out an error unwittingly signal to the algorithm that the post deserves wider distribution.'"
+          },
+          {
+            "id": "b2_erk03_r_q2",
+            "type": "mcq",
+            "section_label": "Reading",
+            "prompt": "What does the author identify in paragraph 3 as the 'deeper danger' of outrage-driven feeds?",
+            "options": [
+              "A. Platforms may lose advertising revenue if videos become too short.",
+              "B. Readers will spend too much money subscribing to fact-checking services.",
+              "C. Traditional newspapers will stop publishing print editions next year.",
+              "D. Constant exposure to polarised clips fosters cynicism, apathy, or withdrawal into echo chambers."
+            ],
+            "points": 1,
+            "answer": "D",
+            "explanation": "Paragraph 3 states that relentless exposure 'gradually breeds cynicism', leading citizens to 'retreat into passive apathy or retreat exclusively into echo chambers'."
+          },
+          {
+            "id": "b2_erk03_r_q3",
+            "type": "mcq",
+            "section_label": "Reading",
+            "prompt": "In paragraph 1, what does 'amplify' most closely mean in the sentence 'recommendation algorithms systematically amplify whichever clips spark immediate emotional reaction'?",
+            "options": [
+              "A. Increase the visibility and reach of",
+              "B. Permanently delete after review",
+              "C. Translate automatically into multiple languages",
+              "D. Fact-check before publication"
+            ],
+            "points": 1,
+            "answer": "A",
+            "explanation": "In media contexts, 'amplify' means to boost or widen the reach and visibility of content across users' feeds."
+          },
+          {
+            "id": "b2_erk03_r_q4",
+            "type": "true_false",
+            "section_label": "Reading",
+            "prompt": "True or False: In paragraph 4, the writer maintains that readers can substantially reduce the risk of amplifying distortion through small deliberate habits without quitting digital media altogether.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "True",
+            "explanation": "Paragraph 4 explicitly states: 'Reclaiming critical judgement does not require abandoning digital media altogether; rather, it demands replacing automatic scrolling with small deliberate habits.'"
+          },
+          {
+            "id": "b2_erk03_r_q5",
+            "type": "short_answer",
+            "section_label": "Reading",
+            "prompt": "Name TWO deliberate habits recommended in paragraph 4 to reduce the risk of sharing distorted claims.",
+            "points": 1,
+            "answer": "Any two of: checking who funds an unfamiliar channel / tracing dramatic quotes back to their original recording / waiting before sharing breaking claims during the first hour.",
+            "explanation": "Paragraph 4 lists three concrete habits: checking channel funding, tracing quotes to original recordings, and resisting sharing breaking claims during the first hour."
+          }
+        ]
+      },
+      "listening": {
+        "audio_track_id": "b2_erk_03_audio",
+        "instructions": "Listen to podcast host Nadia interviewing digital-literacy researcher Gavin about how algorithmic video feeds shape public perception. Read questions 1 to 5 carefully before listening.",
+        "questions": [
+          {
+            "id": "b2_erk03_l_q1",
+            "type": "mcq",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_03_audio",
+            "prompt": "What surprised Gavin's research team most about participants who rated themselves as highly media-savvy?",
+            "options": [
+              "A. They refused to watch short-video news clips altogether.",
+              "B. They checked every single headline in at least three print newspapers.",
+              "C. They shared misleading clips just as readily as other participants when provoked.",
+              "D. They were able to spot recycled footage within five seconds."
+            ],
+            "points": 1,
+            "answer": "C",
+            "explanation": "Gavin notes: 'How rarely confidence matched accuracy... Participants who rated themselves highly media-savvy shared misleading clips just as readily as everyone else whenever a headline provoked outrage.'"
+          },
+          {
+            "id": "b2_erk03_l_q2",
+            "type": "mcq",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_03_audio",
+            "prompt": "According to Gavin, how were over sixty per cent of the misleading clips in his study constructed?",
+            "options": [
+              "A. By recycling real footage from another time or place with dramatic new captions.",
+              "B. By hacking official government newsroom accounts.",
+              "C. Using completely fabricated cartoon animations.",
+              "D. By hiring professional actors to read scripted reports."
+            ],
+            "points": 1,
+            "answer": "A",
+            "explanation": "Gavin explains: 'Over sixty per cent recycled real footage from an earlier year or another country, adding dramatic captions that stripped away its original context.'"
+          },
+          {
+            "id": "b2_erk03_l_q3",
+            "type": "mcq",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_03_audio",
+            "prompt": "What does 'lateral reading' involve according to Gavin?",
+            "options": [
+              "A. Reading an article slowly from top to bottom and judging its visual polish.",
+              "B. Reading the top ten user comments beneath a video before watching it.",
+              "C. Leaving a suspicious post quickly to verify the publisher and cross-check independent newsrooms in a new tab.",
+              "D. Saving clips into a folder to read later at home."
+            ],
+            "points": 1,
+            "answer": "C",
+            "explanation": "Gavin explains: 'Instead of staying inside a suspicious post, you leave it within thirty seconds, open a fresh browser tab, and check who funds the publisher or whether two independent newsrooms confirm the story.'"
+          },
+          {
+            "id": "b2_erk03_l_q4",
+            "type": "true_false",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_03_audio",
+            "prompt": "True or False: Gavin feels discouraged after running workshops in twelve vocational colleges because young people resist practical verification habits.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "False",
+            "explanation": "Gavin says 'Quite the opposite': once students inspect side-by-side edited clips themselves, their scepticism sharpens overnight—'They welcome practical tools; they just dislike being preached to.'"
+          },
+          {
+            "id": "b2_erk03_l_q5",
+            "type": "fill_blank",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_03_audio",
+            "prompt": "According to Gavin, emotionally charged claims spread roughly ______ times faster than balanced reporting.",
+            "points": 1,
+            "answer": "three",
+            "accepted_answers": [
+              "3"
+            ],
+            "explanation": "Gavin states: 'Emotionally charged claims travel roughly three times faster than balanced reporting because viewers stop to argue beneath them.'"
+          }
+        ]
+      },
+      "speaking": {
+        "task_format": "Panel discussion & counterargument drill (5–6 min)",
+        "prompt_md": "**Motion:** *\"Social-media platforms—not individual users—should bear primary legal responsibility for stopping misleading viral clips.\"*\n\n**Task:** Work in pairs or threes. Spend 1 minute jotting down bullet points (no script). Speaker A argues **for** strict platform regulation (algorithm transparency, friction before resharing); Speaker B argues **for** prioritising citizen media literacy and warns against letting platforms act as censors.\n\nDuring the final 2 minutes, step out of your assigned role and agree on **two realistic safeguards** that combine better platform design with practical verification habits.",
+        "useful_phrases": [
+          "It is tempting to place the entire burden on users, yet algorithms are deliberately designed to...",
+          "While tighter platform accountability is overdue, there is a genuine risk that...",
+          "To illustrate what I mean, consider what happens when out-of-context footage...",
+          "I take your point about censorship; nevertheless, reducing viral amplification is not the same as...",
+          "Isn't there a middle ground where platforms disclose why a clip is recommended while...?",
+          "What struck me most in the evidence is how confidence rarely equals accuracy.",
+          "If we had to prioritise two realistic reforms, I would put ... first."
+        ]
+      },
+      "writing": {
+        "prompt_md": "**Task:** Your college's student digital-citizenship magazine is running an opinion series titled *Scrolling Smarter*. Write a **semi-formal opinion article** responding to the question: **\"How can young professionals stay well informed without falling prey to outrage-driven feeds?\"**\n\nInclude all four elements:\n- An engaging headline and a crisp opening that hooks readers without sounding sensational.\n- A clear explanation of **one major mechanism** that makes short-video feeds misleading.\n- **Two practical, realistic habits** (such as lateral reading or the thirty-second pause rule) backed by brief examples.\n- A balanced concluding paragraph reflecting on both personal responsibility and platform design.",
+        "word_range": "180–220 words",
+        "model_checklist": [
+          "Opens with a sharp, relevant headline and an engaging lead paragraph suited to a college magazine.",
+          "Explains algorithmic amplification or out-of-context editing clearly using precise B2 vocabulary.",
+          "Offers two concrete, actionable habits rather than vague advice like 'be careful online'.",
+          "Uses varied sentence structures (e.g. concession clauses with While/Although, conditionals) and natural cohesion.",
+          "Stays within 180–220 words with consistent British English spelling throughout."
+        ]
+      }
+    },
+    {
+      "id": "b2_erk_04",
+      "unit_number": 4,
+      "title": "Apprenticeships Across Borders: Working in the EU",
+      "theme": "Cross-Border Vocational Mobility, Intercultural Norms & Credit Transfer",
+      "can_do_goal": "I can extract nuanced practical and cultural insights from career profiles and placement debriefs, clarify workplace expectations diplomatically in roleplay, and write a formal application letter for an international placement.",
+      "reading": {
+        "title": "Crossing More Than a Border: What European Trainees Learn Outside Their Comfort Zone",
+        "source_type": "Vocational careers feature",
+        "text": "International exchange programmes were once associated almost exclusively with university lecture halls. Over the past decade, however, European vocational colleges have quietly built one of the continent's most practical mobility networks, sending apprentice chefs, mechatronics technicians, nursing assistants, and hospitality trainees on three- to six-month placements across neighbouring member states. Employers increasingly regard a completed foreign placement as compelling proof of adaptability, independent problem-solving, and composure under pressure.\n\nYet trainees who return from abroad frequently report that the steepest learning curve has surprisingly little to do with technical machinery or specialist jargon. Workplace standards—safety icons, diagnostic software, and hygiene protocols—are largely harmonised across Europe. What genuinely catches newcomers off guard are unwritten cultural norms around hierarchy, feedback, and timekeeping. An apprentice raised in a frank, egalitarian workshop where juniors openly challenge supervisors may misread polite, understated British or Irish phrasing as mere optional advice—or inadvertently sound blunt when offering a direct correction.\n\nPractical hurdles also determine who gets to participate. Although European mobility grants subsidise airfares and a substantial share of accommodation, steep urban rents in cities such as Dublin, Copenhagen, or Munich still require advance savings. Equally critical is formal recognition: without a clear learning agreement signed before departure and a consistently maintained weekly skills log, trainees risk discovering upon return that their home exam board cannot count specific practical hours towards graduation.\n\nDespite that extra preparation, longitudinal follow-up surveys tell a persuasive story. Graduates who completed an EU work placement report higher starting confidence in multilingual teams and faster progression into supervisory roles. Stepping across a border does not simply polish a trainee's English; it trains them to observe carefully before assuming—an asset valuable in any modern European workplace.",
+        "questions": [
+          {
+            "id": "b2_erk04_r_q1",
+            "type": "mcq",
+            "section_label": "Reading",
+            "prompt": "Why does the author say technical vocabulary is rarely the steepest learning curve on an EU placement (paragraph 2)?",
+            "options": [
+              "A. Apprentices are not permitted to operate technical equipment abroad.",
+              "B. Cross-border placements take place exclusively in retail and tourism.",
+              "C. Host supervisors translate every workshop manual into the trainee's native language.",
+              "D. Safety icons, diagnostic software, and hygiene standards are largely harmonised across Europe."
+            ],
+            "points": 1,
+            "answer": "D",
+            "explanation": "Paragraph 2 explains: 'Workplace standards—safety icons, diagnostic software, and hygiene protocols—are largely harmonised across Europe.'"
+          },
+          {
+            "id": "b2_erk04_r_q2",
+            "type": "mcq",
+            "section_label": "Reading",
+            "prompt": "What intercultural misunderstanding is illustrated in paragraph 2?",
+            "options": [
+              "A. Supervisors refusing to give any written feedback to foreign trainees.",
+              "B. Trainees from direct workplace cultures misinterpreting polite, understated feedback as optional.",
+              "C. Apprentices arriving late because European time zones differ.",
+              "D. Host companies ignoring European safety icons during busy shifts."
+            ],
+            "points": 1,
+            "answer": "B",
+            "explanation": "Paragraph 2 notes an apprentice from a frank workshop 'may misread polite, understated British or Irish phrasing as mere optional advice—or inadvertently sound blunt'."
+          },
+          {
+            "id": "b2_erk04_r_q3",
+            "type": "true_false",
+            "section_label": "Reading",
+            "prompt": "True or False: European mobility grants always cover 100% of rent and living expenses in every European host city.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "False",
+            "explanation": "Paragraph 3 states grants subsidise flights and 'a substantial share of accommodation', yet steep rents in Dublin, Copenhagen, or Munich 'still require advance savings'."
+          },
+          {
+            "id": "b2_erk04_r_q4",
+            "type": "mcq",
+            "section_label": "Reading",
+            "prompt": "What does 'inadvertently' in paragraph 2 ('inadvertently sound blunt') mean?",
+            "options": [
+              "A. Deliberately and aggressively",
+              "B. Quietly and hesitantly",
+              "C. Professionally and persuasively",
+              "D. Unintentionally, without meaning to"
+            ],
+            "points": 1,
+            "answer": "D",
+            "explanation": "'Inadvertently' means unintentionally—the trainee does not intend to sound rude, but their directness may come across bluntly in another culture."
+          },
+          {
+            "id": "b2_erk04_r_q5",
+            "type": "short_answer",
+            "section_label": "Reading",
+            "prompt": "According to paragraph 3, what TWO documents are essential to ensure practical hours abroad count towards graduation back home?",
+            "points": 1,
+            "answer": "A clear learning agreement signed before departure and a consistently maintained weekly skills log.",
+            "explanation": "Paragraph 3 explicitly specifies 'a clear learning agreement signed before departure and a consistently maintained weekly skills log'."
+          }
+        ]
+      },
+      "listening": {
+        "audio_track_id": "b2_erk_04_audio",
+        "instructions": "Listen to international placement coordinator Miriam debriefing apprentice Sam after his six-month vocational placement at a biomedical-equipment supplier in Dublin. Read questions 1 to 5 carefully before listening.",
+        "questions": [
+          {
+            "id": "b2_erk04_l_q1",
+            "type": "mcq",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_04_audio",
+            "prompt": "Why did Sam fail to revise his wiring checklist before Thursday in week two?",
+            "options": [
+              "A. He mistook the senior engineer's polite phrasing for an optional suggestion.",
+              "B. He did not understand the English technical terms in the manual.",
+              "C. He was off sick for two days and missed the team huddle.",
+              "D. The engineer never looked at his checklist until Thursday."
+            ],
+            "points": 1,
+            "answer": "A",
+            "explanation": "Sam explains the engineer said 'That layout might be worth revisiting before Friday', and coming from a direct culture, 'I treated it as optional—until Thursday when she asked whether I had fixed it!'"
+          },
+          {
+            "id": "b2_erk04_l_q2",
+            "type": "mcq",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_04_audio",
+            "prompt": "What habit did Sam adopt to prevent further misunderstandings at work?",
+            "options": [
+              "A. Recording every meeting on his mobile phone.",
+              "B. Summarising action points, priorities, and deadlines aloud after every team huddle.",
+              "C. Asking another Dutch trainee to translate instructions.",
+              "D. Sending formal legal emails whenever a task changed."
+            ],
+            "points": 1,
+            "answer": "B",
+            "explanation": "Sam says: 'I began summarising action points aloud after every team huddle, asking politely to confirm priorities and deadlines. Nobody minded; my supervisor actually praised my clarity.'"
+          },
+          {
+            "id": "b2_erk04_l_q3",
+            "type": "true_false",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_04_audio",
+            "prompt": "True or False: Sam advises future students to pay deposits early on public classified-ad websites to beat Dublin rent increases.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "False",
+            "explanation": "Sam warns the exact opposite: 'Never wire deposits to unverified classified ads. Securing a room through our partner college's vetted housing register ten weeks before departure saved enormous stress.'"
+          },
+          {
+            "id": "b2_erk04_l_q4",
+            "type": "mcq",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_04_audio",
+            "prompt": "How did Sam fund the roughly thirty per cent of living costs not covered by his European mobility grant?",
+            "options": [
+              "A. Through an extra loan from his host supervisor in Dublin.",
+              "B. By working night shifts at the partner college.",
+              "C. By using savings he had built up from a weekend job.",
+              "D. By applying for a second mobility grant mid-placement."
+            ],
+            "points": 1,
+            "answer": "C",
+            "explanation": "Sam states the grant covered roughly seventy per cent, 'though I still relied on weekend-job savings for the remaining thirty per cent'."
+          },
+          {
+            "id": "b2_erk04_l_q5",
+            "type": "fill_blank",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_04_audio",
+            "prompt": "Sam ensured his practical credits transferred smoothly by having his mentor sign his weekly ______ every Friday.",
+            "points": 1,
+            "answer": "skills log",
+            "explanation": "Sam says: 'purely because I updated a weekly skills log signed by my mentor every Friday.'"
+          }
+        ]
+      },
+      "speaking": {
+        "task_format": "Intercultural workplace briefing & diplomatic clarification roleplay (5 min)",
+        "prompt_md": "**Scenario:** You are in week three of a cross-border European placement in Cork, Ireland. A senior colleague has just given you understated feedback on a client schedule (*\"I wonder if we might rethink the delivery sequence slightly before tomorrow morning\"*), and you also need to ask them to sign your weekly learning-agreement log.\n\n- **Role A (International Apprentice):** Clarify diplomatically whether the change is urgent or optional, confirm the exact deadline and priority in your own words, suggest one practical improvement politely (avoiding sounding blunt), and arrange a brief Friday check-in for your skills log.\n- **Role B (Host Supervisor):** Respond naturally in polite, slightly indirect English, explain why one client delivery must move forward, welcome the trainee's proactive summary, and agree on a log sign-off routine.\n\n**Wrap-up:** Swap roles and shift context (e.g. hospitality event planning or technical diagnostics).",
+        "useful_phrases": [
+          "Just to make sure I have prioritised correctly, would you like me to revise that before tomorrow's shift?",
+          "Thanks for flagging that—could I quickly recap the action points so nothing slips through?",
+          "Would it be helpful if I also checked ... while I am updating the schedule?",
+          "I hope you do not mind my asking, but is there a preferred format for documenting...?",
+          "That makes complete sense; I had not realised how closely that affects the client handover.",
+          "Would Friday afternoon work for a quick five-minute review of my weekly skills log?",
+          "I really appreciate your patience as I get used to the team's workflow here."
+        ]
+      },
+      "writing": {
+        "prompt_md": "**Task:** You want to apply for a **five-month EU-funded vocational placement** in your field at **Celtic Precision & Services Ltd** in Galway, Ireland, starting next September. Write a **formal letter of motivation** addressed to **Ms Fiona Byrne, Placement Coordinator**.\n\nCover all four points:\n- State the exact placement and dates you are applying for and briefly introduce your vocational study programme.\n- Highlight **two relevant practical skills or experiences** you can contribute to the host team.\n- Explain what you hope to learn both professionally and interculturally during an international placement.\n- Refer politely to your enclosed CV/learning agreement and express readiness for an online interview.",
+        "word_range": "180–220 words",
+        "model_checklist": [
+          "Follows formal letter conventions (Dear Ms Byrne, / Yours sincerely, clear paragraph structure, no contractions).",
+          "Connects specific vocational skills convincingly to the host company's needs rather than giving generic praise.",
+          "Demonstrates genuine intercultural awareness (adaptability, workplace communication, EU standards).",
+          "Uses formal B2 expressions (I am writing to express my interest in..., Having completed..., I would welcome the opportunity to...).",
+          "Stays within 180–220 words with accurate grammar and consistent British English spelling."
+        ]
+      }
+    },
+    {
+      "id": "b2_erk_05",
+      "unit_number": 5,
+      "title": "Coastal Resilience & Urban Water Management",
+      "theme": "Storm-Surge Engineering, Sponge Infrastructure & Port-City Adaptation",
+      "can_do_goal": "I can synthesise technical and civic arguments in environmental engineering reports and municipal briefings, weigh stakeholder priorities orally, and write a formal consultation response.",
+      "reading": {
+        "title": "Living With Rising Water: Why Coastal Cities Are Pairing Hard Defences With Sponge Infrastructure",
+        "source_type": "Environmental engineering report",
+        "text": "For centuries, low-lying North Sea port cities defended themselves against coastal storms with a single guiding principle: keep water firmly outside the city boundary through ever-higher dykes, concrete seawalls, and mechanical storm-surge barriers. Those engineered ramparts remain indispensable as sea levels edge upward. Yet urban hydrologists now warn that relying exclusively on hard coastal walls leaves dense waterfront districts dangerously exposed to an equally destructive threat arriving from above—short, ferocious cloudbursts.\n\nWhen fifty millimetres of rain hammer an asphalt dockland in less than an hour, water has nowhere to soak into the ground. Historic underground brick sewers, built for gentler nineteenth-century rainfall patterns, rapidly hit capacity. Worse still, if a heavy downpour coincides with a high spring tide, coastal discharge gates must stay closed to keep seawater out, trapping rainwater behind the very walls designed to protect the city. Simply excavating wider deep-level pipes across historic ports is rarely feasible: it disrupts utilities for years and carries astronomical municipal costs.\n\nIn response, coastal planners from Rotterdam to Copenhagen are weaving 'sponge infrastructure' directly into working streets and quays. Rather than rushing every drop down a drain, porous stone paving, modular underground storage crates, and sunken planted retention basins temporarily absorb storm peaks and release water safely once tides recede. Crucially, these dual-purpose spaces serve everyday community life as dry seating terraces, green walkways, or sheltered courtyards throughout ninety-five per cent of the year.\n\nWinning public backing, however, requires early honesty with commercial tenants. Delivery firms and harbour workshops understandably fear losing loading access or enduring months of street closures. Projects that succeed treat logistics access and phased winter construction as core engineering requirements rather than afterthoughts—proving that climate resilience works best when hard coastal barriers and adaptable street design operate as one integrated system.",
+        "questions": [
+          {
+            "id": "b2_erk05_r_q1",
+            "type": "mcq",
+            "section_label": "Reading",
+            "prompt": "According to paragraphs 1 and 2, why are higher seawalls alone insufficient to protect coastal port districts?",
+            "options": [
+              "A. Concrete seawalls collapse whenever exposed to salt water.",
+              "B. Nineteenth-century brick sewers were deliberately removed in the twentieth century.",
+              "C. Intense downpours over impermeable asphalt can trap rainwater behind closed coastal gates during high tides.",
+              "D. Sea levels in the North Sea are no longer rising."
+            ],
+            "points": 1,
+            "answer": "C",
+            "explanation": "Paragraphs 1–2 explain that cloudbursts over asphalt overwhelm historic sewers, and during high spring tides coastal gates stay closed, 'trapping rainwater behind the very walls designed to protect the city'."
+          },
+          {
+            "id": "b2_erk05_r_q2",
+            "type": "mcq",
+            "section_label": "Reading",
+            "prompt": "What does 'feasible' in paragraph 2 ('rarely feasible') mean?",
+            "options": [
+              "A. Practical and achievable within reasonable cost and disruption",
+              "B. Legally permitted by national parliament",
+              "C. Visually attractive to waterfront tourists",
+              "D. Technically impossible to design on paper"
+            ],
+            "points": 1,
+            "answer": "A",
+            "explanation": "Paragraph 2 immediately clarifies why excavating wider pipes is 'rarely feasible': 'it disrupts utilities for years and carries astronomical municipal costs'."
+          },
+          {
+            "id": "b2_erk05_r_q3",
+            "type": "true_false",
+            "section_label": "Reading",
+            "prompt": "True or False: Sunken retention basins remain flooded and unusable by residents for most of the calendar year.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "False",
+            "explanation": "Paragraph 3 states that these dual-purpose spaces 'serve everyday community life as dry seating terraces, green walkways, or sheltered courtyards throughout ninety-five per cent of the year'."
+          },
+          {
+            "id": "b2_erk05_r_q4",
+            "type": "mcq",
+            "section_label": "Reading",
+            "prompt": "What lesson does paragraph 4 draw about gaining support from commercial harbour tenants?",
+            "options": [
+              "A. Councils should hide construction timelines until contracts are signed.",
+              "B. Commercial delivery firms should relocate permanently away from ports.",
+              "C. Sponge infrastructure only works in residential suburbs without delivery lorries.",
+              "D. Maintaining loading access and phasing works through quieter seasons must be engineered in from the start."
+            ],
+            "points": 1,
+            "answer": "D",
+            "explanation": "Paragraph 4 explains that successful projects 'treat logistics access and phased winter construction as core engineering requirements rather than afterthoughts'."
+          },
+          {
+            "id": "b2_erk05_r_q5",
+            "type": "short_answer",
+            "section_label": "Reading",
+            "prompt": "Name TWO physical features of 'sponge infrastructure' mentioned in paragraph 3.",
+            "points": 1,
+            "answer": "Any two of: porous stone paving / modular underground storage crates / sunken planted retention basins.",
+            "explanation": "Paragraph 3 lists 'porous stone paving, modular underground storage crates, and sunken planted retention basins'."
+          }
+        ]
+      },
+      "listening": {
+        "audio_track_id": "b2_erk_05_audio",
+        "instructions": "Listen to hydrological engineer Farida and municipal officer Ben preparing for a public consultation on a coastal stormwater plaza. Read questions 1 to 5 carefully before listening.",
+        "questions": [
+          {
+            "id": "b2_erk05_l_q1",
+            "type": "mcq",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_05_audio",
+            "prompt": "What event from the previous August prompted the council to redesign the harbour square?",
+            "options": [
+              "A. A winter storm surge that broke the historic quay wall.",
+              "B. A cloudburst of forty-five millimetres in under fifty minutes that flooded six workshops.",
+              "C. A burst drinking-water main that shut harbour cafés all summer.",
+              "D. Heavy delivery lorries cracking the nineteenth-century brick drains."
+            ],
+            "points": 1,
+            "answer": "B",
+            "explanation": "Farida recalls: 'last August's cloudburst—forty-five millimetres of rain in under fifty minutes. Our nineteenth-century brick drains backed up instantly, flooding six ground-floor workshops.'"
+          },
+          {
+            "id": "b2_erk05_l_q2",
+            "type": "mcq",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_05_audio",
+            "prompt": "How did engineers respond to marine suppliers' concerns about losing heavy-vehicle loading bays?",
+            "options": [
+              "A. They cancelled the porous terrace to keep the original tarmac car park.",
+              "B. They shifted two reinforced loading bays to the northern perimeter.",
+              "C. They banned delivery lorries from the harbour district after October.",
+              "D. They offered suppliers six years of free flood insurance instead."
+            ],
+            "points": 1,
+            "answer": "B",
+            "explanation": "Farida explains: 'We revised the blueprint after their feedback. Two reinforced bays now sit along the northern perimeter so delivery lorries keep kerb access without crossing the porous terrace.'"
+          },
+          {
+            "id": "b2_erk05_l_q3",
+            "type": "true_false",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_05_audio",
+            "prompt": "True or False: Construction is scheduled to begin in October in two phased halves so waterfront cafés avoid peak summer disruption.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "True",
+            "explanation": "Farida states: 'Seven months in two phased halves, starting in October so waterfront cafés avoid peak summer disruption.'"
+          },
+          {
+            "id": "b2_erk05_l_q4",
+            "type": "mcq",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_05_audio",
+            "prompt": "What routine maintenance will the council need to carry out once the plaza opens?",
+            "options": [
+              "A. Replanting the salt-tolerant grasses every month.",
+              "B. Pumping out the underground crate reservoir manually every weekend.",
+              "C. Replacing the basalt paving stones every six years.",
+              "D. Vacuum-sweeping the porous paving joints twice a year to prevent silt clogging."
+            ],
+            "points": 1,
+            "answer": "D",
+            "explanation": "Farida notes maintenance is minimal: 'Just vacuum-sweeping the porous joints twice yearly so silt cannot clog drainage gaps.'"
+          },
+          {
+            "id": "b2_erk05_l_q5",
+            "type": "fill_blank",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_05_audio",
+            "prompt": "The underground crate reservoir beneath the porous paving will hold ______ cubic metres of rainwater until the tide recedes.",
+            "points": 1,
+            "answer": "12,000",
+            "accepted_answers": [
+              "12000",
+              "twelve thousand"
+            ],
+            "explanation": "Farida states: 'an underground crate reservoir holding twelve thousand cubic metres of rainwater until the tide recedes.'"
+          }
+        ]
+      },
+      "speaking": {
+        "task_format": "Public consultation stakeholder roleplay (5–6 min)",
+        "prompt_md": "**Scenario:** A coastal municipality is holding a consultation meeting on converting a flat tarmac harbour car park into a multi-purpose stormwater retention square.\n\n- **Role A (Project Engineer):** Explain clearly why wider underground pipes alone will not solve tidal cloudburst flooding, present the dual-use dry-weather benefits, and outline phased autumn-winter construction.\n- **Role B (Local Harbour Business Owner):** Express genuine concern about temporary disruption, delivery access for heavy vans, and ongoing upkeep, then ask probing questions to secure binding guarantees before backing the project.\n\n**Wrap-up:** Summarise the two agreed design commitments at the end of the conversation.",
+        "useful_phrases": [
+          "I fully understand why seven months of roadworks sounds alarming for local traders.",
+          "To clarify the engineering trade-off, wider sewers alone fail during high spring tides because...",
+          "What assurances can the council give that heavy delivery vehicles will retain access throughout phase one?",
+          "By phasing construction from October onwards, we deliberately shield peak summer trading.",
+          "Could that perimeter loading-bay arrangement be written formally into the final tender?",
+          "Looking beyond upfront cost, preventing repeated workshop flood damage pays back within...",
+          "If those two safeguards are confirmed in writing, local businesses would be far more inclined to support the scheme."
+        ]
+      },
+      "writing": {
+        "prompt_md": "**Task:** Your local port authority has invited public written submissions on a proposal to rebuild **Old Quay Square** as a permeable stormwater retention plaza with fewer surface parking spaces. Write a **formal consultation letter** representing a coalition of local waterfront workshops and vocational training centres.\n\nInclude all four points:\n- State clearly who you represent and express qualified support for flood-resilience upgrades.\n- Explain **why action is urgently needed** following recent intense rainfall incidents.\n- Raise **two practical operational conditions** (e.g. preserving reinforced delivery bays, scheduling noisy groundworks outside peak trading months, or committing to regular drainage upkeep).\n- Close formally requesting a follow-up briefing before plans are finalised.",
+        "word_range": "180–220 words",
+        "model_checklist": [
+          "Uses formal public-consultation letter conventions (Dear Sir or Madam / Dear Port Authority Board, Yours faithfully).",
+          "Adopts a diplomatic, constructive tone—balancing environmental urgency with realistic business constraints.",
+          "Presents two specific, actionable engineering or scheduling conditions clearly in structured paragraphs.",
+          "Demonstrates B2 complex structures (conditionals, passives, formal hedging such as 'provided that', 'subject to').",
+          "Stays within 180–220 words with accurate British English spelling (harbour, metres, programme, prioritised)."
+        ]
+      }
+    },
+    {
+      "id": "b2_erk_06",
+      "unit_number": 6,
+      "title": "Preventive Health & Ergonomics in Modern Workplaces",
+      "theme": "Musculoskeletal Prevention, Workstation Design & Sustainable Careers",
+      "can_do_goal": "I can interpret evidence from occupational health reports and ergonomic audits, propose cost-effective workplace adjustments in meetings, and write a concise formal workplace recommendation.",
+      "reading": {
+        "title": "Small Strain, Long Shadow: Rethinking Ergonomics Across Both Workshops and Offices",
+        "source_type": "Occupational health report",
+        "text": "Ask a typical manager where workplace injuries happen, and most immediately picture heavy construction sites or overloaded pallets. Occupational health data across Europe tells a subtler story. While dramatic industrial accidents rightly command strict safety rules, musculoskeletal disorders—chronic shoulder, neck, and lower-back pain—remain the single largest driver of preventable sick leave across both light manufacturing and screen-based offices. Rarely do these injuries stem from one catastrophic lift; far more often they accumulate silently through thousands of tiny, repetitive postures.\n\nModern warehouses illustrate this paradox clearly. Mechanical hoists and pallet jacks have already eliminated much back-breaking lifting, yet high-speed parcel sorting still forces workers into awkward overhead reaches or twisted wrist angles hundreds of times per shift. In many facilities, lowering a label dispenser by thirty centimetres or tilting a packing chute costs mere hundreds of euros while sharply reducing shoulder inflammation within weeks. Waiting until an experienced technician requires physiotherapy is not only painful for the employee; it is far costlier for the firm.\n\nOffice environments suffer from the mirror-image trap: prolonged stillness. Employers frequently purchase expensive height-adjustable desks believing hardware alone will resolve back complaints, only to watch three-quarters of workstations remain locked in seated mode all month. Ergonomists emphasise that human joints thrive on gentle variation rather than rigid perfection—alternating sitting and standing at natural intervals, aligning monitors at eye height, and building brief hourly movement breaks into team routines.\n\nAbove all, successful prevention depends on involving shop-floor and administrative staff directly in audits. Front-line employees spot daily friction points long before external consultants arrive, and trained peer champions keep good habits alive long after safety posters fade from canteen noticeboards. Protecting physical health early in an apprenticeship is ultimately an investment in a sustainable forty-year working life.",
+        "questions": [
+          {
+            "id": "b2_erk06_r_q1",
+            "type": "mcq",
+            "section_label": "Reading",
+            "prompt": "According to paragraph 1, what misconception do many managers hold about workplace injuries?",
+            "options": [
+              "A. They focus mainly on dramatic heavy-lifting accidents while overlooking gradual repetitive strain.",
+              "B. They believe screen-based offices never report back or neck complaints.",
+              "C. They assume physiotherapy is always cheaper than adjusting workstations.",
+              "D. They think strict European safety rules no longer apply to construction sites."
+            ],
+            "points": 1,
+            "answer": "A",
+            "explanation": "Paragraph 1 contrasts managers picturing heavy construction or overloaded pallets with data showing musculoskeletal disorders accumulate silently through thousands of repetitive postures across both workshops and offices."
+          },
+          {
+            "id": "b2_erk06_r_q2",
+            "type": "mcq",
+            "section_label": "Reading",
+            "prompt": "Why does paragraph 3 say purchasing height-adjustable desks often fails to eliminate office back pain?",
+            "options": [
+              "A. Height-adjustable mechanisms break within a single month of delivery.",
+              "B. Standing continuously all day is mandated by most European offices.",
+              "C. Without routine changes and coaching, most desks stay fixed in seated position.",
+              "D. Employees dislike having monitors placed at eye level."
+            ],
+            "points": 1,
+            "answer": "C",
+            "explanation": "Paragraph 3 observes that employers buy adjustable desks believing hardware alone solves complaints, 'only to watch three-quarters of workstations remain locked in seated mode all month'."
+          },
+          {
+            "id": "b2_erk06_r_q3",
+            "type": "true_false",
+            "section_label": "Reading",
+            "prompt": "True or False: The report suggests that involving front-line staff and peer champions is more effective than relying solely on external audits or canteen posters.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "True",
+            "explanation": "Paragraph 4 states: 'Front-line employees spot daily friction points long before external consultants arrive, and trained peer champions keep good habits alive long after safety posters fade'."
+          },
+          {
+            "id": "b2_erk06_r_q4",
+            "type": "mcq",
+            "section_label": "Reading",
+            "prompt": "What does 'thrive on gentle variation' in paragraph 3 suggest about healthy workplace posture?",
+            "options": [
+              "A. Changing posture regularly between sitting, standing, and brief movement.",
+              "B. Staying completely motionless in one ergonomically perfect chair all day.",
+              "C. Completing intense gym workouts during every lunch break.",
+              "D. Switching job departments every two weeks."
+            ],
+            "points": 1,
+            "answer": "A",
+            "explanation": "Paragraph 3 defines this immediately as 'alternating sitting and standing at natural intervals, aligning monitors at eye height, and building brief hourly movement breaks into team routines'."
+          },
+          {
+            "id": "b2_erk06_r_q5",
+            "type": "short_answer",
+            "section_label": "Reading",
+            "prompt": "Give ONE low-cost warehouse adjustment mentioned in paragraph 2 that reduces shoulder inflammation.",
+            "points": 1,
+            "answer": "Lowering a label dispenser by thirty centimetres / tilting a packing chute.",
+            "explanation": "Paragraph 2 gives both examples: 'lowering a label dispenser by thirty centimetres or tilting a packing chute costs mere hundreds of euros'."
+          }
+        ]
+      },
+      "listening": {
+        "audio_track_id": "b2_erk_06_audio",
+        "instructions": "Listen to occupational ergonomist Helen discussing her workplace audit findings with operations lead Marco. Read questions 1 to 5 carefully before listening.",
+        "questions": [
+          {
+            "id": "b2_erk06_l_q1",
+            "type": "mcq",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_06_audio",
+            "prompt": "What surprised Marco about Helen's findings in the warehouse?",
+            "options": [
+              "A. Warehouse packers were lifting boxes weighing over twenty kilograms manually.",
+              "B. The vacuum hoists on the heavy-goods line had been installed upside down.",
+              "C. Shoulder absences were caused by overhead reaches on the light-parcels bench, not heavy pallets.",
+              "D. Refitting the light-parcels benches would cost more than forty thousand euros."
+            ],
+            "points": 1,
+            "answer": "C",
+            "explanation": "Marco expected criticism of heavy pallet lifting, yet Helen reveals vacuum hoists kept back strain low while shoulder absences stemmed from reaching overhead four hundred times a shift on the light-parcels bench."
+          },
+          {
+            "id": "b2_erk06_l_q2",
+            "type": "mcq",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_06_audio",
+            "prompt": "Why does Helen advise against instructing office staff to stand for the entire afternoon?",
+            "options": [
+              "A. Adjustable desks are too noisy to raise during client calls.",
+              "B. Standing staff lose concentration on spreadsheets.",
+              "C. Monitors cannot be adjusted high enough for standing posture.",
+              "D. Standing rigidly for long stretches causes leg fatigue, so alternating posture is healthier."
+            ],
+            "points": 1,
+            "answer": "D",
+            "explanation": "Helen says: 'Definitely not—standing rigidly causes leg fatigue just as slouching hurts backs. The healthiest rhythm is alternating roughly forty-five minutes seated with fifteen standing, plus a two-minute hourly stretch.'"
+          },
+          {
+            "id": "b2_erk06_l_q3",
+            "type": "true_false",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_06_audio",
+            "prompt": "True or False: Lowering the label dispensers to waist height in Helen's trial bay reduced awkward shoulder reaches by eighty per cent immediately.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "True",
+            "explanation": "Helen reports: 'Our trial bay cut awkward shoulder reaches by eighty per cent immediately.'"
+          },
+          {
+            "id": "b2_erk06_l_q4",
+            "type": "mcq",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_06_audio",
+            "prompt": "Which three measures does Helen recommend to make healthy workstation habits stick in the office?",
+            "options": [
+              "A. Larger wall posters, mandatory standing meetings, and monthly medical fines.",
+              "B. Monitor arms, a ten-minute setup check for new hires and apprentices, and quarterly checks by volunteer peer champions.",
+              "C. Replacing every chair annually, shortening shifts, and banning laptops.",
+              "D. Hiring an external ergonomist every Friday to inspect desks."
+            ],
+            "points": 1,
+            "answer": "B",
+            "explanation": "Helen advises: 'Add monitor arms, run a ten-minute setup check for every new hire and apprentice, and train two volunteer peer champions to review workstations quarterly.'"
+          },
+          {
+            "id": "b2_erk06_l_q5",
+            "type": "fill_blank",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_06_audio",
+            "prompt": "Fitting steel brackets to lower every packing-bench dispenser to waist height will cost under ______ euros.",
+            "points": 1,
+            "answer": "400",
+            "accepted_answers": [
+              "four hundred"
+            ],
+            "explanation": "Helen states: 'Under four hundred euros in steel brackets to drop every dispenser to waist height.'"
+          }
+        ]
+      },
+      "speaking": {
+        "task_format": "Health & Safety Committee pitch (5–6 min)",
+        "prompt_md": "**Scenario:** You sit on a joint apprentice–staff **Workplace Health Committee** at a busy hospitality kitchen, medical clinic, or technical workshop (choose one setting that fits your vocational field). Sick leave linked to neck, wrist, or back fatigue has risen 18% this year, and management has set a modest improvement budget of **€3,500**.\n\n**Task:** Work in pairs to evaluate **three candidate actions**:\n1. Low-cost physical workstation tweaks (adjustable brackets, anti-fatigue mats, monitor arms).\n2. Paid 15-minute ergonomics onboarding plus two trained peer champions per shift.\n3. Subsidised off-site gym memberships for all employees.\n\nAgree on which **two** priorities deliver the strongest preventive return within budget, justifying why you would deprioritise the third.",
+        "useful_phrases": [
+          "On the surface, gym subsidies sound generous, yet they do not fix the root cause during working hours.",
+          "What struck me about the audit figures is how disproportionate the impact of small reach adjustments can be.",
+          "Before buying new furniture, shouldn't we check whether staff actually know how to configure what we already own?",
+          "If we combine physical tweaks with trained peer champions, we tackle both environment and daily habits.",
+          "How would we measure whether our €3,500 investment actually lowers strain over six months?",
+          "From a preventive standpoint, addressing repetitive strain early is vastly cheaper than covering long-term absence.",
+          "So our joint recommendation to management is to prioritise ... over ..."
+        ]
+      },
+      "writing": {
+        "prompt_md": "**Task:** During your work placement, you noticed two small ergonomic issues affecting trainees and staff (for example, poorly positioned computer monitors, awkward storage shelves, or long stretches without posture breaks). Write a **formal advisory memo / email** to your **Operations Manager** proposing practical, low-cost improvements.\n\nInclude all four elements:\n- State the purpose of your message constructively (framing it around staff wellbeing and efficiency, not complaints).\n- Describe **two specific ergonomic hazards** observed during normal shifts.\n- Suggest **concrete, affordable solutions** (including one equipment tweak and one routine/onboarding habit).\n- Offer to help pilot the adjustment or gather colleague feedback over a short trial period.",
+        "word_range": "180–220 words",
+        "model_checklist": [
+          "Uses a tactful, solution-focused formal business tone suitable for addressing a workplace manager.",
+          "Clearly distinguishes between specific ergonomic causes and practical, low-cost remedies.",
+          "Avoids blaming colleagues or sounding overly blunt; uses diplomatic B2 hedging (might significantly reduce, could be trialled).",
+          "Organises points logically with crisp formal connectors (In addition, Moreover, As a practical next step).",
+          "Stays within 180–220 words with accurate grammar and British English spelling (optimise, programme, centre)."
+        ]
+      }
+    },
+    {
+      "id": "b2_erk_07",
+      "unit_number": 7,
+      "title": "Ethical Sourcing & Transparent Supply Chains",
+      "theme": "Due Diligence, Digital Batch Passports & Supplier Partnerships",
+      "can_do_goal": "I can critically evaluate supply-chain audits and procurement dilemmas in trade texts and discussions, negotiate ethical purchasing trade-offs orally, and write a formal supplier-policy recommendation.",
+      "reading": {
+        "title": "Looking Past the Label: Why Supply-Chain Audits Are Moving Beyond Self-Reporting",
+        "source_type": "Trade & procurement analysis",
+        "text": "Walk into almost any European retail chain or trade expo today, and sustainability pledges appear everywhere—printed on workwear hangtags, coffee tins, and electronics packaging alike. Yet beneath those polished slogans, procurement officers have spent the past decade grappling with an uncomfortable truth: traditional corporate social audits routinely miss the worst abuses in global supply chains. When inspections are announced weeks ahead and cover only final assembly plants, unscrupulous intermediaries can easily mask excessive overtime or quietly subcontract dyeing and component work to unregistered workshops.\n\nNew European corporate due-diligence rules are steadily closing that loophole by requiring larger buyers to map risks across deeper tiers of production—not merely their direct contractors. In practice, credible verification increasingly pairs unannounced local audits with digital batch passports. By linking encrypted batch codes to raw-material invoices, energy logs, and wastewater readings, buyers can flag implausible mismatches immediately instead of trusting glossy annual self-assessments.\n\nA common objection from finance teams is cost. Switching to traceable organic fibres or responsibly mined metals typically raises upfront unit prices by five to twelve per cent. Yet case studies across European workwear and food-processing firms reveal a surprising offset: factories investing in cleaner machinery, safe ventilation, and fair shift caps consistently produce fewer defective batches, reducing costly customer returns and shipment delays. Meanwhile, public hospitals and municipal authorities increasingly exclude bids that cannot substantiate ethical sourcing.\n\nEven so, labour-rights specialists warn against 'cut-and-run' compliance—cancelling supplier contracts overnight the moment a flaw surfaces. Abrupt exits rarely improve conditions; they often leave workers abruptly unpaid while pushing orders towards less transparent mills. Responsible buyers instead pair strict transparency deadlines with shared financing for upgrades, proving that lasting supply-chain reform relies on measurable partnership rather than public-relations gestures.",
+        "questions": [
+          {
+            "id": "b2_erk07_r_q1",
+            "type": "mcq",
+            "section_label": "Reading",
+            "prompt": "Why do traditional supply-chain audits frequently fail to detect serious labour or environmental abuses (paragraph 1)?",
+            "options": [
+              "A. European retail chains never print sustainability standards in contracts.",
+              "B. Inspections are strictly forbidden outside Europe.",
+              "C. Workers refuse to wear protective workwear during visits.",
+              "D. Advance notice and a narrow focus on final-assembly plants make it easy to hide subcontracting and overtime."
+            ],
+            "points": 1,
+            "answer": "D",
+            "explanation": "Paragraph 1 explains that when inspections are 'announced weeks ahead and cover only final assembly plants', intermediaries can 'mask excessive overtime or quietly subcontract' work to unregistered workshops."
+          },
+          {
+            "id": "b2_erk07_r_q2",
+            "type": "mcq",
+            "section_label": "Reading",
+            "prompt": "What financial counter-effect helps narrow the higher upfront price of traceable materials according to paragraph 3?",
+            "options": [
+              "A. Safer, fairer factories generate fewer defective batches, lowering returns and shipment delays.",
+              "B. Suppliers automatically waive shipping fees for European buyers.",
+              "C. Organic materials are always cheaper to harvest than conventional crops.",
+              "D. Municipal hospitals reimburse companies for 100% of audit costs."
+            ],
+            "points": 1,
+            "answer": "A",
+            "explanation": "Paragraph 3 notes that factories with cleaner machinery and fair shift caps 'consistently produce fewer defective batches, reducing costly customer returns and shipment delays'."
+          },
+          {
+            "id": "b2_erk07_r_q3",
+            "type": "mcq",
+            "section_label": "Reading",
+            "prompt": "What does 'substantiate' in paragraph 3 ('cannot substantiate ethical sourcing') mean?",
+            "options": [
+              "A. Advertise aggressively on social media",
+              "B. Provide solid verifiable evidence to back up a claim",
+              "C. Translate into multiple European languages",
+              "D. Reduce prices below competitors"
+            ],
+            "points": 1,
+            "answer": "B",
+            "explanation": "In formal English, 'substantiate' means to prove or support a claim with credible, verifiable evidence."
+          },
+          {
+            "id": "b2_erk07_r_q4",
+            "type": "true_false",
+            "section_label": "Reading",
+            "prompt": "True or False: Labour-rights specialists recommend cancelling contracts immediately the very next day whenever any supplier audit uncovers a non-compliance issue.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "False",
+            "explanation": "Paragraph 4 explicitly warns against 'cut-and-run' compliance, noting abrupt exits leave workers unpaid without improving conditions and advocating shared upgrade roadmaps with firm deadlines instead."
+          },
+          {
+            "id": "b2_erk07_r_q5",
+            "type": "fill_blank",
+            "section_label": "Reading",
+            "prompt": "According to paragraph 2, credible verification combines unannounced local audits with digital ______ that link raw-material invoices, energy logs, and wastewater readings.",
+            "points": 1,
+            "answer": "batch passports",
+            "explanation": "Paragraph 2 states: 'credible verification increasingly pairs unannounced local audits with digital batch passports.'"
+          }
+        ]
+      },
+      "listening": {
+        "audio_track_id": "b2_erk_07_audio",
+        "instructions": "Listen to procurement manager Anika reviewing a textile supply-chain audit with compliance auditor Gareth. Read questions 1 to 5 carefully before listening.",
+        "questions": [
+          {
+            "id": "b2_erk07_l_q1",
+            "type": "mcq",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_07_audio",
+            "prompt": "What hidden practice did Gareth's unannounced visits uncover at two certified workwear factories?",
+            "options": [
+              "A. They were billing Anika's firm twice for the same container shipment.",
+              "B. They had stopped using recycled polyester in winter coats.",
+              "C. They were quietly subcontracting fabric dyeing to unregistered workshops dumping untreated wastewater.",
+              "D. They lacked fire exits in their main packing room."
+            ],
+            "points": 1,
+            "answer": "C",
+            "explanation": "Gareth states: 'Unannounced visits revealed both plants quietly subcontracted fabric dyeing to unregistered workshops discharging untreated wastewater.'"
+          },
+          {
+            "id": "b2_erk07_l_q2",
+            "type": "mcq",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_07_audio",
+            "prompt": "After accounting for fewer customer returns, what is the approximate net cost difference of switching to fully traceable fabrics?",
+            "options": [
+              "A. More than twenty per cent higher.",
+              "B. Exactly nine per cent higher.",
+              "C. Under three per cent higher.",
+              "D. Completely zero difference."
+            ],
+            "points": 1,
+            "answer": "C",
+            "explanation": "Gareth notes upfront costs rise roughly nine per cent, yet cutting customer returns by nearly a third shrinks 'the net price gap to under three per cent'."
+          },
+          {
+            "id": "b2_erk07_l_q3",
+            "type": "true_false",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_07_audio",
+            "prompt": "True or False: Gareth advises against abrupt overnight contract cancellations because they often leave garment workers unpaid without improving underlying factory conditions.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "True",
+            "explanation": "Gareth warns: 'I would advise against abrupt cut-offs, Anika. Walking away overnight often leaves garment workers unpaid without improving conditions.'"
+          },
+          {
+            "id": "b2_erk07_l_q4",
+            "type": "mcq",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_07_audio",
+            "prompt": "Under Gareth's corrective roadmap, when should Anika's company actually phase out a supplier's orders?",
+            "options": [
+              "A. After six months if the supplier refuses transparent monitoring.",
+              "B. Only if the supplier raises fabric prices by more than three per cent.",
+              "C. Immediately before any meeting takes place.",
+              "D. After five years regardless of water-treatment improvements."
+            ],
+            "points": 1,
+            "answer": "A",
+            "explanation": "Gareth specifies: 'If a supplier blocks transparent checks after six months, then phase out orders cleanly.'"
+          },
+          {
+            "id": "b2_erk07_l_q5",
+            "type": "fill_blank",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_07_audio",
+            "prompt": "Gareth proposes an ______ corrective roadmap with shared upgrade financing and strict quarterly milestones.",
+            "points": 1,
+            "answer": "eighteen-month",
+            "accepted_answers": [
+              "18-month",
+              "eighteen month",
+              "18 month"
+            ],
+            "explanation": "Gareth recommends: 'An eighteen-month corrective roadmap with shared upgrade financing and strict quarterly milestones.'"
+          }
+        ]
+      },
+      "speaking": {
+        "task_format": "Boardroom procurement dilemma negotiation (5–6 min)",
+        "prompt_md": "**Scenario:** Your mid-sized European hospitality or technical-uniform company has just received an audit revealing that one long-standing overseas textile supplier quietly outsourced fabric dyeing to an unregulated subcontractor. Switching immediately to a fully certified European supplier raises unit costs by 11%.\n\n- **Role A (Finance Controller):** Worry about losing price-sensitive clients if prices jump 11%; push for a cautious, financially viable response and demand concrete return-on-investment evidence.\n- **Role B (Ethical Procurement Lead):** Present the reputational and public-tender risks of ignoring the finding, explain how fewer defective batches offset upfront costs, and argue for a time-bound 18-month shared upgrade plan rather than either ignoring the issue or abruptly abandoning workers.\n\n**Goal:** Agree on a defensible board recommendation with clear milestones.",
+        "useful_phrases": [
+          "Looking purely at the invoice price misses the hidden cost of defective batches and lost public tenders.",
+          "I appreciate the margin pressure; however, failing a municipal due-diligence check would cost us far more.",
+          "Walking away overnight might look decisive in a press release, yet it leaves factory workers carrying the penalty.",
+          "What concrete safeguard ensures the supplier will not simply stall for eighteen months?",
+          "If we tie shared upgrade financing to verifiable quarterly milestones, our financial exposure stays capped.",
+          "Could we absorb a modest net cost gap by highlighting verified traceability in our client bids?",
+          "Let us put a firm six-month transparency checkpoint in the contract before committing further orders."
+        ]
+      },
+      "writing": {
+        "prompt_md": "**Task:** You are assisting the procurement department of a European workwear distributor. Write a **formal letter** to the managing director of **Veridian Mills**, a partner textile supplier where a recent independent audit found undocumented tier-two dyeing subcontractors.\n\nAddress all four points diplomatically yet firmly:\n- Refer to your long-standing partnership and clearly state the exact audit finding.\n- Explain why full tier-two traceability and proper wastewater treatment are non-negotiable for your clients and European compliance.\n- Propose a **constructive 18-month corrective roadmap** with shared technical support, digital batch tracking, and quarterly milestones (not immediate cancellation).\n- State clearly that failure to grant transparent access within six months will require phasing out orders, and request a formal response within fourteen days.",
+        "word_range": "180–220 words",
+        "model_checklist": [
+          "Balances diplomatic business tone with firm, unambiguous compliance expectations.",
+          "Uses proper formal letter structure (Dear Managing Director, clear paragraphs, Yours faithfully, no contractions).",
+          "Clearly distinguishes between supportive partnership measures and the mandatory six-month transparency checkpoint.",
+          "Employs precise B2 commercial/ethical lexis (traceability, due diligence, corrective roadmap, non-compliance, phase out).",
+          "Stays within 180–220 words with consistent British English spelling and grammatical accuracy."
+        ]
+      }
+    },
+    {
+      "id": "b2_erk_08",
+      "unit_number": 8,
+      "title": "Reimagining Historic Industrial Spaces",
+      "theme": "Adaptive Reuse, Embodied Carbon & Community Land Trusts",
+      "can_do_goal": "I can analyse architectural, environmental, and socioeconomic arguments in reviews and interviews, weigh heritage-regeneration choices in debate, and write a persuasive formal letter to a city council.",
+      "reading": {
+        "title": "Brick, Steel and Second Lives: The Economics of Adaptive Reuse in Former Industrial Quarters",
+        "source_type": "Architectural review",
+        "text": "Across Europe's former manufacturing hubs—from Manchester's red-brick cotton mills to Rotterdam's dockland warehouses and the Ruhr's steelworks—city leaders face a recurring dilemma whenever an old industrial complex falls silent: flatten the site for gleaming glass blocks, or reinvent the historic structure that already stands? For decades, commercial property developers routinely favoured demolition, viewing thick Victorian brickwork and cast-iron columns as awkward, costly obstacles to efficient modern floor plans.\n\nToday, rigorous climate accounting has upended that conventional wisdom. Architects and municipal planners increasingly measure 'embodied carbon'—the vast volume of greenhouse emissions already locked inside existing masonry, steel beams, and concrete foundations. Demolishing a structurally sound warehouse and pouring a new frame releases thousands of tonnes of carbon into the atmosphere before a single office light is switched on. By retaining the historic shell and inserting modular, well-insulated timber interiors—a strategy widely known as 'box-within-a-box' renovation—designers achieve modern winter thermal comfort while cutting upfront construction emissions roughly in half.\n\nStill, adaptive reuse is seldom effortless. Historic industrial ground frequently hides unwelcome surprises: decades of leaked lubricating oils, weathered asbestos roof tiles, or uneven brick footings that inflate renovation budgets and stretch schedules if overlooked during early technical surveys. Urban sociologists also observe an ironic twist known as cultural displacement. Once artists, vocational culinary schools, and independent craft studios breathe fresh energy into a gritty dockyard, surrounding property values surge—often pricing out the very makers who made the district desirable.\n\nForward-looking municipalities have begun addressing that pitfall structurally rather than sentimentally. By placing renovated industrial halls inside community land trusts or requiring cross-subsidised commercial leases, cities safeguard affordable studio bays alongside profitable restaurants and conference venues. Done thoughtfully, adaptive reuse preserves far more than picturesque brick facades; it keeps living craft, local working memory, and climate pragmatism anchored firmly at the heart of the city.",
+        "questions": [
+          {
+            "id": "b2_erk08_r_q1",
+            "type": "mcq",
+            "section_label": "Reading",
+            "prompt": "What does 'embodied carbon' refer to in paragraph 2?",
+            "options": [
+              "A. Heating energy consumed by draughty warehouses during winter.",
+              "B. Emissions produced by commuter traffic travelling to industrial quarters.",
+              "C. Carbon stored exclusively inside newly planted rooftop gardens.",
+              "D. The greenhouse emissions already invested in existing masonry, steel, and concrete structures."
+            ],
+            "points": 1,
+            "answer": "D",
+            "explanation": "Paragraph 2 defines embodied carbon directly as 'the vast volume of greenhouse emissions locked inside existing masonry, steel beams, and concrete foundations'."
+          },
+          {
+            "id": "b2_erk08_r_q2",
+            "type": "mcq",
+            "section_label": "Reading",
+            "prompt": "What social irony does paragraph 3 describe as 'cultural displacement'?",
+            "options": [
+              "A. Historic warehouses are converted exclusively into quiet museums nobody visits.",
+              "B. Creative workshops and craft studios revive a district, inadvertently triggering rent rises that push them out.",
+              "C. Former factory workers refuse to enter renovated glass office blocks.",
+              "D. Architects erase brick facades to build cheaper municipal housing."
+            ],
+            "points": 1,
+            "answer": "B",
+            "explanation": "Paragraph 3 explains: 'Once artists, vocational culinary schools, and independent craft studios breathe fresh energy into a gritty dockyard, property values surge—often pricing out the very makers who made the district desirable.'"
+          },
+          {
+            "id": "b2_erk08_r_q3",
+            "type": "true_false",
+            "section_label": "Reading",
+            "prompt": "True or False: According to paragraph 2, inserting insulated timber interiors inside an existing brick shell can cut upfront construction emissions by roughly half.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "True",
+            "explanation": "Paragraph 2 confirms this 'box-within-a-box' approach achieves 'modern thermal comfort while cutting upfront construction emissions roughly in half'."
+          },
+          {
+            "id": "b2_erk08_r_q4",
+            "type": "mcq",
+            "section_label": "Reading",
+            "prompt": "How do forward-looking municipalities protect affordable workspace inside renovated heritage halls (paragraph 4)?",
+            "options": [
+              "A. By banning restaurants and conference venues from industrial quarters.",
+              "B. By using community land trusts and cross-subsidised commercial leases to cap workshop rents.",
+              "C. By selling historic sites immediately to the highest private bidder.",
+              "D. By leaving heritage buildings uninsulated so commercial tenants stay away."
+            ],
+            "points": 1,
+            "answer": "B",
+            "explanation": "Paragraph 4 specifies 'placing renovated industrial halls inside community land trusts or requiring cross-subsidised commercial leases' to safeguard affordable studio bays."
+          },
+          {
+            "id": "b2_erk08_r_q5",
+            "type": "short_answer",
+            "section_label": "Reading",
+            "prompt": "Name TWO physical remediation hazards mentioned in paragraph 3 that can delay or inflate an adaptive-reuse project.",
+            "points": 1,
+            "answer": "Any two of: leaked lubricating oils / asbestos roof tiles / uneven footings.",
+            "explanation": "Paragraph 3 cites 'leaked lubricating oils, asbestos roof tiles, or uneven footings' as common hidden industrial surprises."
+          }
+        ]
+      },
+      "listening": {
+        "audio_track_id": "b2_erk_08_audio",
+        "instructions": "Listen to radio presenter Luke interviewing adaptive-reuse architect Priya about transforming a disused nineteenth-century iron foundry. Read questions 1 to 5 carefully before listening.",
+        "questions": [
+          {
+            "id": "b2_erk08_l_q1",
+            "type": "mcq",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_08_audio",
+            "prompt": "How did Priya's team solve winter heating inside the vast, draughty foundry hall?",
+            "options": [
+              "A. By covering all historic brick walls behind thick plasterboard.",
+              "B. By installing giant industrial gas heaters throughout the main atrium.",
+              "C. By closing the culinary school and craft studios between November and March.",
+              "D. By building insulated timber pods inside the lightly tempered outer hall."
+            ],
+            "points": 1,
+            "answer": "D",
+            "explanation": "Priya explains their box-within-a-box design: 'The vast outer hall stays lightly tempered as a public market atrium, while insulated timber pods inside house the culinary school and craft studios.'"
+          },
+          {
+            "id": "b2_erk08_l_q2",
+            "type": "mcq",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_08_audio",
+            "prompt": "What unexpected discovery added four months to the renovation schedule?",
+            "options": [
+              "A. Decades of leaked machine-oil residue deep beneath the northern floor slabs.",
+              "B. Structural cracks inside the cast-iron roof trusses.",
+              "C. A shortage of cross-laminated timber panels from European suppliers.",
+              "D. Protests by retired foundry workers opposing the new market."
+            ],
+            "points": 1,
+            "answer": "A",
+            "explanation": "Priya states: 'Lifting the northern floor slabs revealed decades of leaked machine-oil residue deep in the soil. Safe environmental remediation added four months and reshaped our ground-floor budget.'"
+          },
+          {
+            "id": "b2_erk08_l_q3",
+            "type": "true_false",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_08_audio",
+            "prompt": "True or False: The community land trust funds inflation-capped workshop leases in part through commercial event bookings in the main atrium.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "True",
+            "explanation": "Priya confirms the land trust 'guarantees inflation-capped three-year workshop leases, cross-subsidised by commercial event bookings in the main atrium'."
+          },
+          {
+            "id": "b2_erk08_l_q4",
+            "type": "mcq",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_08_audio",
+            "prompt": "What detail from the renovated foundry does Priya describe as 'genuinely moving'?",
+            "options": [
+              "A. Watching luxury apartment developers reconsider demolition.",
+              "B. Seeing the rooftop greenhouse produce vegetables from stored rainwater.",
+              "C. Seeing retired machinists trade metalwork tips with young apprentices beneath the old crane.",
+              "D. Winning a national architectural photography award."
+            ],
+            "points": 1,
+            "answer": "C",
+            "explanation": "Priya says: 'seeing retired machinists share metalwork tips with nineteen-year-old apprentices beneath the original overhead crane is genuinely moving.'"
+          },
+          {
+            "id": "b2_erk08_l_q5",
+            "type": "fill_blank",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_08_audio",
+            "prompt": "Today, ______ independent makers—including ceramicists, frame builders, and a vocational bakery—work inside the converted foundry.",
+            "points": 1,
+            "answer": "42",
+            "accepted_answers": [
+              "forty-two",
+              "forty two"
+            ],
+            "explanation": "Priya reports: 'Forty-two independent makers—ceramicists, frame builders, luthiers, and a vocational bakery kitchen—plus a rooftop greenhouse'."
+          }
+        ]
+      },
+      "speaking": {
+        "task_format": "City planning debate & decision task (5–6 min)",
+        "prompt_md": "**Scenario:** Your municipality owns a **1920s brick railway repair depot** beside the canal that has been vacant for twelve years. Two consortium bids have reached the final shortlist:\n\n- **Bid A (Demolish & Rebuild):** Clear the site to construct 160 high-density apartments (40% affordable starter flats) with ground-floor retail—solving local housing pressure quickly.\n- **Bid B (Adaptive Reuse):** Preserve the brick depot via a community land trust, creating 35 capped-rent vocational craft workshops, a public food hall, and 45 modular timber student studios on the upper mezzanine.\n\n**Task:** Work in pairs. Weigh housing urgency, embodied carbon, hidden soil-remediation risk, and long-term neighbourhood character. Challenge each other's strongest point before agreeing on a justified recommendation to the city council.",
+        "useful_phrases": [
+          "Given the acute local housing shortage, it is hard to dismiss a proposal delivering 160 homes.",
+          "Yet tearing down structurally sound brickwork carries an enormous upfront carbon penalty.",
+          "Have both bidders factored in thorough soil-remediation costs before promising fixed completion dates?",
+          "One risk with creative reuse is that surrounding rents climb unless affordability is locked in legally.",
+          "Could we ask Bid B to expand its upper timber housing while keeping the ground-floor craft hall?",
+          "From a civic perspective, once a century-old landmark is demolished, that heritage can never be recovered.",
+          "Weighing immediate housing numbers against long-term climate and craft value, we recommend..."
+        ]
+      },
+      "writing": {
+        "prompt_md": "**Task:** Your city council is deciding whether to demolish or adaptively reuse a historic **1910 brick shipyard warehouse** near your vocational college. Write a **formal letter to the editor of a local newspaper** (or the **Urban Planning Committee**) arguing clearly for your preferred option.\n\nInclude all four elements:\n- State your position clearly in the opening paragraph and reference the specific heritage site.\n- Present **two well-developed arguments** (combining environmental, economic, or community-craft reasons).\n- Acknowledge **one serious counterargument** (such as remediation costs or housing pressure) and respond to it thoughtfully.\n- Conclude with a clear call to action for local decision-makers.",
+        "word_range": "180–220 words",
+        "model_checklist": [
+          "Establishes an authoritative, formal persuasive voice suited to public civic debate (no slang or contractions).",
+          "Develops two substantive arguments supported by concrete concepts (embodied carbon, box-within-a-box reuse, capped leases).",
+          "Explicitly addresses and refutes or qualifies one realistic counterargument using B2 concession structures.",
+          "Uses cohesive paragraph transitions (Admittedly, Nevertheless, Furthermore, Ultimately).",
+          "Stays within 180–220 words with accurate British English spelling (neighbouring, character, programme, metres)."
+        ]
+      }
+    },
+    {
+      "id": "b2_erk_09",
+      "unit_number": 9,
+      "title": "Data Privacy, Smart Devices & Consumer Trust",
+      "theme": "Connected Appliances, Consent Fatigue & Cyber-Resilience Labelling",
+      "can_do_goal": "I can evaluate consumer-privacy risks and technical advice in watchdog reports and interviews, argue for balanced digital safeguards orally, and write a structured consumer review or formal enquiry.",
+      "reading": {
+        "title": "Always Connected, Rarely Read: The Hidden Trade-Offs Inside Smart Everyday Appliances",
+        "source_type": "Consumer watchdog report",
+        "text": "A decade ago, buying a thermostat, washing machine, or doorbell involved a straightforward exchange: you paid once, plugged the device in, and owned it outright until its motor eventually wore out. Today, millions of everyday household appliances ship with wireless chips and companion smartphone apps promising effortless remote control and lower energy bills. Yet independent European consumer tests reveal that convenience frequently comes bundled with opaque data collection and surprisingly fragile software lifespans.\n\nThe first hurdle is what legal scholars term 'consent fatigue'. Before switching on a newly unboxed smart speaker or kitchen appliance, buyers are confronted with eight-thousand-word privacy notices written in dense legalese. Buried deep inside those screens are pre-ticked permissions authorising manufacturers to share household usage patterns—when lights dim, when occupants leave for work, or how often rooms are heated—with third-party advertising brokers. Even more frustratingly, several devices lock simple offline buttons behind mandatory cloud-account registration.\n\nA quieter, equally serious vulnerability lies in software obsolescence. While a quality fridge or boiler may run mechanically for twelve years, its embedded wireless module requires regular security patches to block network intruders. Watchdog audits found multiple mid-range and premium brands silently ending security updates barely two to three years after launch—leaving intact hardware acting as an unprotected bridge onto home routers.\n\nEncouragingly, consumer patience is wearing thin, and regulators are taking notice. Emerging European cyber-resilience labelling aims to display clear, plain-language security-support expiry dates directly on retail packaging—much like familiar A-to-G energy ratings. For both ordinary shoppers and vocational technicians installing smart building systems, the message is unmistakable: reliability in the connected era must be judged not only by steel and wiring, but by transparent privacy defaults and durable software care.",
+        "questions": [
+          {
+            "id": "b2_erk09_r_q1",
+            "type": "mcq",
+            "section_label": "Reading",
+            "prompt": "What does 'consent fatigue' in paragraph 2 describe?",
+            "options": [
+              "A. Consumers being overwhelmed by lengthy, complex privacy notices and accepting hidden data-sharing terms.",
+              "B. Technicians refusing to install wireless thermostats in older flats.",
+              "C. Manufacturers deleting user accounts after two years of inactivity.",
+              "D. Shoppers growing tired of charging smartphone batteries every evening."
+            ],
+            "points": 1,
+            "answer": "A",
+            "explanation": "Paragraph 2 links consent fatigue to confronting 'eight-thousand-word privacy notices written in dense legalese' containing pre-ticked permissions sharing household patterns with brokers."
+          },
+          {
+            "id": "b2_erk09_r_q2",
+            "type": "mcq",
+            "section_label": "Reading",
+            "prompt": "Why does paragraph 3 compare a boiler's twelve-year mechanical life with a two- to three-year software update window?",
+            "options": [
+              "A. To prove that premium brands always provide longer software support than mid-range brands.",
+              "B. To argue that modern boilers break down faster than older non-smart models.",
+              "C. To highlight that mechanically sound appliances become cybersecurity risks once security patches stop.",
+              "D. To suggest consumers should replace household routers every two years."
+            ],
+            "points": 1,
+            "answer": "C",
+            "explanation": "Paragraph 3 points out that brands ending patches after two to three years leave 'intact hardware acting as an unprotected bridge onto home routers'."
+          },
+          {
+            "id": "b2_erk09_r_q3",
+            "type": "mcq",
+            "section_label": "Reading",
+            "prompt": "What does 'opaque' in paragraph 1 ('opaque data collection') mean?",
+            "options": [
+              "A. Completely free of charge",
+              "B. Verified independently by European regulators",
+              "C. Strictly limited to local offline memory",
+              "D. Unclear and difficult for consumers to see or understand"
+            ],
+            "points": 1,
+            "answer": "D",
+            "explanation": "'Opaque' means non-transparent—unclear, hidden, or difficult for ordinary buyers to inspect and understand."
+          },
+          {
+            "id": "b2_erk09_r_q4",
+            "type": "true_false",
+            "section_label": "Reading",
+            "prompt": "True or False: Watchdog audits confirmed that buying an expensive premium smart appliance always guarantees long-term security patches.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "False",
+            "explanation": "Paragraph 3 specifically notes 'multiple mid-range and premium brands silently ending security updates barely two to three years after launch'."
+          },
+          {
+            "id": "b2_erk09_r_q5",
+            "type": "short_answer",
+            "section_label": "Reading",
+            "prompt": "According to paragraph 4, what key information will European cyber-resilience labels print directly on retail packaging?",
+            "points": 1,
+            "answer": "Clear, plain-language security-support expiry dates (how long the device will receive security updates).",
+            "explanation": "Paragraph 4 states: 'Emerging European cyber-resilience labelling aims to display clear, plain-language security-support expiry dates directly on retail packaging'."
+          }
+        ]
+      },
+      "listening": {
+        "audio_track_id": "b2_erk_09_audio",
+        "instructions": "Listen to consumer tech analyst Zoe and cybersecurity adviser Declan discussing a European consumer test of twenty-four connected home devices. Read questions 1 to 5 carefully before listening.",
+        "questions": [
+          {
+            "id": "b2_erk09_l_q1",
+            "type": "mcq",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_09_audio",
+            "prompt": "What assumption made by shoppers does Declan challenge near the start of the conversation?",
+            "options": [
+              "A. That robot vacuums use less electricity than smart thermostats.",
+              "B. That paying a higher price automatically ensures strong data privacy.",
+              "C. That wireless doorbells work without household electricity.",
+              "D. That European watchdogs only test budget appliances."
+            ],
+            "points": 1,
+            "answer": "B",
+            "explanation": "Declan says: 'Buyers assume premium pricing guarantees strong data protection, when price and privacy barely correlate.'"
+          },
+          {
+            "id": "b2_erk09_l_q2",
+            "type": "mcq",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_09_audio",
+            "prompt": "Why does Declan recommend placing smart home appliances on a router's separate guest wireless network?",
+            "options": [
+              "A. It doubles the battery life of smart doorbells.",
+              "B. It unlocks offline features without registering a cloud account.",
+              "C. It automatically translates eight-thousand-word privacy notices.",
+              "D. It isolates smart devices from laptops and banking computers on the main household network."
+            ],
+            "points": 1,
+            "answer": "D",
+            "explanation": "Declan warns that an unpatched device exposes laptops and banking devices sharing the same connection, and recommends placing smart appliances 'on your router's separate guest wireless network'."
+          },
+          {
+            "id": "b2_erk09_l_q3",
+            "type": "true_false",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_09_audio",
+            "prompt": "True or False: Declan believes European cyber-resilience box labels will destroy smaller transparent manufacturers through unfair costs.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "False",
+            "explanation": "Declan replies that while some may protest initially, 'transparent brands stand to gain market share as consumer trust becomes a genuine selling point'."
+          },
+          {
+            "id": "b2_erk09_l_q4",
+            "type": "mcq",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_09_audio",
+            "prompt": "What specific frustration does Declan raise regarding mandatory cloud accounts?",
+            "options": [
+              "A. Several appliances disable basic offline buttons unless users submit personal data like birth dates and postcodes.",
+              "B. Cloud servers shut down automatically during winter evenings.",
+              "C. Cloud accounts charge monthly subscription fees after thirty days.",
+              "D. Users cannot change factory passwords once registered online."
+            ],
+            "points": 1,
+            "answer": "A",
+            "explanation": "Declan asks: 'several appliances disable basic offline buttons unless you register a mandatory cloud account. Why does a bedside lamp need your birth date and postcode simply to switch on?'"
+          },
+          {
+            "id": "b2_erk09_l_q5",
+            "type": "fill_blank",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_09_audio",
+            "prompt": "Declan advises shoppers to verify a written security-update guarantee of at least ______ years before purchasing a smart appliance.",
+            "points": 1,
+            "answer": "five",
+            "accepted_answers": [
+              "5"
+            ],
+            "explanation": "Declan advises: 'verify written five-year security-update guarantees before buying'."
+          }
+        ]
+      },
+      "speaking": {
+        "task_format": "Consumer advice consultation & policy debate (5–6 min)",
+        "prompt_md": "**Scenario:** Your vocational college or small hospitality business plans to install **smart energy thermostats, keyless access locks, and automated lighting** across its premises. You have two vendor quotes:\n\n- **Vendor X (Budget Connected Suite):** 30% cheaper upfront, requires a cloud subscription, stores movement logs on overseas servers, and offers a 2-year security-patch guarantee.\n- **Vendor Y (Privacy-by-Design Suite):** Higher upfront price, runs all core controls offline locally, collects zero third-party marketing data, and guarantees 7 years of security updates.\n\n**Task:** Roleplay a procurement briefing between a **Budget Manager** and a **Digital Safety Adviser**. Weigh upfront savings against data-protection liability, network security, and equipment lifespan before reaching a reasoned final recommendation.",
+        "useful_phrases": [
+          "At first glance, saving thirty per cent upfront looks attractive, yet what happens in year three when patches stop?",
+          "If core door locks fail whenever the cloud server drops offline, operational risk outweighs the discount.",
+          "Could you clarify what personal movement data Vendor X retains and whether clients must consent?",
+          "From a total-cost-of-ownership angle, replacing obsolete hardware after three years is false economy.",
+          "Assuming we choose Vendor Y, could we still isolate the building sensors on a separate network?",
+          "Transparent privacy defaults are no longer a luxury—they directly protect our organisation's reputation.",
+          "On balance, I am convinced that long-term reliability and written update guarantees justify the higher quote."
+        ]
+      },
+      "writing": {
+        "prompt_md": "**Task:** Six months ago, your small business purchased a mid-range **smart climate thermostat** from **NordicSense Electronics**. A recent software update disabled manual wall controls unless every staff member creates an individual cloud account agreeing to third-party marketing analytics, and the company website lists no security-support expiry date. Write a **formal consumer enquiry / complaint email** to **Customer Relations at NordicSense Electronics**.\n\nInclude all four points:\n- State the product details, purchase date, and your exact reason for writing.\n- Explain **two specific privacy or usability concerns** caused by the update (mandatory cloud registration and missing security-support guarantee).\n- Request **two clear remedies** (e.g. restoring offline manual control / opt-out privacy settings, or a full refund plus written confirmation of the patch-support period).\n- Set a reasonable response deadline and close formally.",
+        "word_range": "180–220 words",
+        "model_checklist": [
+          "Maintains a firm, measured, and strictly formal complaint register (no anger, exclamation marks, or contractions).",
+          "Clearly identifies the product issue, privacy impact, and missing update transparency without vagueness.",
+          "States two realistic consumer remedies and a clear timeframe (e.g. within fourteen working days).",
+          "Uses accurate formal complaint phrases (I am writing to express my concern regarding..., I would appreciate written confirmation..., Should this not be feasible...).",
+          "Stays within 180–220 words with consistent British English spelling (organisation, behaviour, centre, analyse)."
+        ]
+      }
+    },
+    {
+      "id": "b2_erk_10",
+      "unit_number": 10,
+      "title": "Intergenerational Teamwork & Workplace Mentorship",
+      "theme": "Age-Diverse Teams, Reciprocal Mentoring & Psychological Safety",
+      "can_do_goal": "I can evaluate workplace-culture arguments about age diversity and reverse mentoring in profiles and discussions, facilitate constructive two-way feedback orally, and write a structured reflective workplace proposal.",
+      "reading": {
+        "title": "Bridging Four Generations Under One Roof: Moving Past Age Stereotypes at Work",
+        "source_type": "Workplace culture profile",
+        "text": "For the first time in European labour history, many hospitals, workshops, hotels, and engineering offices regularly employ four distinct age cohorts working side by side—from nineteen-year-old apprentices taking their first placement to veteran craftspeople in their mid-sixties nearing retirement. On paper, that age diversity offers an extraordinary competitive advantage, blending decades of institutional memory with fresh digital agility. In everyday practice, however, lazy generational stereotypes frequently get in the way.\n\nHuman-resources researchers note that friction between younger and older colleagues rarely stems from fundamentally clashing values; surveys show workers of every age prize fair pay, clear expectations, and mutual respect. Instead, tension usually flares over contrasting communication habits. A seasoned supervisor accustomed to brief corridor check-ins may interpret a younger colleague's detailed written messages as overly cautious, while an apprentice expecting structured weekly feedback may mistake an experienced technician's silence for disapproval.\n\nOne approach gaining rapid traction across European vocational employers is reciprocal—often called 'reverse'—mentoring. Unlike traditional schemes where knowledge flows strictly top-down, reciprocal partnerships pair junior and senior staff as equal learners around concrete workplace tasks. A recent graduate might guide a senior colleague through automated scheduling or three-dimensional design tools, while the veteran passes on tacit field judgement: how to spot subtle equipment faults by ear or calm an anxious client during a tight handover.\n\nCrucially, pilot evaluations highlight two structural rules that separate thriving schemes from awkward box-ticking exercises. First, mentors and mentees should never sit in the same direct reporting line; removing annual appraisal pressure creates the psychological safety needed to admit knowledge gaps without losing face. Second, managers must ring-fence dedicated time during paid shifts. When both generations feel genuinely respected for what they bring, age diversity ceases to be a management headache and becomes a team's quietest strength.",
+        "questions": [
+          {
+            "id": "b2_erk10_r_q1",
+            "type": "mcq",
+            "section_label": "Reading",
+            "prompt": "According to paragraph 2, what is the most common source of tension between younger and older colleagues?",
+            "options": [
+              "A. Younger workers refusing to work alongside staff over fifty.",
+              "B. Differing everyday communication and feedback habits being misread.",
+              "C. Fundamental disagreement about whether fair pay and respect matter.",
+              "D. Veteran supervisors withholding software passwords from apprentices."
+            ],
+            "points": 1,
+            "answer": "B",
+            "explanation": "Paragraph 2 states that tension 'rarely stems from fundamentally clashing values' and instead 'flares over contrasting communication habits', such as corridor check-ins versus detailed written feedback."
+          },
+          {
+            "id": "b2_erk10_r_q2",
+            "type": "mcq",
+            "section_label": "Reading",
+            "prompt": "What does 'tacit field judgement' in paragraph 3 refer to?",
+            "options": [
+              "A. Formal legal contracts signed during annual appraisals.",
+              "B. Automated fault reports generated by three-dimensional design software.",
+              "C. Practical, experience-based know-how that is hard to learn solely from manuals.",
+              "D. Strict silence maintained during factory handovers."
+            ],
+            "points": 1,
+            "answer": "C",
+            "explanation": "Paragraph 3 illustrates 'tacit field judgement' with 'how to spot subtle equipment faults by ear or calm an anxious client during a tight handover'—instinctive practical expertise earned through experience."
+          },
+          {
+            "id": "b2_erk10_r_q3",
+            "type": "true_false",
+            "section_label": "Reading",
+            "prompt": "True or False: Pilot evaluations recommend pairing junior employees directly with their own line manager so appraisal goals align with mentoring sessions.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "False",
+            "explanation": "Paragraph 4 advises the exact opposite: 'mentors and mentees should never sit in the same direct reporting line; removing annual appraisal pressure creates the psychological safety needed to admit knowledge gaps'."
+          },
+          {
+            "id": "b2_erk10_r_q4",
+            "type": "mcq",
+            "section_label": "Reading",
+            "prompt": "What does the verb 'ring-fence' in paragraph 4 ('ring-fence dedicated time during paid shifts') mean?",
+            "options": [
+              "A. Cancel whenever a department gets busy",
+              "B. Move outside paid working hours onto weekends",
+              "C. Protect specifically so it cannot be taken away for other tasks",
+              "D. Share equally with external clients"
+            ],
+            "points": 1,
+            "answer": "C",
+            "explanation": "In British business English, to 'ring-fence' time or funding means to safeguard and reserve it exclusively for its intended purpose."
+          },
+          {
+            "id": "b2_erk10_r_q5",
+            "type": "short_answer",
+            "section_label": "Reading",
+            "prompt": "According to paragraph 3, give ONE example of what a junior partner and ONE example of what a senior partner can teach in a reciprocal mentoring scheme.",
+            "points": 1,
+            "answer": "Junior: automated scheduling or 3D design software; Senior: tacit field judgement such as spotting equipment faults by ear or calming an anxious client.",
+            "explanation": "Paragraph 3 contrasts junior guidance on 'automated scheduling or three-dimensional design tools' with senior 'tacit field judgement: how to spot subtle equipment faults by ear or calm an anxious client'."
+          }
+        ]
+      },
+      "listening": {
+        "audio_track_id": "b2_erk_10_audio",
+        "instructions": "Listen to senior electrical technician Graham and junior digital-design specialist Amina reflecting on their six-month reverse-mentoring partnership. Read questions 1 to 5 carefully before listening.",
+        "questions": [
+          {
+            "id": "b2_erk10_l_q1",
+            "type": "mcq",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_10_audio",
+            "prompt": "How did Graham initially react when HR proposed pairing him with Amina?",
+            "options": [
+              "A. He was dismissive at first, worrying he would feel patronised by unnecessary app lectures.",
+              "B. He requested to act as Amina's formal line manager instead.",
+              "C. He welcomed it immediately because he hated updating hospital blueprints.",
+              "D. He asked HR to shorten the trial from six months to six weeks."
+            ],
+            "points": 1,
+            "answer": "A",
+            "explanation": "Graham admits: 'Honestly, Amina, I rolled my eyes! After thirty-one years on building sites, I assumed mentoring flowed strictly one way and feared feeling patronised by lectures on apps I did not need.'"
+          },
+          {
+            "id": "b2_erk10_l_q2",
+            "type": "mcq",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_10_audio",
+            "prompt": "What practical lesson changed the way Amina draws building schematics after visiting a live site with Graham?",
+            "options": [
+              "A. Automated clash-detection tools cannot run on hospital blueprints.",
+              "B. Electrical engineers do not carry screwdrivers during maintenance checks.",
+              "C. Site managers prefer hand-drawn paper plans over digital models.",
+              "D. A junction box that looked neat on screen was physically unreachable behind an air duct."
+            ],
+            "points": 1,
+            "answer": "D",
+            "explanation": "Amina recalls: 'On screen, a junction box looked fine behind an air duct—until you showed me no engineer could reach it without dismantling half the ceiling.'"
+          },
+          {
+            "id": "b2_erk10_l_q3",
+            "type": "true_false",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_10_audio",
+            "prompt": "True or False: Amina's automated clash-detection tip cut Graham's blueprint revision time nearly in half, saving him three evenings of redrawing.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "True",
+            "explanation": "Amina notes the tool flagged twelve pipe conflicts in thirty seconds, 'cutting your revision time nearly in half', and Graham agrees: 'Saved me three evenings of redrawing!'"
+          },
+          {
+            "id": "b2_erk10_l_q4",
+            "type": "mcq",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_10_audio",
+            "prompt": "Why does Amina insist mentoring pairs should never consist of a junior hire and their direct line manager?",
+            "options": [
+              "A. Line managers are too busy attending client handovers.",
+              "B. Separating mentoring from annual appraisals makes both partners feel safe admitting knowledge gaps.",
+              "C. Junior hires prefer meeting only with colleagues of the exact same age.",
+              "D. Human resources rules prohibit fortnightly meetings within one department."
+            ],
+            "points": 1,
+            "answer": "B",
+            "explanation": "Amina says: 'Because you do not grade my appraisal, we both felt completely safe admitting knowledge gaps without losing face.'"
+          },
+          {
+            "id": "b2_erk10_l_q5",
+            "type": "fill_blank",
+            "section_label": "Listening",
+            "audio_track_id": "b2_erk_10_audio",
+            "prompt": "To stop busy deadlines from cancelling sessions, Graham and Amina protected ______ minutes every fortnight.",
+            "points": 1,
+            "answer": "45",
+            "accepted_answers": [
+              "forty-five",
+              "forty five"
+            ],
+            "explanation": "Graham notes: 'protecting forty-five minutes every fortnight stopped busy deadlines from cancelling sessions.'"
+          }
+        ]
+      },
+      "speaking": {
+        "task_format": "Reciprocal mentoring kick-off conversation (5–6 min)",
+        "prompt_md": "**Scenario:** Your employer has just launched a six-month **reciprocal mentoring scheme** pairing experienced staff with new vocational graduates from different teams. You are meeting your partner for the very first 45-minute kick-off session.\n\n- **Role A (Experienced Specialist, 20+ years on the job):** Be polite yet mildly cautious at first—you want practical relevance, not abstract theory. Share one concrete digital workflow you would genuinely like to streamline, and offer two areas of field expertise (e.g. client diplomacy, troubleshooting under pressure) you can pass on.\n- **Role B (Newly Qualified Graduate / Apprentice):** Show genuine respect for your partner's field experience, avoid sounding patronising when suggesting digital shortcuts, share one real-world workplace situation you find daunting, and agree on ground rules (confidentiality, fortnightly protected slot, hands-on focus).\n\n**Wrap-up:** Agree on the exact practical task you will tackle together at Session 2.",
+        "useful_phrases": [
+          "To make sure these sessions feel genuinely useful to both of us, shall we focus on real live tasks rather than theory?",
+          "Since neither of us reports to the other, everything we discuss here stays completely confidential.",
+          "One workflow that currently eats up my afternoons is..., whereas you probably navigate that effortlessly.",
+          "I would value your perspective on handling tricky client conversations when deadlines tighten.",
+          "Please tell me immediately if I rush through software shortcuts—I want us to work at a practical pace.",
+          "How about we ring-fence forty-five minutes every second Tuesday morning so urgent emails do not derail us?",
+          "That sounds like a genuinely equal exchange—let us bring a live project brief to our next meeting."
+        ]
+      },
+      "writing": {
+        "prompt_md": "**Task:** Your vocational placement host organisation employs both long-serving technicians/specialists and recent graduates, yet the two groups rarely collaborate outside formal meetings. Write a **formal workplace proposal** to the **Human Resources Manager** recommending a six-month **Reciprocal Mentoring Pilot**.\n\nInclude all four sections:\n- **Background & Purpose:** Explain why bridging generational habits benefits team productivity and retention.\n- **Proposed Format:** Outline how pairs will work on live practical tasks (e.g. digital tools exchanged for field judgement and client communication).\n- **Two Essential Safeguards:** Specify cross-department pairing (outside direct reporting lines) and ring-fenced paid time.\n- **Evaluation & Next Step:** Suggest how to review pilot outcomes after six months before deciding whether to expand firm-wide.",
+        "word_range": "180–220 words",
+        "model_checklist": [
+          "Uses clear formal proposal headings or well-structured paragraphs with professional British English tone.",
+          "Avoids age stereotypes; frames both senior and junior staff respectfully as equal contributors.",
+          "Explicitly incorporates both structural safeguards (separate reporting lines for psychological safety, protected shift time).",
+          "Demonstrates strong B2 grammar (passives, conditionals, formal linking phrases such as Crucially, In return, Provided that).",
+          "Stays strictly within 180–220 words with accurate spelling and punctuation."
+        ]
+      }
+    }
+  ],
+  "erk_subtests": [
+    {
+      "id": "b2_erk_subtest_1",
+      "title": "CEFR B2 Skills Subtest 1 (Units 1–5)",
+      "units_range": "Units 1–5",
+      "duration_minutes": 50,
+      "pass_pct": 70,
+      "ai_policy": "Two supervised in-class CEFR B2 subtests (Units 1–5 and Units 6–10) without phones, translators, or AI (both ≥70%).",
+      "reading": {
+        "instructions_student": "Read the passage carefully and answer questions 1 to 6. Pay close attention to main ideas, implied attitudes, and vocabulary in context. No dictionaries, phones, or translation aids are permitted.",
+        "passages": [
+          {
+            "id": "b2_st1_p1",
+            "title": "When European Regions Compete for Technical Talent",
+            "source_type": "European labour-market commentary",
+            "text": "Across northern and western Europe, municipal leaders spend millions each year advertising their regions as magnetic hubs for green energy, smart mobility, and sustainable repair industries. Yet behind the glossy promotional videos and ambitious climate pledges lies an awkward operational bottleneck that marketing campaigns cannot wish away: a chronic shortage of qualified middle-skill technicians. Heat-pump installers, marine electricians, rail-signalling specialists, and stormwater-system engineers are retiring in record numbers, while domestic vocational intake has struggled steadily to keep pace with industrial demand.\n\nIn response, several border regions have launched cross-national apprenticeship corridors designed to pool specialist college workshops and attract skilled trainees from neighbouring member states. On paper, the economic logic looks airtight: apprentices earn competitive training stipends, practise on cutting-edge diagnostic equipment, and return home—or stay on—with widely recognised European credentials. Early evaluations from Dutch–German and Scandinavian partnerships show encouraging momentum, having already boosted completion rates across key energy-transition trades.\n\nHowever, labour economists caution that flashy recruitment posters often gloss over mundane daily obstacles that quietly derail cross-border mobility during the first crucial months. Affordable short-term accommodation near industrial estates remains scarce, regional rail and bus links between suburban campuses and manufacturing plants frequently lack reliable early-morning frequency, and subtle mismatches in how home colleges verify practical workshop logbooks still frustrate incoming trainees. Even more overlooked is everyday workplace culture: young apprentices arriving in a new country need patient mentoring around unwritten local communication norms—not merely a translated health-and-safety handbook handed over on Monday morning.\n\nEncouragingly, the European regions enjoying the highest long-term retention rates are treating vocational trainees as valued neighbours rather than temporary stopgaps. By pairing host employers with municipal housing cooperatives, harmonising digital competency records well before departure, and funding joint transport passes tailored for early-shift workers, regional authorities tackle practical friction head-on. Recruiting technical talent across borders is ultimately less about grand promotional slogans than about proving every morning that the promised career pathway genuinely works.",
+            "questions": [
+              {
+                "id": "b2_st1_r1_q01",
+                "type": "mcq",
+                "section_label": "Part 1 — Reading",
+                "prompt": "What contrast does the author highlight in paragraph 1?",
+                "options": [
+                  "A. Rising rail-signalling budgets versus falling interest in municipal marketing videos.",
+                  "B. Promotional campaigns for green industries versus a severe shortage of retiring middle-skill technicians.",
+                  "C. University engineering salaries versus declining European energy consumption.",
+                  "D. Abundant heat-pump apprentices versus a shortage of regional college buildings."
+                ],
+                "points": 1,
+                "answer": "B",
+                "explanation": "Paragraph 1 contrasts regions spending millions on glossy green-industry campaigns with the underlying 'chronic shortage of qualified middle-skill technicians' as specialists retire faster than vocational intake."
+              },
+              {
+                "id": "b2_st1_r1_q02",
+                "type": "mcq",
+                "section_label": "Part 1 — Reading",
+                "prompt": "What does 'gloss over' in paragraph 3 ('flashy recruitment posters often gloss over mundane daily obstacles') mean?",
+                "options": [
+                  "A. Solve permanently through generous subsidies",
+                  "B. Examine thoroughly in public consultations",
+                  "C. Translate accurately into neighbouring European languages",
+                  "D. Minimise or hide unpleasant practical difficulties"
+                ],
+                "points": 1,
+                "answer": "D",
+                "explanation": "'Gloss over' means to treat a serious problem lightly or conceal practical difficulties behind an attractive surface."
+              },
+              {
+                "id": "b2_st1_r1_q03",
+                "type": "mcq",
+                "section_label": "Part 1 — Reading",
+                "prompt": "According to paragraph 3, why is handing an incoming foreign apprentice a translated safety handbook insufficient?",
+                "options": [
+                  "A. Trainees also require patient mentoring to navigate unwritten local communication norms.",
+                  "B. Translated handbooks are legally invalid in border regions.",
+                  "C. Safety symbols differ completely between northern and western Europe.",
+                  "D. Industrial plants refuse to distribute paper handbooks to trainees."
+                ],
+                "points": 1,
+                "answer": "A",
+                "explanation": "Paragraph 3 states: 'young apprentices arriving in a new country need patient mentoring around local communication norms—not merely a translated safety handbook.'"
+              },
+              {
+                "id": "b2_st1_r1_q04",
+                "type": "true_false",
+                "section_label": "Part 1 — Reading",
+                "prompt": "True or False: The commentary concludes that cross-border apprenticeship partnerships have failed to improve completion rates anywhere in Europe.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "points": 1,
+                "answer": "False",
+                "explanation": "Paragraph 2 explicitly notes: 'Early results in Dutch–German and Scandinavian partnerships have indeed boosted completion rates in energy-transition trades.'"
+              },
+              {
+                "id": "b2_st1_r1_q05",
+                "type": "mcq",
+                "section_label": "Part 1 — Reading",
+                "prompt": "How would you best characterise the writer's stance in the final paragraph?",
+                "options": [
+                  "A. Cynical about the possibility of European regions cooperating effectively.",
+                  "B. Convinced that higher promotional spending will attract enough apprentices.",
+                  "C. Pragmatic, emphasising concrete everyday infrastructure over grand recruitment slogans.",
+                  "D. Dismissive of municipal housing cooperatives and early-shift transit passes."
+                ],
+                "points": 1,
+                "answer": "C",
+                "explanation": "Paragraph 4 praises regions tackling housing, competency records, and early-shift transport head-on, concluding talent recruitment is 'less about grand slogans than about proving every morning that the promised pathway actually works'."
+              },
+              {
+                "id": "b2_st1_r1_q06",
+                "type": "short_answer",
+                "section_label": "Part 1 — Reading",
+                "prompt": "Name TWO practical measures mentioned in paragraph 4 that regions with high trainee retention rates have adopted.",
+                "points": 1,
+                "answer": "Any two of: pairing employers with municipal housing cooperatives / harmonising digital competency records before departure / funding joint transport passes for early-shift workers.",
+                "explanation": "Paragraph 4 specifically lists these three measures under regions treating trainees as long-term neighbours."
+              }
+            ]
+          }
+        ]
+      },
+      "listening": {
+        "instructions_student": "You will hear an interview with Selma, coordinator of an urban cargo-bike freight hub. The recording will be played TWICE. Read questions 1 to 6 carefully before listening.",
+        "audio_track_ids": [
+          "b2_subtest1_audio"
+        ],
+        "questions": [
+          {
+            "id": "b2_st1_l_q01",
+            "type": "mcq",
+            "section_label": "Part 2 — Listening",
+            "audio_track_id": "b2_subtest1_audio",
+            "prompt": "How does Selma's consolidation hub prevent heavy lorries from entering narrow cobbled lanes?",
+            "options": [
+              "A. Electric lorries drop pre-sorted containers at the ring-road hub before dawn for cargo bikes to distribute.",
+              "B. Heavy vehicles are banned from the entire city region at all hours.",
+              "C. Shopkeepers collect their own parcels directly from the ring-road depot each morning.",
+              "D. Parcels are delivered exclusively by underground rail tunnels."
+            ],
+            "points": 1,
+            "answer": "A",
+            "explanation": "Selma explains: 'Electric lorries drop pre-sorted containers before dawn so heavy vehicles stay off narrow cobbled lanes', while electric cargo bikes distribute roughly six thousand parcels daily."
+          },
+          {
+            "id": "b2_st1_l_q02",
+            "type": "mcq",
+            "section_label": "Part 2 — Listening",
+            "audio_track_id": "b2_subtest1_audio",
+            "prompt": "Why did local shopkeepers' initial fear about delayed afternoon restocks prove unfounded?",
+            "options": [
+              "A. Shopkeepers reduced their daily parcel orders by sixty-four per cent.",
+              "B. Diesel delivery vans were granted special permission to stay until midnight.",
+              "C. Average delivery times actually dropped by eleven minutes because riders bypass traffic jams and timed bollards.",
+              "D. Cargo bikes only operate outside the pedestrian zone."
+            ],
+            "points": 1,
+            "answer": "C",
+            "explanation": "Selma says: 'Quite the opposite! Average delivery times inside the pedestrian zone actually dropped by eleven minutes, because riders bypass rush-hour congestion and timed security bollards closing at eleven o'clock.'"
+          },
+          {
+            "id": "b2_st1_l_q03",
+            "type": "mcq",
+            "section_label": "Part 2 — Listening",
+            "audio_track_id": "b2_subtest1_audio",
+            "prompt": "When does Selma's hub still rely on its small reserve fleet of compact electric vans?",
+            "options": [
+              "A. Every Friday evening during routine brake inspections.",
+              "B. Whenever parcel volume exceeds six thousand crates in a single week.",
+              "C. Whenever municipal authorities close the ring road for maintenance.",
+              "D. During winter gales, icy mornings, or bulky catering loads over two hundred and fifty kilograms."
+            ],
+            "points": 1,
+            "answer": "D",
+            "explanation": "Selma clarifies: 'During winter gales, icy mornings, or bulky catering deliveries exceeding two hundred and fifty kilograms, we deploy a small reserve fleet of compact electric vans.'"
+          },
+          {
+            "id": "b2_st1_l_q04",
+            "type": "mcq",
+            "section_label": "Part 2 — Listening",
+            "audio_track_id": "b2_subtest1_audio",
+            "prompt": "What proved to be Selma's trickiest behind-the-scenes obstacle when setting up the hub?",
+            "options": [
+              "A. Recruiting qualified bike couriers willing to work mornings.",
+              "B. Obtaining five months of municipal approvals to upgrade electrical-grid transformer capacity.",
+              "C. Convincing vocational colleges to supply apprentice mechanics.",
+              "D. Purchasing forty swappable cargo-bike batteries from overseas."
+            ],
+            "points": 1,
+            "answer": "B",
+            "explanation": "Selma states: 'Not recruiting riders, but electrical-grid capacity. Upgrading our warehouse transformer so forty swappable batteries could charge safely overnight took five months of municipal approvals.'"
+          },
+          {
+            "id": "b2_st1_l_q05",
+            "type": "true_false",
+            "section_label": "Part 2 — Listening",
+            "audio_track_id": "b2_subtest1_audio",
+            "prompt": "True or False: Selma warns that failing to reserve dedicated micro-loading bays can cause couriers to block pavements and turn local residents against green logistics.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "True",
+            "explanation": "Selma warns planners against treating cargo riders like leisure cyclists: 'Without dedicated micro-loading bays and wider cycle-lane corners, couriers block pavements—turning residents against green logistics.'"
+          },
+          {
+            "id": "b2_st1_l_q06",
+            "type": "fill_blank",
+            "section_label": "Part 2 — Listening",
+            "audio_track_id": "b2_subtest1_audio",
+            "prompt": "Within fourteen months of the hub opening, diesel delivery-van kilometres inside the old quarter fell by ______ per cent.",
+            "points": 1,
+            "answer": "64",
+            "accepted_answers": [
+              "sixty-four",
+              "sixty four"
+            ],
+            "explanation": "Selma reports: 'diesel delivery-van kilometres inside the old quarter fell by sixty-four per cent within fourteen months'."
+          }
+        ]
+      },
+      "use_of_english_questions": [
+        {
+          "id": "b2_st1_uoe_q01",
+          "type": "fill_blank",
+          "section_label": "Part 3 — Use of English",
+          "prompt": "Word formation: Complete the sentence with the correct form of the word in brackets — Without clear upfront quotes, many households doubt the financial ______ (VIABLE) of repairing an older dishwasher.",
+          "points": 1,
+          "answer": "viability",
+          "explanation": "Following the adjective 'financial', a noun form is required: 'viability' (from 'viable')."
+        },
+        {
+          "id": "b2_st1_uoe_q02",
+          "type": "mcq",
+          "section_label": "Part 3 — Use of English",
+          "prompt": "Choose the cohesive connector that best fits the formal sentence — 'Daytime solo car commutes dropped sharply during the mobility trial; ______, early-morning shift uptake remained low until feeder minibuses were added.'",
+          "options": [
+            "A. Consequently",
+            "B. Furthermore",
+            "C. Specifically",
+            "D. Nevertheless"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "'Nevertheless' introduces a formal contrast between strong daytime uptake and low early-shift participation."
+        },
+        {
+          "id": "b2_st1_uoe_q03",
+          "type": "fill_blank",
+          "section_label": "Part 3 — Use of English",
+          "prompt": "Word formation: Complete the sentence with the correct negative form of the word in brackets — Several coastal planners warned that relying solely on taller concrete walls could leave dense districts ______ (ADEQUATE) prepared for intense cloudbursts.",
+          "points": 1,
+          "answer": "inadequately",
+          "explanation": "An adverb modifying the past participle 'prepared' with negative meaning is required: 'inadequately'."
+        },
+        {
+          "id": "b2_st1_uoe_q04",
+          "type": "mcq",
+          "section_label": "Part 3 — Use of English",
+          "prompt": "Choose the verb that collocates most naturally in formal B2 English — 'Before reposting an alarming viral video, fact-checkers advise readers to ______ the publisher's identity in a separate browser tab.'",
+          "options": [
+            "A. verify",
+            "B. fabricate",
+            "C. exaggerate",
+            "D. provoke"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "'Verify a publisher's identity' is the precise B2 formal collocation meaning to check and confirm accuracy."
+        },
+        {
+          "id": "b2_st1_uoe_q05",
+          "type": "fill_blank",
+          "section_label": "Part 3 — Use of English",
+          "prompt": "Sentence transformation: Complete the second sentence with ONE word so it matches the formal meaning of the first — First sentence: 'If the home exam board does not receive a signed weekly log, practical hours abroad cannot be recognised.' — Second sentence: '______ the home exam board receives a signed weekly log, practical hours abroad cannot be recognised.'",
+          "points": 1,
+          "answer": "Unless",
+          "explanation": "'Unless' replaces 'If ... not' cleanly in formal B2 conditional statements."
+        }
+      ]
+    },
+    {
+      "id": "b2_erk_subtest_2",
+      "title": "CEFR B2 Skills Subtest 2 (Units 6–10)",
+      "units_range": "Units 6–10",
+      "duration_minutes": 50,
+      "pass_pct": 70,
+      "ai_policy": "Two supervised in-class CEFR B2 subtests (Units 1–5 and Units 6–10) without phones, translators, or AI (both ≥70%).",
+      "reading": {
+        "instructions_student": "Read the passage carefully and answer questions 1 to 6. Focus on subtle reasoning, writer's attitude, and precise meaning in context. No dictionaries, phones, or translation aids are permitted.",
+        "passages": [
+          {
+            "id": "b2_st2_p1",
+            "title": "The Illusion of Effortless Transparency: Why Corporate Claims Face Tougher Scrutiny",
+            "source_type": "Consumer policy analysis",
+            "text": "For much of the past fifteen years, everyday consumers and institutional procurement officers had little realistic choice but to take bold product labels at face value. Whether a heavy winter coat promised 'ethically sourced wool', a renovated brick office complex boasted 'carbon-neutral luxury', or a smart home thermostat advertised 'bank-grade privacy', ordinary shoppers possessed neither the spare hours nor the technical verification tools to inspect what actually lay behind the slogan. Gradually, however, that comfortable era of unchecked corporate self-certification is drawing to a decisive close across Europe.\n\nIndependent watchdog investigations repeatedly exposed a widening gulf between glossy marketing promises and daily operational reality. Clothing lines carrying prominent green hangtags were traced back to unmonitored subcontracted dye houses discharging untreated waste; newly retrofitted open-plan offices installed fashionable ergonomic chairs while ignoring severe acoustic fatigue; and premium connected appliances quietly harvested household behavioural data behind unread multi-thousand-word legal notices. Rather than inspiring buyer confidence, vague eco-stickers and impenetrable privacy scrolls left European consumers increasingly cynical—suspecting every ambitious corporate claim of concealing an inconvenient commercial catch.\n\nRecent European consumer-protection directives aim to restore public credibility by replacing self-awarded marketing badges with standardised, plain-language disclosures. Under stricter legal substantiation rules, firms wishing to advertise climate neutrality, long-term software care, or verified ethical supply chains must publish concise, independently auditable evidence—from clear security-patch expiry dates printed directly on retail boxes to traceable digital batch records spanning deeper tier-two and tier-three supplier tiers.\n\nSceptics within several industry trade bodies initially warned that tighter verification standards would burden honest small enterprises with crippling administrative paperwork. Early field evidence tells a far more encouraging story. Independent restoration workshops, transparent family-run textile mills, and privacy-focused electronics makers often struggled to compete fairly when flashier rivals could print identical green credentials for free. By setting a verifiable baseline for everyone, genuine transparency stops penalising conscientious businesses and begins rewarding those whose daily standards truly match their public promises.",
+            "questions": [
+              {
+                "id": "b2_st2_r1_q01",
+                "type": "mcq",
+                "section_label": "Part 1 — Reading",
+                "prompt": "What core shift in European consumer markets does paragraph 1 introduce?",
+                "options": [
+                  "A. Shoppers are purchasing fewer coats and smart home hubs than fifteen years ago.",
+                  "B. The era of companies making unchecked, self-certified product claims is coming to an end.",
+                  "C. Companies are no longer permitted to advertise sustainability or privacy online.",
+                  "D. Technical tools now allow every individual shopper to visit overseas textile mills."
+                ],
+                "points": 1,
+                "answer": "B",
+                "explanation": "Paragraph 1 explains that after fifteen years of taking slogans at face value, 'that era of unchecked self-certification is drawing to a close across Europe.'"
+              },
+              {
+                "id": "b2_st2_r1_q02",
+                "type": "mcq",
+                "section_label": "Part 1 — Reading",
+                "prompt": "What unintended effect did vague eco-stickers and long privacy notices produce on shoppers (paragraph 2)?",
+                "options": [
+                  "A. Consumers abandoned physical retail stores entirely.",
+                  "B. Shoppers spent hours reading every clause of legal notices carefully.",
+                  "C. Shoppers grew deeply cynical, suspecting ambitious claims concealed hidden drawbacks.",
+                  "D. Buyers willingly paid double for unverified marketing badges."
+                ],
+                "points": 1,
+                "answer": "C",
+                "explanation": "Paragraph 2 notes: 'Rather than inspiring confidence, vague eco-stickers and impenetrable privacy scrolls left consumers increasingly cynical—suspecting every ambitious claim of hiding an inconvenient catch.'"
+              },
+              {
+                "id": "b2_st2_r1_q03",
+                "type": "mcq",
+                "section_label": "Part 1 — Reading",
+                "prompt": "What does 'impenetrable' in paragraph 2 ('impenetrable privacy scrolls') most closely mean?",
+                "options": [
+                  "A. Protected against cyberattacks by strong encryption",
+                  "B. Permanently deleted after initial setup",
+                  "C. Too dense and confusing for ordinary readers to understand",
+                  "D. Short and clearly summarised in bullet points"
+                ],
+                "points": 1,
+                "answer": "C",
+                "explanation": "In context, 'impenetrable privacy scrolls' describes lengthy legal texts that are virtually impossible for ordinary consumers to decipher."
+              },
+              {
+                "id": "b2_st2_r1_q04",
+                "type": "true_false",
+                "section_label": "Part 1 — Reading",
+                "prompt": "True or False: Early field evidence in paragraph 4 confirms that stricter transparency rules mainly harm honest small craft businesses while helping flashier rivals.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "points": 1,
+                "answer": "False",
+                "explanation": "Paragraph 4 says the opposite: previously honest smaller firms struggled when flashier rivals claimed identical badges for free, whereas a verifiable floor 'begins rewarding those whose daily standards actually match their public promises'."
+              },
+              {
+                "id": "b2_st2_r1_q05",
+                "type": "mcq",
+                "section_label": "Part 1 — Reading",
+                "prompt": "Which statement best summarises the writer's conclusion in paragraph 4?",
+                "options": [
+                  "A. Mandatory verification creates fairer competition by rewarding genuinely conscientious firms.",
+                  "B. Small enterprises should be exempted completely from substantiating their claims.",
+                  "C. Marketing slogans matter far more than auditable supplier records.",
+                  "D. Consumers will never regain trust in European product labels."
+                ],
+                "points": 1,
+                "answer": "A",
+                "explanation": "Paragraph 4 concludes that setting a verifiable floor stops punishing conscientious businesses and rewards firms whose real standards match their promises."
+              },
+              {
+                "id": "b2_st2_r1_q06",
+                "type": "short_answer",
+                "section_label": "Part 1 — Reading",
+                "prompt": "Give TWO examples of independently auditable disclosures mentioned in paragraph 3.",
+                "points": 1,
+                "answer": "Clear security-patch expiry dates printed on retail boxes and traceable batch records spanning deeper supplier tiers.",
+                "explanation": "Paragraph 3 cites both 'clear security-patch expiry dates printed on retail boxes' and 'traceable batch records spanning deeper supplier tiers'."
+              }
+            ]
+          }
+        ]
+      },
+      "listening": {
+        "instructions_student": "You will hear presenter Rachel interviewing acoustic consultant Martin about noise, concentration, and teamwork in open-plan offices. The recording will be played TWICE. Read questions 1 to 6 carefully before listening.",
+        "audio_track_ids": [
+          "b2_subtest2_audio"
+        ],
+        "questions": [
+          {
+            "id": "b2_st2_l_q01",
+            "type": "mcq",
+            "section_label": "Part 2 — Listening",
+            "audio_track_id": "b2_subtest2_audio",
+            "prompt": "Why does Martin say renovated open-plan warehouses frequently exhaust office workers?",
+            "options": [
+              "A. Air-conditioning systems in older buildings are always louder than street traffic.",
+              "B. Employees dislike working in historic industrial buildings.",
+              "C. Glass partitions block natural daylight from reaching administrative desks.",
+              "D. Hard surfaces like bare brick, concrete, and glass bounce voices around like an echo chamber."
+            ],
+            "points": 1,
+            "answer": "D",
+            "explanation": "Martin explains: 'Bare brick, polished concrete, and glass partitions photograph beautifully, Rachel, yet acoustically they create an echo chamber where voices bounce endlessly instead of fading.'"
+          },
+          {
+            "id": "b2_st2_l_q02",
+            "type": "mcq",
+            "section_label": "Part 2 — Listening",
+            "audio_track_id": "b2_subtest2_audio",
+            "prompt": "According to Martin, what kind of sound actually disrupts workplace concentration most severely?",
+            "options": [
+              "A. Distant traffic rumble from adjacent roads.",
+              "B. Intelligible nearby speech, such as overhearing half of a colleague's video call.",
+              "C. Office printers located behind acoustic wall panels.",
+              "D. Steady low-level ventilation hums."
+            ],
+            "points": 1,
+            "answer": "B",
+            "explanation": "Martin states: 'Steady background hums rarely break focus. What truly hijacks concentration is intelligible nearby speech: overhearing half a colleague's video call forces your brain to decode unwanted words involuntarily.'"
+          },
+          {
+            "id": "b2_st2_l_q03",
+            "type": "mcq",
+            "section_label": "Part 2 — Listening",
+            "audio_track_id": "b2_subtest2_audio",
+            "prompt": "Why is Martin cautious about handing every employee noise-cancelling headphones all day?",
+            "options": [
+              "A. Quality headsets cost far more than installing four ventilated call booths.",
+              "B. Junior apprentices felt reluctant to interrupt older mentors wearing bulky headsets, stalling informal learning.",
+              "C. Headphones fail to reduce the sound of nearby phone calls.",
+              "D. Managers forbid apprentices from wearing headphones during induction."
+            ],
+            "points": 1,
+            "answer": "B",
+            "explanation": "Martin reports: 'All-day headsets create an unintended social wall. Junior apprentices told us they felt reluctant to tap older mentors on the shoulder whenever everyone wore bulky headphones—stalling informal learning.'"
+          },
+          {
+            "id": "b2_st2_l_q04",
+            "type": "true_false",
+            "section_label": "Part 2 — Listening",
+            "audio_track_id": "b2_subtest2_audio",
+            "prompt": "True or False: Rather than returning completely to closed individual cubicles, Martin recommends activity-based zoning combining marked quiet areas, project tables, and enclosed call booths.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "True",
+            "explanation": "Asked whether employers should return to closed cubicles, Martin replies 'Not necessarily. Activity-based zoning works far better: marked quiet zones for deep analysis, lively project tables for teamwork, and enclosed booths for calls.'"
+          },
+          {
+            "id": "b2_st2_l_q05",
+            "type": "mcq",
+            "section_label": "Part 2 — Listening",
+            "audio_track_id": "b2_subtest2_audio",
+            "prompt": "Which combination of low-cost upgrades does Martin suggest for smaller firms on tight budgets?",
+            "options": [
+              "A. Replacing brick walls with glass partitions and buying noise-cancelling headphones.",
+              "B. Turning off ventilation systems during afternoon invoice checks.",
+              "C. Imposing strict top-down silence bans and moving teams into closed basement rooms.",
+              "D. Thick wool rugs, acoustic wall panels behind printers, and shifting coffee stations away from desks."
+            ],
+            "points": 1,
+            "answer": "D",
+            "explanation": "Martin says: 'Thick wool rugs, wall panels behind noisy printers, and moving coffee stations away from desks deliver half the benefit at a fraction of the cost.'"
+          },
+          {
+            "id": "b2_st2_l_q06",
+            "type": "fill_blank",
+            "section_label": "Part 2 — Listening",
+            "audio_track_id": "b2_subtest2_audio",
+            "prompt": "Within eight weeks of Martin's acoustic refit for four hundred administrative staff, afternoon exhaustion dropped by ______ per cent.",
+            "points": 1,
+            "answer": "35",
+            "accepted_answers": [
+              "thirty-five",
+              "thirty five"
+            ],
+            "explanation": "Martin reports: 'Within eight weeks, afternoon exhaustion fell by thirty-five per cent and invoice errors dropped sharply.'"
+          }
+        ]
+      },
+      "use_of_english_questions": [
+        {
+          "id": "b2_st2_uoe_q01",
+          "type": "fill_blank",
+          "section_label": "Part 3 — Use of English",
+          "prompt": "Word formation: Complete the sentence with the correct noun form of the word in brackets — Long-term consumer trust depends on clear security-patch guarantees and full ______ (TRANSPARENT) over how smart devices process household data.",
+          "points": 1,
+          "answer": "transparency",
+          "explanation": "After the adjective 'full', the abstract noun 'transparency' (from 'transparent') is required."
+        },
+        {
+          "id": "b2_st2_uoe_q02",
+          "type": "mcq",
+          "section_label": "Part 3 — Use of English",
+          "prompt": "Choose the cohesive linker that accurately completes the formal workplace report — '______ the company had invested heavily in sit-stand desks, most employees continued sitting rigidly until peer ergonomics coaching began.'",
+          "options": [
+            "A. Although",
+            "B. Despite",
+            "C. Because",
+            "D. Therefore"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "'Although' correctly introduces a full clause ('the company had invested...') expressing contrast; 'Despite' would require a noun phrase or -ing form."
+        },
+        {
+          "id": "b2_st2_uoe_q03",
+          "type": "fill_blank",
+          "section_label": "Part 3 — Use of English",
+          "prompt": "Word formation: Complete the sentence with the correct adjective form of the word in brackets — Preserving the cast-iron roof trusses proved far more ______ (SUSTAIN) than demolishing the historic foundry for concrete apartments.",
+          "points": 1,
+          "answer": "sustainable",
+          "explanation": "Following 'far more', the adjective 'sustainable' (from 'sustain') is required."
+        },
+        {
+          "id": "b2_st2_uoe_q04",
+          "type": "mcq",
+          "section_label": "Part 3 — Use of English",
+          "prompt": "Choose the most precise B2 formal verb to complete the sentence — 'Pairing mentoring partners outside direct reporting lines helps ______ the fear of losing face when admitting a technical knowledge gap.'",
+          "options": [
+            "A. enlarge",
+            "B. intensify",
+            "C. eliminate",
+            "D. insist"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "'Eliminate the fear of...' is a natural formal B2 verb-noun collocation meaning to remove completely."
+        },
+        {
+          "id": "b2_st2_uoe_q05",
+          "type": "fill_blank",
+          "section_label": "Part 3 — Use of English",
+          "prompt": "Formal passive transformation: Complete the second sentence with TWO words so it keeps the exact formal meaning — Active: 'The community land trust guarantees inflation-capped leases for all forty-two workshops.' — Passive: 'Inflation-capped leases ______ ______ by the community land trust for all forty-two workshops.'",
+          "points": 1,
+          "answer": "are guaranteed",
+          "explanation": "Present Simple passive of 'guarantees' with plural subject 'leases' is 'are guaranteed'."
+        }
+      ]
+    }
+  ]
+}

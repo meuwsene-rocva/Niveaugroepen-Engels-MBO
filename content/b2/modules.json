@@ -1,0 +1,562 @@
+{
+  "modules": [
+    {
+      "id": "b2_pechakucha",
+      "name": "Pecha Kucha Presentation (20×20s)",
+      "category": "speaking",
+      "period": 1,
+      "weeks": 4,
+      "ai_policy": "Timed live Pecha Kucha presentation (20 slides × 20 seconds, visuals only) followed by unprepared Q&A.",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "title": "Understanding the Pecha Kucha 20×20 Format & Visual Storytelling",
+          "objectives": [
+            "Explain the strict timing rules, visual principles, and communicative purpose of a 20×20 Pecha Kucha presentation.",
+            "Select a focused, B2-worthy vocational or societal topic with a clear central thesis across twenty slides.",
+            "Design uncluttered, high-impact visual slides that complement spoken explanations rather than displaying paragraphs of text."
+          ],
+          "theory_md": "A **Pecha Kucha** (pronounced *pe-chak-cha*, originally from the Japanese phrase for lively conversation) is a concise, high-discipline presentation format created by architects in Tokyo to eliminate long, text-heavy slide decks. Every presenter works under the exact same constraint: **20 slides, each shown for exactly 20 seconds**, advancing automatically for a total speaking time of **6 minutes 40 seconds**.\n\n#### 1. Choosing a Focused B2 Topic\n\nBroad encyclopaedia topics (*\"The History of Energy\"* or *\"All About Social Media\"*) fail in a Pecha Kucha because six minutes is too short for shallow summaries. At CEFR B2, choose a **specific, arguable focus** linked to your vocational sector, technology, sustainability, workplace culture, or society — something that lets you weigh evidence, real examples, and a clear takeaway.\n\n#### 2. The Four-Act 20-Slide Storyboard\n\n| Storyboard Section | Slides | Duration | Narrative Purpose |\n|---|---|---|---|\n| **Act 1 — Hook & Thesis** | Slides 1–2 | 40 sec | Capture attention with a striking image or question; state your central message clearly. |\n| **Act 2 — Context & Problem** | Slides 3–7 | 1 min 40 sec | Explain why the topic matters now using concrete workplace or real-world context. |\n| **Act 3 — Evidence & Nuance** | Slides 8–16 | 3 min 00 sec | Present 2–3 focused case studies, practical solutions, and one realistic limitation or counter-perspective. |\n| **Act 4 — Synthesis & Takeaway** | Slides 17–20 | 1 min 20 sec | Connect the evidence back to your thesis and end with a memorable closing insight. |\n\n#### 3. Visual Storytelling Golden Rules\n\n- **One clear visual per slide:** Choose high-resolution, copyright-free photographs, clean diagrams, or simple single-stat graphics that fill the frame cleanly.\n- **Visuals only — maximum 3–5 anchor words:** Slides are **not** cue cards. Never paste bullet-point paragraphs onto your slides; if the audience is reading text, they stop listening to you.\n- **Visual-verbal complementarity:** Let the slide *show* a concrete scene, contrast, or key figure while your spoken narration *explains* the significance behind it.\n- **Auto-advance locked in:** Configure every slide to advance automatically after **20 seconds** with zero manual clicking or pausing during live delivery.",
+          "model_example_md": "Storyboard Excerpt — \"Modular Repairable Electronics: Why Design Choices Matter for Skilled Technicians\"\n\n- **Slide 1 (Hook):** Full-bleed photograph of a towering mountain of discarded smartphones beside a single neat precision screwdriver. *On-screen text:* **\"Built to Throw Away?\"** — *Core message:* Open with the annual scale of European e-waste and ask why most devices die before their components actually wear out.\n- **Slide 2 (Thesis):** Clean split graphic comparing a sealed glass slab with an exploded modular chassis diagram. *On-screen text:* **\"Design Decides Lifespan\"** — *Core message:* Introduce the central thesis that modular, repairable engineering benefits technicians, budgets, and the environment alike.\n- **Slide 3 (Context):** Close-up photograph of a technician prying open a glued tablet casing with a heat gun. *On-screen text:* **\"The Glue Barrier\"** — *Core message:* Show how adhesives and proprietary screws turn routine ten-minute repairs into risky, uneconomical jobs.\n- **Slide 4 (Impact):** Minimalist dark slide with a single large white figure. *On-screen text:* **\"53 Million Tonnes\"** — *Core message:* Contextualise global electronic waste volumes and explain why vocational training programmes are reintroducing component-level repair skills.\n- **Slide 19 (Call to Action):** Photograph of apprentices testing refurbished laptops in a bright community workshop. *On-screen text:* **\"Repair Is Skilled Work\"** — *Core message:* Summarise how EU right-to-repair standards are creating high-value technical careers.\n- **Slide 20 (Memorable Closing):** Clean image of one modular device open cleanly on a wooden bench. *On-screen text:* **\"Keep It Working\"** — *Core message:* End with one crisp closing statement inviting the audience to value longevity over novelty.",
+          "exercises": [
+            {
+              "id": "b2_pk_l1_q1",
+              "type": "mcq",
+              "prompt": "What is the exact total presentation time of a standard 20×20 Pecha Kucha (excluding Q&A)?",
+              "options": [
+                "A. 5 minutes 20 seconds",
+                "B. 6 minutes 00 seconds",
+                "C. 6 minutes 40 seconds",
+                "D. 8 minutes 20 seconds"
+              ],
+              "points": 1,
+              "answer": "C",
+              "explanation": "20 slides multiplied by 20 seconds equals 400 seconds, which is exactly 6 minutes and 40 seconds."
+            },
+            {
+              "id": "b2_pk_l1_q2",
+              "type": "mcq",
+              "prompt": "Which design choice best follows Pecha Kucha visual principles for a slide highlighting rising urban cargo-bike deliveries?",
+              "options": [
+                "A. One full-frame photograph of an electric cargo bike in a city street with the 3-word label \"Zero-Emission Last Mile\".",
+                "B. Six bullet points summarising the presenter's full 45-word script in 14-point font beside a small clipart icon.",
+                "C. Four separate screenshots of spreadsheet tables showing five years of municipal transport statistics.",
+                "D. A plain white slide displaying two complete sentences defining sustainable logistics."
+              ],
+              "points": 1,
+              "answer": "A",
+              "explanation": "Pecha Kucha slides rely on a single strong visual with minimal anchor text (maximum 3–5 words) so the audience focuses on the speaker."
+            },
+            {
+              "id": "b2_pk_l1_q3",
+              "type": "true_false",
+              "prompt": "During a live Pecha Kucha assessment, presenters may manually pause the 20-second slide timer whenever a complex diagram needs extra explanation.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "False",
+              "explanation": "Every slide must advance automatically every 20 seconds without manual pauses; pacing your explanation to the fixed timer is a core Pecha Kucha skill."
+            },
+            {
+              "id": "b2_pk_l1_q4",
+              "type": "fill_blank",
+              "prompt": "Complete the core Pecha Kucha rule: \"A Pecha Kucha deck contains twenty visual slides that advance automatically every ________ seconds.\"",
+              "points": 1,
+              "answer": "20",
+              "accepted_answers": [
+                "twenty"
+              ],
+              "explanation": "The defining 20×20 constraint means twenty slides displayed for exactly twenty seconds each."
+            },
+            {
+              "id": "b2_pk_l1_q5",
+              "type": "mcq",
+              "prompt": "Which topic is most effectively focused for a B2-level Pecha Kucha presentation?",
+              "options": [
+                "A. The Complete History of European Architecture from 1200 to Today",
+                "B. My Weekend Hobbies and Favourite Music Artists",
+                "C. Everything You Need to Know About Modern Computers",
+                "D. How Vertical Hydroponic Farms Can Reduce Urban Supermarket Transport Miles"
+              ],
+              "points": 1,
+              "answer": "D",
+              "explanation": "Option D provides a specific, contemporary, arguable focus suitable for B2 analysis, evidence, and counter-arguments within 6 minutes 40 seconds."
+            },
+            {
+              "id": "b2_pk_l1_q6",
+              "type": "short_answer",
+              "prompt": "A classmate designed Slide 9 with five dense bullet points explaining how acoustic wall panels reduce noise stress in open-plan offices. Propose a stronger Pecha Kucha redesign specifying (1) one concrete visual image and (2) an on-screen anchor label of maximum 4 words, plus one sentence explaining why it works better.",
+              "points": 2,
+              "answer": "Visual: A clean split photograph showing a loud, echo-filled glass office on the left and a calm workspace lined with wooden acoustic baffles on the right. On-screen text: \"Quieter Spaces, Sharper Focus\". This works better because the contrast communicates the benefit instantly without forcing listeners to read paragraphs while the speaker explains the decibel data.",
+              "explanation": "Effective Pecha Kucha slides replace text blocks with a single meaningful visual and 3–4 anchor words that complement rather than duplicate spoken narration."
+            }
+          ]
+        },
+        {
+          "lesson_number": 2,
+          "title": "Scripting to the Clock: Structuring 40–50 Words per Slide & Signposting",
+          "objectives": [
+            "Write natural spoken-register scripts calibrated to 40–50 words per 20-second slide with built-in breathing space.",
+            "Use B2 signposting and bridging phrases so automatic slide changes feel smooth, logical, and deliberate.",
+            "Edit dense written prose into concise spoken sentences suitable for fluent, memory-supported delivery."
+          ],
+          "theory_md": "In a Pecha Kucha assessment, **20% of your mark** comes from your **preparation script and slide plan**. However, a great Pecha Kucha script does *not* read like a formal essay — it is engineered specifically for the ear and the stopwatch.\n\n#### 1. Calibrating Word Count to 20 Seconds\n\nClear, intelligible B2 presenters speak at roughly **130–145 words per minute**. Over 20 seconds, that leaves room for **40 to 50 words per slide** — leaving **1.5 to 2 seconds of natural breathing room** before the next slide appears.\n\n- **Fewer than 35 words:** Creates awkward long silences where you feel pressured to improvise filler.\n- **40–50 words (target zone):** Allows expressive stress, natural pauses, and effortless synchronisation with auto-advance.\n- **Over 60 words:** Forces frantic, breathless speech and causes you to talk over the next visual.\n\n#### 2. Writing for the Ear, Not the Page\n\n| Dense Written Style (Avoid) | Natural Spoken B2 Style (Aim For) |\n|---|---|\n| *\"Furthermore, the implementation of modular battery assemblies facilitates substantial reductions in annual institutional expenditure.\"* | *\"Swapping a battery in four minutes does more than save frustration — it cuts annual replacement budgets across entire schools.\"* |\n| Long 38-word sentences packed with triple clauses | Crisp 12–18 word sentences using active verbs and rhythmic pauses |\n| Stacking three unrelated facts onto one slide | **One core idea per slide**, anchored to the visual on screen |\n\n#### 3. B2 Signposting Toolkit for Seamless Slide Transitions\n\n| Communicative Move | Natural B2 Spoken Signposts |\n|---|---|\n| **Drawing attention to the visual** | *Take a closer look at this figure...* · *Notice what happens on the left side here...* |\n| **Shifting to a new angle** | *Turning now to our second challenge...* · *That brings us directly to the financial side...* |\n| **Introducing contrast or nuance** | *While those gains sound compelling, there is a clear trade-off...* · *On the other hand, critics rightly point out...* |\n| **Highlighting a key takeaway** | *What this really tells us is simple...* · *To pull these three threads together...* |\n\n#### 4. Formatting Your Preparation Script (20% Weight)\n\nSubmit a clean, numbered script (**Slides 1–20**) displaying for each slide: (1) the **visual description and on-screen anchor words**, (2) your **40–50 word spoken script** with key trigger terms bolded, and (3) the **word count** verified before rehearsal.",
+          "model_example_md": "Timed Script Excerpt — Slides 5–7 (\"Modular Repairable Electronics\")\n\n**Slide 5** *(48 words)* — `[Visual: Full-bleed photograph of an open laptop on an anti-static workbench | Text: \"4 Minutes to Open\"]`\n**Take a closer look** at this workbench. On most consumer laptops sold five years ago, replacing a worn battery meant heating stubborn glue and risking a cracked screen. Today, modular engineering lets a trained technician swap that exact component in under four minutes using one standard screwdriver.\n\n**Slide 6** *(46 words)* — `[Visual: Clean two-bar chart comparing 3.2-year vs. 7.5-year lifespan | Text: \"Double the Lifespan\"]`\n**Why do those four minutes matter so deeply?** Because ease of repair directly doubles a device's working lifespan. Across European vocational workshops, fleets of repairable laptops and diagnostic tablets stay reliable for seven years instead of three — slashing both electronic waste and annual replacement budgets.\n\n**Slide 7** *(47 words)* — `[Visual: Close-up of colour-coded internal component labels | Text: \"The Hidden Trade-Off\"]`\n**While those savings sound compelling**, modular design does introduce an important trade-off. Extra screws, reinforced connectors, and spare-part warehousing raise initial manufacturing costs by roughly twelve per cent. **That raises a crucial question** for every buyer: are organisations willing to pay slightly more upfront for long-term resilience?",
+          "exercises": [
+            {
+              "id": "b2_pk_l2_q1",
+              "type": "mcq",
+              "prompt": "What is the recommended spoken word count per 20-second Pecha Kucha slide to achieve clear B2 pacing with brief breathing space?",
+              "options": [
+                "A. 15–25 words per slide",
+                "B. 40–50 words per slide",
+                "C. 75–90 words per slide",
+                "D. 100–120 words per slide"
+              ],
+              "points": 1,
+              "answer": "B",
+              "explanation": "At a clear speaking pace of 130–145 words per minute, 40–50 words fit comfortably inside 18 seconds, leaving 2 seconds of natural breathing room before the slide advances."
+            },
+            {
+              "id": "b2_pk_l2_q2",
+              "type": "mcq",
+              "prompt": "Which spoken signpost most smoothly bridges a slide presenting advantages to the next slide introducing a drawback?",
+              "options": [
+                "A. Okay, so next slide is about bad things.",
+                "B. Consequently, this concludes my presentation.",
+                "C. Moreover, there are even more identical benefits.",
+                "D. While those gains look promising, they come with an unexpected drawback."
+              ],
+              "points": 1,
+              "answer": "D",
+              "explanation": "Option D uses a natural B2 concessive bridge ('While those gains look promising...') to signal contrast cleanly right as the new slide appears."
+            },
+            {
+              "id": "b2_pk_l2_q3",
+              "type": "fill_blank",
+              "prompt": "Complete this spoken transition with the best B2 signposting word (Turning, Despite, Therefore, Unless): \"________ to our second challenge, replacement parts are often sealed behind proprietary glue.\"",
+              "points": 1,
+              "answer": "Turning",
+              "explanation": "'Turning to...' is a standard, natural B2 spoken signpost for shifting smoothly to the next topic or slide."
+            },
+            {
+              "id": "b2_pk_l2_q4",
+              "type": "true_false",
+              "prompt": "Writing short, active spoken-style sentences with one core idea per slide makes it easier to stay synchronised with automatic slide transitions.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "True",
+              "explanation": "Concise, spoken-register sentences built around one central idea are far easier to pace, remember, and adapt under a 20-second timer than dense multi-clause prose."
+            },
+            {
+              "id": "b2_pk_l2_q5",
+              "type": "mcq",
+              "prompt": "During rehearsal, you notice that your draft script for Slide 11 contains 82 words and consistently runs 10 seconds over the timer. What is the best fix?",
+              "options": [
+                "A. Trim secondary details down to 45 words and move any essential second point onto Slide 12.",
+                "B. Speak twice as fast on Slide 11 so all 82 words squeeze into 20 seconds.",
+                "C. Turn off the automatic timer on Slide 11 so you have 35 seconds instead.",
+                "D. Paste the extra 35 words onto Slide 11 as a paragraph for the audience to read."
+              ],
+              "points": 1,
+              "answer": "A",
+              "explanation": "Tightening each slide to one focused 40–50 word idea preserves intelligibility, calm pacing, and strict adherence to the 20×20 format."
+            },
+            {
+              "id": "b2_pk_l2_q6",
+              "type": "short_answer",
+              "prompt": "Edit this dense 74-word written paragraph into a punchy 40–48 word spoken script for one 20-second slide, including one clear signpost phrase: \"Furthermore, the rapid proliferation of automated warehouse picking robots in medium-sized European distribution facilities has resulted in a notable reduction in repetitive lifting injuries suffered by logistics trainees, although it must also be acknowledged that the introduction of such machinery necessitates comprehensive safety re-training protocols and updated floor-marking standards before full-scale operational deployment can realistically be achieved.\"",
+              "points": 2,
+              "answer": "Take a closer look at automated picking robots in European warehouses. By taking over heavy repetitive lifting, they dramatically cut back injuries among logistics trainees. Yet safer floors never happen automatically — before deploying robots, companies must invest in thorough safety training and clear traffic lanes.",
+              "explanation": "The revised 45-word script opens with a natural visual signpost, replaces heavy nominalisations with crisp active verbs, keeps one cohesive point, and fits comfortably inside 20 seconds."
+            }
+          ]
+        },
+        {
+          "lesson_number": 3,
+          "title": "Live Delivery, Voice Projection, Pace Control & Handling Unprepared Q&A",
+          "objectives": [
+            "Deliver a live 20×20 presentation with steady pace, clear articulation, confident eye contact, and expressive intonation without reading verbatim.",
+            "Apply calm live recovery strategies when finishing a slide early, running slightly behind, or forgetting an exact scripted phrase.",
+            "Respond fluently, diplomatically, and persuasively to spontaneous B2 challenge and follow-up questions during live Q&A."
+          ],
+          "theory_md": "Your live performance and spontaneous Q&A represent **80% of your Pecha Kucha score**. Even a strong script loses impact if it is mumbled from a sheet of paper or derailed by one unexpected slide change.\n\n#### 1. Three-Stage Rehearsal Method (Moving Off the Script)\n\n1. **Timed Read-Aloud (2 runs):** Read your full script aloud against the auto-advancing 20-second timer to verify that every slide finishes around second 17 or 18.\n2. **Keyword Anchor Run (2 runs):** Hide your full sentences and practise using *only* the visual slide plus 2–3 mental anchor words per slide. Speak naturally rather than reciting robotically.\n3. **Full Dress Rehearsal (1–2 runs):** Stand up, project to the back of the room, maintain eye contact, and run all 6 minutes 40 seconds non-stop without notes.\n\n#### 2. Live Timing Recovery Toolkit\n\n| Live Situation | Calm B2 Recovery Technique |\n|---|---|\n| **Finish 3–4 seconds early** | Hold steady eye contact, pause calmly so the audience absorbs the visual, and begin cleanly on the slide change. Never apologise or fill silence with *\"uhm\"*. |\n| **Fall 2–3 seconds behind** | Drop the minor closing detail of the current slide and jump straight into the new slide's opening signpost — the audience never knows a phrase was skipped. |\n| **Forget an exact word** | Paraphrase smoothly in natural English (e.g., *\"the device that measures air pressure\"*) instead of freezing or switching to Dutch. |\n| **Pronunciation check** | Mark stressed syllables on difficult B2 terms beforehand (*in-fra-STRUC-ture*, *sus-tain-a-BIL-i-ty*, *pro-PRI-e-ta-ry*, *tech-NI-cian*). |\n\n#### 3. Mastering the Unprepared B2 Q&A (3–5 Minutes)\n\nAfter Slide 20, your teacher and classmates will ask **unprepared probing questions** to test authentic B2 spontaneity and depth.\n\n| Q&A Move | Diplomatic B2 Phrases |\n|---|---|\n| **Buying 2 seconds to think** | *That is a really sharp question — let me address the practical side first.* |\n| **Clarifying an ambiguous point** | *Just to make sure I answer accurately, could you briefly clarify whether you mean upfront costs or maintenance?* |\n| **Conceding & countering** | *That is a fair concern regarding initial pricing; however, when we look at a seven-year lifecycle...* |\n| **Handling an unknown figure** | *I do not have the exact national statistic to hand, though based on the European case study I examined, it appears likely that...* |",
+          "model_example_md": "Model Live Q&A Exchange — \"Modular Repairable Electronics\"\n\n- **Assessor (Cost Challenge):** *\"You mentioned modular laptops cost around twelve per cent more to manufacture. Why would a cash-strapped vocational college choose them over cheaper sealed models?\"*\n  - **Strong B2 Response:** *\"That is a very fair objection, especially when public education budgets are tight. Upfront, the cheaper sealed laptop definitely looks more attractive on paper. However, if a college has to replace a sealed fleet every three years because batteries cannot be swapped safely, the total cost over six years actually ends up higher. So my argument is that procurement teams should compare lifecycle cost rather than just the day-one price tag.\"*\n\n- **Classmate (Clarification & Scope):** *\"Does repairable design also work for waterproof devices, or do extra screws ruin water resistance?\"*\n  - **Strong B2 Response:** *\"Good question — water resistance used to be the main engineering obstacle. Earlier modular phones really did struggle with dust and moisture. Lately, though, several manufacturers have started using replaceable rubber gaskets instead of permanent liquid glue, which preserves basic splash protection while still allowing a technician to open the casing cleanly.\"*\n\n- **Assessor (Future Outlook):** *\"If you could change one policy tomorrow to speed up adoption, what would it be?\"*\n  - **Strong B2 Response:** *\"If I could choose just one measure, I would require every electronics manufacturer selling in Europe to publish repairability scores and guarantee affordable spare parts for at least five years. Clear labelling makes the durable option much easier for ordinary buyers to recognise.\"*",
+          "exercises": [
+            {
+              "id": "b2_pk_l3_q1",
+              "type": "mcq",
+              "prompt": "During your live Pecha Kucha, you finish explaining Slide 14 with four seconds remaining before Slide 15 appears. What is the most effective B2 delivery choice?",
+              "options": [
+                "A. Say \"Sorry, I went too fast\" and look down at the floor until Slide 15 loads.",
+                "B. Click manually to force Slide 15 onto the screen early.",
+                "C. Hold calm eye contact, pause deliberately so the audience absorbs the visual, and begin cleanly as Slide 15 appears.",
+                "D. Start explaining Slide 15 immediately while Slide 14 is still on screen."
+              ],
+              "points": 1,
+              "answer": "C",
+              "explanation": "A composed 3–4 second pause signals confidence, gives listeners time to process the visual, and keeps your voice synchronised with the automatic slide change."
+            },
+            {
+              "id": "b2_pk_l3_q2",
+              "type": "mcq",
+              "prompt": "Which response best uses diplomatic B2 concession and counter-argument during an unprepared Q&A?",
+              "options": [
+                "A. You completely misunderstood my presentation — obviously my solution is cheaper.",
+                "B. That is a fair concern regarding upfront installation costs; however, lower maintenance bills offset that gap within three years.",
+                "C. I don't really know, let's move on to an easier question please.",
+                "D. Yeah, well, maybe, it depends, stuff is always expensive anyway."
+              ],
+              "points": 1,
+              "answer": "B",
+              "explanation": "Option B respectfully validates the questioner's concern ('That is a fair concern...') before pivoting cleanly ('however...') to an evidence-based counter-argument."
+            },
+            {
+              "id": "b2_pk_l3_q3",
+              "type": "true_false",
+              "prompt": "Holding your printed preparation script and reading it word for word guarantees the highest Live Execution score because it prevents hesitation.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "False",
+              "explanation": "Reading verbatim destroys eye contact, vocal naturalness, and audience engagement, resulting in a low or failing score on Live Execution."
+            },
+            {
+              "id": "b2_pk_l3_q4",
+              "type": "fill_blank",
+              "prompt": "Complete this polite Q&A strategy phrase with one verb: \"Just to make sure I address your point accurately, could you briefly ________ what you mean by lifecycle cost?\"",
+              "points": 1,
+              "answer": "clarify",
+              "accepted_answers": [
+                "explain",
+                "rephrase"
+              ],
+              "explanation": "'Could you briefly clarify...' is a natural, courteous B2 expression for confirming the exact meaning of a complex question before answering."
+            },
+            {
+              "id": "b2_pk_l3_q5",
+              "type": "mcq",
+              "prompt": "How are the two assessed parts of the B2 Pecha Kucha portfolio module weighted?",
+              "options": [
+                "A. 20% preparation script and visual plan; 80% live 20×20 execution and Q&A.",
+                "B. 50% preparation script and visual plan; 50% live 20×20 execution and Q&A.",
+                "C. 80% preparation script and visual plan; 20% live 20×20 execution and Q&A.",
+                "D. 100% written slide deck with no live speaking requirement."
+              ],
+              "points": 1,
+              "answer": "A",
+              "explanation": "The Pecha Kucha module is weighted 20% for the written preparation script & slide plan and 80% for live timed execution, language range, and spontaneous Q&A."
+            },
+            {
+              "id": "b2_pk_l3_q6",
+              "type": "short_answer",
+              "prompt": "Write a concise, diplomatic B2 Q&A reply (3–4 sentences) responding to an assessor who asks: \"Isn't your proposal too expensive for small vocational businesses to adopt?\" Include one concession phrase and one reasoned counter-point.",
+              "points": 2,
+              "answer": "That is a very valid point, because smaller businesses rarely have spare capital for large upfront investments. However, many regional programmes allow companies to phase in upgrades gradually rather than replacing everything at once. Over three to five years, lower energy or repair expenses typically recover the initial outlay, making the transition financially realistic.",
+              "explanation": "A strong B2 Q&A response acknowledges the valid financial concern diplomatically, introduces a realistic counter-argument with a formal transition ('However'), and remains concise and focused."
+            }
+          ]
+        }
+      ],
+      "assessment": {
+        "type": "script_and_live_rubric",
+        "title": "Pecha Kucha 20×20 Presentation & Q&A Assessment",
+        "duration_minutes": 15,
+        "time_limit_desc": "6 minutes 40 seconds (20 slides × 20 seconds auto-advance) + 3–5 minutes Q&A",
+        "weights": {
+          "preparation_script_pct": 20,
+          "live_execution_pct": 80
+        },
+        "student_instructions_md": "#### Assessment Overview\n\nTo complete the **Pecha Kucha Presentation** portfolio module, you will research, script, design, and deliver an original **20×20 Pecha Kucha presentation in English** on an approved B2-level vocational, technological, cultural, or societal topic, followed immediately by an unprepared live Q&A.\n\n#### Two Weighted Components\n\n1. **Preparation Script & Visual Slide Plan (20% — 20 points):** Submit your numbered 20-slide preparation script and slide deck before your presentation slot. Each slide must specify your high-impact visual, maximum **3–5 on-screen anchor words**, and a spoken script calibrated to **40–50 words per slide**.\n2. **Live Timed Execution & Spontaneous Q&A (80% — 80 points):**\n   - **Timed Presentation (6 minutes 40 seconds):** Your 20 slides must be set to **advance automatically every 20 seconds** with zero manual clicking or pausing. Deliver your presentation without reading verbatim from a script (no full notes or phone screens in hand).\n   - **Unprepared Q&A (3–5 minutes):** Immediately after Slide 20, answer 3–4 spontaneous follow-up and challenge questions from your teacher and peers in clear, diplomatic B2 English.\n\n#### AI-Proof Conditions & Pass Rule\n\n- While you may use digital tools responsibly to check vocabulary or plan research during preparation, your live timed delivery and unprepared Q&A verify authentic individual B2 mastery.\n- Assessed out of **100 points** using the official **Pecha Kucha Presentation** rubric in your Assessment Booklet (Script 20p + Live Timing & Fluency 20p + Content & Engagement 20p + B2 Language & Pronunciation 20p + Spontaneous Q&A 20p). You need at least **70 / 100 points (70%)** to pass (maximum **4 attempts**).",
+        "teacher_instructions_md": "#### Administration Protocol — Pecha Kucha Presentation (15 min per student · AI-Proof)\n\n1. **Pre-Session Verification (20% Script Component):**\n   - Collect the student's numbered 20-slide preparation script and presentation file at least 24 hours before the live slot.\n   - Verify that the deck contains **exactly 20 visual slides**, configured with **automatic 20-second slide transitions** (total runtime 6 minutes 40 seconds), and contains minimal on-screen text (no dense bullet paragraphs). Score Criterion 1 (*Script Structure, Slide Alignment & Visual Plan — 20p*) before or directly after the presentation.\n2. **Live Timed Delivery Protocol (6 min 40 sec):**\n   - Launch the auto-advancing slide deck from Slide 1 without allowing manual clicks, pauses, or rewinds.\n   - Ensure the candidate presents standing and facing the audience without holding a full printed script or mobile phone. Note timing synchronisation, vocal projection, B2 lexical/grammatical accuracy, pronunciation of key terms, and recovery from any minor pacing slips.\n3. **Unprepared Live Q&A Protocol (3–5 minutes · 3–4 questions):**\n   - Immediately following Slide 20, ask **3 to 4 genuine, unprepared B2 probing questions** (invite 1 peer question where suitable) to verify authentic ownership and spontaneous interaction. Adapt these sample stems to the student's specific topic:\n     - *Counter-argument probe:* \"What is the strongest practical objection a critic might raise against your main point, and how would you answer it?\"\n     - *Evidence & trade-off probe:* \"You highlighted [example/figure from Slide X] — what unintended drawbacks or hidden costs could that approach create?\"\n     - *Vocational application probe:* \"How would this development change day-to-day responsibilities in your own field over the next five years?\"\n     - *Prioritisation probe:* \"If a company or local council only had budget for one step from your presentation, which single measure should they prioritise and why?\"\n4. **Scoring & Calibration (100-point Pecha Kucha Rubric · Pass ≥ 70/100):**\n   - **Section 1 — Script (20p max; Band 2 pass benchmark = 14p):** Criterion 1 (20p).\n   - **Section 2 — Live Execution (80p max; Band 2 pass benchmark = 56p):** Criteria 2, 3, 4, and 5 (20p each).\n   - A candidate who reads verbatim from notes throughout cannot score above 0–8p on Timing & Delivery Fluency and should be coached towards a resit.\n   - **Resit Policy (Attempts 2–4):** Candidates who score below 70/100 receive specific criterion-level feedback and may revise their slide deck/script and re-present with fresh Q&A questions (or select a new approved topic) within their 4-attempt allowance.",
+        "rubric_id": "rubric_b2_pechakucha"
+      }
+    },
+    {
+      "id": "b2_formal_writing",
+      "name": "Formal Writing",
+      "category": "writing",
+      "period": 2,
+      "weeks": 4,
+      "ai_policy": "Supervised in-class formal writing exam (180–230 words) without dictionaries, translators, phones, or AI.",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "title": "Formal Register Upgrading: Lexical Precision, Avoiding Contractions & Impersonal Style",
+          "objectives": [
+            "Eliminate informal markers — contractions, slang, phrasal verbs, and conversational fillers — from formal correspondence.",
+            "Upgrade everyday B1 expressions into precise B2 formal verbs, nouns, and workplace collocations.",
+            "Apply objective, impersonal phrasing and passive constructions selectively to achieve a calm, authoritative tone."
+          ],
+          "theory_md": "In European vocational and international workplaces, formal correspondence is addressed to readers you do not know personally or who hold formal authority — such as operations managers, municipal officers, suppliers, venue directors, or training boards. Controlling **formal B2 register** signals credibility before your reader even reaches your request.\n\n#### 1. Four Non-Negotiable Rules of Formal Register\n\n| Register Feature | Informal (Avoid in Formal Tasks) | Formal B2 Standard |\n|---|---|---|\n| **Contractions** | *I'm, don't, we've, can't, it's* | Always write full forms: *I am, do not, we have, cannot, it is*. |\n| **Vague quantifiers & slang** | *a lot of stuff, really bad, kids, ASAP, guys* | Precise wording: *a considerable number of items, unsatisfactory, young people, promptly, colleagues*. |\n| **Direct commands** | *Send me a refund right now!* | Courteous formal requests: *I would be grateful if you could process a refund.* |\n| **Punctuation & emotion** | Exclamation marks (`!`), all-caps, emojis | Measured full stops, restrained tone, factual evidence. |\n\n#### 2. High-Value Informal → Formal Lexical Upgrades\n\n| Informal Phrasal / Everyday Form | Formal B2 Equivalent | Workplace Example |\n|---|---|---|\n| *get in touch / contact back* | **contact / respond** | *Please contact our administration office.* |\n| *look into / check out* | **investigate / examine** | *We trust your team will investigate this discrepancy.* |\n| *sort out / fix* | **resolve / rectify** | *We hope to resolve the scheduling clash promptly.* |\n| *put off* | **postpone / defer** | *Management had to postpone the safety audit.* |\n| *ask for* | **request** | *I am writing to request an updated quotation.* |\n| *tell you about* | **inform you of / advise** | *I wish to inform you of a change in delivery times.* |\n| *make sure* | **ensure** | *Clear signage will ensure trainee safety.* |\n| *give back (money)* | **reimburse / refund** | *We kindly request that you reimburse the overcharged fee.* |\n\n#### 3. Impersonal & Objective Framing\n\nFormal writing shifts attention away from personal anger towards **verifiable facts and institutional impact**. Notice how replacing emotional *\"You\"* accusations with objective subjects or passive constructions elevates professionalism:\n\n- **Too personal / blunt:** *\"You messed up our order and ruined our workshop schedule.\"* \n- **Objective formal B2:** *\"Unfortunately, an error in the recent equipment shipment has disrupted our scheduled practical assessments.\"*",
+          "model_example_md": "Register Upgrade Demonstration — Equipment Shipment Issue (Eindhoven Training Workshop)\n\n**Informal Draft (72 words — unsuitable for formal correspondence):**\nI'm writing because you guys messed up our tool shipment last Monday and it's caused a lot of trouble. We didn't get the six digital multimeters we paid for, and nobody got back to us when we called. We really need you to look into this ASAP and sort out a replacement before Friday, otherwise our trainees can't finish their exams!\n\n**Upgraded Formal B2 Version (82 words — objective, precise, zero contractions):**\nI am writing to express concern regarding an incomplete equipment delivery received at our Eindhoven training centre on Monday 6 October. Specifically, six digital multimeters listed on Invoice 214 were omitted from the consignment, and two subsequent telephone enquiries have remained unanswered. As these instruments are required for practical trainee assessments this Friday, I would be grateful if your dispatch department could investigate this discrepancy promptly and arrange urgent delivery of the missing items before Thursday afternoon.",
+          "exercises": [
+            {
+              "id": "b2_fw_l1_q1",
+              "type": "mcq",
+              "prompt": "Choose the sentence that maintains consistent B2 formal register throughout.",
+              "options": [
+                "A. I'm writing to ask for a refund because the workshop didn't start on time!",
+                "B. We really need your team to sort out a lot of invoice errors ASAP.",
+                "C. Please get in touch with me soon so we can fix this mess.",
+                "D. I am writing to request a partial reimbursement owing to the delayed workshop schedule."
+              ],
+              "points": 1,
+              "answer": "D",
+              "explanation": "Option D avoids contractions, slang, phrasal verbs, and exclamation marks while using precise formal vocabulary ('request', 'reimbursement', 'owing to')."
+            },
+            {
+              "id": "b2_fw_l1_q2",
+              "type": "mcq",
+              "prompt": "Which formal single-word verb best replaces 'look into' in: \"We trust your department will look into the ventilation fault without delay\"?",
+              "options": [
+                "A. glance at",
+                "B. investigate",
+                "C. check out",
+                "D. browse"
+              ],
+              "points": 1,
+              "answer": "B",
+              "explanation": "'Investigate' is the exact formal B2 single-word equivalent of the phrasal verb 'look into'."
+            },
+            {
+              "id": "b2_fw_l1_q3",
+              "type": "fill_blank",
+              "prompt": "Replace the informal phrasal verb 'put off' with one formal verb: \"Due to essential electrical maintenance, the college must ________ the open evening until next Thursday.\"",
+              "points": 1,
+              "answer": "postpone",
+              "accepted_answers": [
+                "defer",
+                "reschedule"
+              ],
+              "explanation": "'Postpone' (or 'defer' / 'reschedule') is the precise formal replacement for 'put off'."
+            },
+            {
+              "id": "b2_fw_l1_q4",
+              "type": "true_false",
+              "prompt": "Contractions such as 'don't', 'we've', and 'I'd' are standard in formal letters of complaint as long as the writer remains polite.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "False",
+              "explanation": "Formal British English correspondence avoids contractions completely; always write full forms such as 'do not', 'we have', and 'I would'."
+            },
+            {
+              "id": "b2_fw_l1_q5",
+              "type": "mcq",
+              "prompt": "Which sentence best rewrites \"You guys overcharged us and need to give our money back\" in an objective, formal register?",
+              "options": [
+                "A. You overcharged our college and must send the cash back today.",
+                "B. Hey team, there's a big mistake on our bill so please refund us!",
+                "C. An apparent billing discrepancy occurred on our latest invoice, and we would appreciate a prompt reimbursement.",
+                "D. We think your finance office was careless with our money."
+              ],
+              "points": 1,
+              "answer": "C",
+              "explanation": "Option C uses objective, non-accusatory framing ('An apparent billing discrepancy occurred'), formal lexis ('reimbursement'), and courteous phrasing."
+            },
+            {
+              "id": "b2_fw_l1_q6",
+              "type": "short_answer",
+              "prompt": "Upgrade this informal sentence into polished B2 formal English (remove contractions, phrasal verbs, and vague intensifiers): \"I'm writing because we've got a lot of problems with the new lockers and we really need you to sort them out fast.\"",
+              "points": 2,
+              "answer": "I am writing to inform you of several recurring issues with the newly installed lockers, which we would be grateful if your maintenance team could resolve promptly.",
+              "explanation": "Eliminates contractions ('I am'), upgrades vague phrasing ('several recurring issues'), replaces the phrasal verb ('resolve'), and adopts a courteous, professional closing request."
+            }
+          ]
+        },
+        {
+          "lesson_number": 2,
+          "title": "Rewriting Informal Drafts & Structuring Formal Letters, Complaints and Proposals",
+          "objectives": [
+            "Apply standard British English formal email and letter layout, matching salutations and complimentary closes accurately.",
+            "Organise formal complaints, enquiries, and workplace proposals into a disciplined four-paragraph blueprint (180–230 words).",
+            "Transform scattered informal notes into coherent, well-proportioned formal correspondence with clear topic sentences."
+          ],
+          "theory_md": "Strong formal vocabulary cannot save a disorganised letter. Assessors and workplace managers expect formal correspondence to follow predictable British English layout conventions and a crisp four-paragraph architecture.\n\n#### 1. Salutation & Sign-Off Matching Rules (British English)\n\n| Recipient Status | Opening Salutation | Matching Sign-Off | Signature Block |\n|---|---|---|---|\n| **Name unknown** | *Dear Sir or Madam,* | *Yours faithfully,* | Full name + role/department |\n| **Surname known** | *Dear Ms Van Dijk,* / *Dear Dr Lindholm,* | *Yours sincerely,* | Full name + role/department |\n| **Email Subject Line** | Concise, specific, noun-based | *(e.g., Formal Complaint Regarding Catering Delivery — Ref. EV-408)* | No casual emojis or *\"Hi!\"* |\n\n> **Memory trick:** Notice that **S**ir or Madam never pairs with **S**incerely — **never double the 'S'** (*Dear Sir or Madam* → *Yours faithfully*; *Dear Ms Patel* → *Yours sincerely*).\n\n#### 2. The Four-Paragraph B2 Formal Blueprint (180–230 Words)\n\n| Paragraph | Word Budget | Communicative Function & Opening Stem |\n|---|---|---|\n| **1. Purpose & Context** | 35–45 words | State immediately why you are writing and provide dates, roles, or reference codes. (*I am writing to express concern regarding...* / *I am writing to submit a proposal concerning...*) |\n| **2. Primary Issue / Argument** | 50–65 words | Open with a clear topic sentence and present concrete factual details or impact. |\n| **3. Secondary Point / Solution** | 50–65 words | Develop a second distinct point, consequence, or constructive practical proposal. |\n| **4. Action Requested & Close** | 30–40 words | State politely what action or response you expect within a reasonable timeframe. (*I look forward to receiving your response at your earliest convenience.*) |\n\n#### 3. Rewriting Informal Drafts Step-by-Step\n\nWhen turning rough notes or an informal draft into a B2 formal text: (1) group related details into two clean body paragraphs so no paragraph tries to do everything; (2) replace conversational openers (*\"Anyway\"*, *\"Just wanted to say\"*) with purpose-led topic sentences; (3) strip emotional exaggerations (*\"worst service ever\"*) in favour of verifiable facts (*\"forty-five minutes behind schedule\"*); and (4) verify that your total length from salutation to signature fits comfortably inside **180–230 words**.",
+          "model_example_md": "Subject: Formal Complaint Regarding Catering Delivery and Equipment Shortages (Ref. EV-408)\n\nDear Ms Van Dijk,\n\nI am writing in my capacity as trainee events coordinator for Northern Vocational College to express serious concern regarding the catering and equipment service supplied for our regional hospitality conference on Tuesday 14 October.\n\nAlthough your morning front-of-house staff handled initial guest registration professionally, two operational failures disrupted the afternoon programme. First, the hot lunch buffet arrived forty-five minutes behind schedule, forcing us to curtail two keynote workshops. Furthermore, three of the six portable induction warmers specified in our written agreement were omitted from the delivery, leaving several main dishes lukewarm.\n\nAs our college regularly hosts regional employers and external assessors, reliable catering logistics are essential to maintaining institutional credibility. Consequently, I would be grateful if you could investigate how these omissions occurred and outline the quality-control measures your team will implement for future bookings. In addition, given that the delivered service fell substantially short of our confirmed quotation, we kindly request a twenty-five per cent adjustment to Invoice 408.\n\nThank you for your attention to this matter. I look forward to receiving your written response within ten working days.\n\nYours sincerely,\nNadia El-Mansouri\nTrainee Events Coordinator, Northern Vocational College",
+          "exercises": [
+            {
+              "id": "b2_fw_l2_q1",
+              "type": "mcq",
+              "prompt": "Which salutation and complimentary close pair strictly follows standard British English formal letter conventions?",
+              "options": [
+                "A. Dear Sir or Madam, ... Yours faithfully,",
+                "B. Dear Sir or Madam, ... Yours sincerely,",
+                "C. Dear Ms Van Dijk, ... Yours faithfully,",
+                "D. Dear Operations Manager, ... Best wishes,"
+              ],
+              "points": 1,
+              "answer": "A",
+              "explanation": "'Dear Sir or Madam,' (recipient unnamed) always pairs with 'Yours faithfully,', whereas a named recipient ('Dear Ms Van Dijk,') pairs with 'Yours sincerely,'."
+            },
+            {
+              "id": "b2_fw_l2_q2",
+              "type": "mcq",
+              "prompt": "Which opening sentence is most effective for Paragraph 1 of a formal workplace proposal?",
+              "options": [
+                "A. Hope you are having a great week! I wanted to share a cool idea about shifts.",
+                "B. You probably already noticed that our shift handovers are completely chaotic.",
+                "C. I am writing to propose two practical adjustments to our weekly workshop shift-handover schedule.",
+                "D. First of all, let me tell you my entire life story at this placement before getting to my point."
+              ],
+              "points": 1,
+              "answer": "C",
+              "explanation": "A strong formal Paragraph 1 states the exact purpose immediately in clear, objective, professional English."
+            },
+            {
+              "id": "b2_fw_l2_q3",
+              "type": "fill_blank",
+              "prompt": "Write the standard British English complimentary close (two words) to match the formal salutation \"Dear Dr Lindholm,\".",
+              "points": 1,
+              "answer": "Yours sincerely,",
+              "accepted_answers": [
+                "Yours sincerely"
+              ],
+              "explanation": "When the recipient's surname is known ('Dear Dr Lindholm,'), the matching British English sign-off is 'Yours sincerely,'."
+            },
+            {
+              "id": "b2_fw_l2_q4",
+              "type": "true_false",
+              "prompt": "When opening a formal British English email with \"Dear Mr Bakker,\", the correct matching sign-off is \"Yours sincerely,\" rather than \"Yours faithfully,\".",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "True",
+              "explanation": "Named formal salutations always take 'Yours sincerely,'; 'Yours faithfully,' is reserved for unnamed salutations such as 'Dear Sir or Madam,'."
+            },
+            {
+              "id": "b2_fw_l2_q5",
+              "type": "mcq",
+              "prompt": "In a 180–230 word formal complaint email, what is the primary role of the final paragraph before the sign-off?",
+              "options": [
+                "A. Introduce a completely unrelated complaint so nothing is forgotten.",
+                "B. Apologise repeatedly for taking up the recipient's time.",
+                "C. Repeat every factual detail from Paragraph 2 word for word.",
+                "D. State the desired action or next step politely and invite a timely written response."
+              ],
+              "points": 1,
+              "answer": "D",
+              "explanation": "Paragraph 4 closes formal correspondence decisively by stating the expected resolution or timeframe courteously."
+            },
+            {
+              "id": "b2_fw_l2_q6",
+              "type": "short_answer",
+              "prompt": "Rewrite this informal closing note into a polished 2-sentence formal closing paragraph requesting written confirmation by next Friday: \"Anyway, please text me back by Friday to confirm the new training dates — thanks a bunch!\"",
+              "points": 2,
+              "answer": "I would be grateful if you could confirm the revised training dates in writing by Friday 24 October. Thank you for your prompt attention to this matter, and I look forward to hearing from you.",
+              "explanation": "Replaces casual phrasing ('Anyway', 'text me back', 'thanks a bunch') with courteous formal request and closing formulas."
+            }
+          ]
+        },
+        {
+          "lesson_number": 3,
+          "title": "Formal Cohesion, Hedging, Diplomatic Tone & Addressing Annotated Prompts",
+          "objectives": [
+            "Connect complex ideas with formal B2 cohesive devices for addition, contrast, concession, and consequence while punctuating sentence adverbs accurately.",
+            "Apply diplomatic hedging and modal structures to express criticism, complaints, or recommendations firmly without sounding blunt.",
+            "Deconstruct four-point annotated exam prompts systematically and self-edit drafts strictly within the 180–230 word range."
+          ],
+          "theory_md": "What separates a solid B1 email from a convincing **B2 Mastery** formal letter is **cohesion and diplomatic control**: linking ideas seamlessly while phrasing criticism or recommendations tactfully.\n\n#### 1. Formal Cohesive Devices & Punctuation Accuracy\n\n| Logical Function | Formal B2 Linkers | Grammar & Punctuation Rule |\n|---|---|---|\n| **Addition** | *Furthermore,* · *Moreover,* · *In addition,* | Begin a new sentence (or follow a semicolon) + comma after linker. |\n| **Contrast / Concession** | *However,* · *Nevertheless,* · *Although* · *Despite* | *However* / *Nevertheless* take a full stop or semicolon before them (never a comma splice!). *Despite* takes a **noun or `-ing` form** (*Despite the delay...*), whereas *Although* takes a **subject + verb** (*Although the train was delayed...*). |\n| **Cause & Result** | *Consequently,* · *Therefore,* · *As a result,* · *Owing to* | *Owing to* + noun phrase (*Owing to staff illness...*); *Consequently,* + full clause. |\n| **Clarifying / Specifying** | *Specifically,* · *In particular,* · *Namely,* | Useful for sharpening broad claims into concrete workplace evidence. |\n\n#### 2. Hedging & Diplomatic Tone (Firm, Never Aggressive)\n\nDirect criticism that feels normal in Dutch can come across as unexpectedly blunt in formal English. Use **modal verbs** (*would appear to, could, might*) and **softening frames** to stay assertive yet professional:\n\n| Too Blunt (Avoid) | Diplomatic Formal B2 Alternative |\n|---|---|\n| *\"You must replace the faulty printers immediately.\"* | *\"I would appreciate it if your team could arrange for the faulty printers to be replaced at your earliest convenience.\"* |\n| *\"This timetable does not work for anyone.\"* | *\"The current timetable appears to create considerable difficulty for trainees travelling from outside the region.\"* |\n| *\"Your reception staff were rude to guests.\"* | *\"Several visitors noted with disappointment that the reception desk did not reflect the centre's usual standard of courtesy.\"* |\n\n#### 3. Deconstructing Annotated Exam Prompts (5-Minute Plan + 6-Minute Edit)\n\nIn the supervised B2 writing exam, you will receive a scenario with **four required content notes**. Missing even one note severely lowers your Task Fulfilment score:\n\n1. **Map first (5 min):** Assign Note 1 to Paragraph 1, Notes 2 and 3 to Paragraphs 2–3, and Note 4 to Paragraph 4 before drafting a single full sentence.\n2. **Edit systematically (6 min):** Tick off all four notes; verify **180–230 words**; eliminate every contraction; check *Despite* vs. *Although* and sentence-adverb punctuation (*However,* / *Consequently,*); and confirm consistent British English spelling (*organisation, programme, centre, enquiry, apologise, practise* [verb]).",
+          "model_example_md": "Subject: Proposal for Extended Evening Access to the Regional Technical Workshop\n\nDear Mr Okafor,\n\nI am writing on behalf of the second-year engineering and mechatronics cohort to propose a six-week pilot scheme extending supervised access to the college technical workshop until 19:30 on Tuesdays and Thursdays.\n\nAt present, the workshop closes promptly at 17:00, which creates considerable difficulty for trainees who complete off-site placements until late afternoon. Although independent digital theory modules can be studied at home, practical diagnostics and welding assessments require certified workshop machinery. Despite our instructors' consistent support during timetabled lessons, limited bench capacity has frequently delayed project completion prior to mandatory assessment deadlines.\n\nExtending evening access twice weekly would appear to offer substantial operational benefits without disproportionate expense. Specifically, staggered evening slots could significantly reduce daytime congestion and allow apprentices preparing for regional skills competitions to practise safely under qualified supervision. Moreover, two experienced senior technicians have already indicated their willingness to rotate evening shifts in exchange for flexible Friday hours.\n\nI would greatly appreciate the opportunity to discuss this proposal with you at your earliest convenience. Thank you for your time and consideration.\n\nYours sincerely,\nBram Verhoeven\nStudent Representative, Department of Technical Studies",
+          "exercises": [
+            {
+              "id": "b2_fw_l3_q1",
+              "type": "mcq",
+              "prompt": "Choose the sentence that uses 'Despite' and formal punctuation accurately.",
+              "options": [
+                "A. Despite of the initial budget constraints, the department upgraded all safety signage.",
+                "B. Despite the initial budget constraints, the department managed to upgrade all safety signage.",
+                "C. Despite the budget was tight, the department managed to upgrade all safety signage.",
+                "D. The budget was tight, despite the department managed to upgrade all safety signage."
+              ],
+              "points": 1,
+              "answer": "B",
+              "explanation": "'Despite' is followed directly by a noun phrase (or -ing form) with no 'of' and no full subject+verb clause."
+            },
+            {
+              "id": "b2_fw_l3_q2",
+              "type": "mcq",
+              "prompt": "Which sentence expresses a formal complaint diplomatically without sounding aggressive or vague?",
+              "options": [
+                "A. I was disappointed to note that the replacement components have not yet arrived, which has delayed trainee assessments.",
+                "B. Your warehouse staff clearly do not care about deadlines and failed us completely.",
+                "C. Things were kinda late and stuff didn't turn up on time.",
+                "D. You must apologise to every student immediately or we will cancel everything!"
+              ],
+              "points": 1,
+              "answer": "A",
+              "explanation": "Option A pairs a measured, diplomatic frame ('I was disappointed to note...') with objective factual impact."
+            },
+            {
+              "id": "b2_fw_l3_q3",
+              "type": "fill_blank",
+              "prompt": "Complete the sentence with one formal consequence linker (capitalised): \"Two welding booths remained out of service for ten days. ________, twelve students had to reschedule their practical assessments.\"",
+              "points": 1,
+              "answer": "Consequently",
+              "accepted_answers": [
+                "Therefore",
+                "As a result"
+              ],
+              "explanation": "'Consequently' (or 'Therefore' / 'As a result') introduces the direct formal consequence after a full stop, followed by a comma."
+            },
+            {
+              "id": "b2_fw_l3_q4",
+              "type": "true_false",
+              "prompt": "Joining two full sentences with only a comma before 'however' (\"The briefing was clear, however the handbook contained errors.\") is a comma-splice punctuation error.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "True",
+              "explanation": "'However' is a sentence adverb rather than a coordinating conjunction; place a full stop or semicolon before it and a comma after it."
+            },
+            {
+              "id": "b2_fw_l3_q5",
+              "type": "mcq",
+              "prompt": "When approaching a four-point annotated formal writing prompt in a 50-minute exam, which workflow best protects your score?",
+              "options": [
+                "A. Start writing immediately without planning and aim for 350 words to show extra vocabulary.",
+                "B. Focus deeply on two favourite notes and skip minor administrative details.",
+                "C. Memorise one generic template letter and copy it regardless of the scenario.",
+                "D. Map all four required notes to specific paragraphs during a 5-minute plan, then tick off every note and check word count during a 6-minute self-edit."
+              ],
+              "points": 1,
+              "answer": "D",
+              "explanation": "Mapping all four prompt notes onto clear paragraphs and verifying coverage plus word count (180–230 words) ensures high Task Fulfilment and Organisation scores."
+            },
+            {
+              "id": "b2_fw_l3_q6",
+              "type": "short_answer",
+              "prompt": "Rewrite this blunt workplace criticism into diplomatic B2 formal English using hedging and one formal contrast linker ('Although' or 'However'): \"Your training manuals are outdated and confusing. You have to rewrite them before September.\"",
+              "points": 2,
+              "answer": "Although the current training manuals cover essential core procedures, several sections now appear somewhat outdated and unclear for new trainees. I would therefore appreciate it if your team could consider revising them prior to September.",
+              "explanation": "Softens blunt accusations through balanced concession ('Although...'), diplomatic hedging ('appear somewhat outdated'), and a polite formal request ('I would therefore appreciate it if...')."
+            }
+          ]
+        }
+      ],
+      "assessment": {
+        "type": "writing_rubric",
+        "title": "Formal Writing Portfolio Assessment",
+        "duration_minutes": 50,
+        "word_range": "180–230 words",
+        "student_instructions_md": "#### Assessment Overview\n\nTo complete the **Formal Writing** portfolio module, you will write one original **formal letter or formal email (180–230 words)** responding to a realistic European workplace or institutional scenario containing **four required content points**. Your teacher will hand out the supervised task at the start of the assessment session.\n\n#### Recommended 50-Minute Strategy\n\n- **7 minutes — Analyse & Plan:** Identify your reader, register, and salutation/sign-off pair; map all four required content points onto your four-paragraph formal blueprint.\n- **35 minutes — Draft:** Write clearly and concisely with strong topic sentences, precise formal verbs, diplomatic hedging, and varied B2 cohesive devices.\n- **8 minutes — Self-Edit:** Count your words strictly (target **180–230 words** from greeting through signature), verify all four required points, remove any contractions or informal expressions, check punctuation around formal adverbs (*However,* / *Consequently,*), and verify consistent British English spelling.\n\n#### AI-Proof Conditions & Pass Rule\n\n- Written individually under direct in-class supervision on paper or in a locked assessment environment.\n- **Strictly prohibited:** AI tools, online translators, spellcheckers, dictionaries, mobile phones, and pre-written templates or notes.\n- Scored out of **100 points** using the official **Formal Writing** rubric in your Assessment Booklet (Task Fulfilment 25p, Formal Register & Tone 25p, Organisation & Cohesion 20p, Grammar 15p, Vocabulary & Spelling 15p). You need at least **70 / 100 points (70%)** to pass (maximum **4 attempts**).",
+        "teacher_instructions_md": "#### Administration Protocol — Formal Writing Portfolio Assessment (50 min · AI-Proof)\n\n- **Supervision Conditions:** Administer individually in class on paper or in locked exam mode with **zero access** to dictionaries, spellcheckers, translators, phones, pre-written notes, or generative AI. Distribute the prompt below only at the start of the 50-minute sitting.\n\n#### Official Supervised Prompt — Attempt 1 (180–230 words)\n\n> **Task — Formal Complaint and Request for Action (180–230 words)**  \n> Last week, you coordinated a delegation of twelve vocational trainees attending a two-day regional skills exhibition organised by **EuroCraft Events** in Antwerp. While the live technical demonstrations were informative, two serious organisational failures affected your group: three pre-booked practical workshop slots were double-booked upon arrival, and the accessible shuttle transfer arranged for the second morning never arrived. Write a formal email to the Event Director, **Ms H. Vermeulen**, addressing all four required points below.\n\n**Ensure your correspondence addresses all four points:**\n\n- State clearly why you are writing, citing your role, the exhibition dates, and your college delegation.\n- Briefly acknowledge one positive aspect of the exhibition to maintain a balanced, professional tone.\n- Explain both organisational failures factually and describe their practical impact on your trainees.\n- Request a formal written explanation and propose one concrete improvement or partial fee reimbursement for participating college delegations.\n\n#### Alternative Resit Prompt — Attempts 2–4 (180–230 words)\n\n> **Resit Task — Formal Proposal for Multilingual Safety Onboarding (180–230 words)**  \n> You are completing a vocational placement at a mid-sized European distribution and maintenance hub that hosts international trainees every semester. Several recent near-misses in the loading bay occurred because initial safety briefings were delivered quickly in informal local jargon. Write a formal proposal email to the Site Operations Manager, **Mr D. Kowalski**, addressing all four required points below.\n\n**Ensure your correspondence addresses all four points:**\n\n- State your placement role and the exact purpose of your formal proposal clearly.\n- Outline the current communication risk during trainee safety onboarding using objective, diplomatic phrasing.\n- Propose two practical, low-cost improvements (for instance, visual bilingual safety checklists or a structured five-minute English briefing card).\n- Explain the anticipated benefits for workplace safety and efficiency, and politely invite a brief meeting to discuss a pilot.\n\n#### Scoring & Calibration Guidance (100-Point Formal Writing Rubric · Pass ≥ 70/100)\n\n- **Task Fulfilment & Professional Purpose (25p):** Count words from greeting through signature (target **180–230 words**). If one required content point is omitted entirely, cap this criterion at Band 3 (*Below B2*, 10p max).\n- **Formal Register, Tone & Audience Awareness (25p):** Verify consistent British English salutation/sign-off matching (*Dear Ms Vermeulen,* / *Dear Mr Kowalski,* → *Yours sincerely,*), zero contractions, zero slang, and diplomatic hedging rather than aggressive accusations.\n- **Organisation, Paragraphing & Formal Cohesion (20p):** Expect a disciplined four-paragraph structure with clear topic sentences and accurately punctuated formal linkers (*However,*, *Furthermore,*, *Consequently,*, *Despite*).\n- **Grammatical Accuracy & Complex Sentence Control (15p):** Reward accurate passives, modals of hedging, conditionals, and subordination without Dutch word-order transfer.\n- **Formal Vocabulary, Precision & Spelling (15p):** Reward upgraded formal verbs (*investigate, resolve, reimburse, implement*) and consistent British English spelling (*organisational, programme, centre, enquiry, apologise*).",
+        "rubric_id": "rubric_b2_formal_writing"
+      }
+    }
+  ]
+}

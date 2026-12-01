@@ -1,0 +1,835 @@
+{
+  "rubrics": [
+    {
+      "id": "rubric_b2_pechakucha",
+      "title": "Assessment Rubric — Pecha Kucha Presentation (20×20s Script & Live Execution)",
+      "linked_item_id": "b2_pechakucha",
+      "total_points": 100,
+      "criteria": [
+        {
+          "name": "Script Structure, Slide Alignment & Visual Plan (Script — 20%)",
+          "section": "script",
+          "max_points": 20,
+          "bands": [
+            {
+              "points": 20,
+              "label": "Strong (B2+/C1)",
+              "description": "All 20 slides feature tightly calibrated 40–50 word spoken scripts, purposeful signposts, and clean, high-impact visual plans with minimal on-screen text."
+            },
+            {
+              "points": 14,
+              "label": "Pass (B2)",
+              "description": "All 20 slides include clear, well-paced scripts and relevant visuals; minor word-count imbalance or slight clutter appears on two or three slides."
+            },
+            {
+              "points": 8,
+              "label": "Below B2 (B1)",
+              "description": "Script lengths vary widely, transitions between slides feel abrupt, or several slides rely on dense bullet paragraphs rather than focused visual support."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Preparation script or 20-slide visual plan is missing, severely incomplete, or unrelated to the live presentation."
+            }
+          ]
+        },
+        {
+          "name": "Timing Control (20×20s) & Delivery Fluency (Live — 20%)",
+          "section": "live",
+          "max_points": 20,
+          "bands": [
+            {
+              "points": 20,
+              "label": "Strong",
+              "description": "Synchronises speech effortlessly with all 20 automatic 20-second transitions, speaking fluently without reading scripts and using calm, deliberate pauses."
+            },
+            {
+              "points": 14,
+              "label": "Pass",
+              "description": "Keeps pace reliably with auto-advancing slides and recovers smoothly from minor timing slips; speaks largely from memory with occasional glances at brief cues."
+            },
+            {
+              "points": 8,
+              "label": "Below B2",
+              "description": "Frequently rushes or trails behind slide transitions, relies noticeably on reading full notes, or hesitates at length between key points."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Cannot sustain delivery under the 20×20s timer, stops prematurely, or reads verbatim from a script throughout."
+            }
+          ]
+        },
+        {
+          "name": "Content Depth, Clarity & Audience Engagement (Live — 20%)",
+          "section": "live",
+          "max_points": 20,
+          "bands": [
+            {
+              "points": 20,
+              "label": "Strong",
+              "description": "Presents a focused, insightful B2 argument backed by concrete examples, maintaining strong eye contact, confident posture, and lively vocal variety throughout."
+            },
+            {
+              "points": 14,
+              "label": "Pass",
+              "description": "Delivers a coherent, informative narrative with clear main points and relevant examples; engages the audience consistently with steady voice projection."
+            },
+            {
+              "points": 8,
+              "label": "Below B2",
+              "description": "Covers surface-level facts without a clear unifying argument, speaks monotonously, or makes limited eye contact with the audience."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Content lacks focus, accuracy, or logical progression, leaving the audience unable to follow the central message."
+            }
+          ]
+        },
+        {
+          "name": "B2 Language Range, Accuracy & Pronunciation (Live — 20%)",
+          "section": "live",
+          "max_points": 20,
+          "bands": [
+            {
+              "points": 20,
+              "label": "Strong",
+              "description": "Uses precise B2/C1 vocabulary, natural signposting, and complex structures accurately, with clear pronunciation, natural stress, and expressive intonation."
+            },
+            {
+              "points": 14,
+              "label": "Pass",
+              "description": "Demonstrates solid B2 vocabulary and grammatical control with occasional slips that never obscure meaning; pronunciation remains clear and easily intelligible."
+            },
+            {
+              "points": 8,
+              "label": "Below B2",
+              "description": "Relies on repetitive B1 phrasing, makes recurring tense or word-order mistakes, or mispronounces key topic terms enough to distract listeners."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Persistent grammatical, lexical, and pronunciation breakdowns prevent listeners from understanding key parts of the live presentation."
+            }
+          ]
+        },
+        {
+          "name": "Spontaneous Q&A Handling & Follow-Up (Live — 20%)",
+          "section": "live",
+          "max_points": 20,
+          "bands": [
+            {
+              "points": 20,
+              "label": "Strong",
+              "description": "Responds immediately, diplomatically, and persuasively to unprepared probing questions, expanding arguments with nuanced reasoning and natural hedging."
+            },
+            {
+              "points": 14,
+              "label": "Pass",
+              "description": "Understands spontaneous questions accurately and gives relevant, well-reasoned spoken replies, pausing briefly only when formulating complex explanations."
+            },
+            {
+              "points": 8,
+              "label": "Below B2",
+              "description": "Provides overly brief or evasive replies to unexpected follow-up questions, repeats earlier scripted points, or frequently needs questions rephrased."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Unable to answer spontaneous questions in English or refuses to engage in the follow-up Q&A."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rubric_b2_formal_writing",
+      "title": "Assessment Rubric — Formal Writing (Supervised Formal Correspondence)",
+      "linked_item_id": "b2_formal_writing",
+      "total_points": 100,
+      "criteria": [
+        {
+          "name": "Task Fulfilment & Professional Purpose",
+          "section": "general",
+          "max_points": 25,
+          "bands": [
+            {
+              "points": 25,
+              "label": "Strong (B2+/C1)",
+              "description": "Addresses every required prompt point thoroughly with concrete, realistic details and a clear professional purpose strictly within the 180–230 word range."
+            },
+            {
+              "points": 18,
+              "label": "Pass (B2)",
+              "description": "Covers all four prompt points clearly and accomplishes the stated correspondence purpose; one detail may be slightly brief or length slightly outside range."
+            },
+            {
+              "points": 10,
+              "label": "Below B2 (B1)",
+              "description": "Omits or only vaguely touches upon one or two required points, lacks practical specificity, or falls noticeably below 160 words."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Fails to address the given workplace scenario, omits most required points, or produces an incomplete response."
+            }
+          ]
+        },
+        {
+          "name": "Formal Register, Tone & Audience Awareness",
+          "section": "general",
+          "max_points": 25,
+          "bands": [
+            {
+              "points": 25,
+              "label": "Strong",
+              "description": "Maintains an impeccable, diplomatic formal register throughout with zero contractions or slang, matching salutation and sign-off conventions accurately."
+            },
+            {
+              "points": 18,
+              "label": "Pass",
+              "description": "Sustains an appropriate, courteous formal tone with correct opening and closing conventions; one minor register slip or occasional direct phrasing occurs."
+            },
+            {
+              "points": 10,
+              "label": "Below B2",
+              "description": "Mixes informal expressions, contractions, or overly blunt demands into formal correspondence, or mismatches the salutation and complimentary close."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Uses casual, disrespectful, or chatty language alongside contractions and slang entirely unsuited to formal professional correspondence."
+            }
+          ]
+        },
+        {
+          "name": "Organisation, Paragraphing & Formal Cohesion",
+          "section": "general",
+          "max_points": 20,
+          "bands": [
+            {
+              "points": 20,
+              "label": "Strong",
+              "description": "Follows a crisp four-paragraph formal layout with clear topic sentences and varied formal linkers punctuated accurately throughout."
+            },
+            {
+              "points": 14,
+              "label": "Pass",
+              "description": "Presents logical paragraphing and appropriate formal transitions so the argument progresses clearly, despite occasional mechanical linking or minor punctuation slips."
+            },
+            {
+              "points": 8,
+              "label": "Below B2",
+              "description": "Uses weak paragraph boundaries, repeats basic connectors such as 'and' or 'but', or introduces comma splices around formal adverbs."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Lacks discernible paragraph structure, standard formal letter layout, or any coherent logical progression between supporting ideas."
+            }
+          ]
+        },
+        {
+          "name": "Grammatical Accuracy & Complex Sentence Control",
+          "section": "general",
+          "max_points": 15,
+          "bands": [
+            {
+              "points": 15,
+              "label": "Strong",
+              "description": "Demonstrates confident control of complex B2 grammar, including passives, conditionals, modals of hedging, and relative clauses, with virtually no errors."
+            },
+            {
+              "points": 10,
+              "label": "Pass",
+              "description": "Uses a varied range of simple and complex structures reliably; occasional inaccuracies in tenses or subordination never impede professional clarity."
+            },
+            {
+              "points": 5,
+              "label": "Below B2",
+              "description": "Relies mainly on repetitive simple sentences or makes frequent tense, agreement, and word-order errors that distract the reader."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Severe and persistent grammatical errors across basic and complex sentences obscure the intended professional message throughout."
+            }
+          ]
+        },
+        {
+          "name": "Formal Vocabulary, Precision & Spelling",
+          "section": "general",
+          "max_points": 15,
+          "bands": [
+            {
+              "points": 15,
+              "label": "Strong",
+              "description": "Deploys precise formal verbs, idiomatic workplace collocations, and consistent British English spelling and punctuation with virtually no slips."
+            },
+            {
+              "points": 10,
+              "label": "Pass",
+              "description": "Uses suitable B2 formal vocabulary with accurate spelling and punctuation overall; minor repetition or occasional imprecise word choice appears."
+            },
+            {
+              "points": 5,
+              "label": "Below B2",
+              "description": "Relies on basic verbs, informal phrasal verbs, or literal Dutch-influenced phrasing alongside noticeable spelling and punctuation mistakes."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Severely limited vocabulary and pervasive spelling errors make the correspondence unprofessional and hard to read."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rubric_b2_book1",
+      "title": "Assessment Rubric — Book Assignment 1 (In-Class Analytical Book Test)",
+      "linked_item_id": "b2_book1",
+      "total_points": 100,
+      "criteria": [
+        {
+          "name": "Plot Comprehension & Thematic Analysis",
+          "section": "general",
+          "max_points": 25,
+          "bands": [
+            {
+              "points": 25,
+              "label": "Strong (B2+/C1)",
+              "description": "Demonstrates thorough, independent mastery of the entire book, explaining core themes, turning points, and wider social context with analytical depth."
+            },
+            {
+              "points": 18,
+              "label": "Pass (B2)",
+              "description": "Shows solid comprehension of plot developments and central themes across the whole text, offering clear explanation beyond mere summary."
+            },
+            {
+              "points": 10,
+              "label": "Below B2 (B1)",
+              "description": "Relies primarily on surface-level plot retelling, leaves thematic links underdeveloped, or includes minor factual confusion about key events."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Provides no credible evidence of having read the book, or leaves the majority of analytical questions unanswered."
+            }
+          ]
+        },
+        {
+          "name": "Character Motivation & Development",
+          "section": "general",
+          "max_points": 25,
+          "bands": [
+            {
+              "points": 25,
+              "label": "Strong",
+              "description": "Analyses character motives, ethical dilemmas, relationships, and psychological change perceptively, linking key decisions directly to the narrative arc."
+            },
+            {
+              "points": 18,
+              "label": "Pass",
+              "description": "Explains main characters' motivations and how key figures evolve across the story using sensible reasoning and relevant story details."
+            },
+            {
+              "points": 10,
+              "label": "Below B2",
+              "description": "Describes characters mainly through simple traits or isolated actions without explaining underlying motives or meaningful personal development."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Cannot accurately identify the main characters, explain their key relationships, or describe their role in the narrative."
+            }
+          ]
+        },
+        {
+          "name": "Evidence, Textual Reference & Quotation Interpretation",
+          "section": "general",
+          "max_points": 20,
+          "bands": [
+            {
+              "points": 20,
+              "label": "Strong",
+              "description": "Substantiates every analytical claim with well-chosen scenes, accurate narrative details, and insightful interpretation of a significant quotation or passage."
+            },
+            {
+              "points": 14,
+              "label": "Pass",
+              "description": "Supports most answers with concrete references to specific chapters or scenes and explains the relevance of a selected quotation clearly."
+            },
+            {
+              "points": 8,
+              "label": "Below B2",
+              "description": "Offers vague or generalised references to the story, or cites a quotation without explaining its deeper meaning or context."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Provides no verifiable textual references, accurate scene descriptions, or meaningful quotation analysis drawn from the chosen book."
+            }
+          ]
+        },
+        {
+          "name": "Critical Reflection & Independent Judgement",
+          "section": "general",
+          "max_points": 15,
+          "bands": [
+            {
+              "points": 15,
+              "label": "Strong",
+              "description": "Evaluates the author's narrative choices, perspective, and contemporary relevance convincingly, articulating a nuanced, independent critical judgement."
+            },
+            {
+              "points": 10,
+              "label": "Pass",
+              "description": "Forms a clear, well-reasoned personal evaluation of the book's strengths, message, or narrative style backed by logical arguments."
+            },
+            {
+              "points": 5,
+              "label": "Below B2",
+              "description": "States brief personal reactions such as 'interesting' or 'boring' without justifying the opinion through analytical reasoning."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Includes no personal evaluation, critical reflection, or independent judgement regarding the book's themes, style, or wider message."
+            }
+          ]
+        },
+        {
+          "name": "B2 Written Expression, Structure & Accuracy",
+          "section": "general",
+          "max_points": 15,
+          "bands": [
+            {
+              "points": 15,
+              "label": "Strong",
+              "description": "Writes well-structured, concise B2 responses using accurate literary vocabulary, varied complex sentences, and virtually error-free grammar and spelling."
+            },
+            {
+              "points": 10,
+              "label": "Pass",
+              "description": "Communicates analytical answers clearly in organised English with solid B2 vocabulary; occasional grammar or spelling slips do not hinder understanding."
+            },
+            {
+              "points": 5,
+              "label": "Below B2",
+              "description": "Writes fragmented or loosely organised answers with frequent tense, syntax, or spelling mistakes that reduce analytical precision."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Persistent language inaccuracies, severe spelling mistakes, and poor organisation render most written analytical responses largely incomprehensible."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rubric_b2_book2",
+      "title": "Assessment Rubric — Book Assignment 2 (Prepared Question Set & Live In-Depth Interview)",
+      "linked_item_id": "b2_book2",
+      "total_points": 100,
+      "criteria": [
+        {
+          "name": "Depth & Analytical Quality of Prepared Questions (Prep — 25%)",
+          "section": "prep",
+          "max_points": 25,
+          "bands": [
+            {
+              "points": 25,
+              "label": "Strong (B2+/C1)",
+              "description": "Crafts original, open-ended analytical questions that probe complex themes, narrative bias, moral tension, and character evolution beyond simple plot recall."
+            },
+            {
+              "points": 18,
+              "label": "Pass (B2)",
+              "description": "Formulates thoughtful, open-ended B2 questions exploring motivation, themes, and key dilemmas; one or two questions remain slightly predictable."
+            },
+            {
+              "points": 10,
+              "label": "Below B2 (B1)",
+              "description": "Relies heavily on closed yes/no or factual plot-summary questions that invite brief, surface-level responses rather than critical discussion."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Fails to submit the prepared question set or submits generic questions copied without connection to analytical reading."
+            }
+          ]
+        },
+        {
+          "name": "Textual Grounding, Coverage & Clarity of Preparation Sheet (Prep — 25%)",
+          "section": "prep",
+          "max_points": 25,
+          "bands": [
+            {
+              "points": 25,
+              "label": "Strong",
+              "description": "Covers beginning, middle, and ending seamlessly with precise page or chapter anchors, concise analytical notes, and fluent, accurate B2 phrasing."
+            },
+            {
+              "points": 17,
+              "label": "Pass",
+              "description": "Spans the full book with clear textual references and readable structured notes; minor language slips or uneven chapter balance appear."
+            },
+            {
+              "points": 10,
+              "label": "Below B2",
+              "description": "Focuses narrowly on opening chapters, lacks specific textual anchors, or contains frequent grammatical mistakes that blur question intent."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Preparation sheet is missing, incomplete, or shows no verifiable grounding in the chosen B2 book."
+            }
+          ]
+        },
+        {
+          "name": "Spontaneous Probing, Critical Insight & Responsiveness (Live — 25%)",
+          "section": "live",
+          "max_points": 25,
+          "bands": [
+            {
+              "points": 25,
+              "label": "Strong",
+              "description": "Handles unexpected assessor probing effortlessly with deep textual recall, nuanced interpretation, and insightful follow-up connections across the entire novel."
+            },
+            {
+              "points": 18,
+              "label": "Pass",
+              "description": "Responds accurately and thoughtfully to unprepared probing questions using relevant scenes and clear reasoning, needing minimal prompting."
+            },
+            {
+              "points": 10,
+              "label": "Below B2",
+              "description": "Struggles to move beyond prepared notes when challenged, gives brief or generalised replies, or recalls plot details inconsistently."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Cannot respond credibly to spontaneous probing questions or demonstrates no authentic familiarity with the book."
+            }
+          ]
+        },
+        {
+          "name": "B2 Spoken Fluency, Interaction & Linguistic Accuracy (Live — 25%)",
+          "section": "live",
+          "max_points": 25,
+          "bands": [
+            {
+              "points": 25,
+              "label": "Strong",
+              "description": "Sustains a natural, interactive B2/C1 conversation with precise literary vocabulary, confident grammatical control, clear pronunciation, and smooth turn-taking."
+            },
+            {
+              "points": 17,
+              "label": "Pass",
+              "description": "Speaks fluently and intelligibly throughout the interview using varied B2 language; minor hesitations or occasional grammar slips never disrupt interaction."
+            },
+            {
+              "points": 10,
+              "label": "Below B2",
+              "description": "Displays frequent pauses, limited vocabulary, recurring grammatical errors, or heavy reliance on reading aloud from preparation notes."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Unable to sustain an intelligible spoken interview in English without collapsing into silence or switching repeatedly into Dutch."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rubric_b2_final_writing",
+      "title": "Assessment Rubric — B2 Final Exam Writing (Formal Advisory / Opinion Text)",
+      "linked_item_id": "b2_final_writing",
+      "total_points": 100,
+      "criteria": [
+        {
+          "name": "Argumentation, Advice & Prompt Coverage",
+          "section": "general",
+          "max_points": 25,
+          "bands": [
+            {
+              "points": 25,
+              "label": "Strong (B2+/C1)",
+              "description": "Develops every required prompt element with balanced arguments, realistic counter-considerations, and a persuasive, actionable recommendation strictly within 180–230 words."
+            },
+            {
+              "points": 18,
+              "label": "Pass (B2)",
+              "description": "Addresses all prompt requirements clearly with sensible reasoning and a clear recommendation; one supporting argument may be slightly brief."
+            },
+            {
+              "points": 10,
+              "label": "Below B2 (B1)",
+              "description": "Presents one-sided or superficial points, omits a required prompt element, or drifts markedly outside the 180–230 word target."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Response is off-topic, severely incomplete, or fails to present any coherent argument, viewpoint, or actionable recommendation."
+            }
+          ]
+        },
+        {
+          "name": "Formal Register, Tone & Reader Impact",
+          "section": "general",
+          "max_points": 25,
+          "bands": [
+            {
+              "points": 25,
+              "label": "Strong",
+              "description": "Sustains an authoritative, diplomatic formal register tailored precisely to institutional decision-makers, using effective hedging and zero contractions or colloquialisms."
+            },
+            {
+              "points": 18,
+              "label": "Pass",
+              "description": "Maintains an appropriate formal tone and clear audience awareness throughout, with at most one minor lapse into informal or blunt phrasing."
+            },
+            {
+              "points": 10,
+              "label": "Below B2",
+              "description": "Shifts inconsistently between formal and conversational styles, includes multiple contractions, or addresses the institutional reader too abruptly."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Register and tone remain consistently casual, disrespectful, or inappropriate for a formal advisory or opinion text."
+            }
+          ]
+        },
+        {
+          "name": "Cohesion, Structure & Logical Progression",
+          "section": "general",
+          "max_points": 20,
+          "bands": [
+            {
+              "points": 20,
+              "label": "Strong",
+              "description": "Organises arguments into well-balanced paragraphs with clear topic sentences and seamless B2 cohesive devices linking cause, contrast, and conclusion."
+            },
+            {
+              "points": 14,
+              "label": "Pass",
+              "description": "Shows clear paragraphing and logical flow with appropriate formal linkers, though transitions occasionally feel predictable or slightly rigid."
+            },
+            {
+              "points": 8,
+              "label": "Below B2",
+              "description": "Groups unrelated points together, relies heavily on basic B1 connectors, or leaves logical leaps between evidence and recommendation."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Text is disorganised and lacks coherent paragraphing, effective cohesive devices, or any discernible logical progression between points."
+            }
+          ]
+        },
+        {
+          "name": "B2 Grammatical Range & Accuracy",
+          "section": "general",
+          "max_points": 15,
+          "bands": [
+            {
+              "points": 15,
+              "label": "Strong",
+              "description": "Controls complex B2 structures — conditionals, passive forms, perfect tenses, and relative clauses — confidently with rare, non-intrusive slips."
+            },
+            {
+              "points": 10,
+              "label": "Pass",
+              "description": "Combines simple and complex sentence structures effectively; occasional errors in advanced forms do not reduce clarity or precision."
+            },
+            {
+              "points": 5,
+              "label": "Below B2",
+              "description": "Avoids complex grammar or makes recurring mistakes in tenses, prepositions, or clause structure that impede smooth reading."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Pervasive grammatical errors in basic verb tenses, syntax, and agreement prevent the reader from following the writer's reasoning."
+            }
+          ]
+        },
+        {
+          "name": "Formal Lexis, Collocation & Mechanics",
+          "section": "general",
+          "max_points": 15,
+          "bands": [
+            {
+              "points": 15,
+              "label": "Strong",
+              "description": "Selects varied, precise B2/C1 vocabulary and natural formal collocations alongside accurate punctuation and consistent British English spelling."
+            },
+            {
+              "points": 10,
+              "label": "Pass",
+              "description": "Uses a solid range of formal vocabulary with reliable spelling and punctuation; slight lexical repetition or minor mechanical errors appear."
+            },
+            {
+              "points": 5,
+              "label": "Below B2",
+              "description": "Relies on repetitive everyday words or direct Dutch translations, accompanied by frequent spelling or punctuation errors."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Severely restricted vocabulary alongside pervasive spelling and punctuation errors undermines overall intelligibility and formal credibility."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rubric_b2_final_speaking",
+      "title": "Assessment Rubric — B2 Final Exam Speaking (Standpoint & Critical Debate)",
+      "linked_item_id": "b2_final_speaking",
+      "total_points": 100,
+      "criteria": [
+        {
+          "name": "Stance Clarity, Arguments & Counter-Arguments",
+          "section": "general",
+          "max_points": 20,
+          "bands": [
+            {
+              "points": 20,
+              "label": "Strong (B2+/C1)",
+              "description": "Articulates a clear, persuasive standpoint supported by well-developed arguments, concrete examples, and a fair evaluation of a key counter-argument."
+            },
+            {
+              "points": 14,
+              "label": "Pass (B2)",
+              "description": "Presents a recognisable position with two relevant arguments and addresses a counter-argument clearly, though one point could be developed further."
+            },
+            {
+              "points": 8,
+              "label": "Below B2 (B1)",
+              "description": "Offers brief, one-sided opinions without concrete support, omits a counter-argument, or loses structural focus during the prepared pitch."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Fails to take a clear position or cannot sustain a coherent standpoint on the chosen statement."
+            }
+          ]
+        },
+        {
+          "name": "Interactive Debate & Spontaneous Follow-Up",
+          "section": "general",
+          "max_points": 20,
+          "bands": [
+            {
+              "points": 20,
+              "label": "Strong",
+              "description": "Engages dynamically with challenging follow-up questions, conceding valid points diplomatically while defending or refining arguments spontaneously."
+            },
+            {
+              "points": 14,
+              "label": "Pass",
+              "description": "Responds relevantly and constructively to unexpected counter-arguments and follow-up questions, sustaining a genuine two-way B2 discussion."
+            },
+            {
+              "points": 8,
+              "label": "Below B2",
+              "description": "Gives short, defensive, or repetitive answers when challenged, or needs frequent prompting and rephrasing from the assessor."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Unable to interact constructively or respond meaningfully to the assessor's prompts during the spontaneous follow-up discussion."
+            }
+          ]
+        },
+        {
+          "name": "Fluency, Coherence & Discourse Markers",
+          "section": "general",
+          "max_points": 20,
+          "bands": [
+            {
+              "points": 20,
+              "label": "Strong",
+              "description": "Speaks fluently at an even, natural pace using varied B2 discourse markers to signpost transitions, contrast, and conclusions seamlessly."
+            },
+            {
+              "points": 14,
+              "label": "Pass",
+              "description": "Maintains steady flow and clear coherence across extended turns, with only occasional brief hesitation when formulating nuanced ideas."
+            },
+            {
+              "points": 8,
+              "label": "Below B2",
+              "description": "Pauses frequently to search for basic phrasing, restarts sentences repeatedly, or relies almost exclusively on simple connectors."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Frequent breakdowns in spoken fluency and coherence prevent sustained communication beyond isolated words or short fragments."
+            }
+          ]
+        },
+        {
+          "name": "B2 Lexical Range & Precision",
+          "section": "general",
+          "max_points": 20,
+          "bands": [
+            {
+              "points": 20,
+              "label": "Strong",
+              "description": "Commands wide, precise B2/C1 vocabulary for abstract and societal issues, using natural collocations and hedging expressions accurately."
+            },
+            {
+              "points": 14,
+              "label": "Pass",
+              "description": "Uses sufficient B2 vocabulary to express nuanced viewpoints clearly, paraphrasing effectively whenever an exact term does not come to mind."
+            },
+            {
+              "points": 8,
+              "label": "Below B2",
+              "description": "Relies on general everyday vocabulary with noticeable repetition, imprecise word choices, or occasional literal translations from Dutch."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Vocabulary is far too restricted to discuss the debate statement clearly or respond meaningfully to spontaneous follow-up questions."
+            }
+          ]
+        },
+        {
+          "name": "Grammatical Control & Pronunciation",
+          "section": "general",
+          "max_points": 20,
+          "bands": [
+            {
+              "points": 20,
+              "label": "Strong",
+              "description": "Applies simple and complex grammatical structures accurately with natural self-correction, clear articulation, and effective word stress and intonation."
+            },
+            {
+              "points": 14,
+              "label": "Pass",
+              "description": "Demonstrates reliable grammatical control with minor errors in complex clauses; pronunciation and intonation remain clear and easy to follow."
+            },
+            {
+              "points": 8,
+              "label": "Below B2",
+              "description": "Makes frequent tense, agreement, or syntax mistakes, or uses flat intonation and mispronunciations that occasionally strain listener comprehension."
+            },
+            {
+              "points": 0,
+              "label": "Fail",
+              "description": "Severe grammatical errors or consistently unclear pronunciation obstruct effective spoken communication throughout the speaking exam."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

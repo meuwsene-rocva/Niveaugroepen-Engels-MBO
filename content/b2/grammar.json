@@ -1,0 +1,2762 @@
+{
+  "grammar_units": [
+    {
+      "id": "b2_gp1_01",
+      "portfolio_item_id": "b2_grammar_p1",
+      "part": "Part 1",
+      "topic": "Present Perfect Simple",
+      "explanation_en_md": "#### When to Use the Present Perfect Simple\n\nThe **Present Perfect Simple** links a past action or state directly to the present moment. At B2 level, use it accurately in four core situations:\n\n- **Present results of a completed past action:** *The facility manager has upgraded the ventilation system, so the studio feels cooler.*\n- **Unfinished time periods that still include now:** *Our logistics department has dispatched forty consignments this week.*\n- **Life experience up to the present (without stating when):** *Have you ever negotiated a supply contract in English?*\n- **States that began in the past and continue now (especially with stative verbs + for / since):** *Nadia has known her placement supervisor since September.*\n\n#### Form (`have / has` + Past Participle)\n\n| Subject | Affirmative | Negative | Question |\n|---|---|---|---|\n| I / you / we / they | have ('ve) completed | have not (haven't) completed | Have they completed...? |\n| he / she / it | has ('s) completed | has not (hasn't) completed | Has she completed...? |\n\nRegular past participles end in **-ed** (*planned, cancelled, applied*). Irregular verbs use the third column form (*write → written, choose → chosen, speak → spoken, undergo → undergone*).\n\n#### Key Adverbial Markers & Word Order\n\n- **Already, just, never, ever** normally go between *have/has* and the past participle: \"The council has **already** approved the grant.\"\n- **Yet** goes at the end of negative sentences and questions: \"Have the inspectors signed the report **yet**?\"\n- **For** introduces a duration (*for three years, for two weeks*); **since** introduces a specific starting point (*since 2023, since Monday morning*).\n- **Been to vs. gone to:** \"Amir has **been** to Antwerp\" (he visited and returned); \"Amir has **gone** to Antwerp\" (he is still there or on his way).",
+      "examples": [
+        "Our regional apprenticeship board has published revised safety guidelines for engineering workshops.",
+        "Tessa has worked as a junior laboratory assistant for nearly eighteen months.",
+        "Have the two partner colleges signed the exchange memorandum yet?",
+        "We have already streamlined three administrative forms this term, saving staff hours each week.",
+        "Since January, energy consumption across the main campus has fallen by eleven per cent."
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I live in Utrecht since four years and study international trade here.",
+          "right": "I have lived in Utrecht for four years and study international trade here.",
+          "why": "English requires the Present Perfect Simple—never the Present Simple—for states that started in the past and continue now, and uses 'for' (not 'since') with durations."
+        },
+        {
+          "wrong": "My supervisor has already spoke to the safety auditor about the wiring.",
+          "right": "My supervisor has already spoken to the safety auditor about the wiring.",
+          "why": "Always use the past participle ('spoken'), not the Past Simple form ('spoke'), after 'have/has'."
+        },
+        {
+          "wrong": "Has the finance officer gone to Brussels twice this year to attend briefings?",
+          "right": "Has the finance officer been to Brussels twice this year to attend briefings?",
+          "why": "Use 'been to' for completed visits where the person has returned; 'gone to' means they are still away."
+        },
+        {
+          "wrong": "We haven't yet received not the revised timetable from administration.",
+          "right": "We haven't received the revised timetable from administration yet.",
+          "why": "Avoid double negatives and place 'yet' cleanly at the end of a negative Present Perfect sentence."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2_gp1_01_q1",
+          "type": "mcq",
+          "prompt": "Choose the correct Present Perfect Simple form: 'The quality manager ________ three supplier audits since the start of the quarter.'",
+          "options": [
+            "A. have conducted",
+            "B. is conducting",
+            "C. conducted",
+            "D. has conducted"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "'The quality manager' is a singular subject taking 'has', and 'since the start of the quarter' requires the Present Perfect Simple ('has conducted')."
+        },
+        {
+          "id": "b2_gp1_01_q2",
+          "type": "fill_blank",
+          "prompt": "Complete with the Present Perfect Simple of the verb in brackets: 'Our procurement officer ________ (not / approve) the revised invoice yet.'",
+          "points": 1,
+          "answer": "hasn't approved",
+          "accepted_answers": [
+            "has not approved"
+          ],
+          "explanation": "Third-person singular negative Present Perfect with 'yet' takes 'hasn't approved' (or 'has not approved')."
+        },
+        {
+          "id": "b2_gp1_01_q3",
+          "type": "mcq",
+          "prompt": "Which sentence correctly uses 'for' or 'since' with the Present Perfect Simple?",
+          "options": [
+            "A. Noor knows her mentor since two semesters.",
+            "B. Noor has known her mentor for last autumn.",
+            "C. Noor has known her mentor since last autumn.",
+            "D. Noor is knowing her mentor for eight months."
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "Stative verb 'know' takes the Present Perfect Simple ('has known'), and 'since' introduces a starting point ('last autumn')."
+        },
+        {
+          "id": "b2_gp1_01_q4",
+          "type": "fill_blank",
+          "prompt": "Complete with the correct irregular past participle in the Present Perfect Simple: 'The apprentices ________ (write) a clear technical brief for tomorrow's presentation.'",
+          "points": 1,
+          "answer": "have written",
+          "explanation": "Plural subject 'the apprentices' takes 'have' plus the irregular past participle 'written'."
+        },
+        {
+          "id": "b2_gp1_01_q5",
+          "type": "true_false",
+          "prompt": "True or False: In 'Bram has gone to the trade fair in Cologne, so he will return on Thursday', the verb 'has gone' is used accurately.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "'Has gone to' correctly indicates that Bram is still in Cologne and has not returned yet."
+        },
+        {
+          "id": "b2_gp1_01_q6",
+          "type": "fill_blank",
+          "prompt": "Complete the question using the words in brackets: '________ (you / ever / curate) a public photography showcase before?'",
+          "points": 1,
+          "answer": "Have you ever curated",
+          "explanation": "Experience questions use 'Have + subject + ever + past participle' ('Have you ever curated')."
+        }
+      ]
+    },
+    {
+      "id": "b2_gp1_02",
+      "portfolio_item_id": "b2_grammar_p1",
+      "part": "Part 1",
+      "topic": "Present Perfect Continuous",
+      "explanation_en_md": "#### When to Use the Present Perfect Continuous\n\nUse the **Present Perfect Continuous** to emphasise the **ongoing duration**, **repeated effort**, or **visible recent activity** leading right up to now:\n\n- **Actions that began in the past and are still in progress:** *Engineers have been testing the solar inverter since eight o'clock.*\n- **Repeated activities over a recent period:** *The student council has been meeting every Tuesday to draft the transport proposal.*\n- **Recently stopped actions with clear present evidence:** *Your hands are covered in plaster—have you been repairing the studio wall?*\n\n#### Form (`have / has been` + verb-`ing`)\n\n| Subject | Affirmative | Negative | Question |\n|---|---|---|---|\n| I / you / we / they | have ('ve) been working | haven't been working | Have you been working? |\n| he / she / it | has ('s) been working | hasn't been working | Has she been working? |\n\n#### Simple vs. Continuous Nuance at B2\n\n| Focus | Present Perfect Simple | Present Perfect Continuous |\n|---|---|---|\n| Quantity / result | \"She has written **three** reports today.\" | — |\n| Duration / activity | — | \"She has been writing reports **all morning**.\" |\n| Stative verbs (*know, own, belong, believe*) | *I have owned this toolkit for five years.* | Avoid continuous form with pure states |\n\nRemember British English **-ing** spelling: double final **-l** after a single vowel (*travel → travelling, cancel → cancelling*).",
+      "examples": [
+        "Our design group has been refining the ergonomic desk prototype since early October.",
+        "How long have the logistics apprentices been tracking emissions along the eastern corridor?",
+        "I am exhausted because I have been scrutinising supplier spreadsheets all afternoon.",
+        "Several regional workshops haven't been receiving spare parts on schedule lately.",
+        "Has Lucas been travelling between Eindhoven and Ghent every week for his placement?"
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I am waiting for the customs officer for nearly forty-five minutes.",
+          "right": "I have been waiting for the customs officer for nearly forty-five minutes.",
+          "why": "Do not use the Present Continuous with 'for' or 'since' to express duration up to now; English requires the Present Perfect Continuous."
+        },
+        {
+          "wrong": "How long have you been knowing the head of hospitality?",
+          "right": "How long have you known the head of hospitality?",
+          "why": "Stative verbs such as 'know', 'believe', 'own', and 'understand' normally take the Present Perfect Simple rather than the Continuous."
+        },
+        {
+          "wrong": "Nora has been sending twelve formal letters before lunchtime.",
+          "right": "Nora has sent twelve formal letters before lunchtime.",
+          "why": "When focusing on a specific completed quantity ('twelve formal letters'), use the Present Perfect Simple instead of the Continuous."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2_gp1_02_q1",
+          "type": "mcq",
+          "prompt": "Choose the correct form to emphasise continuous duration up to now: 'The maritime museum ________ its nineteenth-century timber gallery for over a year.'",
+          "options": [
+            "A. is restoring",
+            "B. has been restoring",
+            "C. restored",
+            "D. was restoring"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "An ongoing process continuing from the past into the present with 'for over a year' takes the Present Perfect Continuous ('has been restoring')."
+        },
+        {
+          "id": "b2_gp1_02_q2",
+          "type": "fill_blank",
+          "prompt": "Complete with the Present Perfect Continuous (British spelling): 'Recently, our export coordinator ________ (travel) to Antwerp twice a week to inspect consignments.'",
+          "points": 1,
+          "answer": "has been travelling",
+          "explanation": "Use 'has been' + 'travelling' (British English doubles the final '-l')."
+        },
+        {
+          "id": "b2_gp1_02_q3",
+          "type": "mcq",
+          "prompt": "Which sentence accurately distinguishes Present Perfect Simple from Present Perfect Continuous?",
+          "options": [
+            "A. We have been designing four complete prototypes since Monday.",
+            "B. They have been owning this bakery for twenty years.",
+            "C. Why are your overalls dusty? Have you been sanding the oak frames?",
+            "D. Amir is practising his Pecha Kucha timing since breakfast."
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "Option C correctly uses the Present Perfect Continuous to explain visible present evidence ('dusty overalls')."
+        },
+        {
+          "id": "b2_gp1_02_q4",
+          "type": "fill_blank",
+          "prompt": "Complete the question using the Present Perfect Continuous: 'How long ________ (the trainees / compile) data for the sustainability survey?'",
+          "points": 1,
+          "answer": "have the trainees been compiling",
+          "explanation": "Form the question with 'have + subject + been + verb-ing' ('have the trainees been compiling')."
+        },
+        {
+          "id": "b2_gp1_02_q5",
+          "type": "true_false",
+          "prompt": "True or False: The sentence 'Our IT consultant has been understanding the new security framework for three weeks' is grammatically natural.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "'Understand' is a stative verb and takes the Present Perfect Simple ('has understood'), not the Continuous."
+        },
+        {
+          "id": "b2_gp1_02_q6",
+          "type": "fill_blank",
+          "prompt": "Complete with the negative Present Perfect Continuous: 'Because the heating pump broke, the radiators ________ (not / function) properly all morning.'",
+          "points": 1,
+          "answer": "haven't been functioning",
+          "accepted_answers": [
+            "have not been functioning"
+          ],
+          "explanation": "Plural subject 'the radiators' takes 'haven't been functioning' (or 'have not been functioning')."
+        }
+      ]
+    },
+    {
+      "id": "b2_gp1_03",
+      "portfolio_item_id": "b2_grammar_p1",
+      "part": "Part 1",
+      "topic": "Present Perfect vs. Past Simple",
+      "explanation_en_md": "#### The Core Contrast: Finished Time vs. Present Connection\n\nChoosing between the **Present Perfect** and the **Past Simple** is one of the most frequent accuracy challenges at CEFR B2. Always ask whether the time period is **completely finished** or still **connected to the present**.\n\n| Feature | Past Simple | Present Perfect Simple |\n|---|---|---|\n| Time frame | Finished, specific past time | Unspecified time or unfinished period up to now |\n| Typical markers | *yesterday, in 2022, two days ago, last week, when I was...* | *ever, never, already, yet, so far, since, for (still true)* |\n| Main focus | When or in what sequence something happened | Present relevance, current result, or ongoing experience |\n| News structure | Follow-up details (*when, where, who*) | Opening announcement (*The board has approved...*) |\n\n#### Shifts Within One Paragraph\n\nProfessional reports and conversations regularly **open** in the Present Perfect to announce current news, then **shift to the Past Simple** to supply specific dates and background details:\n\n- \"The municipality **has expanded** its cycle-parking hub.\" (present news)\n- \"Contractors **completed** the lower deck in March and **opened** the upper ramp two weeks ago.\" (finished past details)\n\n#### Watching Out for *For* and *This Morning*\n\n- \"He **worked** at the harbour for six years.\" (He no longer works there — finished period.)\n- \"He **has worked** at the harbour for six years.\" (He still works there today.)\n- \"I **have answered** ten enquiries this morning.\" (It is still morning.)\n- \"I **answered** ten enquiries this morning.\" (It is now afternoon or evening.)",
+      "examples": [
+        "Our regional college has launched a circular-craft workshop; the first cohort started last Monday.",
+        "Did you verify the customs clearance code before the ferry departed yesterday evening?",
+        "Sanne lived in Maastricht for two years during her earlier placement, but she now works in Leiden.",
+        "So far this quarter, our team has reduced packaging waste by eighteen per cent.",
+        "When did the safety committee publish its updated noise-level benchmark?"
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "We have submitted the internship evaluation form yesterday afternoon.",
+          "right": "We submitted the internship evaluation form yesterday afternoon.",
+          "why": "Finished time markers such as 'yesterday', 'last week', 'ago', and 'in 2021' strictly require the Past Simple, never the Present Perfect."
+        },
+        {
+          "wrong": "When have the municipal engineers completed the new drainage channel?",
+          "right": "When did the municipal engineers complete the new drainage channel?",
+          "why": "Questions beginning with 'When...?' ask for a specific finished point in time and therefore take the Past Simple."
+        },
+        {
+          "wrong": "Did you ever attend an international vocational skills competition?",
+          "right": "Have you ever attended an international vocational skills competition?",
+          "why": "In British English, life-experience questions with 'ever' or 'never' take the Present Perfect Simple."
+        },
+        {
+          "wrong": "Since the new timetable began, attendance increased noticeably.",
+          "right": "Since the new timetable began, attendance has increased noticeably.",
+          "why": "Use Past Simple in the 'since'-clause ('began') for the starting point, and Present Perfect in the main clause ('has increased') for the ongoing result."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2_gp1_03_q1",
+          "type": "mcq",
+          "prompt": "Choose the grammatically correct sentence in British English:",
+          "options": [
+            "A. The regional council has ratified the rail plan three months ago.",
+            "B. The regional council ratified the rail plan three months ago.",
+            "C. The regional council was ratifying the rail plan since three months.",
+            "D. The regional council has been ratifying the rail plan last October."
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "'Three months ago' specifies a finished past moment, which strictly requires the Past Simple ('ratified')."
+        },
+        {
+          "id": "b2_gp1_03_q2",
+          "type": "fill_blank",
+          "prompt": "Complete with the Present Perfect Simple or Past Simple: 'Ever since the studio installed acoustic panels, noise complaints ________ (drop) dramatically.'",
+          "points": 1,
+          "answer": "have dropped",
+          "explanation": "'Ever since' + Past Simple marks a starting point leading up to now, so the main clause requires Present Perfect ('have dropped')."
+        },
+        {
+          "id": "b2_gp1_03_q3",
+          "type": "mcq",
+          "prompt": "Which sentence shows that Daan NO LONGER works at the renewable energy lab?",
+          "options": [
+            "A. Daan has worked at the renewable energy lab for four years.",
+            "B. Daan has been working at the renewable energy lab since 2022.",
+            "C. Daan works at the renewable energy lab on Mondays and Thursdays.",
+            "D. Daan worked at the renewable energy lab for four years before moving abroad."
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "Using the Past Simple ('worked ... for four years') signals a completed past period that has ended."
+        },
+        {
+          "id": "b2_gp1_03_q4",
+          "type": "fill_blank",
+          "prompt": "Complete the question with the correct tense: 'What time ________ (the delivery lorry / arrive) at the northern warehouse yesterday?'",
+          "points": 1,
+          "answer": "did the delivery lorry arrive",
+          "explanation": "Asking 'What time ... yesterday?' refers to a finished past moment and requires Past Simple ('did the delivery lorry arrive')."
+        },
+        {
+          "id": "b2_gp1_03_q5",
+          "type": "true_false",
+          "prompt": "True or False: It is correct to say 'Our agency has finalised two client contracts last Friday' because the contracts are still valid today.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "Even if a result remains relevant, an explicit finished past marker ('last Friday') requires the Past Simple ('finalised')."
+        },
+        {
+          "id": "b2_gp1_03_q6",
+          "type": "mcq",
+          "prompt": "Choose the natural tense pair for a workplace update: 'Good news—our laboratory ________ EU accreditation! The inspection panel ________ our certificate yesterday afternoon.'",
+          "options": [
+            "A. has earned / issued",
+            "B. earned / has issued",
+            "C. has earned / has issued",
+            "D. was earning / issued"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "Open with Present Perfect ('has earned') for fresh news, then switch to Past Simple ('issued') with the finished marker 'yesterday afternoon'."
+        }
+      ]
+    },
+    {
+      "id": "b2_gp1_04",
+      "portfolio_item_id": "b2_grammar_p1",
+      "part": "Part 1",
+      "topic": "Past Perfect Simple",
+      "explanation_en_md": "#### When to Use the Past Perfect Simple\n\nThe **Past Perfect Simple** expresses the *\"past before the past\"*. Use it when narrating or reporting two past events and you need to show clearly that one event was **already completed before** a later past moment or action:\n\n- **Earlier completed event before a past reference point:** \"By the time the courier reached the depot, the evening freight train **had already departed**.\"\n- **Explaining a past situation or surprise:** \"Maya recognised the software immediately because she **had used** it during her internship.\"\n- **With \"never\" / \"before\" up to a past moment:** \"Before last Tuesday's briefing, I **had never addressed** an audience of eighty delegates.\"\n\n#### Form (`had` + Past Participle)\n\n| Subject | Affirmative | Negative | Question |\n|---|---|---|---|\n| All subjects (`I / you / he / she / it / we / they`) | had ('d) checked | had not (hadn't) checked | Had they checked? |\n\n#### Crucial Connectors & Sequencing\n\n- **By the time + Past Simple → Past Perfect:** \"By the time the audit began, we **had archived** every receipt.\"\n- **After / once + Past Perfect → Past Simple:** \"Once the technician **had isolated** the fault, power returned safely.\"\n- **Before + Past Simple → Past Perfect:** \"She **had backed up** the database before the server crashed.\"\n- **Chronological sequences:** When actions are told in the exact order they happened (*He unlocked the lab, switched on the lights, and checked the gauges*), Past Simple alone is sufficient—do not overuse *had*.",
+      "examples": [
+        "By the time the inspectors arrived at nine o'clock, the catering crew had already sanitised every workstation.",
+        "Jonas realised at the station gate that he had left his placement pass on his desk.",
+        "Had the housing cooperative consulted local tenants before the demolition contract was signed?",
+        "We could not submit the tender because two suppliers hadn't returned their price breakdowns in time.",
+        "Once the trainees had verified the empirical readings, they drafted their summary charts."
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "When we reached the conference hall, the keynote speech already started.",
+          "right": "When we reached the conference hall, the keynote speech had already started.",
+          "why": "Because the speech started before our arrival in the past, English requires the Past Perfect Simple ('had already started')."
+        },
+        {
+          "wrong": "After she had finished her shift, she had cycled home and had cooked dinner.",
+          "right": "After she had finished her shift, she cycled home and cooked dinner.",
+          "why": "Use Past Perfect only for the earlier event; subsequent chronological events take the Past Simple."
+        },
+        {
+          "wrong": "Before the technician arrived, the alarm system didn't triggered once all week.",
+          "right": "Before the technician arrived, the alarm system hadn't triggered once all week.",
+          "why": "An unbroken negative state leading up to a past moment takes Past Perfect ('hadn't triggered'), and 'didn't' can never pair with a past participle."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2_gp1_04_q1",
+          "type": "mcq",
+          "prompt": "Choose the correct verb form: 'By the time the press release went online, several journalists ________ the full municipal budget.'",
+          "options": [
+            "A. already reviewed",
+            "B. have already reviewed",
+            "C. had already reviewed",
+            "D. were already reviewing"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "'By the time' + Past Simple ('went') signals an earlier completed action requiring Past Perfect Simple ('had already reviewed')."
+        },
+        {
+          "id": "b2_gp1_04_q2",
+          "type": "fill_blank",
+          "prompt": "Complete with the Past Perfect Simple of the verb in brackets: 'Fatima felt confident during the interview because she ________ (research) the company's sustainability goals thoroughly.'",
+          "points": 1,
+          "answer": "had researched",
+          "explanation": "Her research occurred before the interview in the past, requiring Past Perfect Simple ('had researched')."
+        },
+        {
+          "id": "b2_gp1_04_q3",
+          "type": "mcq",
+          "prompt": "Which sentence correctly avoids unnecessary overuse of the Past Perfect?",
+          "options": [
+            "A. The engineer opened the cabinet, had checked the fuse, and had logged the reading.",
+            "B. When the engineer opened the cabinet, she saw that someone had already replaced the fuse.",
+            "C. Yesterday I had woken up at six, had caught the tram, and had arrived early.",
+            "D. Before the courier had left, he had handed over the manifest and had waved goodbye."
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "Option B uses Past Simple ('opened', 'saw') for the main past events and Past Perfect ('had already replaced') strictly for the earlier action."
+        },
+        {
+          "id": "b2_gp1_04_q4",
+          "type": "fill_blank",
+          "prompt": "Complete with the negative Past Perfect Simple: 'We missed the early ferry because the forwarding agent ________ (not / send) the customs clearance form.'",
+          "points": 1,
+          "answer": "hadn't sent",
+          "accepted_answers": [
+            "had not sent"
+          ],
+          "explanation": "Use 'hadn't sent' (or 'had not sent') with irregular past participle 'sent' to explain the earlier cause."
+        },
+        {
+          "id": "b2_gp1_04_q5",
+          "type": "true_false",
+          "prompt": "True or False: In the sentence 'Had the committee met the external auditor before the vote took place?', the Past Perfect question is formed accurately.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "Past Perfect questions invert 'Had' before the subject, followed by the past participle ('met')."
+        },
+        {
+          "id": "b2_gp1_04_q6",
+          "type": "mcq",
+          "prompt": "Choose the accurate tense pair: 'Once the apprentices ________ the prototype's cooling fan, the overheating issue ________ completely.'",
+          "options": [
+            "A. redesigned / had disappeared",
+            "B. had redesigned / had disappeared",
+            "C. have redesigned / disappeared",
+            "D. had redesigned / disappeared"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "The redesign happened first ('had redesigned'), and the issue disappeared afterwards ('disappeared')."
+        }
+      ]
+    },
+    {
+      "id": "b2_gp1_05",
+      "portfolio_item_id": "b2_grammar_p1",
+      "part": "Part 1",
+      "topic": "Past Perfect Continuous",
+      "explanation_en_md": "#### When to Use the Past Perfect Continuous\n\nUse the **Past Perfect Continuous** to highlight the **ongoing duration**, **sustained effort**, or **visible cause** of an activity that had been in progress right up to another point in the past:\n\n- **Duration before a past event:** \"The architects **had been negotiating** with the heritage board for eight months before work finally began.\"\n- **Visible past evidence / cause of a past state:** \"His eyes were tired because he **had been reviewing** digital blueprints since dawn.\"\n\n#### Form (`had been` + verb-`ing`)\n\n| Subject | Affirmative | Negative | Question |\n|---|---|---|---|\n| All subjects | had ('d) been working | had not (hadn't) been working | Had they been working? |\n\n#### Past Perfect Simple vs. Past Perfect Continuous\n\n| Aspect | Past Perfect Simple | Past Perfect Continuous |\n|---|---|---|\n| Emphasis | Completed action or exact number | Continuous process, duration, or effort |\n| Example | \"She **had drafted five** policy clauses before noon.\" | \"She **had been drafting** policy clauses **for three hours** before noon.\" |\n| Stative verbs | \"We **had known** about the fault since May.\" | Avoid continuous with stative verbs (*know, own, belong*) |\n\n#### Past Continuous vs. Past Perfect Continuous\n\n- **Past Continuous** describes an action simply in progress at a past moment (\"At three o'clock, they **were testing** the sensor.\").\n- **Past Perfect Continuous** specifies how long it had already been going on *before* that moment (\"At three o'clock, they **had been testing** the sensor for two hours.\").",
+      "examples": [
+        "The regional rail consortium had been planning the cross-border timetable for two years before the first night train ran.",
+        "When the storm knocked out the power line, the bakery ovens had been running continuously since four in the morning.",
+        "How long had the student team been collaborating with the textile lab before they unveiled the new fabric?",
+        "Because the courier hadn't been following the updated corridor map, the perishable consignment arrived an hour late.",
+        "By Friday evening, Clara was hoarse because she had been presenting the prototype to visitors all day."
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "When the manager arrived, the mechanics were repairing the hydraulic lift for three hours.",
+          "right": "When the manager arrived, the mechanics had been repairing the hydraulic lift for three hours.",
+          "why": "To state how long an ongoing activity had already lasted before a past moment, use the Past Perfect Continuous—not the Past Continuous."
+        },
+        {
+          "wrong": "They had been knowing the supplier for ten years before the firm closed.",
+          "right": "They had known the supplier for ten years before the firm closed.",
+          "why": "Stative verbs like 'know', 'own', and 'believe' take the Past Perfect Simple rather than the Continuous."
+        },
+        {
+          "wrong": "Before the inspection started, the trainees had been completing four full safety checklists.",
+          "right": "Before the inspection started, the trainees had completed four full safety checklists.",
+          "why": "When specifying a counted, completed result ('four full safety checklists'), use the Past Perfect Simple."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2_gp1_05_q1",
+          "type": "mcq",
+          "prompt": "Choose the correct form to show duration up to a past event: 'The municipal planners ________ the tram extension for eighteen months before residents saw the final drawings.'",
+          "options": [
+            "A. had been preparing",
+            "B. were preparing",
+            "C. have been preparing",
+            "D. had prepared for"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "Continuous preparation lasting eighteen months up to a later past event ('saw') takes the Past Perfect Continuous ('had been preparing')."
+        },
+        {
+          "id": "b2_gp1_05_q2",
+          "type": "fill_blank",
+          "prompt": "Complete with the Past Perfect Continuous: 'The studio floor was wet because heavy rain ________ (leak) through the skylight all night.'",
+          "points": 1,
+          "answer": "had been leaking",
+          "explanation": "Use 'had been leaking' to explain the visible past state ('was wet') caused by a prolonged earlier activity."
+        },
+        {
+          "id": "b2_gp1_05_q3",
+          "type": "mcq",
+          "prompt": "Which sentence correctly chooses between Past Perfect Simple and Past Perfect Continuous?",
+          "options": [
+            "A. Before the merger, both firms had been belonging to the same Dutch holding group for decades.",
+            "B. Before the bell rang, Amir had been answering eight separate email enquiries.",
+            "C. Before the presentation began, Sofia had been rehearsing her slide timing for over an hour.",
+            "D. When the supervisor entered, the interns were assembling frames since eight o'clock."
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "Option C correctly uses Past Perfect Continuous for sustained activity ('for over an hour') leading up to a past moment."
+        },
+        {
+          "id": "b2_gp1_05_q4",
+          "type": "fill_blank",
+          "prompt": "Complete the question using the Past Perfect Continuous: 'How long ________ (the engineers / monitor) the turbine before they detected the pressure anomaly?'",
+          "points": 1,
+          "answer": "had the engineers been monitoring",
+          "explanation": "Form the question with 'had + subject + been + verb-ing' ('had the engineers been monitoring')."
+        },
+        {
+          "id": "b2_gp1_05_q5",
+          "type": "true_false",
+          "prompt": "True or False: 'Had been waiting' is the correct Past Perfect Continuous form for explaining why a passenger looked annoyed at the ticket desk yesterday.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "Past Perfect Continuous accurately links a prolonged prior activity ('had been waiting') to a visible past reaction ('looked annoyed')."
+        },
+        {
+          "id": "b2_gp1_05_q6",
+          "type": "fill_blank",
+          "prompt": "Complete with the negative Past Perfect Continuous: 'The trainees were surprised by the test because they ________ (not / practise) spoken transitions under time pressure.'",
+          "points": 1,
+          "answer": "hadn't been practising",
+          "accepted_answers": [
+            "had not been practising"
+          ],
+          "explanation": "Use 'hadn't been practising' (British English verb spelling 'practise → practising') for an absent ongoing habit prior to a past event."
+        }
+      ]
+    },
+    {
+      "id": "b2_gp2_01",
+      "portfolio_item_id": "b2_grammar_p2",
+      "part": "Part 2",
+      "topic": "Prefixes and Suffixes (Affixes)",
+      "explanation_en_md": "#### How Affixes Build B2 Vocabulary\n\nWord formation using **prefixes** (added to the beginning of a root) and **suffixes** (added to the end) enables you to transform word classes accurately and decode unfamiliar professional terms.\n\n#### High-Frequency B2 Prefixes (Meaning Shifts)\n\n| Prefix | Core Meaning | Examples |\n|---|---|---|\n| **un- / in- / im- / il- / ir-** | opposite / not | *unfeasible, inefficient, impractical, illegal, irregular* |\n| **dis- / mis-** | reversal / wrongly | *disapprove, discontinue, misinterpret, miscalculate* |\n| **re- / over- / under-** | again / too much / too little | *redesign, overestimate, underfund, underperform* |\n| **inter- / co- / multi-** | between / together / many | *intermodal, co-author, multilingual, multifunctional* |\n\n**Negative prefix spelling clue:** use **im-** before *p / m / b* (*impartial, immature*), **il-** before *l* (*illogical*), and **ir-** before *r* (*irrelevant, irreversible*).\n\n#### High-Frequency B2 Suffixes (Word-Class Shifts)\n\n| Target Class | Common Suffixes | Examples |\n|---|---|---|\n| **Nouns** | *-tion / -ment / -ity / -ness / -ance / -ship* | *adaptation, assessment, reliability, awareness, compliance, craftsmanship* |\n| **Adjectives** | *-able / -ible / -al / -ive / -ous / -ful / -less* | *accountable, reversible, empirical, preventive, hazardous, tactful, seamless* |\n| **Verbs** | *-ise / -ify / -en / -ate* | *prioritise, clarify, strengthen, regulate* |\n| **Adverbs** | *-ly / -ally* | *thoroughly, transparently, economically* |\n\nNote **British English** verb endings: standard British usage favours **-ise** (*organise, scrutinise, modernise, prioritise*).",
+      "examples": [
+        "Poor insulation makes nineteenth-century warehouses thermally inefficient during winter.",
+        "Because the contractor miscalculated delivery lead times, the opening date shifted by a week.",
+        "Clear rubrics increase both fairness and transparency across vocational assessments.",
+        "Regional grants help small craft firms modernise workshop machinery without taking heavy loans.",
+        "The committee ruled that several unverified claims in the advertisement were legally unacceptable."
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "Leaving flammable solvents beside a heater is completely inresponsible.",
+          "right": "Leaving flammable solvents beside a heater is completely irresponsible.",
+          "why": "Adjectives starting with 'r' normally take the negative prefix 'ir-' ('irresponsible', 'irregular', 'irreversible'), not 'in-'."
+        },
+        {
+          "wrong": "The supervisor noticed a clear improve in the trainee's client emails.",
+          "right": "The supervisor noticed a clear improvement in the trainee's client emails.",
+          "why": "After an article and adjective ('a clear...'), a noun suffix ('-ment') is required rather than the bare verb ('improve')."
+        },
+        {
+          "wrong": "Their proposal sounded logical, but it proved unpractical for a small workshop.",
+          "right": "Their proposal sounded logical, but it proved impractical for a small workshop.",
+          "why": "Before roots beginning with 'p' or 'm', use 'im-' ('impractical', 'impartial', 'impossible') rather than 'un-'."
+        },
+        {
+          "wrong": "Our team wants to strongen cooperation with local sustainable growers.",
+          "right": "Our team wants to strengthen cooperation with local sustainable growers.",
+          "why": "The verb is formed from the noun 'strength' + '-en' ('strengthen'), not directly from the adjective 'strong'."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2_gp2_01_q1",
+          "type": "mcq",
+          "prompt": "Choose the correctly formed negative adjective: 'Without supporting measurements, the consultant's criticism seemed completely ________ to the audit.'",
+          "options": [
+            "A. inrelevant",
+            "B. unrelevant",
+            "C. disrelevant",
+            "D. irrelevant"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "Roots beginning with 'r' take the negative prefix 'ir-' ('irrelevant')."
+        },
+        {
+          "id": "b2_gp2_01_q2",
+          "type": "fill_blank",
+          "prompt": "Form the correct noun from the verb in brackets: 'Our college places strong emphasis on the ________ (preserve) of traditional woodworking crafts.'",
+          "points": 1,
+          "answer": "preservation",
+          "explanation": "Add '-ation' (dropping final '-e') to 'preserve' to form the abstract noun 'preservation'."
+        },
+        {
+          "id": "b2_gp2_01_q3",
+          "type": "mcq",
+          "prompt": "Which prefix changes the meaning of 'interpret' to mean 'understand wrongly'?",
+          "options": [
+            "A. mis-",
+            "B. re-",
+            "C. over-",
+            "D. inter-"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "The prefix 'mis-' signals doing something incorrectly ('misinterpret' = interpret wrongly)."
+        },
+        {
+          "id": "b2_gp2_01_q4",
+          "type": "fill_blank",
+          "prompt": "Form the correct verb using a British English suffix from the adjective in brackets: 'The hospital board aims to ________ (modern) its patient booking portal next year.'",
+          "points": 1,
+          "answer": "modernise",
+          "explanation": "Adding the British English verb suffix '-ise' to 'modern' forms 'modernise'."
+        },
+        {
+          "id": "b2_gp2_01_q5",
+          "type": "true_false",
+          "prompt": "True or False: The suffix '-ity' turns adjectives such as 'reliable' and 'accountable' into nouns ('reliability', 'accountability').",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "The noun-forming suffix '-ity' converts '-able/-ible' adjectives into abstract nouns ('-ability/-ibility')."
+        },
+        {
+          "id": "b2_gp2_01_q6",
+          "type": "fill_blank",
+          "prompt": "Form the correct negative adjective from the word in brackets: 'Skipping safety checks to save ten minutes is utterly ________ (responsible).'",
+          "points": 1,
+          "answer": "irresponsible",
+          "explanation": "Use 'ir-' before 'r' to create 'irresponsible'."
+        }
+      ],
+      "deepening_exercises": [
+        {
+          "id": "b2_gp2_01_dq1",
+          "type": "fill_blank",
+          "prompt": "Deepening (double affixation): Transform the root verb in brackets into an adjective meaning 'impossible to rely on': 'Outdated wiring made the workshop sensors dangerously ________ (rely).'",
+          "points": 1,
+          "answer": "unreliable",
+          "explanation": "Combine the negative prefix 'un-' with the adjective form 'reliable' (changing '-y' to '-i' + '-able')."
+        },
+        {
+          "id": "b2_gp2_01_dq2",
+          "type": "mcq",
+          "prompt": "Deepening: Choose the sentence in which EVERY affixed word is formed accurately in British English:",
+          "options": [
+            "A. Underfunding caused an unreversible decline in regional bus reliability.",
+            "B. Underfunding caused an irreversible decline in regional bus reliability.",
+            "C. Overfunding caused an ilreversible decline in regional bus reliableness.",
+            "D. Misfunding caused an inreversible decline in regional bus reliablety."
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "'Underfunding', 'irreversible' (ir- before r), and 'reliability' (-ability noun) are all accurately formed."
+        },
+        {
+          "id": "b2_gp2_01_dq3",
+          "type": "fill_blank",
+          "prompt": "Deepening: Form a verb from the noun in brackets to complete the sentence: 'Clear handover checklists ________ (strength) collaboration between morning and evening teams.'",
+          "points": 1,
+          "answer": "strengthen",
+          "explanation": "Adding '-en' to the noun 'strength' forms the verb 'strengthen' (to make stronger)."
+        }
+      ]
+    },
+    {
+      "id": "b2_gp2_02",
+      "portfolio_item_id": "b2_grammar_p2",
+      "part": "Part 2",
+      "topic": "Will and Going to (for Predictions)",
+      "explanation_en_md": "#### Predicting the Future: Evidence vs. Reasoned Opinion\n\nBoth **will** and **be going to** can express predictions about the future, yet skilled B2 speakers choose between them based on **where the prediction comes from**.\n\n| Form | Primary Predictive Use | Typical Cues | Example |\n|---|---|---|---|\n| **be going to + infinitive** | Predictions grounded in **direct present evidence** you can see, hear, or measure right now | *Look at..., Judging by the readings..., Watch out!* | \"Look at those dark gauges—the boiler **is going to overheat**.\" |\n| **will / won't + infinitive** | Predictions based on **opinion, experience, general forecasts, or belief** | *I think, I expect, probably, definitely, I doubt, experts predict* | \"Experts predict that intermodal rail freight **will grow** steadily over the next decade.\" |\n\n#### Adverb Placement with *Will* (Certainty & Hedging)\n\nPlace certainty adverbs (*definitely, certainly, probably, possibly*) after **will** in affirmative sentences, but before **won't** in negative sentences:\n\n- **Affirmative:** \"The pilot scheme **will probably** lower delivery costs.\"\n- **Negative:** \"The temporary bridge **probably won't** open before Friday.\"\n\n#### Checking Common Pitfalls\n\n- Never combine **will** with *to* (say \"will expand\", NOT \"will to expand\").\n- In negative opinion predictions, put the negative on *think/believe* rather than on *will*: \"I **don't think** the tariff will remain unchanged\" (more natural than *I think the tariff won't...*).",
+      "examples": [
+        "Look at the queue stretching past the security barriers—our boarding process is definitely going to take longer than scheduled.",
+        "Most urban economists believe that compact city districts will attract more young professionals over the next ten years.",
+        "Judging by the cracked seal on the cooling pipe, that valve is going to leak under high pressure.",
+        "The revised warranty rules probably won't affect smaller repair shops until next spring.",
+        "Do you expect regional apprenticeship numbers will rise once the new mobility grant launches?"
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "Look at that stack of unsecured boxes on the forklift—it will fall off any second!",
+          "right": "Look at that stack of unsecured boxes on the forklift—it is going to fall off any second!",
+          "why": "Use 'be going to' for immediate predictions backed by clear, visible present evidence."
+        },
+        {
+          "wrong": "The updated policy won't probably solve evening parking shortages.",
+          "right": "The updated policy probably won't solve evening parking shortages.",
+          "why": "Place adverbs such as 'probably' and 'definitely' BEFORE 'won't' in negative predictions."
+        },
+        {
+          "wrong": "I think the regional council will to subsidise solar panels for small workshops.",
+          "right": "I think the regional council will subsidise solar panels for small workshops.",
+          "why": "Modal verb 'will' is always followed directly by the bare infinitive without 'to'."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2_gp2_02_q1",
+          "type": "mcq",
+          "prompt": "Choose the most natural prediction based on immediate visible evidence: 'Listen to that metallic rattling inside the compressor—the bearing ________ if we do not switch it off now.'",
+          "options": [
+            "A. is going to seize",
+            "B. will seizing",
+            "C. shall to seize",
+            "D. goes to seize"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "Immediate audible evidence ('Listen to that metallic rattling') calls for 'is going to seize'."
+        },
+        {
+          "id": "b2_gp2_02_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the negative prediction with the adverb in the correct position: 'Given the tight municipal budget, the new cycle tunnel ________ (probably / not / open) before 2029.'",
+          "points": 1,
+          "answer": "probably won't open",
+          "accepted_answers": [
+            "will probably not open"
+          ],
+          "explanation": "Place 'probably' before 'won't' ('probably won't open') or between 'will' and 'not' ('will probably not open')."
+        },
+        {
+          "id": "b2_gp2_02_q3",
+          "type": "mcq",
+          "prompt": "Which sentence expresses a general expert forecast using 'will' accurately?",
+          "options": [
+            "A. Analysts predict geothermal heating will expands across northern Europe.",
+            "B. Analysts predict geothermal heating will expand across northern Europe.",
+            "C. Analysts predict geothermal heating is expand across northern Europe.",
+            "D. Analysts predict geothermal heating will to expand across northern Europe."
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "'Will' + bare infinitive ('expand') accurately conveys a reasoned expert forecast."
+        },
+        {
+          "id": "b2_gp2_02_q4",
+          "type": "fill_blank",
+          "prompt": "Complete with the appropriate predictive form based on present evidence: 'Look at the live departure board—three storm warnings have appeared, so our ferry ________ (be) delayed.'",
+          "points": 1,
+          "answer": "is going to be",
+          "accepted_answers": [
+            "'s going to be"
+          ],
+          "explanation": "Direct present evidence on the departure board calls for 'is going to be'."
+        },
+        {
+          "id": "b2_gp2_02_q5",
+          "type": "true_false",
+          "prompt": "True or False: In formal and natural English, 'definitely won't' places the adverb in the correct position before the negative contraction.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "Adverbs of certainty go after 'will' ('will definitely') and before 'won't' ('definitely won't')."
+        },
+        {
+          "id": "b2_gp2_02_q6",
+          "type": "mcq",
+          "prompt": "Choose the most natural British English wording for a cautious negative prediction:",
+          "options": [
+            "A. I think the courier won't definitely arrive by noon.",
+            "B. I am not thinking the courier is going arrive by noon.",
+            "C. I don't think the courier will arrive by noon.",
+            "D. I doubt the courier won't arrive by noon."
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "English naturally transfers negation to the opinion verb ('I don't think ... will arrive')."
+        }
+      ],
+      "deepening_exercises": [
+        {
+          "id": "b2_gp2_02_dq1",
+          "type": "mcq",
+          "prompt": "Deepening: Compare the two contexts and choose the accurate pair: (1) 'Look at how fast the water sensor is climbing—the basement ________ within ten minutes.' (2) 'In the long run, I suspect coastal cities ________ far stricter drainage rules.'",
+          "options": [
+            "A. will flood / are going to adopt",
+            "B. is going to flood / are going to adopting",
+            "C. is going to flood / will adopt",
+            "D. floods / will to adopt"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "Sentence (1) relies on direct live evidence ('is going to flood'); sentence (2) expresses a reasoned personal forecast ('I suspect ... will adopt')."
+        },
+        {
+          "id": "b2_gp2_02_dq2",
+          "type": "fill_blank",
+          "prompt": "Deepening: Rewrite the prediction using 'certainly' + negative 'will' contraction: 'Without extra technicians, the workshop ________ (certainly / not / meet) Friday's benchmark.'",
+          "points": 1,
+          "answer": "certainly won't meet",
+          "accepted_answers": [
+            "will certainly not meet"
+          ],
+          "explanation": "Place 'certainly' before 'won't' ('certainly won't meet') or after 'will' before 'not' ('will certainly not meet')."
+        },
+        {
+          "id": "b2_gp2_02_dq3",
+          "type": "true_false",
+          "prompt": "Deepening — True or False: In a conditional time clause such as 'When the new procurement portal will launch next month, orders will become faster', using 'will' after 'when' is standard British English.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "After future time conjunctions ('when', 'as soon as', 'once'), use the Present Simple ('When the new procurement portal launches'), keeping 'will' for the main prediction clause."
+        }
+      ]
+    },
+    {
+      "id": "b2_gp2_03",
+      "portfolio_item_id": "b2_grammar_p2",
+      "part": "Part 2",
+      "topic": "1st, 2nd & 3rd Conditionals",
+      "explanation_en_md": "#### Overview of the Three Core Conditionals\n\nConditional sentences connect a **condition** (*if*-clause) with its **result** (main clause). At B2 level, you must control all three standard conditional structures cleanly without confusing their verb forms.\n\n| Type | Meaning / Time Reference | If-Clause | Main Clause |\n|---|---|---|---|\n| **1st Conditional** | Real, likely future condition & result | Present Simple | *will / can / may / might* + infinitive |\n| **2nd Conditional** | Unreal, imaginary, or unlikely present/future | Past Simple (or formal *were*) | *would / could / might* + infinitive |\n| **3rd Conditional** | Unreal past (imagining a different past outcome) | Past Perfect (*had* + p.p.) | *would / could / might have* + p.p. |\n\n#### Punctuation & Alternative Condition Words\n\n- Put a **comma** after the *if*-clause when it comes first: \"If the ferry is delayed**,** we will notify clients.\" Omit the comma when the main clause comes first: \"We will notify clients if the ferry is delayed.\"\n- **Unless** means *if ... not*: *Unless you attach the invoice, finance cannot reimburse the claim.*\n- **Provided that / as long as** introduce strict 1st-conditional conditions: *Provided that all apprentices pass the safety check, workshop access will open on Monday.*\n\n#### Critical Accuracy Rules\n\n- **Never put \"will\" or \"would\" inside a standard if-clause:** say \"If it **rains**\" (NOT \"If it will rain\") and \"If I **had** more time\" (NOT \"If I would have\").\n- **Formal \"were\" in 2nd conditionals:** \"If I **were** in charge of procurement, I would audit every supplier.\"\n- **Watch contracted `'d`:** in 2nd conditionals `'d` = **would** (*I'd apply*); in 3rd conditionals `'d` in the *if*-clause = **had** (*If she'd checked, she'd have noticed*).",
+      "examples": [
+        "If the regional council approves the subsidy this week, three local workshops will install solar arrays.",
+        "Unless the logistics team resolves the customs bottleneck today, perishable stock will lose value.",
+        "If I were managing the redevelopment, I would preserve the historic brick facade.",
+        "Our department could run twice as many evening workshops if we had a second laboratory technician.",
+        "If the engineer had spotted the pressure anomaly earlier, the turbine would not have shut down."
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "If the supplier will dispatch the order before noon, it will reach Utrecht tomorrow.",
+          "right": "If the supplier dispatches the order before noon, it will reach Utrecht tomorrow.",
+          "why": "In a 1st Conditional, always use the Present Simple—never 'will'—inside the 'if'-clause."
+        },
+        {
+          "wrong": "If we would have a bigger budget, we would upgrade every workstation immediately.",
+          "right": "If we had a bigger budget, we would upgrade every workstation immediately.",
+          "why": "In a 2nd Conditional, the 'if'-clause requires the Past Simple ('had'), keeping 'would' strictly in the main clause."
+        },
+        {
+          "wrong": "If Noor would have backed up the presentation, she wouldn't have lost her slides.",
+          "right": "If Noor had backed up the presentation, she wouldn't have lost her slides.",
+          "why": "In a 3rd Conditional, the 'if'-clause uses the Past Perfect ('had backed up'), never 'would have'."
+        },
+        {
+          "wrong": "If the supervisor had noticed the typo, he would corrected the brochure before printing.",
+          "right": "If the supervisor had noticed the typo, he would have corrected the brochure before printing.",
+          "why": "The 3rd Conditional main clause requires 'would/could/might + have + past participle'—never omit 'have'."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2_gp2_03_q1",
+          "type": "mcq",
+          "prompt": "Choose the accurate 1st Conditional sentence:",
+          "options": [
+            "A. If the apprentice completes all ten units, she will qualify for the exam.",
+            "B. If the apprentice will complete all ten units, she qualifies for the exam.",
+            "C. If the apprentice completed all ten units, she will qualify for the exam.",
+            "D. If the apprentice had completed all ten units, she will qualify for the exam."
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "A 1st Conditional pairs Present Simple ('completes') in the 'if'-clause with 'will + infinitive' ('will qualify') in the main clause."
+        },
+        {
+          "id": "b2_gp2_03_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the 2nd Conditional sentence using the verb in brackets: 'If our town ________ (pedestrianise) the central avenue, local cafés would gain far more outdoor seating.'",
+          "points": 1,
+          "answer": "pedestrianised",
+          "explanation": "A 2nd Conditional uses the Past Simple ('pedestrianised') in the 'if'-clause."
+        },
+        {
+          "id": "b2_gp2_03_q3",
+          "type": "mcq",
+          "prompt": "Choose the accurate 3rd Conditional verb pair: 'If the team ________ the checklist twice, they ________ that crucial wiring fault.'",
+          "options": [
+            "A. checked / wouldn't miss",
+            "B. had checked / wouldn't have missed",
+            "C. would have checked / hadn't missed",
+            "D. had checked / wouldn't miss"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "A 3rd Conditional pairs Past Perfect ('had checked') with 'wouldn't have + past participle' ('wouldn't have missed') for an unreal past scenario."
+        },
+        {
+          "id": "b2_gp2_03_q4",
+          "type": "fill_blank",
+          "prompt": "Complete the 3rd Conditional main clause: 'If the courier had checked the postcode, the parcel ________ (arrive) at the right hospital wing.'",
+          "points": 1,
+          "answer": "would have arrived",
+          "accepted_answers": [
+            "'d have arrived"
+          ],
+          "explanation": "Use 'would have + past participle' ('would have arrived') in the main clause of a 3rd Conditional."
+        },
+        {
+          "id": "b2_gp2_03_q5",
+          "type": "true_false",
+          "prompt": "True or False: The sentence 'Unless you do not sign the consent form, we cannot process your registration' uses 'unless' correctly.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "'Unless' already means 'if ... not', so pairing it with 'do not' creates an incorrect double negative; say 'Unless you sign...'."
+        },
+        {
+          "id": "b2_gp2_03_q6",
+          "type": "fill_blank",
+          "prompt": "Complete the formal 2nd Conditional advice sentence: 'If I ________ (be) you, I would rehearse all twenty slides with an automatic timer.'",
+          "points": 1,
+          "answer": "were",
+          "explanation": "Standard formal and idiomatic British English uses 'If I were you' in 2nd Conditional advice."
+        }
+      ],
+      "deepening_exercises": [
+        {
+          "id": "b2_gp2_03_dq1",
+          "type": "mcq",
+          "prompt": "Deepening: In the 3rd Conditional sentence \"If he'd verified the source, he'd have caught the fabricated quote\", what do the two contractions ('d ... 'd) stand for?",
+          "options": [
+            "A. would / would",
+            "B. had / had",
+            "C. would / had",
+            "D. had / would"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "Inside a 3rd Conditional 'if'-clause, 'he'd verified' = 'he had verified'; in the main clause, 'he'd have caught' = 'he would have caught'."
+        },
+        {
+          "id": "b2_gp2_03_dq2",
+          "type": "fill_blank",
+          "prompt": "Deepening (1st Conditional with strict condition word): Complete with ONE word meaning 'if ... not': '________ the council allocates emergency funds this month, the youth theatre will have to cancel its autumn tour.'",
+          "points": 1,
+          "answer": "Unless",
+          "explanation": "'Unless' replaces 'If ... not' cleanly at the start of a 1st Conditional clause."
+        },
+        {
+          "id": "b2_gp2_03_dq3",
+          "type": "mcq",
+          "prompt": "Deepening: Which sentence uses 'could have' accurately in a 3rd Conditional to express a missed past possibility?",
+          "options": [
+            "A. If the supplier had dispatched the valve earlier, we could have avoided the two-hour shutdown.",
+            "B. If the supplier could have dispatched the valve earlier, we had avoided the shutdown.",
+            "C. If the supplier dispatched the valve earlier, we could have avoided the shutdown.",
+            "D. If the supplier had dispatched the valve earlier, we could avoid the shutdown yesterday."
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "3rd Conditionals can use 'could have + past participle' or 'might have + past participle' in the main clause to express past ability or possibility."
+        }
+      ]
+    },
+    {
+      "id": "b2_gp2_04",
+      "portfolio_item_id": "b2_grammar_p2",
+      "part": "Part 2",
+      "topic": "Direct and Reported Speech",
+      "explanation_en_md": "#### Transforming Direct Speech into Reported Speech\n\nWhen reporting what a colleague, manager, or interviewee said using a past reporting verb (*said, told, explained, asked*), English systematically shifts **tenses** (backshifting), **pronouns**, and **time/place expressions**.\n\n#### Tense Backshift Table\n\n| Direct Speech | Reported Speech | Example |\n|---|---|---|\n| Present Simple | Past Simple | \"I check logs.\" → She said she **checked** logs. |\n| Present Continuous | Past Continuous | \"We are testing.\" → They said they **were testing**. |\n| Past Simple / Present Perfect | Past Perfect | \"I sent / have sent it.\" → He said he **had sent** it. |\n| *will / can / may / must* | *would / could / might / had to* | \"We will comply.\" → They said they **would comply**. |\n\nNote: *would, could, should, might*, and the Past Perfect do **not** backshift further.\n\n#### Reporting Verbs, Time Shifts & Questions\n\n- **`say` vs. `tell`:** Always follow **tell** with a personal object (\"She **told me** that...\"); never put a bare personal object directly after **say** (\"She **said to me** / **said that**...\").\n- **Common time/place shifts:** *today → that day, yesterday → the day before, tomorrow → the following day, next week → the following week, here → there, this → that*.\n- **Reported questions (NO inversion, NO \"do/does/did\", NO question mark):**\n  - Yes/No questions use **if / whether**: \"Did you lock the lab?\" → He asked **if I had locked** the lab.\n  - Wh-questions keep the question word + **subject + verb**: \"Where is the invoice?\" → She asked **where the invoice was**.\n- **Reported commands & advice:** use **tell / ask / advise / warn + object + (not) to + infinitive**: \"The coach advised us **not to rush** the Q&A.\"",
+      "examples": [
+        "Direct: 'We are retrofitting six campus buildings this year.' → Reported: The director explained that they were retrofitting six campus buildings that year.",
+        "Direct: 'Have you scrutinised the supplier warranty?' → Reported: My supervisor asked whether I had scrutinised the supplier warranty.",
+        "Direct: 'Where does the intermodal shuttle depart from?' → Reported: A delegate asked where the intermodal shuttle departed from.",
+        "Direct: 'Do not share client passwords over messaging apps.' → Reported: The cybersecurity officer warned trainees not to share client passwords over messaging apps.",
+        "Direct: 'I will reimburse your rail fare tomorrow.' → Reported: The manager told me that she would reimburse my rail fare the following day."
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "The coordinator said me that the workshop had been postponed.",
+          "right": "The coordinator told me that the workshop had been postponed.",
+          "why": "Use 'tell + person' ('told me') or 'say + that' ('said that'); never place an indirect object directly after 'say' without 'to'."
+        },
+        {
+          "wrong": "The interviewer asked me why did I apply for the international placement.",
+          "right": "The interviewer asked me why I had applied for the international placement.",
+          "why": "Reported questions use normal statement word order (subject before verb) without auxiliary 'do/did', and backshift the tense."
+        },
+        {
+          "wrong": "She asked me did I check the pressure threshold before closing.",
+          "right": "She asked me if I had checked the pressure threshold before closing.",
+          "why": "Yes/No reported questions require 'if' or 'whether' followed by statement word order."
+        },
+        {
+          "wrong": "Our mentor advised us to not cut corners during final editing.",
+          "right": "Our mentor advised us not to cut corners during final editing.",
+          "why": "Place 'not' BEFORE 'to' in negative reported infinitives ('not to cut')."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2_gp2_04_q1",
+          "type": "mcq",
+          "prompt": "Choose the accurate reported version of: 'We cannot dispatch the consignment today,' the agent said.",
+          "options": [
+            "A. The agent told that they could not dispatch the consignment that day.",
+            "B. The agent said they cannot dispatch the consignment today.",
+            "C. The agent said that they could not dispatch the consignment that day.",
+            "D. The agent said us that they could not dispatch the consignment that day."
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "'Can' backshifts to 'could', 'today' shifts to 'that day', and 'said that' does not take a bare personal object."
+        },
+        {
+          "id": "b2_gp2_04_q2",
+          "type": "fill_blank",
+          "prompt": "Convert the direct question into reported speech: 'Where did you store the safety logbook?' → My supervisor asked me ________ the safety logbook.",
+          "points": 1,
+          "answer": "where I had stored",
+          "explanation": "Keep 'where', use statement order ('I' before the verb), remove 'did', and backshift Past Simple to Past Perfect ('had stored')."
+        },
+        {
+          "id": "b2_gp2_04_q3",
+          "type": "mcq",
+          "prompt": "Choose the accurate reported yes/no question for: 'Have all trainees signed the data-consent form?'",
+          "options": [
+            "A. The lecturer asked whether all trainees had signed the data-consent form.",
+            "B. The lecturer asked had all trainees signed the data-consent form.",
+            "C. The lecturer asked if did all trainees sign the data-consent form.",
+            "D. The lecturer told whether all trainees have signed the data-consent form."
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "Use 'asked + whether/if + subject + backshifted verb' ('whether all trainees had signed')."
+        },
+        {
+          "id": "b2_gp2_04_q4",
+          "type": "fill_blank",
+          "prompt": "Complete the reported warning: 'Don't leave perishable stock outside the chilled bay!' → The depot manager warned staff ________ perishable stock outside the chilled bay.",
+          "points": 1,
+          "answer": "not to leave",
+          "explanation": "Negative imperatives become 'warned + object + not to + infinitive' ('not to leave')."
+        },
+        {
+          "id": "b2_gp2_04_q5",
+          "type": "true_false",
+          "prompt": "True or False: When reporting a direct question such as 'What time does the briefing start?', you must keep the question mark at the end of 'He asked what time the briefing started?'",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "A reported question is a statement about a question, so it takes normal subject-verb order and ends with a full stop, never a question mark."
+        },
+        {
+          "id": "b2_gp2_04_q6",
+          "type": "fill_blank",
+          "prompt": "Complete the reported statement using the correct backshifted verb: 'We will submit the final draft tomorrow,' the team promised. → The team promised that they ________ the final draft the following day.",
+          "points": 1,
+          "answer": "would submit",
+          "explanation": "'Will submit' backshifts to 'would submit' after a past reporting verb ('promised')."
+        }
+      ],
+      "deepening_exercises": [
+        {
+          "id": "b2_gp2_04_dq1",
+          "type": "mcq",
+          "prompt": "Deepening (reporting verb patterns): Choose the grammatically accurate transformation of 'I definitely didn't alter the attendance spreadsheet,' the clerk insisted.",
+          "options": [
+            "A. The clerk denied to alter the attendance spreadsheet.",
+            "B. The clerk denied altering the attendance spreadsheet.",
+            "C. The clerk refused altering the attendance spreadsheet.",
+            "D. The clerk suggested not to alter the attendance spreadsheet."
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "The reporting verb 'deny' is followed by a gerund ('-ing') or 'that'-clause ('denied altering / denied having altered'), never 'to + infinitive'."
+        },
+        {
+          "id": "b2_gp2_04_dq2",
+          "type": "fill_blank",
+          "prompt": "Deepening (must → had to): Report the obligation statement accurately: 'Every apprentice must wear hearing protection in Bay Four,' the instructor reminded us. → The instructor reminded us that every apprentice ________ hearing protection in Bay Four.",
+          "points": 1,
+          "answer": "had to wear",
+          "explanation": "When 'must' expresses obligation in direct speech, it backshifts to 'had to' in reported speech."
+        },
+        {
+          "id": "b2_gp2_04_dq3",
+          "type": "mcq",
+          "prompt": "Deepening: When is it acceptable NOT to backshift the tense after a past reporting verb?",
+          "options": [
+            "A. Whenever the direct quote contains 'yesterday' or 'last week'.",
+            "B. Only when reporting questions beginning with 'why' or 'how'.",
+            "C. When the reported statement expresses a general truth or fact that is still valid at the time of reporting.",
+            "D. Never; English strictly forbids keeping the present tense in reported speech."
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "Present tenses may optionally remain unchanged when reporting enduring scientific truths or currently valid facts (e.g. 'The tutor explained that geothermal energy comes from beneath the Earth's crust')."
+        }
+      ]
+    },
+    {
+      "id": "b2_gp2_05",
+      "portfolio_item_id": "b2_grammar_p2",
+      "part": "Part 2",
+      "topic": "Passive vs. Active Sentences",
+      "explanation_en_md": "#### Active vs. Passive Voice in Professional English\n\nIn an **active** sentence, the grammatical subject performs the action (*Technicians calibrate the sensors monthly*). In a **passive** sentence, the object of the action becomes the subject (*The sensors are calibrated monthly*), shifting attention to the **process, outcome, or recipient**.\n\nUse the **passive voice** purposefully when:\n\n- **The agent is unknown, obvious, or unimportant:** *Two bicycles were stolen outside the annex last night.*\n- **Describing formal procedures, technical processes, or policies:** *All perishable consignments are inspected prior to dispatch.*\n- **Maintaining an objective, formal register in reports:** *Three drainage options were evaluated before funding was allocated.*\n\n#### Passive Formation (`be` in target tense + Past Participle)\n\n| Tense / Structure | Active | Passive |\n|---|---|---|\n| Present Simple | *inspects* | *is / are inspected* |\n| Past Simple | *inspected* | *was / were inspected* |\n| Present / Past Continuous | *is / was inspecting* | is / was **being** inspected |\n| Present / Past Perfect | *has / had inspected* | has / had **been** inspected |\n| Modals (*must, can, will*) | *must inspect* | must **be** inspected |\n\n#### Using *by* + Agent & Intransitive Verbs\n\n- Add **by + agent** only when identifying the doer adds genuinely essential information (\"The station mural was commissioned **by the regional rail authority**\"); omit empty agents like *by someone* or *by people*.\n- **Intransitive verbs** (verbs without an object, such as *happen, occur, arrive, rise, consist*) **cannot** be made passive: say \"An error **occurred**\" (NEVER \"An error was occurred\").",
+      "examples": [
+        "Every electrical tool in the training bay is tested and tagged twice a year.",
+        "The historic harbour warehouse is currently being converted into an apprentice design hub.",
+        "Three alternative timetable proposals had been reviewed before the council reached consensus.",
+        "All personal medical records must be stored securely in compliance with European data law.",
+        "Active: 'Local craftspeople restored the oak roof.' → Passive: 'The oak roof was restored by local craftspeople.'"
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "A sudden pressure drop was occurred during the overnight cooling test.",
+          "right": "A sudden pressure drop occurred during the overnight cooling test.",
+          "why": "'Occur' (like 'happen', 'arrive', and 'exist') is an intransitive verb and can never be placed in the passive voice."
+        },
+        {
+          "wrong": "The updated safety manual is printing at the campus copy shop right now.",
+          "right": "The updated safety manual is being printed at the campus copy shop right now.",
+          "why": "The manual receives the action rather than performing it, so Present Continuous Passive ('is being printed') is required."
+        },
+        {
+          "wrong": "All reimbursement forms must signed by the department coordinator before Friday.",
+          "right": "All reimbursement forms must be signed by the department coordinator before Friday.",
+          "why": "Modal passives always require 'be' between the modal verb and the past participle ('must be signed')."
+        },
+        {
+          "wrong": "The exhibition catalogue was curated from a team of final-year media students.",
+          "right": "The exhibition catalogue was curated by a team of final-year media students.",
+          "why": "Introduce the agent who performs the action in a passive sentence with 'by', never 'from' or 'of'."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2_gp2_05_q1",
+          "type": "mcq",
+          "prompt": "Choose the accurate passive transformation of: 'The municipality is redesigning three central junctions this spring.'",
+          "options": [
+            "A. Three central junctions are redesigning by the municipality this spring.",
+            "B. Three central junctions are being redesigned by the municipality this spring.",
+            "C. Three central junctions have been redesigned by the municipality this spring.",
+            "D. Three central junctions were being redesigned by the municipality this spring."
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "Present Continuous Active ('is redesigning') transforms into Present Continuous Passive ('are being redesigned') to match plural 'three central junctions'."
+        },
+        {
+          "id": "b2_gp2_05_q2",
+          "type": "fill_blank",
+          "prompt": "Complete with the Present Perfect Passive of the verb in brackets: 'Over sixty post-war flats ________ (retrofit) with triple glazing since last October.'",
+          "points": 1,
+          "answer": "have been retrofitted",
+          "explanation": "Plural subject + 'since last October' requires Present Perfect Passive: 'have been retrofitted'."
+        },
+        {
+          "id": "b2_gp2_05_q3",
+          "type": "mcq",
+          "prompt": "Which sentence is grammatically INCORRECT because it tries to passivise an intransitive verb?",
+          "options": [
+            "A. All raw data was scrutinised before the report was published.",
+            "B. The winning blueprint was selected by an independent jury.",
+            "C. Protective goggles must be worn throughout the welding session.",
+            "D. Two minor supply delays were happened during the winter storm."
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "'Happen' is intransitive and cannot take a passive form; write 'Two minor supply delays happened'."
+        },
+        {
+          "id": "b2_gp2_05_q4",
+          "type": "fill_blank",
+          "prompt": "Complete with the modal passive: 'Confidential client invoices ________ (must / not / leave) unattended on shared printers.'",
+          "points": 1,
+          "answer": "must not be left",
+          "accepted_answers": [
+            "mustn't be left"
+          ],
+          "explanation": "Negative modal passive uses 'must not / mustn't + be + irregular past participle' ('left')."
+        },
+        {
+          "id": "b2_gp2_05_q5",
+          "type": "true_false",
+          "prompt": "True or False: In the sentence 'The stolen shipment was recovered by someone near the port', keeping 'by someone' adds necessary precision to the passive sentence.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "Vague agents such as 'by someone' or 'by people' add no useful information and should be omitted in clean passive sentences."
+        },
+        {
+          "id": "b2_gp2_05_q6",
+          "type": "fill_blank",
+          "prompt": "Rewrite in the active voice using the exact subject provided: 'The annual budget was audited by two external accountants.' → Two external accountants ________ the annual budget.",
+          "points": 1,
+          "answer": "audited",
+          "explanation": "Past Simple Passive ('was audited') becomes Past Simple Active ('audited')."
+        }
+      ],
+      "deepening_exercises": [
+        {
+          "id": "b2_gp2_05_dq1",
+          "type": "fill_blank",
+          "prompt": "Deepening (past modal passive): Complete the sentence using the words in brackets: 'That faulty heating valve ________ (should / replace) before winter temperatures dropped.'",
+          "points": 1,
+          "answer": "should have been replaced",
+          "explanation": "Past modal passive follows the pattern 'modal + have been + past participle' ('should have been replaced')."
+        },
+        {
+          "id": "b2_gp2_05_dq2",
+          "type": "mcq",
+          "prompt": "Deepening (double-object passive): Choose the most natural passive version of 'The placement coordinator gave every second-year apprentice an updated safety handbook.'",
+          "options": [
+            "A. Every second-year apprentice was given an updated safety handbook by the placement coordinator.",
+            "B. Every second-year apprentice gave an updated safety handbook by the placement coordinator.",
+            "C. Every second-year apprentice was being gave an updated safety handbook.",
+            "D. An updated safety handbook was given every second-year apprentice."
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "With verbs taking two objects ('give', 'offer', 'award'), promoting the person to subject ('Every second-year apprentice was given...') is the most natural passive structure."
+        },
+        {
+          "id": "b2_gp2_05_dq3",
+          "type": "mcq",
+          "prompt": "Deepening (active vs. passive style): In a formal business email apologising directly for a billing mistake your own department made, why is the active voice ('We issued an incorrect invoice') often preferable to the passive ('An incorrect invoice was issued')?",
+          "options": [
+            "A. Because the passive voice is grammatically forbidden in British business correspondence.",
+            "B. Because active sentences are always shorter than three words.",
+            "C. Because 'issue' is an intransitive verb that cannot form a passive.",
+            "D. Because active voice signals direct accountability and transparency rather than sounding evasive."
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "Choosing between active and passive is rhetorical as well as grammatical: active voice clearly accepts responsibility when apologising."
+        }
+      ]
+    }
+  ],
+  "grammar_enrichment_units": [
+    {
+      "id": "b2_genr_01",
+      "portfolio_item_id": "b2_grammar_p2",
+      "part": "Enrichment",
+      "topic": "Modals of Deduction and Speculation",
+      "explanation_en_md": "#### Expressing Certainty and Possibility in the Present\n\nWhen analysing evidence in workplace problem-solving, discussions, or readings, B2 speakers use **modal verbs of deduction** to indicate how confident they are in a conclusion.\n\n| Modal | Level of Certainty | Example |\n|---|---|---|\n| **must + infinitive / be -ing** | Almost 100% sure something **is** true | \"The lights are on and bikes are parked outside—the team **must be rehearsing**.\" |\n| **might / may / could + infinitive** | Possible (roughly 30–60% sure) | \"The parcel **might be** delayed at customs due to the storm.\" |\n| **can't + infinitive / be -ing** | Almost 100% sure something is **not** true | \"That quote **can't be** accurate; it is half the wholesale price.\" |\n\n#### Key Accuracy Distinctions\n\n- The opposite of deduction **must** is **can't** (NEVER *mustn't*!): \"He **can't** be the new auditor; he started his first-year course yesterday.\"\n- For negative possibility, use **might not** or **may not** (NOT *couldn't* for weak possibility): \"The municipal grant **might not** cover travel expenses.\"\n- Use the continuous form (`modal + be + verb-ing`) to speculate about actions happening **right now**: \"She isn't answering—she **may be speaking** with a client.\"",
+      "examples": [
+        "Judging by the identical handwriting on both lab sheets, those readings must come from the same group.",
+        "The regional coordinator can't be in Rotterdam right now; I just saw her entering Room 204.",
+        "If the server dashboard is loading slowly, IT technicians might be running a scheduled security patch.",
+        "Without clear empirical figures, the proposed timetable may not win consensus at Thursday's board meeting."
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "That invoice mustn't be ours; we never ordered thirty printers.",
+          "right": "That invoice can't be ours; we never ordered thirty printers.",
+          "why": "'Mustn't' expresses prohibition, not deduction; use 'can't' to state logical impossibility."
+        },
+        {
+          "wrong": "They must working in the annex because the laser cutter is switched on.",
+          "right": "They must be working in the annex because the laser cutter is switched on.",
+          "why": "Continuous deduction requires 'modal + be + verb-ing' ('must be working')."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2_genr_01_q1",
+          "type": "mcq",
+          "prompt": "Choose the accurate modal of logical impossibility: 'Maya ________ be exhausted already—she only began her shift twenty minutes ago!'",
+          "options": [
+            "A. can't",
+            "B. mustn't",
+            "C. may",
+            "D. might"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "Use 'can't' (never 'mustn't') to express logical certainty that something is NOT true."
+        },
+        {
+          "id": "b2_genr_01_q2",
+          "type": "fill_blank",
+          "prompt": "Complete with a continuous modal of strong deduction: 'Listen to the applause next door—the Pecha Kucha finalist ________ (finish) her presentation right now.'",
+          "points": 1,
+          "answer": "must be finishing",
+          "explanation": "Strong deduction about an action in progress uses 'must be + verb-ing' ('must be finishing')."
+        },
+        {
+          "id": "b2_genr_01_q3",
+          "type": "mcq",
+          "prompt": "Which sentence expresses uncertain negative possibility accurately?",
+          "options": [
+            "A. The new ferry corridor can't open until we check demand.",
+            "B. The new ferry corridor mustn't open on schedule if fuel costs spike.",
+            "C. The new ferry corridor couldn't to open on schedule if fuel costs spike.",
+            "D. The new ferry corridor might not open on schedule if fuel costs spike."
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "Use 'might not' (or 'may not') for uncertain negative possibility."
+        },
+        {
+          "id": "b2_genr_01_q4",
+          "type": "true_false",
+          "prompt": "True or False: In British English, 'could' and 'might' can both express present possibility (e.g. 'The delay could / might be caused by a signal fault').",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "In affirmative speculation, 'could', 'may', and 'might' all express present possibility."
+        }
+      ]
+    },
+    {
+      "id": "b2_genr_02",
+      "portfolio_item_id": "b2_grammar_p2",
+      "part": "Enrichment",
+      "topic": "Past Modals (Could Have, Should Have, Needn't Have, Can't Have)",
+      "explanation_en_md": "#### Evaluating, Criticising, and Explaining Past Events\n\n**Past modals** (`modal + have + past participle`) let you reflect on past decisions, deduce past causes, and evaluate whether actions were necessary or wise.\n\n| Past Modal | Core Function | Example |\n|---|---|---|\n| **must have + p.p.** | Near-certain deduction about the past | \"The floor is flooded—a pipe **must have burst** overnight.\" |\n| **can't / couldn't have + p.p.** | Logical impossibility in the past | \"Jonas **can't have deleted** the archive; he lacked admin rights.\" |\n| **should / shouldn't have + p.p.** | Regret, advice, or criticism about the past | \"We **should have verified** the customs tariff before quoting.\" |\n| **could have + p.p.** | Unused past capability or possible past cause | \"She **could have taken** the express train, yet she chose to cycle.\" |\n| **needn't have + p.p.** | Action was **done**, but turned out unnecessary | \"You **needn't have printed** thirty copies—everyone has tablets.\" |\n\n#### Crucial Contrast: *Needn't Have* vs. *Didn't Need To*\n\n- **needn't have + p.p.:** you **did** the action, though it proved unnecessary (*I needn't have brought a spare projector; the room already had one*).\n- **didn't need to + infinitive:** it was unnecessary, and you usually **did not** do it (*The host provided lunch, so we didn't need to bring sandwiches*).",
+      "examples": [
+        "We should have backed up the interview audio immediately after leaving the studio.",
+        "The courier can't have delivered the crate to reception because the front desk was locked all morning.",
+        "You needn't have rewritten the entire budget table—only two cells contained formula errors.",
+        "Our team could have finished the prototype a day earlier if the replacement sensor had arrived on time."
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "You shouldn't had signed the tenancy contract without reading the repair clause.",
+          "right": "You shouldn't have signed the tenancy contract without reading the repair clause.",
+          "why": "Every past modal always uses the bare infinitive 'have' (never 'had' or 'of') before the past participle."
+        },
+        {
+          "wrong": "I didn't need to carry my heavy toolbox all day, so my back aches now.",
+          "right": "I needn't have carried my heavy toolbox all day, so my back aches now.",
+          "why": "When an unnecessary action WAS actually performed, use 'needn't have + past participle'."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2_genr_02_q1",
+          "type": "mcq",
+          "prompt": "Choose the accurate past modal to express criticism of a past mistake: 'The contractor ________ the wiring diagram before drilling into the partition wall.'",
+          "options": [
+            "A. should have checked",
+            "B. can't have checked",
+            "C. needn't have checked",
+            "D. might not have check"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "'Should have + past participle' criticises a sensible past step that was not taken."
+        },
+        {
+          "id": "b2_genr_02_q2",
+          "type": "fill_blank",
+          "prompt": "Complete with the correct past modal (unnecessary action that WAS done): 'I stayed up until midnight formatting paper handouts, only to find the event was paperless—I ________ (need / not / print) them at all!'",
+          "points": 1,
+          "answer": "needn't have printed",
+          "accepted_answers": [
+            "need not have printed"
+          ],
+          "explanation": "Use 'needn't have + past participle' when someone performed an action that turned out to be unnecessary."
+        },
+        {
+          "id": "b2_genr_02_q3",
+          "type": "mcq",
+          "prompt": "Which sentence expresses logical certainty that a past accusation is IMPOSSIBLE?",
+          "options": [
+            "A. Fatima shouldn't have leaked the figures—she is very careful.",
+            "B. Fatima needn't have leaked the figures—they were already public.",
+            "C. Fatima mustn't have leaked the figures—she was abroad.",
+            "D. Fatima can't have leaked the figures—she never had access to that server."
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "'Can't have + past participle' expresses near-certainty that a past event was impossible."
+        },
+        {
+          "id": "b2_genr_02_q4",
+          "type": "true_false",
+          "prompt": "True or False: In 'We could have negotiated a lower tariff, but we accepted the first offer', 'could have negotiated' describes an unused past opportunity.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "'Could have + past participle' accurately describes an ability or option that existed in the past but was not taken."
+        }
+      ]
+    },
+    {
+      "id": "b2_genr_03",
+      "portfolio_item_id": "b2_grammar_p2",
+      "part": "Enrichment",
+      "topic": "Narrative Tenses in Context",
+      "explanation_en_md": "#### Weaving Past Tenses Together Coherently\n\nStrong B2 storytelling, incident reports, and case studies combine **four past tenses** to control timeline, atmosphere, and cause-and-effect clearly.\n\n| Narrative Tense | Storytelling Role | Example |\n|---|---|---|\n| **Past Simple** | Main plot events in sequence | \"The alarm **sounded**, and staff **evacuated** promptly.\" |\n| **Past Continuous** | Background scene or interrupted ongoing action | \"Rain **was lashing** the skylight while we **were packing** crates.\" |\n| **Past Perfect Simple** | Earlier completed event (flashback) | \"Someone **had left** the ventilation hatch unlatched.\" |\n| **Past Perfect Continuous** | Duration/effort leading up to a past turning point | \"They **had been monitoring** the surge for hours before power failed.\" |\n\n#### Editing Tip for B2 Case Reports\n\nAnchor your narrative in the **Past Simple** for the main timeline. Introduce **Past Continuous** to set the scene or mark an interruption (*when* / *while*), and step back into **Past Perfect Simple/Continuous** only when jumping earlier than the main timeline.",
+      "examples": [
+        "When the regional ferry docked in Hoek van Holland, gale-force winds were already sweeping across the quay.",
+        "As soon as the technician opened the control cabinet, she saw that moisture had corroded two relays.",
+        "We had been queuing at customs for nearly an hour when an officer opened an express lane for perishable freight.",
+        "The apprentice checked the calibration gauge, recorded the anomaly, and notified her supervisor immediately."
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "While I reviewed the final slides, the projector bulb suddenly was blowing.",
+          "right": "While I was reviewing the final slides, the projector bulb suddenly blew.",
+          "why": "Use Past Continuous ('was reviewing') for the longer background action and Past Simple ('blew') for the sudden interrupting event."
+        },
+        {
+          "wrong": "The studio was dark because the last team forgot to reset the timer before leaving.",
+          "right": "The studio was dark because the last team had forgotten to reset the timer before leaving.",
+          "why": "Use Past Perfect ('had forgotten') when jumping backwards to explain the prior cause of a past situation."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2_genr_03_q1",
+          "type": "mcq",
+          "prompt": "Choose the accurate narrative tense sequence: 'As the volunteers ________ up the stalls, they noticed that the wind ________ two banners loose.'",
+          "options": [
+            "A. packed / blew",
+            "B. were packing / had blown",
+            "C. had packed / was blowing",
+            "D. had been packing / blew"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "'Were packing' sets the ongoing background action; 'had blown' explains the earlier completed result they noticed."
+        },
+        {
+          "id": "b2_genr_03_q2",
+          "type": "fill_blank",
+          "prompt": "Complete with the appropriate narrative tense: 'By the time the rescue barge arrived, the crew ________ (pump) water from the lower deck for ninety minutes.'",
+          "points": 1,
+          "answer": "had been pumping",
+          "explanation": "Continuous effort lasting ninety minutes up to a past arrival requires Past Perfect Continuous ('had been pumping')."
+        },
+        {
+          "id": "b2_genr_03_q3",
+          "type": "mcq",
+          "prompt": "Which sentence correctly narrates three consecutive actions happening one immediately after another?",
+          "options": [
+            "A. Daan was unlocking the van, checked the coolant, and had driven towards Ghent.",
+            "B. Daan had unlocked the van, was checking the coolant, and drove towards Ghent.",
+            "C. Daan unlocked the van, checked the coolant, and drove towards Ghent.",
+            "D. Daan unlocked the van, had checked the coolant, and had driven towards Ghent."
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "Consecutive chronological events in a sequence all take the Past Simple."
+        },
+        {
+          "id": "b2_genr_03_q4",
+          "type": "true_false",
+          "prompt": "True or False: In a past narrative, the Past Continuous is primarily used to describe finished actions that happened before the story began.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "The Past Perfect describes events completed before the main past narrative; the Past Continuous sets ongoing background scenes."
+        }
+      ]
+    },
+    {
+      "id": "b2_genr_04",
+      "portfolio_item_id": "b2_grammar_p2",
+      "part": "Enrichment",
+      "topic": "Defining and Non-Defining Relative Clauses",
+      "explanation_en_md": "#### Adding Essential vs. Extra Information Precisely\n\n**Relative clauses** combine ideas smoothly without choppy repetition. Distinguishing **defining** from **non-defining** clauses is crucial for B2 formal writing and punctuation.\n\n| Feature | Defining Relative Clause | Non-Defining Relative Clause |\n|---|---|---|\n| Role | Identifies *which* person/thing (essential meaning) | Adds extra background detail (removable) |\n| Commas | **NO commas** | **ALWAYS framed by commas** |\n| Pronoun `that` | Allowed instead of *who / which* | **FORBIDDEN** — use only *who, which, whose, where* |\n| Omitting object pronoun | Optional (*the grant [that] we won*) | **FORBIDDEN** — pronoun must stay |\n\n#### Sentential *Which* & Possession (*Whose*)\n\n- Use **whose** for possession for both people and organisations/objects: \"The studio, **whose** skylights were retrofitted last winter, uses far less electricity.\"\n- Use a comma + **which** to comment on an entire previous clause: \"The ferry arrived two hours early**, which** gave our drivers extra time at customs.\"",
+      "examples": [
+        "The candidate who demonstrated the clearest safety protocol was offered the apprenticeship.",
+        "Rotterdam's intermodal rail hub, which opened in 2019, handles thousands of containers every week.",
+        "We met the architect whose drainage blueprint won the European Urban Resilience Award.",
+        "The workshop reduced electricity waste by twenty per cent, which impressed the regional auditor."
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "Our placement mentor, that works in Leuven, visited the college on Tuesday.",
+          "right": "Our placement mentor, who works in Leuven, visited the college on Tuesday.",
+          "why": "Never use 'that' in a non-defining relative clause (between commas); use 'who' for people and 'which' for things."
+        },
+        {
+          "wrong": "The technician who her van broke down had to reschedule two inspections.",
+          "right": "The technician whose van broke down had to reschedule two inspections.",
+          "why": "Express possession inside a relative clause with 'whose' rather than 'who her/his'."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2_genr_04_q1",
+          "type": "mcq",
+          "prompt": "Choose the non-defining relative clause with accurate grammar and punctuation:",
+          "options": [
+            "A. The regional energy grant, which closes on 30 June, supports small repair workshops.",
+            "B. The regional energy grant, that closes on 30 June, supports small repair workshops.",
+            "C. The regional energy grant which closes on 30 June, supports small repair workshops.",
+            "D. The regional energy grant, closes on 30 June, supports small repair workshops."
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "Non-defining clauses require commas on both sides and use 'which' (never 'that') for things."
+        },
+        {
+          "id": "b2_genr_04_q2",
+          "type": "fill_blank",
+          "prompt": "Complete with ONE relative pronoun showing possession: 'The textile cooperative, ________ craftspeople weave recycled wool, exports fabrics across northern Europe.'",
+          "points": 1,
+          "answer": "whose",
+          "explanation": "'Whose' shows possession for organisations and places as well as people."
+        },
+        {
+          "id": "b2_genr_04_q3",
+          "type": "mcq",
+          "prompt": "Choose the correct relative pronoun to comment on the whole previous clause: 'All five apprentices passed the first micro-test on their initial attempt, ________ boosted class morale.'",
+          "options": [
+            "A. what",
+            "B. that",
+            "C. which",
+            "D. where"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "A comma followed by 'which' (never 'what' or 'that') refers back to the entire preceding clause."
+        },
+        {
+          "id": "b2_genr_04_q4",
+          "type": "true_false",
+          "prompt": "True or False: In the defining clause 'The supplier (whom/that) we contacted yesterday sent a revised quote', the object relative pronoun can be omitted safely.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "In defining relative clauses where the pronoun acts as the object ('we contacted [the supplier]'), omitting the pronoun ('The supplier we contacted yesterday...') is standard English."
+        }
+      ]
+    },
+    {
+      "id": "b2_genr_05",
+      "portfolio_item_id": "b2_grammar_p2",
+      "part": "Enrichment",
+      "topic": "Expressing Regret and Hypothetical Wishes (Wish / If Only)",
+      "explanation_en_md": "#### Expressing Present Wishes, Past Regrets, and Frustration\n\nBoth **wish** and the more emphatic **if only** shift the verb tense backwards to signal that a situation is **unreal or contrary to fact**.\n\n| Meaning | Structure | Example |\n|---|---|---|\n| **Unreal present wish** | *wish / if only* + **Past Simple** (or formal *were*) | \"I wish our workshop **had** better natural daylight.\" |\n| **Regret about the past** | *wish / if only* + **Past Perfect** (*had* + p.p.) | \"If only we **had checked** the customs code earlier!\" |\n| **Annoyance / desire for someone else to change** | *wish / if only* + **would** + infinitive | \"I wish colleagues **would mute** notifications during briefings.\" |\n\n#### Two High-Frequency Traps to Avoid\n\n- **Never use \"I wish I would\" for yourself:** you control your own habits, so use Past Simple or *could* instead (\"I wish I **could** speak French fluently\", NOT \"I wish I would speak...\").\n- **Do not confuse \"wish\" with \"hope\":** for realistic future desires, use **hope** + Present Simple or *will* (\"I **hope** the client **approves** our bid tomorrow\").",
+      "examples": [
+        "I wish our regional train line ran more frequently after ten o'clock at night.",
+        "If only the engineering team had tested the battery seals at sub-zero temperatures before winter!",
+        "Many commuters wish drivers wouldn't block designated cycle crossings during rush hour.",
+        "Nadia wishes she were fluent enough in German to apply for the Hamburg logistics exchange."
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I wish I would have enough time to attend every enrichment workshop.",
+          "right": "I wish I had enough time to attend every enrichment workshop.",
+          "why": "Express a present wish about a state with 'wish + Past Simple' ('had'), never 'wish + would' with the same subject."
+        },
+        {
+          "wrong": "If only we didn't sign that rigid three-year lease last autumn.",
+          "right": "If only we hadn't signed that rigid three-year lease last autumn.",
+          "why": "Regrets about finished past actions require the Past Perfect ('hadn't signed'), not the Past Simple."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2_genr_05_q1",
+          "type": "mcq",
+          "prompt": "Choose the accurate structure to express regret about a past mistake: 'If only our team ________ a spare microphone before recording the podcast yesterday!'",
+          "options": [
+            "A. brought",
+            "B. would bring",
+            "C. have brought",
+            "D. had brought"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "Past regrets after 'wish' or 'if only' take the Past Perfect ('had brought')."
+        },
+        {
+          "id": "b2_genr_05_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the complaint about another person's annoying habit: 'I wish the delivery drivers ________ (not / leave) empty pallets in front of the fire exit.'",
+          "points": 1,
+          "answer": "wouldn't leave",
+          "accepted_answers": [
+            "would not leave"
+          ],
+          "explanation": "Use 'wish + different subject + wouldn't + infinitive' to express irritation about someone else's repeated behaviour."
+        },
+        {
+          "id": "b2_genr_05_q3",
+          "type": "mcq",
+          "prompt": "Which sentence accurately expresses an unreal present wish about a personal skill?",
+          "options": [
+            "A. I wish I would understand complex CAD scripts faster.",
+            "B. I wish I understood complex CAD scripts faster.",
+            "C. I wish I understand complex CAD scripts faster.",
+            "D. I hope I understood complex CAD scripts faster."
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "Unreal wishes about the present take 'wish + Past Simple' ('understood')."
+        },
+        {
+          "id": "b2_genr_05_q4",
+          "type": "true_false",
+          "prompt": "True or False: To express a realistic expectation about tomorrow's exam outcome, 'I wish our class passes tomorrow' is more natural than 'I hope our class passes tomorrow'.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "Use 'hope' for realistic, possible future outcomes; reserve 'wish' for hypothetical, unreal, or regretted situations."
+        }
+      ]
+    },
+    {
+      "id": "b2_genr_06",
+      "portfolio_item_id": "b2_grammar_p2",
+      "part": "Enrichment",
+      "topic": "Past Habits and States (Would vs. Used To)",
+      "explanation_en_md": "#### Describing How Things Used to Be\n\nBoth **used to** and **would** describe past routines that no longer happen, but only **used to** works for **past states**.\n\n| Structure | Past Repeated Actions | Past States (*be, live, own, believe*) | Example |\n|---|---|---|---|\n| **used to + infinitive** | Yes | **Yes** | \"That warehouse **used to belong** to a wool merchant.\" |\n| **would + infinitive** | **Yes** (with past time frame) | **NO** | \"Every Friday, our mentor **would review** our prototypes together.\" |\n| **be / get used to + noun / -ing** | *(Not a past habit!)* Means **accustomed to / becoming accustomed to** | — | \"Apprentices soon **get used to working** in English.\" |\n\n#### Spelling & Question Forms for *Used To*\n\n- In negatives and questions with **did**, drop the **-d**: \"The port **didn't use to** run electric cranes.\" / \"**Did** the council **use to** subsidise night buses?\"\n- Never confuse *used to + infinitive* (past habit) with *be used to + verb-ing* (familiarity): \"She **is used to presenting** under a tight timer.\"",
+      "examples": [
+        "Twenty years ago, this quiet residential courtyard used to be a busy timber yard.",
+        "During summer placements, our supervisor would always begin Monday mornings with a ten-minute safety quiz.",
+        "Didn't regional trains use to stop at the old harbour platform before the tunnel opened?",
+        "After three weeks on the B2 track, Lucas got used to discussing complex technical topics exclusively in English."
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "Before the renovation, our college would have an old print shop in the basement.",
+          "right": "Before the renovation, our college used to have an old print shop in the basement.",
+          "why": "'Have' (possession/existence) is a past state, so only 'used to'—never 'would'—is grammatically valid here."
+        },
+        {
+          "wrong": "New hospitality interns quickly get used to speak with international guests.",
+          "right": "New hospitality interns quickly get used to speaking with international guests.",
+          "why": "In 'be/get used to', 'to' is a preposition and must be followed by a noun or gerund ('speaking'), never a bare infinitive."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2_genr_06_q1",
+          "type": "mcq",
+          "prompt": "Choose the sentence in which 'would' is used INCORRECTLY for the past:",
+          "options": [
+            "A. Every autumn, the guild would host an open craft exhibition.",
+            "B. Whenever a machine jammed, the senior engineer would sketch a diagram on the board.",
+            "C. In the 1990s, my grandfather would own three coastal fishing boats.",
+            "D. After long shifts, the trainees would compare notes over tea."
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "'Own' describes a past state, not a repeated action, so it requires 'used to own' rather than 'would own'."
+        },
+        {
+          "id": "b2_genr_06_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the negative past-habit sentence accurately: 'Two decades ago, European supermarkets ________ (not / use) to display carbon-footprint ratings on packaging.'",
+          "points": 1,
+          "answer": "didn't use",
+          "accepted_answers": [
+            "did not use"
+          ],
+          "explanation": "After 'didn't', drop the '-d' and write 'didn't use' (followed by 'to display')."
+        },
+        {
+          "id": "b2_genr_06_q3",
+          "type": "mcq",
+          "prompt": "Choose the accurate structure meaning 'accustomed to': 'Because Amir spent a semester in Dublin, he ________ formal reports in British English.'",
+          "options": [
+            "A. is used to drafting",
+            "B. is used to draft",
+            "C. used to drafting",
+            "D. would draft"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "'Be used to + gerund' ('is used to drafting') expresses current familiarity or comfort."
+        },
+        {
+          "id": "b2_genr_06_q4",
+          "type": "true_false",
+          "prompt": "True or False: 'We used to live near the canal' and 'We would live near the canal' are equally accurate ways to describe a past home.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "Living somewhere is a past state, so only 'used to live' is correct—'would live' cannot express past states."
+        }
+      ]
+    },
+    {
+      "id": "b2_genr_07",
+      "portfolio_item_id": "b2_grammar_p2",
+      "part": "Enrichment",
+      "topic": "Future Continuous and Future Perfect",
+      "explanation_en_md": "#### Projecting Ongoing Progress vs. Completed Milestones\n\nIn project planning, formal proposals, and workplace updates, B2 speakers distinguish between actions **in progress** at a future moment and milestones **already finished** before a future deadline.\n\n| Tense | Form | Core Use | Typical Time Markers |\n|---|---|---|---|\n| **Future Continuous** | *will be* + verb-`ing` | Action **in progress** at a stated future time | *this time next week, at 10:00 tomorrow, during the fair* |\n| **Future Perfect** | *will have* + past participle | Action **completed before** a future deadline | *by Friday, by 2030, within six months, before noon* |\n\n#### Side-by-Side Comparison\n\n- **Future Continuous:** \"At ten o'clock tomorrow, our apprentices **will be presenting** their prototypes to the jury.\" (In the middle of presenting at 10:00.)\n- **Future Perfect:** \"By three o'clock tomorrow, every apprentice **will have presented** their prototype.\" (All presentations completed before 15:00.)\n\nRemember: never use *will* inside time clauses introduced by *by the time*, *when*, or *before* (\"By the time the ferry **arrives**, we **will have cleared** customs\").",
+      "examples": [
+        "This time next month, our engineering cohort will be travelling to Antwerp for the intermodal port visit.",
+        "By the end of Period 3, every B2 student will have completed ten vocabulary units and both mastery tests.",
+        "Don't phone the studio at two o'clock; the sound engineer will be recording an interview.",
+        "Will the municipal authority have phased out diesel refuse lorries by 2032?"
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "By next Friday, our design group will finish assembling all five display panels.",
+          "right": "By next Friday, our design group will have finished assembling all five display panels.",
+          "why": "'By' + future deadline signals completion prior to that point, which calls for the Future Perfect ('will have finished')."
+        },
+        {
+          "wrong": "At eight o'clock tomorrow morning, I will have been sitting on the Eurostar to London.",
+          "right": "At eight o'clock tomorrow morning, I will be sitting on the Eurostar to London.",
+          "why": "For an action simply in progress at a specific future moment without duration, use the Future Continuous ('will be sitting')."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2_genr_07_q1",
+          "type": "mcq",
+          "prompt": "Choose the accurate tense for a completed future milestone: 'By the time the audit committee convenes in June, the hospital ________ its updated cybersecurity protocol.'",
+          "options": [
+            "A. will be implementing",
+            "B. will have implemented",
+            "C. is implementing",
+            "D. has implemented"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "'By the time' + Present Simple ('convenes') requires the Future Perfect ('will have implemented') for a milestone completed beforehand."
+        },
+        {
+          "id": "b2_genr_07_q2",
+          "type": "fill_blank",
+          "prompt": "Complete with the Future Continuous: 'At half past eleven tomorrow, the safety instructor ________ (demonstrate) emergency harness checks in Bay Two.'",
+          "points": 1,
+          "answer": "will be demonstrating",
+          "explanation": "An activity in progress at a specific future time takes Future Continuous ('will be demonstrating')."
+        },
+        {
+          "id": "b2_genr_07_q3",
+          "type": "mcq",
+          "prompt": "Which question accurately asks whether a milestone will be finished before a future deadline?",
+          "options": [
+            "A. Will the contractors be retrofitting all forty flats by December?",
+            "B. Will the contractors retrofitted all forty flats by December?",
+            "C. Will the contractors have retrofitted all forty flats by December?",
+            "D. Have the contractors retrofitting all forty flats by December?"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "Future Perfect questions invert 'Will + subject + have + past participle' ('Will the contractors have retrofitted...?')."
+        },
+        {
+          "id": "b2_genr_07_q4",
+          "type": "true_false",
+          "prompt": "True or False: The Future Continuous ('This time next week we will be negotiating with three European suppliers') describes an activity that will already be finished by that time.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "Future Continuous describes an action still in progress at that future moment; Future Perfect expresses completion before that moment."
+        }
+      ]
+    },
+    {
+      "id": "b2_genr_08",
+      "portfolio_item_id": "b2_grammar_p2",
+      "part": "Enrichment",
+      "topic": "High-Frequency B2 Phrasal Verbs in Professional Contexts",
+      "explanation_en_md": "#### Mastering Separable, Inseparable, and Three-Part Phrasal Verbs\n\nPhrasal verbs combine a verb with an adverb or preposition to produce a distinct idiomatic meaning. At B2 level, you need both their **precise meanings** and their **pronoun placement rules**.\n\n| Phrasal Verb | Type | Professional Meaning | Example |\n|---|---|---|---|\n| **carry out** | Separable | perform a task, survey, or audit | \"Inspectors **carried out** the test / **carried** it **out**.\" |\n| **put off** | Separable | postpone to a later date | \"We cannot **put off** the upgrade / **put** it **off**.\" |\n| **bring up** | Separable | raise a topic in a meeting | \"She **brought up** the tariff issue / **brought** it **up**.\" |\n| **come across** | Inseparable | encounter unexpectedly | \"We **came across** an error\" (NOT \"came an error across\"). |\n| **come up with** | Three-part (inseparable) | invent or propose a solution | \"The trainees **came up with** a clever cooling unit.\" |\n| **follow up on** | Three-part (inseparable) | check progress after an action | \"Please **follow up on** the customs query today.\" |\n\n#### Golden Pronoun Rule for Separable Phrasal Verbs\n\nWhen the object is a **noun**, you can place it either in the middle or at the end (*call off the strike / call the strike off*). When the object is a **pronoun** (*it, them, him, her*), it **MUST go between** the verb and the particle (\"call **it** off\" — NEVER \"call off it\"!).",
+      "examples": [
+        "The independent lab carried out twelve empirical trials before certifying the insulation material.",
+        "If the supplier quote is unclear, raise the issue at once—do not put it off until Friday.",
+        "During our review of past invoices, we came across two duplicate freight charges.",
+        "Our cross-departmental team came up with a pragmatic way to eliminate afternoon warehouse bottlenecks."
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "The briefing was unnecessary, so the coordinator decided to call off it.",
+          "right": "The briefing was unnecessary, so the coordinator decided to call it off.",
+          "why": "With separable phrasal verbs like 'call off', object pronouns ('it', 'them') must ALWAYS go between the verb and the particle."
+        },
+        {
+          "wrong": "Please make sure you come an alternative supplier up with before noon.",
+          "right": "Please make sure you come up with an alternative supplier before noon.",
+          "why": "Three-part phrasal verbs ('come up with', 'follow up on', 'cut down on') are strictly inseparable; the object always follows the final preposition."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2_genr_08_q1",
+          "type": "mcq",
+          "prompt": "Choose the sentence with accurate pronoun placement for a separable phrasal verb:",
+          "options": [
+            "A. The proposal looked risky, so the panel turned down it immediately.",
+            "B. The proposal looked risky, so the panel turned it down immediately.",
+            "C. The proposal looked risky, so the panel it turned down immediately.",
+            "D. The proposal looked risky, so the panel turned down immediately it."
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "Object pronoun 'it' must sit between the verb ('turned') and particle ('down')."
+        },
+        {
+          "id": "b2_genr_08_q2",
+          "type": "fill_blank",
+          "prompt": "Complete with a two-word phrasal verb meaning 'conduct / perform': 'External auditors will ________ ________ an unannounced hygiene inspection next Tuesday.'",
+          "points": 1,
+          "answer": "carry out",
+          "explanation": "'Carry out' is a high-frequency professional phrasal verb meaning to perform or execute an inspection, survey, or study."
+        },
+        {
+          "id": "b2_genr_08_q3",
+          "type": "mcq",
+          "prompt": "Which three-part phrasal verb means 'check progress or take further action regarding a previous enquiry'?",
+          "options": [
+            "A. put up with",
+            "B. look down on",
+            "C. run out of",
+            "D. follow up on"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "'Follow up on' means checking status or taking a next step on an earlier email, meeting, or client request."
+        },
+        {
+          "id": "b2_genr_08_q4",
+          "type": "true_false",
+          "prompt": "True or False: In formal written reports, replacing casual phrasal verbs with single-word Latinate equivalents (for example, 'postpone' instead of 'put off' or 'investigate' instead of 'look into') often elevates the register.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "Understanding both phrasal verbs and their formal single-word equivalents gives B2 writers precise register control."
+        }
+      ]
+    }
+  ],
+  "grammar_tests": [
+    {
+      "id": "b2_gt_p1",
+      "portfolio_item_id": "b2_grammar_p1",
+      "subtest_index": 1,
+      "title": "Grammar Mastery Test — Part 1 (Perfect Tenses)",
+      "topics_covered": [
+        "Present Perfect Simple",
+        "Present Perfect Continuous",
+        "Present Perfect vs. Past Simple",
+        "Past Perfect Simple",
+        "Past Perfect Continuous"
+      ],
+      "duration_minutes": 35,
+      "pass_pct": 70,
+      "ai_policy": "Supervised in-class grammar test covering all five Perfect tenses without external aids or AI (≥70%).",
+      "questions": [
+        {
+          "id": "b2_gt_p1_q01",
+          "type": "mcq",
+          "section_label": "Present Perfect Simple",
+          "prompt": "Choose the correct Present Perfect Simple form: 'So far this year, our sustainability committee ________ four regional recycling grants.'",
+          "options": [
+            "A. have securing",
+            "B. is securing",
+            "C. has secured",
+            "D. secured"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "'So far this year' indicates an unfinished period up to now, requiring Present Perfect Simple ('has secured')."
+        },
+        {
+          "id": "b2_gt_p1_q02",
+          "type": "fill_blank",
+          "section_label": "Present Perfect Simple",
+          "prompt": "Complete with the Present Perfect Simple of the irregular verb in brackets: 'The museum conservators ________ (choose) twelve historic ceramics for the autumn showcase.'",
+          "points": 1,
+          "answer": "have chosen",
+          "explanation": "Plural subject 'conservators' takes 'have' plus the irregular past participle 'chosen'."
+        },
+        {
+          "id": "b2_gt_p1_q03",
+          "type": "mcq",
+          "section_label": "Present Perfect Simple",
+          "prompt": "Choose the accurate sentence distinguishing 'been to' and 'gone to':",
+          "options": [
+            "A. Tessa isn't at her workbench because she has gone to the supply depot to fetch rivets.",
+            "B. Have you ever gone to a European trade convention?",
+            "C. Tessa isn't at her workbench because she has been to the supply depot right now.",
+            "D. Tessa has gone to Ghent three times in her life and loves the harbour."
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "'Has gone to' accurately shows that Tessa is currently away at the supply depot."
+        },
+        {
+          "id": "b2_gt_p1_q04",
+          "type": "fill_blank",
+          "section_label": "Present Perfect Simple",
+          "prompt": "Complete with the negative Present Perfect Simple: 'Although the deadline is tomorrow, two regional suppliers ________ (not / send) their revised safety certificates yet.'",
+          "points": 1,
+          "answer": "haven't sent",
+          "accepted_answers": [
+            "have not sent"
+          ],
+          "explanation": "Plural subject + 'yet' takes 'haven't sent' (or 'have not sent') with irregular past participle 'sent'."
+        },
+        {
+          "id": "b2_gt_p1_q05",
+          "type": "true_false",
+          "section_label": "Present Perfect Simple",
+          "prompt": "True or False: The sentence 'Our department has operated a zero-waste kitchen since three years' uses 'since' accurately.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "'Three years' is a duration and therefore requires 'for', whereas 'since' introduces a starting point."
+        },
+        {
+          "id": "b2_gt_p1_q06",
+          "type": "mcq",
+          "section_label": "Present Perfect Continuous",
+          "prompt": "Choose the best verb form to explain visible present evidence: 'Look how tidy the electrical bay looks—the second-year group ________ tools and labelling cables all morning.'",
+          "options": [
+            "A. sorted",
+            "B. are sorting",
+            "C. had sorted",
+            "D. has been sorting"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "Recent continuous effort explaining visible present results ('all morning') takes Present Perfect Continuous ('has been sorting')."
+        },
+        {
+          "id": "b2_gt_p1_q07",
+          "type": "fill_blank",
+          "section_label": "Present Perfect Continuous",
+          "prompt": "Complete with the Present Perfect Continuous: 'How long ________ (your municipality / test) electric refuse lorries on inner-city routes?'",
+          "points": 1,
+          "answer": "has your municipality been testing",
+          "explanation": "Form the question with 'has + singular subject + been + verb-ing' ('has your municipality been testing')."
+        },
+        {
+          "id": "b2_gt_p1_q08",
+          "type": "mcq",
+          "section_label": "Present Perfect Continuous",
+          "prompt": "Choose the sentence that accurately avoids using the Present Perfect Continuous with a stative verb or specific completed count:",
+          "options": [
+            "A. The journalist has been interviewing six separate councillors before lunch.",
+            "B. The apprentices have been rehearsing their dialogue non-stop since nine o'clock.",
+            "C. We have been believing in flexible vocational pathways for decades.",
+            "D. My supervisor has been owning this precision lathe since 2018."
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "'Rehearse' is an active, ongoing process paired with a continuous timeframe ('since nine o'clock'), making Present Perfect Continuous natural."
+        },
+        {
+          "id": "b2_gt_p1_q09",
+          "type": "true_false",
+          "section_label": "Present Perfect Continuous",
+          "prompt": "True or False: In British English, 'has been cancelling' is spelled correctly with a double 'l'.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "British English doubles a final single '-l' after a vowel before '-ing' ('cancel → cancelling')."
+        },
+        {
+          "id": "b2_gt_p1_q10",
+          "type": "mcq",
+          "section_label": "Present Perfect Continuous",
+          "prompt": "Choose the correct negative Present Perfect Continuous form: 'Because of raw-material delays, the workshop ________ full shifts this fortnight.'",
+          "options": [
+            "A. didn't been running",
+            "B. hasn't been running",
+            "C. wasn't running",
+            "D. isn't been running"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "An unfinished recent period ('this fortnight') requires 'hasn't been running'."
+        },
+        {
+          "id": "b2_gt_p1_q11",
+          "type": "mcq",
+          "section_label": "Present Perfect vs. Past Simple",
+          "prompt": "Choose the accurate tense for a finished past event: 'When ________ the regional rail authority open the new intermodal terminal?'",
+          "options": [
+            "A. has",
+            "B. was",
+            "C. have",
+            "D. did"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "Questions starting with 'When...?' ask about a specific finished moment and always use Past Simple ('When did ... open?')."
+        },
+        {
+          "id": "b2_gt_p1_q12",
+          "type": "fill_blank",
+          "section_label": "Present Perfect vs. Past Simple",
+          "prompt": "Complete with Present Perfect Simple or Past Simple: 'Ever since the library extended evening access in autumn, student attendance ________ (rise) by nearly a third.'",
+          "points": 1,
+          "answer": "has risen",
+          "explanation": "'Ever since' + Past Simple marks a starting point continuing to the present, requiring Present Perfect Simple ('has risen')."
+        },
+        {
+          "id": "b2_gt_p1_q13",
+          "type": "mcq",
+          "section_label": "Present Perfect vs. Past Simple",
+          "prompt": "Choose the accurate news-update tense shift: 'Our catering apprentices ________ the regional sustainability award! The judges ________ the result last Thursday evening.'",
+          "options": [
+            "A. have won / announced",
+            "B. have won / have announced",
+            "C. were winning / announced",
+            "D. won / have announced"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "Present Perfect ('have won') introduces fresh news; Past Simple ('announced') gives the finished detail ('last Thursday evening')."
+        },
+        {
+          "id": "b2_gt_p1_q14",
+          "type": "fill_blank",
+          "section_label": "Present Perfect vs. Past Simple",
+          "prompt": "Complete with Present Perfect Simple or Past Simple: 'During his previous apprenticeship in Delft, Milan ________ (work) on offshore wind components for eighteen months before transferring to Zwolle.'",
+          "points": 1,
+          "answer": "worked",
+          "explanation": "Because Milan no longer works in Delft ('previous apprenticeship ... before transferring'), use Past Simple ('worked')."
+        },
+        {
+          "id": "b2_gt_p1_q15",
+          "type": "true_false",
+          "section_label": "Present Perfect vs. Past Simple",
+          "prompt": "True or False: In British English, 'Have you checked the customs declaration yesterday morning?' is grammatically correct.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "'Yesterday morning' is a finished past time marker and requires Past Simple ('Did you check...?')."
+        },
+        {
+          "id": "b2_gt_p1_q16",
+          "type": "mcq",
+          "section_label": "Past Perfect Simple",
+          "prompt": "Choose the accurate form to show the earlier of two past actions: 'By the time the courier reached the hospital laboratory, the night technician ________ the refrigerated locker.'",
+          "options": [
+            "A. was already locking",
+            "B. has already locked",
+            "C. had already locked",
+            "D. already locks"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "Locking the locker happened before the courier's past arrival ('reached'), requiring Past Perfect Simple ('had already locked')."
+        },
+        {
+          "id": "b2_gt_p1_q17",
+          "type": "fill_blank",
+          "section_label": "Past Perfect Simple",
+          "prompt": "Complete with the Past Perfect Simple of the verb in brackets: 'Before joining the international placement in Ghent, Clara ________ (never / negotiate) supplier discounts in English.'",
+          "points": 1,
+          "answer": "had never negotiated",
+          "explanation": "Lack of experience prior to a past turning point takes Past Perfect Simple ('had never negotiated')."
+        },
+        {
+          "id": "b2_gt_p1_q18",
+          "type": "true_false",
+          "section_label": "Past Perfect Simple",
+          "prompt": "True or False: When listing three ordinary past actions in strict chronological order ('She switched on the lathe, checked the guard, and started cutting'), using the Past Simple for all three verbs is natural and accurate.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "Chronological past sequences take the Past Simple; reserve Past Perfect for clarifying an earlier flashback event."
+        },
+        {
+          "id": "b2_gt_p1_q19",
+          "type": "mcq",
+          "section_label": "Past Perfect Simple",
+          "prompt": "Choose the accurate negative Past Perfect Simple sentence:",
+          "options": [
+            "A. The committee postponed the vote because two members didn't readed the amendment yet.",
+            "B. The committee postponed the vote because two members haven't read the amendment yet.",
+            "C. The committee had postponed the vote because two members weren't reading the amendment.",
+            "D. The committee postponed the vote because two members hadn't read the amendment yet."
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "Past Perfect Simple ('hadn't read') cleanly explains the prior cause of the past postponement ('postponed')."
+        },
+        {
+          "id": "b2_gt_p1_q20",
+          "type": "mcq",
+          "section_label": "Past Perfect Simple",
+          "prompt": "Choose the accurate tense pair: 'Once the inspector ________ the scaffolding joints, construction crews ________ the upper platform.'",
+          "options": [
+            "A. has verified / entered",
+            "B. had verified / entered",
+            "C. had verified / had entered",
+            "D. verified / had entered"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "Verification came first ('had verified'), followed afterwards by entering the platform ('entered')."
+        },
+        {
+          "id": "b2_gt_p1_q21",
+          "type": "mcq",
+          "section_label": "Past Perfect Continuous",
+          "prompt": "Choose the accurate verb form to express duration before a past turning point: 'Our apprentices ________ the solar pump for nearly four hours before they finally traced the loose wire.'",
+          "options": [
+            "A. had troubleshooted",
+            "B. have been troubleshooting",
+            "C. had been troubleshooting",
+            "D. were troubleshooting"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "Continuous effort ('for nearly four hours') lasting up to a past resolution ('traced') requires Past Perfect Continuous ('had been troubleshooting')."
+        },
+        {
+          "id": "b2_gt_p1_q22",
+          "type": "fill_blank",
+          "section_label": "Past Perfect Continuous",
+          "prompt": "Complete with the Past Perfect Continuous: 'When the supervisor walked into the design studio at five o'clock, both students looked worn out because they ________ (rehearse) their slides all afternoon.'",
+          "points": 1,
+          "answer": "had been rehearsing",
+          "explanation": "'Had been rehearsing' explains the visible past state ('looked worn out') caused by prolonged prior activity."
+        },
+        {
+          "id": "b2_gt_p1_q23",
+          "type": "mcq",
+          "section_label": "Past Perfect Continuous",
+          "prompt": "Identify the sentence that uses the Past Perfect Continuous accurately without misusing a stative verb or a specific completed count:",
+          "options": [
+            "A. Before the agreement was signed, both sides had been negotiating tariff terms for six weeks.",
+            "B. Before the clinic moved, Dr Vermeer had been knowing most local patients for fifteen years.",
+            "C. Before lunch arrived, the volunteers had been packing exactly forty-two crates.",
+            "D. At noon yesterday, the crane crew were waiting for customs clearance since seven o'clock."
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "Option A correctly uses Past Perfect Continuous for ongoing negotiations ('for six weeks') leading up to a past event ('was signed')."
+        },
+        {
+          "id": "b2_gt_p1_q24",
+          "type": "fill_blank",
+          "section_label": "Past Perfect Continuous",
+          "prompt": "Complete the question in the Past Perfect Continuous: 'How long ________ (the regional bus network / experience) charging faults before engineers updated the depot firmware?'",
+          "points": 1,
+          "answer": "had the regional bus network been experiencing",
+          "explanation": "Invert 'had + subject + been + verb-ing' ('had the regional bus network been experiencing')."
+        },
+        {
+          "id": "b2_gt_p1_q25",
+          "type": "true_false",
+          "section_label": "Past Perfect Continuous",
+          "prompt": "True or False: In the sentence 'Before the merger took place, the cooperative had been belonging to local farmers for fifty years', the Past Perfect Continuous is used accurately.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "'Belong' is a stative verb and therefore requires Past Perfect Simple ('had belonged'), never the Continuous."
+        }
+      ]
+    },
+    {
+      "id": "b2_gt_p2_m1",
+      "portfolio_item_id": "b2_grammar_p2",
+      "subtest_index": 1,
+      "title": "Grammar Mastery P2 Micro-Test 1 — Prefixes and Suffixes (Affixes)",
+      "topics_covered": [
+        "Prefixes and Suffixes (Affixes)"
+      ],
+      "duration_minutes": 15,
+      "pass_pct": 70,
+      "ai_policy": "Five supervised end-of-lesson grammar micro-tests completed in class without external aids or AI (all 5 ≥70%).",
+      "questions": [
+        {
+          "id": "b2_gt_p2_m1_q01",
+          "type": "mcq",
+          "section_label": "Prefixes and Suffixes (Affixes)",
+          "prompt": "Choose the accurate negative adjective: 'Because the shipping manifest lacked a signature, border officials ruled the document ________.'",
+          "options": [
+            "A. imvalid",
+            "B. irvalid",
+            "C. invalid",
+            "D. unvalid"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "'Valid' takes the negative prefix 'in-' ('invalid')."
+        },
+        {
+          "id": "b2_gt_p2_m1_q02",
+          "type": "fill_blank",
+          "section_label": "Prefixes and Suffixes (Affixes)",
+          "prompt": "Form the correct noun from the adjective in brackets: 'Every accredited training centre must demonstrate financial ________ (transparent) during annual audits.'",
+          "points": 1,
+          "answer": "transparency",
+          "explanation": "Replace '-t' with '-cy' to convert 'transparent' into the noun 'transparency'."
+        },
+        {
+          "id": "b2_gt_p2_m1_q03",
+          "type": "mcq",
+          "section_label": "Prefixes and Suffixes (Affixes)",
+          "prompt": "Which prefix changes 'estimate' to mean 'judge a cost or duration as lower than it truly is'?",
+          "options": [
+            "A. under-",
+            "B. multi-",
+            "C. co-",
+            "D. dis-"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "'Under-' means too little or below the actual level ('underestimate')."
+        },
+        {
+          "id": "b2_gt_p2_m1_q04",
+          "type": "fill_blank",
+          "section_label": "Prefixes and Suffixes (Affixes)",
+          "prompt": "Form the correct negative adjective from the word in brackets: 'Building a ten-lane motorway through a protected wetland would cause ________ (reversible) ecological harm.'",
+          "points": 1,
+          "answer": "irreversible",
+          "explanation": "Adjectives starting with 'r' take the negative prefix 'ir-' ('irreversible')."
+        },
+        {
+          "id": "b2_gt_p2_m1_q05",
+          "type": "mcq",
+          "section_label": "Prefixes and Suffixes (Affixes)",
+          "prompt": "Choose the sentence in which the underlined-style target word uses the correct word-class suffix:",
+          "options": [
+            "A. The engineer delivered a clarity summary of the battery trial.",
+            "B. The engineer delivered a clarify summary of the battery trial.",
+            "C. The engineer delivered a clearness summary of the battery trial, improving team comprehend.",
+            "D. The engineer delivered a clear summary of the battery trial, improving team comprehension."
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "'Clear' (adjective) modifies 'summary', and 'comprehension' ('-ion' noun) accurately follows 'improving team'."
+        },
+        {
+          "id": "b2_gt_p2_m1_q06",
+          "type": "fill_blank",
+          "section_label": "Prefixes and Suffixes (Affixes)",
+          "prompt": "Form a verb using a British English suffix from the noun in brackets: 'The hospital logistics team hopes to ________ (standard) medical supply trays across all six wards.'",
+          "points": 1,
+          "answer": "standardise",
+          "explanation": "Adding the British English verb suffix '-ise' to 'standard' creates 'standardise'."
+        },
+        {
+          "id": "b2_gt_p2_m1_q07",
+          "type": "mcq",
+          "section_label": "Prefixes and Suffixes (Affixes)",
+          "prompt": "Choose the accurate negative adjective beginning with 'l': 'Drawing conclusions from a single unverified tweet is completely ________.'",
+          "options": [
+            "A. inlogical",
+            "B. illogical",
+            "C. dislogical",
+            "D. unlogical"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "Adjectives starting with 'l' normally take 'il-' ('illogical', 'illegal', 'illegible')."
+        },
+        {
+          "id": "b2_gt_p2_m1_q08",
+          "type": "true_false",
+          "section_label": "Prefixes and Suffixes (Affixes)",
+          "prompt": "True or False: Adding the prefix 'im-' before 'p' or 'm' produces accurate English words such as 'impractical' and 'impartial'.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "'Im-' is the standard negative prefix before roots beginning with 'p', 'm', or 'b'."
+        }
+      ]
+    },
+    {
+      "id": "b2_gt_p2_m2",
+      "portfolio_item_id": "b2_grammar_p2",
+      "subtest_index": 2,
+      "title": "Grammar Mastery P2 Micro-Test 2 — Will and Going to (for Predictions)",
+      "topics_covered": [
+        "Will and Going to (for Predictions)"
+      ],
+      "duration_minutes": 15,
+      "pass_pct": 70,
+      "ai_policy": "Five supervised end-of-lesson grammar micro-tests completed in class without external aids or AI (all 5 ≥70%).",
+      "questions": [
+        {
+          "id": "b2_gt_p2_m2_q01",
+          "type": "mcq",
+          "section_label": "Will and Going to (for Predictions)",
+          "prompt": "Choose the most natural prediction based on direct visible evidence right now: 'Step back from that overheated pressure gauge—the safety valve ________!'",
+          "options": [
+            "A. goes to release steam",
+            "B. is going to release steam",
+            "C. will to release steam",
+            "D. will releasing steam"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "Immediate observable evidence ('overheated pressure gauge') calls for 'is going to + infinitive'."
+        },
+        {
+          "id": "b2_gt_p2_m2_q02",
+          "type": "fill_blank",
+          "section_label": "Will and Going to (for Predictions)",
+          "prompt": "Complete the negative forecast placing the adverb accurately: 'Given the sharp rise in timber prices, our carpentry studio ________ (definitely / not / lower) its custom quotes this winter.'",
+          "points": 1,
+          "answer": "definitely won't lower",
+          "accepted_answers": [
+            "will definitely not lower"
+          ],
+          "explanation": "Place 'definitely' before 'won't' ('definitely won't lower') or between 'will' and 'not' ('will definitely not lower')."
+        },
+        {
+          "id": "b2_gt_p2_m2_q03",
+          "type": "mcq",
+          "section_label": "Will and Going to (for Predictions)",
+          "prompt": "Choose the accurate reasoned prediction for a long-term industry forecast:",
+          "options": [
+            "A. Energy analysts expect offshore wind farms will supplies half of northern Europe's power.",
+            "B. Energy analysts expect offshore wind farms will supplying half of northern Europe's power.",
+            "C. Energy analysts expect offshore wind farms is going to supply half of northern Europe's power.",
+            "D. Energy analysts expect offshore wind farms will supply half of northern Europe's power within fifteen years."
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "Long-term expert predictions use 'will' + bare infinitive ('will supply')."
+        },
+        {
+          "id": "b2_gt_p2_m2_q04",
+          "type": "fill_blank",
+          "section_label": "Will and Going to (for Predictions)",
+          "prompt": "Complete with the appropriate evidence-based prediction: 'Look at how slowly that freight barge is approaching the lock in this fog—it ________ (miss) the six o'clock unloading slot.'",
+          "points": 1,
+          "answer": "is going to miss",
+          "accepted_answers": [
+            "'s going to miss"
+          ],
+          "explanation": "Direct present observation ('Look at how slowly...') calls for 'is going to miss'."
+        },
+        {
+          "id": "b2_gt_p2_m2_q05",
+          "type": "mcq",
+          "section_label": "Will and Going to (for Predictions)",
+          "prompt": "Choose the sentence with accurate British English negative opinion phrasing:",
+          "options": [
+            "A. I think the new border check won't probably speed up lorry queues.",
+            "B. I am thinking the new border check will not to speed up lorry queues.",
+            "C. I don't think the new border check will speed up lorry queues.",
+            "D. I don't think the new border check won't speed up lorry queues."
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "Natural English transfers the negative to 'think' ('I don't think ... will speed up') without a double negative."
+        },
+        {
+          "id": "b2_gt_p2_m2_q06",
+          "type": "fill_blank",
+          "section_label": "Will and Going to (for Predictions)",
+          "prompt": "Complete the affirmative forecast placing the certainty adverb in the standard position: 'If local rail links improve, regional commuting times ________ (probably / fall) by ten minutes.'",
+          "points": 1,
+          "answer": "will probably fall",
+          "explanation": "In affirmative predictions, place adverbs of certainty directly after 'will' ('will probably fall')."
+        },
+        {
+          "id": "b2_gt_p2_m2_q07",
+          "type": "mcq",
+          "section_label": "Will and Going to (for Predictions)",
+          "prompt": "Choose the accurate pair combining a future time clause with a main prediction: 'Once the municipal grant ________ next month, three neighbourhood studios ________ new kilns.'",
+          "options": [
+            "A. arrives / will buy",
+            "B. is going to arrive / buy",
+            "C. will arrive / are going to buying",
+            "D. will arrive / will buy"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "Use Present Simple ('arrives') after 'once' and 'will + infinitive' ('will buy') in the main prediction clause."
+        },
+        {
+          "id": "b2_gt_p2_m2_q08",
+          "type": "true_false",
+          "section_label": "Will and Going to (for Predictions)",
+          "prompt": "True or False: In negative predictions with 'won't', placing 'probably' after the contraction ('The proposal won't probably pass') is standard British English word order.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "Certainty adverbs must go BEFORE 'won't' ('probably won't pass'), never after 'won't'."
+        }
+      ]
+    },
+    {
+      "id": "b2_gt_p2_m3",
+      "portfolio_item_id": "b2_grammar_p2",
+      "subtest_index": 3,
+      "title": "Grammar Mastery P2 Micro-Test 3 — 1st, 2nd & 3rd Conditionals",
+      "topics_covered": [
+        "1st, 2nd & 3rd Conditionals"
+      ],
+      "duration_minutes": 15,
+      "pass_pct": 70,
+      "ai_policy": "Five supervised end-of-lesson grammar micro-tests completed in class without external aids or AI (all 5 ≥70%).",
+      "questions": [
+        {
+          "id": "b2_gt_p2_m3_q01",
+          "type": "mcq",
+          "section_label": "1st, 2nd & 3rd Conditionals",
+          "prompt": "Select the 1st Conditional sentence that correctly pairs Present Simple in the 'if'-clause with 'will' in the main clause:",
+          "options": [
+            "A. If the customs officer cleared the manifest before noon, the lorries will reach Utrecht by four.",
+            "B. If the customs officer had cleared the manifest before noon, the lorries will reach Utrecht.",
+            "C. If the customs officer will clear the manifest before noon, the lorries reach Utrecht by four.",
+            "D. If the customs officer clears the manifest before noon, the lorries will reach Utrecht by four."
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "A 1st Conditional combines Present Simple ('clears') in the 'if'-clause with 'will + infinitive' ('will reach') in the main clause."
+        },
+        {
+          "id": "b2_gt_p2_m3_q02",
+          "type": "fill_blank",
+          "section_label": "1st, 2nd & 3rd Conditionals",
+          "prompt": "Complete the 2nd Conditional sentence using the verb in brackets: 'If our hospitality school ________ (have) a larger rooftop garden, culinary trainees would harvest fresh herbs daily.'",
+          "points": 1,
+          "answer": "had",
+          "explanation": "A 2nd Conditional uses the Past Simple ('had') inside the 'if'-clause for an unreal present situation."
+        },
+        {
+          "id": "b2_gt_p2_m3_q03",
+          "type": "mcq",
+          "section_label": "1st, 2nd & 3rd Conditionals",
+          "prompt": "Choose the accurate 3rd Conditional sentence about a missed past precaution:",
+          "options": [
+            "A. If the technician had tested the backup fuse, the alarm hadn't failed.",
+            "B. If the technician would have tested the backup fuse, the alarm wouldn't have failed.",
+            "C. If the technician had tested the backup fuse, the alarm wouldn't have failed.",
+            "D. If the technician tested the backup fuse, the alarm wouldn't have failed."
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "A 3rd Conditional pairs Past Perfect ('had tested') with 'wouldn't have + past participle' ('wouldn't have failed')."
+        },
+        {
+          "id": "b2_gt_p2_m3_q04",
+          "type": "fill_blank",
+          "section_label": "1st, 2nd & 3rd Conditionals",
+          "prompt": "Complete the 3rd Conditional main clause: 'If both negotiators had offered a small concession on Friday, the dispute ________ (end) without a week-long deadlock.'",
+          "points": 1,
+          "answer": "would have ended",
+          "accepted_answers": [
+            "could have ended",
+            "might have ended"
+          ],
+          "explanation": "The 3rd Conditional main clause requires 'would/could/might + have + past participle' ('would have ended')."
+        },
+        {
+          "id": "b2_gt_p2_m3_q05",
+          "type": "mcq",
+          "section_label": "1st, 2nd & 3rd Conditionals",
+          "prompt": "Choose the accurate sentence using 'unless' without creating a double negative:",
+          "options": [
+            "A. Unless the supplier lowers its tariff, our studio will change vendors.",
+            "B. Unless the supplier doesn't lower its tariff, our studio will change vendors.",
+            "C. Unless the supplier won't lower its tariff, our studio will change vendors.",
+            "D. Unless the supplier would lower its tariff, our studio will change vendors."
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "'Unless' already carries negative meaning ('if ... not'), so follow it with an affirmative Present Simple verb ('lowers')."
+        },
+        {
+          "id": "b2_gt_p2_m3_q06",
+          "type": "fill_blank",
+          "section_label": "1st, 2nd & 3rd Conditionals",
+          "prompt": "Complete the 2nd Conditional sentence using the formal verb form: 'If I ________ (be) the safety coordinator, I would schedule monthly evacuation drills.'",
+          "points": 1,
+          "answer": "were",
+          "explanation": "Formal and standard British English 2nd Conditional advice uses 'If I were...'."
+        },
+        {
+          "id": "b2_gt_p2_m3_q07",
+          "type": "mcq",
+          "section_label": "1st, 2nd & 3rd Conditionals",
+          "prompt": "Choose the accurate 3rd Conditional verb pair expressing a missed past opportunity: 'If the apprentices ________ their measurements before cutting the oak beam, they ________ two hours of rework.'",
+          "options": [
+            "A. would have double-checked / had avoided",
+            "B. had double-checked / could have avoided",
+            "C. have double-checked / could have avoided",
+            "D. double-checked / could avoid"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "A 3rd Conditional uses Past Perfect ('had double-checked') in the 'if'-clause and 'could have + past participle' ('could have avoided') in the result clause."
+        },
+        {
+          "id": "b2_gt_p2_m3_q08",
+          "type": "true_false",
+          "section_label": "1st, 2nd & 3rd Conditionals",
+          "prompt": "True or False: In the 2nd Conditional sentence 'We would streamline our booking form if we had an in-house developer', omitting the comma before 'if' is standard punctuation.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "When the main clause comes first and the 'if'-clause follows, no comma is needed between the clauses."
+        }
+      ]
+    },
+    {
+      "id": "b2_gt_p2_m4",
+      "portfolio_item_id": "b2_grammar_p2",
+      "subtest_index": 4,
+      "title": "Grammar Mastery P2 Micro-Test 4 — Direct and Reported Speech",
+      "topics_covered": [
+        "Direct and Reported Speech"
+      ],
+      "duration_minutes": 15,
+      "pass_pct": 70,
+      "ai_policy": "Five supervised end-of-lesson grammar micro-tests completed in class without external aids or AI (all 5 ≥70%).",
+      "questions": [
+        {
+          "id": "b2_gt_p2_m4_q01",
+          "type": "mcq",
+          "section_label": "Direct and Reported Speech",
+          "prompt": "Choose the accurate reported version of: 'We have completed all twelve drainage inspections,' the surveyor said.",
+          "options": [
+            "A. The surveyor told that they had completed all twelve drainage inspections.",
+            "B. The surveyor said that they had completed all twelve drainage inspections.",
+            "C. The surveyor said that they have completing all twelve drainage inspections.",
+            "D. The surveyor said us that they had completed all twelve drainage inspections."
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "Present Perfect ('have completed') backshifts to Past Perfect ('had completed'), and 'said that' is grammatically accurate."
+        },
+        {
+          "id": "b2_gt_p2_m4_q02",
+          "type": "fill_blank",
+          "section_label": "Direct and Reported Speech",
+          "prompt": "Convert the direct wh-question into reported speech: 'Why did the workshop close early on Tuesday?' → The placement tutor asked ________ early on Tuesday.",
+          "points": 1,
+          "answer": "why the workshop had closed",
+          "explanation": "Keep 'why', use subject-before-verb statement order without 'did', and backshift Past Simple to Past Perfect ('had closed')."
+        },
+        {
+          "id": "b2_gt_p2_m4_q03",
+          "type": "mcq",
+          "section_label": "Direct and Reported Speech",
+          "prompt": "Choose the accurate reported yes/no question for: 'Will the ferry depart on schedule tonight?'",
+          "options": [
+            "A. A passenger asked if did the ferry depart on schedule that night.",
+            "B. A passenger asked would the ferry depart on schedule that night.",
+            "C. A passenger asked if the ferry would depart on schedule that night.",
+            "D. A passenger told whether the ferry would depart on schedule tonight."
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "Reported yes/no questions use 'if/whether' + subject + backshifted verb ('would depart') and shift 'tonight' to 'that night'."
+        },
+        {
+          "id": "b2_gt_p2_m4_q04",
+          "type": "fill_blank",
+          "section_label": "Direct and Reported Speech",
+          "prompt": "Complete the reported instruction: 'Please verify every guest allergy before serving,' the head chef told us. → The head chef told us ________ every guest allergy before serving.",
+          "points": 1,
+          "answer": "to verify",
+          "explanation": "Reported imperatives follow the pattern 'tell + object + to + infinitive' ('told us to verify')."
+        },
+        {
+          "id": "b2_gt_p2_m4_q05",
+          "type": "mcq",
+          "section_label": "Direct and Reported Speech",
+          "prompt": "Choose the accurate reported negative advice for: 'Don't sign any lease until an adviser checks the liability clause.'",
+          "options": [
+            "A. Our legal tutor advised us not to sign any lease until an adviser checked the liability clause.",
+            "B. Our legal tutor advised us to not sign any lease until an adviser checked the liability clause.",
+            "C. Our legal tutor said us not to sign any lease until an adviser checked the liability clause.",
+            "D. Our legal tutor advised that we didn't signing any lease until an adviser checked it."
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "Negative reported advice places 'not' before 'to' ('advised us not to sign') and backshifts 'checks' to 'checked'."
+        },
+        {
+          "id": "b2_gt_p2_m4_q06",
+          "type": "fill_blank",
+          "section_label": "Direct and Reported Speech",
+          "prompt": "Report the obligation statement accurately: 'Every intern must attend Monday's cybersecurity briefing,' the manager reminded me. → The manager reminded me that every intern ________ Monday's cybersecurity briefing.",
+          "points": 1,
+          "answer": "had to attend",
+          "explanation": "Obligation 'must' backshifts to 'had to' ('had to attend') after a past reporting verb."
+        },
+        {
+          "id": "b2_gt_p2_m4_q07",
+          "type": "mcq",
+          "section_label": "Direct and Reported Speech",
+          "prompt": "Choose the accurate reported version using a precise reporting verb: 'I never fabricated those survey figures!' the analyst insisted.",
+          "options": [
+            "A. The analyst refused fabricating those survey figures.",
+            "B. The analyst suggested not fabricating those survey figures.",
+            "C. The analyst denied to fabricate those survey figures.",
+            "D. The analyst denied fabricating those survey figures."
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "'Deny' is followed by a gerund ('denied fabricating') or 'that'-clause, never 'to + infinitive'."
+        },
+        {
+          "id": "b2_gt_p2_m4_q08",
+          "type": "true_false",
+          "section_label": "Direct and Reported Speech",
+          "prompt": "True or False: The verb 'say' can take a personal object directly without 'to', as in 'My mentor said me that the essay looked strong'.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "Use 'told me that...' or 'said to me that...'; never place a bare personal object immediately after 'say'."
+        }
+      ]
+    },
+    {
+      "id": "b2_gt_p2_m5",
+      "portfolio_item_id": "b2_grammar_p2",
+      "subtest_index": 5,
+      "title": "Grammar Mastery P2 Micro-Test 5 — Passive vs. Active Sentences",
+      "topics_covered": [
+        "Passive vs. Active Sentences"
+      ],
+      "duration_minutes": 15,
+      "pass_pct": 70,
+      "ai_policy": "Five supervised end-of-lesson grammar micro-tests completed in class without external aids or AI (all 5 ≥70%).",
+      "questions": [
+        {
+          "id": "b2_gt_p2_m5_q01",
+          "type": "mcq",
+          "section_label": "Passive vs. Active Sentences",
+          "prompt": "Choose the accurate Present Continuous Passive transformation of: 'Engineers are calibrating the coastal tide gauges today.'",
+          "options": [
+            "A. The coastal tide gauges have being calibrated today.",
+            "B. The coastal tide gauges were being calibrated today.",
+            "C. The coastal tide gauges are calibrating today.",
+            "D. The coastal tide gauges are being calibrated today."
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "Present Continuous Active ('are calibrating') transforms to 'are being calibrated' for plural subject 'gauges'."
+        },
+        {
+          "id": "b2_gt_p2_m5_q02",
+          "type": "fill_blank",
+          "section_label": "Passive vs. Active Sentences",
+          "prompt": "Complete with the Past Perfect Passive: 'Before the municipal exhibition opened, every seventeenth-century artefact ________ (catalogue) by the museum archivists.'",
+          "points": 1,
+          "answer": "had been catalogued",
+          "explanation": "Past Perfect Passive follows 'had been + past participle' ('had been catalogued', British English spelling)."
+        },
+        {
+          "id": "b2_gt_p2_m5_q03",
+          "type": "mcq",
+          "section_label": "Passive vs. Active Sentences",
+          "prompt": "Which sentence is grammatically INCORRECT because it puts an intransitive verb into the passive voice?",
+          "options": [
+            "A. The historic canal bridge is being repainted this autumn.",
+            "B. An unexpected voltage spike was occurred during the final stress test.",
+            "C. Three alternative funding models were examined by the steering committee.",
+            "D. All perishable goods must be stored below four degrees Celsius."
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "'Occur' is intransitive and takes no object, so it cannot be passivised; write 'An unexpected voltage spike occurred'."
+        },
+        {
+          "id": "b2_gt_p2_m5_q04",
+          "type": "fill_blank",
+          "section_label": "Passive vs. Active Sentences",
+          "prompt": "Complete with the modal passive: 'Original travel receipts ________ (must / attach) before finance can reimburse rail expenses.'",
+          "points": 1,
+          "answer": "must be attached",
+          "explanation": "Modal passive combines 'must + be + past participle' ('must be attached')."
+        },
+        {
+          "id": "b2_gt_p2_m5_q05",
+          "type": "mcq",
+          "section_label": "Passive vs. Active Sentences",
+          "prompt": "Choose the accurate double-object passive version of: 'The regional council awarded the apprentice collective a green-craft subsidy.'",
+          "options": [
+            "A. The apprentice collective was awarded a green-craft subsidy by the regional council.",
+            "B. The apprentice collective awarded a green-craft subsidy by the regional council.",
+            "C. The apprentice collective was awarding a green-craft subsidy by the regional council.",
+            "D. A green-craft subsidy was awarded the apprentice collective from the regional council."
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "'Was awarded' accurately promotes the recipient ('the apprentice collective') to subject and introduces the agent with 'by'."
+        },
+        {
+          "id": "b2_gt_p2_m5_q06",
+          "type": "fill_blank",
+          "section_label": "Passive vs. Active Sentences",
+          "prompt": "Complete with the past modal passive: 'That cracked safety harness ________ (should / withdraw) from circulation immediately after the autumn check.'",
+          "points": 1,
+          "answer": "should have been withdrawn",
+          "explanation": "Past modal passive uses 'should have been + irregular past participle' ('should have been withdrawn')."
+        },
+        {
+          "id": "b2_gt_p2_m5_q07",
+          "type": "mcq",
+          "section_label": "Passive vs. Active Sentences",
+          "prompt": "Choose the accurate active rewrite of: 'The apprenticeship charter was ratified by twenty-four partner employers last spring.'",
+          "options": [
+            "A. Twenty-four partner employers have ratified the apprenticeship charter last spring.",
+            "B. Twenty-four partner employers had been ratifying the apprenticeship charter last spring.",
+            "C. Twenty-four partner employers ratified the apprenticeship charter last spring.",
+            "D. Twenty-four partner employers were ratified the apprenticeship charter last spring."
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "Past Simple Passive ('was ratified ... last spring') converts directly into Past Simple Active ('ratified ... last spring')."
+        },
+        {
+          "id": "b2_gt_p2_m5_q08",
+          "type": "true_false",
+          "section_label": "Passive vs. Active Sentences",
+          "prompt": "True or False: In formal procedure manuals ('Each parcel is scanned and sealed prior to dispatch'), omitting an obvious agent such as 'by workers' makes the passive sentence cleaner and more professional.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "When the agent is obvious or irrelevant to a technical procedure, omitting the 'by'-phrase is best practice."
+        }
+      ]
+    }
+  ]
+}

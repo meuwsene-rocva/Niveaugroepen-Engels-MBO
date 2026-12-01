@@ -1,0 +1,1297 @@
+{
+  "listening_tracks": [
+    {
+      "id": "b2_erk_01_audio",
+      "purpose": "practice_erk",
+      "track_type": "practice_listening",
+      "student_self_study": true,
+      "title": "Unit 1 Listening: Inside a Regional Restoration & Repair Cooperative",
+      "audio_filename": "b2_erk_01.mp3",
+      "play_twice": false,
+      "speech_rate": "-2%",
+      "intro_pause_ms": 2500,
+      "intro_text": "Unit one listening practice. You will hear trade journalist Callum interviewing Petra, director of a regional commercial repair cooperative. Read questions one to five carefully before you listen.",
+      "speakers": {
+        "Narrator": "en-GB-LibbyNeural",
+        "Callum": "en-GB-RyanNeural",
+        "Petra": "en-IE-EmilyNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Callum",
+          "text": "Petra, five years ago most commentators predicted independent repair workshops would vanish. Yet your cooperative just opened a second hall. What turned the tide?",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Petra",
+          "text": "Two shifts happened together, Callum. National repair vouchers now cover half our labour fee up to one hundred and fifty euros, and hospitality clients realised replacing commercial dishwashers every four years drained their budgets.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Callum",
+          "text": "So money mattered more than environmental ideals?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Petra",
+          "text": "For first-time customers, honestly yes. Sustainability brings them in, but transparent upfront quotes keep them loyal. Nobody wants a surprise bill exceeding a new appliance.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Callum",
+          "text": "What keeps your workshop busiest nowadays?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Petra",
+          "text": "Alongside domestic coffee machines, nearly forty per cent of our workload is restaurant upholstery and industrial sewing equipment—machines built to last decades if serviced properly.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Callum",
+          "text": "Have new European modular-design rules actually improved spare-part availability?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Petra",
+          "text": "Unevenly, though noticeably. Our average wait for motor seals and circuit boards dropped from six weeks to under ten working days. Still, a few overseas brands lock diagnostic software behind pricey licences, which remains deeply frustrating.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Callum",
+          "text": "What is your biggest operational bottleneck today?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Petra",
+          "text": "Finding qualified diagnostic technicians. Experienced electricians and joiners are retiring faster than colleges can replace them.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Callum",
+          "text": "How are you tackling that skills gap?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Petra",
+          "text": "We partnered with two regional vocational colleges and doubled our paid apprentice intake from four to eight trainees each autumn, pairing every newcomer with a senior craftsperson for eighteen months.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Callum",
+          "text": "Do young trainees view repair work as a serious career?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Petra",
+          "text": "Definitely. Once they see skilled trade wages and complex fault-finding, they recognise circular craft is a modern profession, not a nostalgic hobby.",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "b2_erk_02_audio",
+      "purpose": "practice_erk",
+      "track_type": "practice_listening",
+      "student_self_study": true,
+      "title": "Unit 2 Listening: Reviewing a Regional Commuter Mobility Trial",
+      "audio_filename": "b2_erk_02.mp3",
+      "play_twice": false,
+      "speech_rate": "-2%",
+      "intro_pause_ms": 2500,
+      "intro_text": "Unit two listening practice. You will hear transport planner Tessa and logistics supervisor Kieran reviewing a six-month regional commuter mobility trial. Read questions one to five carefully before you listen.",
+      "speakers": {
+        "Narrator": "en-GB-SoniaNeural",
+        "Tessa": "en-NZ-MollyNeural",
+        "Kieran": "en-IE-ConnorNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Tessa",
+          "text": "Thanks for meeting, Kieran. Our six-month mobility-card pilot across the harbour industrial estate ended Friday, and I want candid feedback before briefing the council.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Kieran",
+          "text": "Honestly, Tessa, I was sceptical when you pitched one card combining regional rail, shared electric bikes, and park-and-ride hubs for three thousand estate workers.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Tessa",
+          "text": "I remember! Did the final figures change your mind?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Kieran",
+          "text": "For daytime dispatch and office staff, dramatically. Solo car commutes fell by twenty-eight per cent, and our north car park stopped spilling onto residential streets.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Tessa",
+          "text": "What convinced daytime staff to leave cars at home?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Kieran",
+          "text": "Guaranteed covered e-bike docks right outside the railway platform, plus automatic travel reimbursement without tedious monthly expense spreadsheets.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Tessa",
+          "text": "Yet uptake among early-morning warehouse crews barely reached eleven per cent. What held them back?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Kieran",
+          "text": "Simple timetabling. Our first freight shift begins at half past five, while the station feeder bus starts at quarter past six. Nobody cycles four kilometres along an unlit ring road in winter rain.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Tessa",
+          "text": "Fair criticism—we only modelled standard nine-to-five commuter peaks.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Kieran",
+          "text": "Technicians also haul heavy tool kits and steel-capped boots, so boarding crowded trains felt impractical without secure storage on site.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Tessa",
+          "text": "If the scheme becomes permanent in September, what two changes would win over shift teams?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Kieran",
+          "text": "Run two dedicated electric minibuses at five o'clock and half past five from the suburban car park, and install heated equipment lockers inside our changing block.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Tessa",
+          "text": "Both fit comfortably inside next year's green-commute grant—far cheaper than building another multi-storey car park.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Kieran",
+          "text": "Fix those early-shift gaps, and even my most car-loyal supervisors will try the pass.",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "b2_erk_03_audio",
+      "purpose": "practice_erk",
+      "track_type": "practice_listening",
+      "student_self_study": true,
+      "title": "Unit 3 Listening: Algorithmic Feeds & Practical Fact-Checking Habits",
+      "audio_filename": "b2_erk_03.mp3",
+      "play_twice": false,
+      "speech_rate": "-2%",
+      "intro_pause_ms": 2500,
+      "intro_text": "Unit three listening practice. You will hear podcast host Nadia interviewing digital-literacy researcher Gavin about algorithmic video feeds and fact-checking habits. Read questions one to five carefully before you listen.",
+      "speakers": {
+        "Narrator": "en-GB-LibbyNeural",
+        "Nadia": "en-CA-ClaraNeural",
+        "Gavin": "en-GB-ThomasNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Nadia",
+          "text": "Welcome to Media Lens. Gavin, your team studied how vocational students evaluate news clips on short-video platforms. What surprised you most?",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Gavin",
+          "text": "How rarely confidence matched accuracy, Nadia. Participants who rated themselves highly media-savvy shared misleading clips just as readily as everyone else whenever a headline provoked outrage.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Why do misleading clips spread so effortlessly through recommendation feeds?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Gavin",
+          "text": "Algorithms do not measure accuracy; they reward watch time and heated comment threads. Emotionally charged claims travel roughly three times faster than balanced reporting because viewers stop to argue beneath them.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Were most misleading posts completely invented stories?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Gavin",
+          "text": "Actually, no. Over sixty per cent recycled real footage from an earlier year or another country, adding dramatic captions that stripped away its original context.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Traditional classes advise inspecting a site's design carefully from top to bottom. Does that still help?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Gavin",
+          "text": "Hardly at all. Slick propaganda channels now look far more polished than small local newspapers. Professional fact-checkers use the opposite habit—lateral reading.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Nadia",
+          "text": "How does lateral reading work in practice?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Gavin",
+          "text": "Instead of staying inside a suspicious post, you leave it within thirty seconds, open a fresh browser tab, and check who funds the publisher or whether two independent newsrooms confirm the story.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Will busy commuters realistically do that on a crowded train?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Gavin",
+          "text": "Not for light entertainment, obviously! We simply recommend a thirty-second pause rule before reposting anything about health, finance, or public policy.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Nadia",
+          "text": "After running workshops in twelve vocational colleges, are you discouraged about young audiences?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Gavin",
+          "text": "Quite the opposite. Lectures rarely change behaviour, yet once students inspect side-by-side edited clips themselves, their scepticism sharpens overnight. They welcome practical tools; they just dislike being preached to.",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "b2_erk_04_audio",
+      "purpose": "practice_erk",
+      "track_type": "practice_listening",
+      "student_self_study": true,
+      "title": "Unit 4 Listening: Debriefing a Cross-Border Placement in Dublin",
+      "audio_filename": "b2_erk_04.mp3",
+      "play_twice": false,
+      "speech_rate": "-2%",
+      "intro_pause_ms": 2500,
+      "intro_text": "Unit four listening practice. You will hear international placement coordinator Miriam debriefing apprentice Sam after his six-month vocational placement in Dublin. Read questions one to five carefully before you listen.",
+      "speakers": {
+        "Narrator": "en-GB-SoniaNeural",
+        "Miriam": "en-GB-LibbyNeural",
+        "Sam": "en-AU-WilliamMultilingualNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Miriam",
+          "text": "Welcome home, Sam! Six months at a biomedical-equipment supplier in Dublin is quite an achievement. What caught you off guard most during month one?",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Sam",
+          "text": "Before leaving, I stressed endlessly about technical manuals—calibration gauges and sterile valves. Ironically, those were easy. What tripped me up was indirect workplace politeness.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Miriam",
+          "text": "Could you give an example for next year's outgoing group?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Sam",
+          "text": "In week two, a senior engineer checked my wiring checklist and smiled, saying, 'That layout might be worth revisiting before Friday.' Coming from a direct workshop culture, I treated it as optional—until Thursday when she asked whether I had fixed it!",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Miriam",
+          "text": "Classic intercultural pitfall! How did you prevent further mix-ups?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Sam",
+          "text": "I began summarising action points aloud after every team huddle, asking politely to confirm priorities and deadlines. Nobody minded; my supervisor actually praised my clarity.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Miriam",
+          "text": "Students always ask candidly about finances. Did the European mobility grant cover your expenses?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Sam",
+          "text": "It covered roughly seventy per cent of my shared-flat rent and flights, which helped hugely, though I still relied on weekend-job savings for the remaining thirty per cent given Dublin's steep rents.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Miriam",
+          "text": "And what is your top housing tip?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Sam",
+          "text": "Never wire deposits to unverified classified ads. Securing a room through our partner college's vetted housing register ten weeks before departure saved enormous stress.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Miriam",
+          "text": "Did your practical credits transfer smoothly back home?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Sam",
+          "text": "Yes—purely because I updated a weekly skills log signed by my mentor every Friday. Two trainees elsewhere waited until week twenty-four and struggled to prove their competencies.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Miriam",
+          "text": "Worth all the extra paperwork, then?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Sam",
+          "text": "Without question. Navigating new standards independently boosted my confidence—and the Dublin firm invited me to apply after graduation.",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "b2_erk_05_audio",
+      "purpose": "practice_erk",
+      "track_type": "practice_listening",
+      "student_self_study": true,
+      "title": "Unit 5 Listening: Designing a Coastal Port Stormwater Plaza",
+      "audio_filename": "b2_erk_05.mp3",
+      "play_twice": false,
+      "speech_rate": "-2%",
+      "intro_pause_ms": 2500,
+      "intro_text": "Unit five listening practice. You will hear hydrological engineer Farida and municipal officer Ben preparing for a public briefing on a coastal stormwater plaza. Read questions one to five carefully before you listen.",
+      "speakers": {
+        "Narrator": "en-GB-LibbyNeural",
+        "Farida": "en-AU-NatashaNeural",
+        "Ben": "en-CA-LiamNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Ben",
+          "text": "Farida, residents and workshop owners from the harbour basin are already filling the hall. Let us check our key figures before tonight's briefing.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Farida",
+          "text": "Good plan, Ben. Everyone remembers last August's cloudburst—forty-five millimetres of rain in under fifty minutes. Our nineteenth-century brick drains backed up instantly, flooding six ground-floor workshops.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Ben",
+          "text": "Several business owners still wonder why the council does not just install wider underground pipes instead of remaking the square.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Farida",
+          "text": "Two clear reasons. Replacing deep sewers beneath historic quay walls would cost triple our budget and shut the district for two years. Worse, high spring tides push back against coastal outfalls, leaving wider pipes nowhere to discharge.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Ben",
+          "text": "So the plaza must hold water temporarily like a sponge?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Farida",
+          "text": "Precisely. Porous basalt paving will sit above an underground crate reservoir holding twelve thousand cubic metres of rainwater until the tide recedes.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Ben",
+          "text": "Will it look like a muddy drainage pit on dry summer afternoons?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Farida",
+          "text": "Not at all. The sunken retention terrace features salt-tolerant grasses and timber steps, working as a dry lunch courtyard ninety-five per cent of the year.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Ben",
+          "text": "Marine suppliers also feared losing heavy-vehicle loading bays.",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Farida",
+          "text": "We revised the blueprint after their feedback. Two reinforced bays now sit along the northern perimeter so delivery lorries keep kerb access without crossing the porous terrace.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Ben",
+          "text": "That should reassure commercial tenants. How long will construction last?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Farida",
+          "text": "Seven months in two phased halves, starting in October so waterfront cafés avoid peak summer disruption.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Ben",
+          "text": "What about ongoing council maintenance?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Farida",
+          "text": "Just vacuum-sweeping the porous joints twice yearly so silt cannot clog drainage gaps. Compared with repeated flood payouts, the plaza pays for itself within six years.",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "b2_erk_06_audio",
+      "purpose": "practice_erk",
+      "track_type": "practice_listening",
+      "student_self_study": true,
+      "title": "Unit 6 Listening: Ergonomic Audit Debrief at a Distribution Centre",
+      "audio_filename": "b2_erk_06.mp3",
+      "play_twice": false,
+      "speech_rate": "-2%",
+      "intro_pause_ms": 2500,
+      "intro_text": "Unit six listening practice. You will hear occupational ergonomist Helen discussing workplace audit findings with operations lead Marco. Read questions one to five carefully before you listen.",
+      "speakers": {
+        "Narrator": "en-GB-SoniaNeural",
+        "Helen": "en-US-AriaNeural",
+        "Marco": "en-GB-RyanNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Marco",
+          "text": "Helen, thanks for auditing both our packing aisles and planning office. Honestly, I expected your report to criticise heavy pallet lifting.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Helen",
+          "text": "Most managers expect that, Marco! Yet your vacuum hoists already kept back strain low on the heavy line. The real source of shoulder absences was hiding on the light-parcels bench.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Marco",
+          "text": "Really? Nothing on that conveyor weighs over two kilograms!",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Helen",
+          "text": "Repetition and reach angle matter just as much as weight. Barcode-label rolls and tape guns sat above head height, forcing packers into four hundred overhead reaches every shift.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Marco",
+          "text": "Four hundred reaches a day! What would refitting those benches cost?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Helen",
+          "text": "Under four hundred euros in steel brackets to drop every dispenser to waist height. Our trial bay cut awkward shoulder reaches by eighty per cent immediately.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Marco",
+          "text": "Consider that approved. What about the upstairs office? We bought sit-stand desks last spring, yet staff still report stiff necks.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Helen",
+          "text": "Hardware without coaching rarely alters habits. Almost three-quarters of those desks stayed seated all week, and half the monitors sat too low, pulling employees' chins downward.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Marco",
+          "text": "Should office staff stand all afternoon instead?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Helen",
+          "text": "Definitely not—standing rigidly causes leg fatigue just as slouching hurts backs. The healthiest rhythm is alternating roughly forty-five minutes seated with fifteen standing, plus a two-minute hourly stretch.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Marco",
+          "text": "How do we make that habit stick long term?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Helen",
+          "text": "Add monitor arms, run a ten-minute setup check for every new hire and apprentice, and train two volunteer peer champions to review workstations quarterly.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Marco",
+          "text": "Peer champions beat wall posters nobody ever reads.",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Helen",
+          "text": "Exactly. Preventive ergonomics is about everyday micro-adjustments that keep bodies resilient across a forty-year working life.",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "b2_erk_07_audio",
+      "purpose": "practice_erk",
+      "track_type": "practice_listening",
+      "student_self_study": true,
+      "title": "Unit 7 Listening: Auditing an Ethical Workwear Supply Chain",
+      "audio_filename": "b2_erk_07.mp3",
+      "play_twice": false,
+      "speech_rate": "-2%",
+      "intro_pause_ms": 2500,
+      "intro_text": "Unit seven listening practice. You will hear procurement manager Anika reviewing a textile supply-chain audit with compliance auditor Gareth. Read questions one to five carefully before you listen.",
+      "speakers": {
+        "Narrator": "en-GB-LibbyNeural",
+        "Anika": "en-US-EmmaNeural",
+        "Gareth": "en-NZ-MitchellNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Anika",
+          "text": "Gareth, your audit flagged two workwear factories that already held valid sustainability certificates. How did they pass last year's check?",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Gareth",
+          "text": "Paper certificates usually audit only tier-one stitching plants—often after weeks of notice. Unannounced visits revealed both plants quietly subcontracted fabric dyeing to unregistered workshops discharging untreated wastewater.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Anika",
+          "text": "That undermines our entire transparent-sourcing pledge. How can we verify deeper supply tiers?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Gareth",
+          "text": "Pair unannounced local inspections with digital batch passports—scannable codes tracking raw fibre from spinning mill through dyeing to assembly. If water-meter logs clash with fabric volume, irregularities surface instantly.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Anika",
+          "text": "Finance will ask immediately: how much does traceable organic cotton and recycled polyester add per jacket?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Gareth",
+          "text": "Roughly nine per cent upfront. Yet mills with proper filtration and fair overtime caps produce far fewer defective dye batches, cutting customer returns by nearly a third.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Anika",
+          "text": "So higher standards actually lowered warranty and replacement losses?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Gareth",
+          "text": "Substantially—shrinking the net price gap to under three per cent. Moreover, several municipal buyers now disqualify bids lacking verified tier-two traceability.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Anika",
+          "text": "Should we cancel contracts with both non-compliant suppliers tomorrow?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Gareth",
+          "text": "I would advise against abrupt cut-offs, Anika. Walking away overnight often leaves garment workers unpaid without improving conditions. One mill is family-run and eager to install proper wastewater filters.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Anika",
+          "text": "What realistic alternative do you propose?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Gareth",
+          "text": "An eighteen-month corrective roadmap with shared upgrade financing and strict quarterly milestones. If a supplier blocks transparent checks after six months, then phase out orders cleanly.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Anika",
+          "text": "Constructive accountability over box-ticking. I will present that roadmap on Tuesday.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Gareth",
+          "text": "Glad to support—long-term partnerships consistently outperform sudden cancellations.",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "b2_erk_08_audio",
+      "purpose": "practice_erk",
+      "track_type": "practice_listening",
+      "student_self_study": true,
+      "title": "Unit 8 Listening: Transforming a Historic Iron Foundry",
+      "audio_filename": "b2_erk_08.mp3",
+      "play_twice": false,
+      "speech_rate": "-2%",
+      "intro_pause_ms": 2500,
+      "intro_text": "Unit eight listening practice. You will hear radio presenter Luke interviewing adaptive-reuse architect Priya about converting a disused nineteenth-century iron foundry. Read questions one to five carefully before you listen.",
+      "speakers": {
+        "Narrator": "en-GB-LibbyNeural",
+        "Luke": "en-US-AndrewNeural",
+        "Priya": "en-GB-SoniaNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Luke",
+          "text": "Priya, the old Riverside Iron Foundry sat empty since nineteen eighty-seven, and developers wanted to demolish it for luxury flats. Why preserve the brick shell?",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Priya",
+          "text": "Both civic identity and carbon maths, Luke. Bulldozing heavy masonry and pouring fresh concrete releases massive embodied carbon upfront. Reusing the brick walls and cast-iron trusses nearly halved our construction footprint.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Luke",
+          "text": "Historic halls are notoriously draughty. How did you meet modern heating standards without hiding the character?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Priya",
+          "text": "Through a box-within-a-box design. The vast outer hall stays lightly tempered as a public market atrium, while insulated timber pods inside house the culinary school and craft studios.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Luke",
+          "text": "What unexpected setback hit your build schedule?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Priya",
+          "text": "Lifting the northern floor slabs revealed decades of leaked machine-oil residue deep in the soil. Safe environmental remediation added four months and reshaped our ground-floor budget.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Luke",
+          "text": "Who works inside the foundry now?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Priya",
+          "text": "Forty-two independent makers—ceramicists, frame builders, luthiers, and a vocational bakery kitchen—plus a rooftop greenhouse irrigated with stored rainwater.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Luke",
+          "text": "Creative districts often turn trendy until rising rents displace founding artisans. How did you prevent that?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Priya",
+          "text": "A community land trust owns the building and guarantees inflation-capped three-year workshop leases, cross-subsidised by commercial event bookings in the main atrium.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Luke",
+          "text": "Do retired foundry staff ever drop by?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Priya",
+          "text": "Every weekend—seeing retired machinists share metalwork tips with nineteen-year-old apprentices beneath the original overhead crane is genuinely moving.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Luke",
+          "text": "Your top advice for councils weighing demolition against reuse?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Priya",
+          "text": "Commission thorough structural and soil surveys before signing contracts—and remember that the greenest building in any city is usually the one already standing.",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "b2_erk_09_audio",
+      "purpose": "practice_erk",
+      "track_type": "practice_listening",
+      "student_self_study": true,
+      "title": "Unit 9 Listening: Smart Home Appliances, Privacy & Security Labelling",
+      "audio_filename": "b2_erk_09.mp3",
+      "play_twice": false,
+      "speech_rate": "-2%",
+      "intro_pause_ms": 2500,
+      "intro_text": "Unit nine listening practice. You will hear consumer tech analyst Zoe and cybersecurity adviser Declan discussing a European study of connected home devices. Read questions one to five carefully before you listen.",
+      "speakers": {
+        "Narrator": "en-GB-SoniaNeural",
+        "Zoe": "en-US-MichelleNeural",
+        "Declan": "en-IE-ConnorNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Zoe",
+          "text": "Declan, our consumer watchdog just tested twenty-four connected home devices—smart thermostats, doorbells, and robot vacuums. Hardware quality was solid, yet privacy scores were dismal.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Declan",
+          "text": "No surprise, Zoe. Buyers assume premium pricing guarantees strong data protection, when price and privacy barely correlate.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Zoe",
+          "text": "Consent fatigue stood out immediately. The average privacy policy exceeded eight thousand words, burying third-party marketing permissions behind six nested menus.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Declan",
+          "text": "Worse still, several appliances disable basic offline buttons unless you register a mandatory cloud account. Why does a bedside lamp need your birth date and postcode simply to switch on?",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Zoe",
+          "text": "Short software lifespans alarmed us too. Four brands ended security patches barely two years after launch, turning durable five-year-old hardware into network liabilities.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Declan",
+          "text": "An unpatched smart camera acts like an open back door onto your household router, exposing laptops and banking devices sharing the same connection.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Zoe",
+          "text": "Short of ditching smart gadgets entirely, what practical steps should households take today?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Declan",
+          "text": "Three easy habits: verify written five-year security-update guarantees before buying, replace default factory passwords immediately, and place smart appliances on your router's separate guest wireless network.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Zoe",
+          "text": "Isolating gadgets on a guest network takes five minutes yet almost nobody does it! Will new European cyber-resilience labelling genuinely raise standards?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Declan",
+          "text": "I am cautiously optimistic. Printing a plain-language support expiry date right on the retail box—like energy stickers on fridges—lets shoppers compare devices at a glance.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Zoe",
+          "text": "Won't smaller firms protest compliance expenses?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Declan",
+          "text": "Some will initially, though transparent brands stand to gain market share as consumer trust becomes a genuine selling point.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Zoe",
+          "text": "Convenience should never cost households their privacy.",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Declan",
+          "text": "Not when thoughtful design delivers both.",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "b2_erk_10_audio",
+      "purpose": "practice_erk",
+      "track_type": "practice_listening",
+      "student_self_study": true,
+      "title": "Unit 10 Listening: Six Months Inside a Reverse-Mentoring Partnership",
+      "audio_filename": "b2_erk_10.mp3",
+      "play_twice": false,
+      "speech_rate": "-2%",
+      "intro_pause_ms": 2500,
+      "intro_text": "Unit ten listening practice. You will hear senior electrical technician Graham and junior digital-design specialist Amina reflecting on their six-month reverse-mentoring partnership. Read questions one to five carefully before you listen.",
+      "speakers": {
+        "Narrator": "en-GB-LibbyNeural",
+        "Graham": "en-GB-ThomasNeural",
+        "Amina": "en-US-JennyNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Amina",
+          "text": "Graham, our six-month mentoring trial wraps up next week. Be honest—what crossed your mind when human resources paired you with a twenty-two-year-old graduate?",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Graham",
+          "text": "Honestly, Amina, I rolled my eyes! After thirty-one years on building sites, I assumed mentoring flowed strictly one way and feared feeling patronised by lectures on apps I did not need.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Amina",
+          "text": "I was nervous too—I worried veteran technicians would assume I only understood tidy digital models and nothing about real wiring cabinets.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Graham",
+          "text": "Making sessions genuinely two-way broke the ice fast. Instead of abstract theory, we tackled a live hospital-wing blueprint I was struggling to update.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Amina",
+          "text": "Seeing your reaction when automated clash-detection flagged twelve pipe conflicts in thirty seconds was brilliant—cutting your revision time nearly in half!",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Graham",
+          "text": "Saved me three evenings of redrawing! Yet what impressed me most was how eagerly you joined my site inspection the following Tuesday.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Amina",
+          "text": "That site visit transformed how I draw schematics. On screen, a junction box looked fine behind an air duct—until you showed me no engineer could reach it without dismantling half the ceiling.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Graham",
+          "text": "Software rarely warns you where knuckles get scraped! You also handled that tense client handover sharply.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Amina",
+          "text": "Watching you listen calmly to an anxious site manager and confirm timelines in writing taught me more workplace diplomacy than any textbook.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Graham",
+          "text": "What single design rule should management apply when scaling mentoring firm-wide?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Amina",
+          "text": "Never pair junior hires with their direct line manager. Because you do not grade my appraisal, we both felt completely safe admitting knowledge gaps without losing face.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Graham",
+          "text": "Spot on—plus protecting forty-five minutes every fortnight stopped busy deadlines from cancelling sessions.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Amina",
+          "text": "Are we volunteering again next quarter?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Graham",
+          "text": "Already signed up—though I still owe you coffee whenever software updates move my toolbars!",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "b2_subtest1_audio",
+      "purpose": "subtest_erk",
+      "track_type": "exam_listening",
+      "student_self_study": false,
+      "title": "CEFR B2 Skills Subtest 1 — Listening: Urban Micro-Logistics & Cargo-Bike Freight Hubs",
+      "audio_filename": "b2_subtest1_listening.mp3",
+      "play_twice": true,
+      "speech_rate": "-2%",
+      "intro_pause_ms": 3500,
+      "intro_text": "B two Skills Subtest One, Listening. You will hear city logistics reporter Victor interviewing Selma, coordinator of an urban cargo-bike freight hub. First, read questions one to six carefully.",
+      "speakers": {
+        "Narrator": "en-GB-LibbyNeural",
+        "Victor": "en-CA-LiamNeural",
+        "Selma": "en-AU-NatashaNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Victor",
+          "text": "Selma, your consolidation hub sits beside the ring road while electric cargo bikes fan out into the historic centre every morning. How much freight moves through here?",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Selma",
+          "text": "Roughly six thousand parcels daily across twelve central postcode zones, Victor. Electric lorries drop pre-sorted containers before dawn so heavy vehicles stay off narrow cobbled lanes.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Victor",
+          "text": "Have city surveys confirmed a real traffic drop?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Selma",
+          "text": "Yes—diesel delivery-van kilometres inside the old quarter fell by sixty-four per cent within fourteen months, sharply reducing kerbside exhaust and double-parking jams outside schools.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Victor",
+          "text": "Before launch, local shopkeepers and pharmacists feared switching from vans would delay urgent afternoon restocks. Did that happen?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Selma",
+          "text": "Quite the opposite! Average delivery times inside the pedestrian zone actually dropped by eleven minutes, because riders bypass rush-hour congestion and timed security bollards closing at eleven o'clock.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Victor",
+          "text": "Surely cargo bikes still face practical limits?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Selma",
+          "text": "Absolutely—I never claim bikes replace every vehicle. During winter gales, icy mornings, or bulky catering deliveries exceeding two hundred and fifty kilograms, we deploy a small reserve fleet of compact electric vans.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Victor",
+          "text": "What proved your trickiest setup obstacle behind the scenes?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Selma",
+          "text": "Not recruiting riders, but electrical-grid capacity. Upgrading our warehouse transformer so forty swappable batteries could charge safely overnight took five months of municipal approvals.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Victor",
+          "text": "How do you prevent mechanical breakdowns on rough cobbles?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Selma",
+          "text": "Two full-time mechanics and two vocational apprentices run a ten-point brake and spoke check every Friday evening, keeping breakdowns below two per cent.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Victor",
+          "text": "What single policy mistake should other European cities avoid?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Selma",
+          "text": "Treating commercial cargo riders like Sunday leisure cyclists. Without dedicated micro-loading bays and wider cycle-lane corners, couriers block pavements—turning residents against green logistics.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Victor",
+          "text": "So street design matters as much as clean vehicles.",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Selma",
+          "text": "Completely. Reserve proper street space, and local businesses embrace it enthusiastically.",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "b2_subtest2_audio",
+      "purpose": "subtest_erk",
+      "track_type": "exam_listening",
+      "student_self_study": false,
+      "title": "CEFR B2 Skills Subtest 2 — Listening: Acoustic Design & Concentration in Open-Plan Offices",
+      "audio_filename": "b2_subtest2_listening.mp3",
+      "play_twice": true,
+      "speech_rate": "-2%",
+      "intro_pause_ms": 3500,
+      "intro_text": "B two Skills Subtest Two, Listening. You will hear workplace-design presenter Rachel interviewing acoustic consultant Martin about noise, concentration, and teamwork in open-plan offices. First, read questions one to six carefully.",
+      "speakers": {
+        "Narrator": "en-GB-SoniaNeural",
+        "Rachel": "en-GB-LibbyNeural",
+        "Martin": "en-NZ-MitchellNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Rachel",
+          "text": "Martin, firms love converting high-ceilinged warehouses into open-plan offices, yet staff consistently rank noise their top complaint. Why do stylish spaces exhaust people?",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Martin",
+          "text": "Bare brick, polished concrete, and glass partitions photograph beautifully, Rachel, yet acoustically they create an echo chamber where voices bounce endlessly instead of fading.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Rachel",
+          "text": "People often blame overall loudness—air conditioning or street traffic. Is volume the real culprit?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Martin",
+          "text": "Surprisingly, no. Steady background hums rarely break focus. What truly hijacks concentration is intelligible nearby speech: overhearing half a colleague's video call forces your brain to decode unwanted words involuntarily.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Rachel",
+          "text": "You recently measured an acoustic refit for four hundred administrative staff. What actually worked?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Martin",
+          "text": "We hung recycled-felt ceiling baffles, added upholstered desk dividers, and installed four ventilated call booths. Within eight weeks, afternoon exhaustion fell by thirty-five per cent and invoice errors dropped sharply.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Rachel",
+          "text": "Many firms take a cheaper route: buying everyone noise-cancelling headphones. Why are you cautious about that?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Martin",
+          "text": "All-day headsets create an unintended social wall. Junior apprentices told us they felt reluctant to tap older mentors on the shoulder whenever everyone wore bulky headphones—stalling informal learning.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Rachel",
+          "text": "So should employers scrap open offices and return to closed cubicles?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Martin",
+          "text": "Not necessarily. Activity-based zoning works far better: marked quiet zones for deep analysis, lively project tables for teamwork, and enclosed booths for calls.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Rachel",
+          "text": "How do teams keep quiet zones genuinely quiet?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Martin",
+          "text": "Agree shared acoustic etiquette together instead of imposing top-down bans—and ensure managers themselves step into booths for calls. Behaviour mirrors leadership.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Rachel",
+          "text": "What if small firms cannot afford ceiling renovations?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Martin",
+          "text": "Thick wool rugs, wall panels behind noisy printers, and moving coffee stations away from desks deliver half the benefit at a fraction of the cost.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Rachel",
+          "text": "Practical and affordable—thank you, Martin.",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Martin",
+          "text": "My pleasure—sound workplace acoustics is preventive health, not luxury interior decoration.",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "b2_final_l1",
+      "purpose": "final_exam",
+      "track_type": "exam_listening",
+      "student_self_study": false,
+      "title": "Final Listening Exam B2 — Part 1: Panel Interview — Night Trains Returning Across Europe",
+      "audio_filename": "b2_final_l1.mp3",
+      "play_twice": true,
+      "speech_rate": "-2%",
+      "intro_pause_ms": 3500,
+      "intro_text": "Final Listening Exam B two, Part One. You will hear a radio panel discussion in which host Eleanor talks to railway operations analyst Henrik and sustainable tourism adviser Simone about the revival of European overnight trains. First, read questions one to six carefully.",
+      "speakers": {
+        "Narrator": "en-GB-LibbyNeural",
+        "Eleanor": "en-GB-SoniaNeural",
+        "Henrik": "en-IE-ConnorNeural",
+        "Simone": "en-AU-NatashaNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Eleanor",
+          "text": "Welcome to European Horizon. Over five years, overnight sleeper corridors linking major European capitals have grown from under twelve to over thirty, carrying roughly two million passengers last year. Simone, is this a lasting travel shift?",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Simone",
+          "text": "Definitely more than nostalgia, Eleanor. Boarding city-centre at nine in the evening and waking up in Vienna or Prague skips airport queues and hotel bills while cutting emissions by roughly eighty-five per cent compared with short-haul flights.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Eleanor",
+          "text": "Henrik, you analyse rail budgets. You look unconvinced.",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Henrik",
+          "text": "I love sleepers personally, yet glowing headlines gloss over tough economics. Daytime trains earn fares on four or five trips daily; a sleeper runs just once every twenty-four hours.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Eleanor",
+          "text": "And what about crossing borders overnight?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Henrik",
+          "text": "Track-access fees across national rail networks swallow nearly forty per cent of ticket income before paying cleaning crews or border locomotive swaps.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Simone",
+          "text": "Fair point, though that imbalance is partly political. Airlines pay zero tax on international fuel and offer single-click booking, whereas sleeper passengers still juggle incompatible national websites.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Eleanor",
+          "text": "Even with unified booking, could operators supply enough carriages?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Henrik",
+          "text": "Not yet. Ordering brand-new sleeper coaches takes up to six years, forcing start-ups to lease refurbished nineteen-nineties carriages whose heating glitches frustrate first-time riders.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Simone",
+          "text": "I concede that—and luxury private cabins priced at three hundred euros will never tempt students away from budget flights.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Eleanor",
+          "text": "So is public support wasted on night rail, Henrik?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Henrik",
+          "text": "Not if targeted tightly. On corridors between eight hundred and one thousand two hundred kilometres, lower overnight track fees can make modern sleepers financially self-sustaining.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Simone",
+          "text": "New capsule-style mini-cabins priced near ninety euros also give solo travellers lockable privacy without suite prices.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Eleanor",
+          "text": "What realistic market share can sleepers claim within ten years?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Henrik",
+          "text": "They will never replace aviation entirely across long stretches.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Simone",
+          "text": "Agreed—yet once European ticketing and border rules are harmonised, capturing fifteen to twenty per cent of medium-distance trips is thoroughly achievable.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Eleanor",
+          "text": "Climate ambition balanced with operational realism—thank you both.",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "b2_final_l2",
+      "purpose": "final_exam",
+      "track_type": "exam_listening",
+      "student_self_study": false,
+      "title": "Final Listening Exam B2 — Part 2: Workplace Briefing — AI-Assisted Quality Inspection in Manufacturing",
+      "audio_filename": "b2_final_l2.mp3",
+      "play_twice": true,
+      "speech_rate": "-2%",
+      "intro_pause_ms": 3500,
+      "intro_text": "Final Listening Exam B two, Part Two. You will hear a workplace briefing at a precision-metal plant featuring operations manager Laura, senior quality technician Derek, and apprenticeship coordinator Freya. First, read questions seven to twelve carefully.",
+      "speakers": {
+        "Narrator": "en-GB-SoniaNeural",
+        "Laura": "en-US-AriaNeural",
+        "Derek": "en-GB-ThomasNeural",
+        "Freya": "en-CA-ClaraNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Laura",
+          "text": "Morning everyone. As our one hundred and eighty staff know, we trialled overhead vision cameras on assembly line three after complaints about hairline surface cracks doubled last autumn.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Laura",
+          "text": "Over twelve weeks, the software flagged ninety-six per cent of micro-defects—versus eighty-one per cent during manual checks late in an eight-hour shift—cutting scrapped batches by nearly a third.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Derek",
+          "text": "Before we celebrate, Laura, let me speak frankly. When those cameras arrived, I suspected management was quietly preparing to shrink my twelve-person inspection team.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Laura",
+          "text": "Thank you for your candour, Derek. Let me state unequivocally: zero inspection roles are being cut. Every technician remains on full contract.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Derek",
+          "text": "Good to hear. Even so, the system was far from flawless initially. Afternoon glare and cooling-oil mist triggered constant false alarms, halting sound parts until a technician intervened.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Laura",
+          "text": "Precisely why veteran inspectors matter more now. Adjusting lighting hoods, verifying borderline parts, and tracing worn milling tools require human judgement cameras lack.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Derek",
+          "text": "Fair point. Once we tuned alert thresholds in week five, false stops plunged—and my eyes feel far less strained without scanning four thousand brackets daily.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Freya",
+          "text": "Let me outline our October transition training.",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Laura",
+          "text": "Staff asked whether classes run outside paid shifts.",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Freya",
+          "text": "Not at all. Every inspector completes twelve hours of paid dashboard and calibration training during regular daytime shifts over six weeks, co-led by Derek and our systems engineer.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Derek",
+          "text": "I also worried about second-year apprentices. If newcomers trust green-or-red screen alerts blindly, will they ever learn tactile fault inspection?",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Freya",
+          "text": "We built Derek's rule into the syllabus: trainees must pass manual micrometer and touch checks during their first block before rotating onto automated vision.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Laura",
+          "text": "Next spring we plan to expand cameras to lines one and two—after a two-week consultation with each line's technicians before ordering hardware.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Derek",
+          "text": "Consulting operators upfront changes everything. Keep that approach, and I genuinely back the rollout.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Freya",
+          "text": "The October rota is now posted on the workshop board so teams can swap slots.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Laura",
+          "text": "Thanks both—let us open the floor to questions.",
+          "pause_after_ms": 500
+        }
+      ]
+    }
+  ]
+}

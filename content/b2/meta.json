@@ -1,0 +1,72 @@
+{
+  "schema_version": "2.0.0",
+  "level_id": "b2",
+  "cefr_code": "B2",
+  "name": "Mastery",
+  "title": "Level B2 — Mastery",
+  "progression_label": "B2 → C1",
+  "instruction_language_mode": "en_only",
+  "instruction_language_note": "Full English immersion: teachers and students communicate exclusively in English throughout the entire lesson, during both plenary instruction and independent portfolio work.",
+  "lesson_structure": {
+    "total_minutes": 90,
+    "plenary_minutes": 50,
+    "independent_minutes": 40
+  },
+  "curriculum_overview": {
+    "intro_md": "### Vision & Role of Level B2 (*Mastery*)\n\nLevel **B2 — Mastery** prepares vocational learners to operate as confident, independent users of English in complex workplace, civic, and study contexts while building a clear bridge towards **Level C1 — Perfectionist**. This completely original, copyright-free curriculum (CC BY-SA 4.0) serves generic MBO levels 2, 3, and 4 — including bilingual and international programmes — and develops persuasive speaking, formal writing, analytical reading, critical listening, and independent literary analysis.\n\n### Lesson Structure (50/40 Model) & 100% English Rule\n\nEvery **90-minute** session follows the B2 rhythm: **50 minutes of plenary instruction** (register analysis, grammar workshops, debate and listening practice, pronunciation coaching, and feedback) followed by **40 minutes of independent portfolio work**. Level B2 operates under a strict **100% English immersion rule**: all explanations, discussions, questions, study materials, and assessments take place exclusively in English.\n\n### Language Portfolio (8 Mandatory Components)\n\nTo qualify for the B2 Final Exam, learners must pass all **eight portfolio components** with at least **70%** (maximum **4 attempts** per item):\n\n- **Pecha Kucha Presentation (20×20s):** Three workshops culminating in a timed live presentation of twenty visual slides auto-advancing every twenty seconds (6 minutes 40 seconds) plus 3–5 minutes of unprepared Q&A, weighted **20% written script / 80% live execution**.\n- **Formal Writing:** Three workshops covering formal register upgrading, rewriting informal drafts into formal letters, complaints, and proposals, and applying cohesive devices and diplomatic tone, assessed via a supervised 50-minute writing exam (180–230 words).\n- **Vocabulary Mastery:** Ten original B2 units (150 words across Units 1–5 and Units 6–10), assessed via two supervised vocabulary tests (both ≥ 70%).\n- **Grammar Mastery Part 1 (Perfect Tenses):** Five Perfect tense topics (*Present Perfect Simple*, *Present Perfect Continuous*, *Present Perfect vs. Past Simple*, *Past Perfect Simple*, and *Past Perfect Continuous*) assessed in one supervised test (≥ 70%).\n- **Grammar Mastery Part 2 (5 Micro-Tests):** Five upper-intermediate topics (*Prefixes and Suffixes*, *Will and Going to for Predictions*, *1st, 2nd & 3rd Conditionals*, *Direct and Reported Speech*, and *Passive vs. Active Sentences*) with deepening exercises, assessed via **five end-of-lesson micro-tests** (all five ≥ 70%), plus eight optional enrichment topics.\n- **CEFR B2 Skills Training (10 Units + 2 Subtests):** Exactly **ten thematic CEFR B2 skills units** integrating reading, multi-voice listening, speaking, and writing, assessed via **two supervised subtests** (Units 1–5 and Units 6–10, both ≥ 70%).\n- **Book Assignments 1 & 2 (2 Books):** Two freely chosen B2 English books assessed through AI-proof universal tasks: an in-class analytical book test (Book 1) and a prepared question set plus live in-depth interview weighted **50% preparation / 50% live interview** (Book 2).\n\n### AI-Proof Assessment & B2 Final Exam\n\nAll summative tests and writing exams take place under in-class supervision without phones, translators, dictionaries, or generative AI. After completing at least **10 weeks** on Level B2 and passing all eight portfolio items, learners may request the four-skill **B2 Final Exam** (*Reading, Listening, Writing, and Speaking*). Progression to **Level C1 — Perfectionist** requires a **mean score of ≥ 70%** across all four skills with a **40% minimum floor** on every individual skill (≥ 40%). The four-period plan below (**Modules A & B** through **Modules G & H**) sets a 40-week benchmark while allowing faster progression once the 10-week and portfolio requirements are fulfilled.",
+    "cefr_can_do": {
+      "listening": "Can follow extended speech, workplace briefings, panel interviews, and complex lines of argument delivered at natural speed across diverse English accents, identifying both main conclusions and subtle shifts in speaker attitude.",
+      "reading": "Can read contemporary articles, institutional reports, workplace proposals, and full-length B2 English novels independently, distinguishing factual evidence from implicit opinion, tone, and underlying assumptions.",
+      "writing": "Can produce clear, well-structured formal correspondence, complaints, proposals, and advisory texts (180–230 words) using consistent formal register, diplomatic hedging, precise B2 vocabulary, and accurate cohesive devices.",
+      "speaking": "Can deliver well-paced, structured presentations such as a timed 20×20 Pecha Kucha and defend a reasoned standpoint on topical or vocational issues, weighing advantages, drawbacks, and counter-arguments clearly.",
+      "interaction": "Can engage fluently and spontaneously in unprepared Q&A sessions, critical debates, and in-depth literary interviews, responding constructively to challenge questions without losing coherence or clarity."
+    },
+    "period_planning": [
+      {
+        "period": 1,
+        "modules_label": "Modules A & B",
+        "weeks": "Weeks 1–10",
+        "focus": "Launch Level B2 immersion: complete the Pecha Kucha presentation workshops and timed 20×20s live presentation with Q&A, master all five Perfect tenses in Grammar Part 1 (plus summative test), study Vocabulary Units 1–5 (with Test 1), and complete CEFR B2 Skills Units 1–3.",
+        "portfolio_targets": [
+          "b2_pechakucha",
+          "b2_grammar_p1",
+          "b2_vocab",
+          "b2_skills"
+        ]
+      },
+      {
+        "period": 2,
+        "modules_label": "Modules C & D",
+        "weeks": "Weeks 11–20",
+        "focus": "Develop professional writing through Formal Writing (3 workshops plus supervised formal writing exam), finish CEFR B2 Skills Units 4–5 and pass Subtest 1 (Units 1–5), read Book 1 and pass the in-class analytical book test, and study Vocabulary Units 6–7.",
+        "portfolio_targets": [
+          "b2_formal_writing",
+          "b2_skills",
+          "b2_book1",
+          "b2_vocab"
+        ]
+      },
+      {
+        "period": 3,
+        "modules_label": "Modules E & F",
+        "weeks": "Weeks 21–30",
+        "focus": "Complete Grammar Part 2 (affixes, predictions, 1st–3rd conditionals, reported speech, and passive voice) including deepening practice and all five end-of-lesson micro-tests, finish Vocabulary Units 8–10 and pass Test 2 (Units 6–10), and work through CEFR B2 Skills Units 6–8.",
+        "portfolio_targets": [
+          "b2_grammar_p2",
+          "b2_vocab",
+          "b2_skills"
+        ]
+      },
+      {
+        "period": 4,
+        "modules_label": "Modules G & H",
+        "weeks": "Weeks 31–40",
+        "focus": "Complete CEFR B2 Skills Units 9–10 and pass Subtest 2 (Units 6–10), finish Book 2 with the prepared question sheet and live in-depth interview, explore optional grammar enrichment or remaining resits, and sit the four-skill B2 Final Exam for progression to Level C1.",
+        "portfolio_targets": [
+          "b2_skills",
+          "b2_book2"
+        ]
+      }
+    ]
+  }
+}

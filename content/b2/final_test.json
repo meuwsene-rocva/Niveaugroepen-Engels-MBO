@@ -1,0 +1,392 @@
+{
+  "final_test": {
+    "pass_avg_pct": 70,
+    "min_skill_pct": 40,
+    "reading": {
+      "duration_minutes": 50,
+      "instructions_student": "Read both passages carefully and answer all 12 questions (6 questions per passage). Pay close attention to main ideas, implied meaning, writer attitude, and exact textual evidence. Dictionaries, phones, laptops, translation apps, and AI tools are strictly prohibited. Write short answers clearly in British English.",
+      "passages": [
+        {
+          "id": "b2_ft_p1",
+          "title": "Why European Cities Are Redesigning Public Squares Around Shade and Water",
+          "source_type": "Urban policy analysis article",
+          "text": "Over the past two decades, numerous European municipalities cleared mature trees from central squares in favour of sweeping granite plazas designed to showcase historic facades and accommodate weekend markets or open-air concerts. Yet intensifying summer heatwaves have exposed a flaw in that minimalist aesthetic. Deprived of canopy cover, bare stone expanses absorb solar radiation all morning and turn into radiating ovens by mid-afternoon, with surface temperatures exceeding fifty degrees Celsius and driving residents indoors. For elderly residents, young families, and outdoor hospitality staff, these treeless plazas become virtually unusable between noon and five o'clock.\n\nRather than relying exclusively on air-conditioned indoor refuges, urban planners from Utrecht to Lyon are retrofitting hard-surfaced squares into linked \"cooling pockets\". Deep-rooted deciduous trees, timber pergolas draped in climbing vines, and shallow reflective water mirrors can lower perceived temperatures by four to six degrees without obstructing pedestrian sightlines. Replacing dark basalt slabs with pale, porous limestone also curbs overnight heat retention while allowing sudden summer downpours to nourish tree roots instead of overwhelming municipal drains.\n\nCommercial scepticism frequently greets such blueprints. Shopkeepers and café owners routinely fear that planting beds and water channels will eat into lucrative terrace space or complicate early-morning deliveries. By retaining clear six-metre service corridors before ten o'clock each morning, cities have largely resolved those logistical worries. Surprisingly, however, municipal footfall surveys from redesigned squares tell an encouraging story: shaded plazas retain afternoon visitors nearly twice as long during July and August, lifting weekday hospitality turnover even where two or three kerbside parking bays have been removed.\n\nEven committed urbanists warn against treating urban greenery as an effortless cure-all. Historic cellar vaults and dense networks of utility pipes beneath old city centres sharply restrict where deep tree roots can safely be planted, pushing upfront reconstruction bills well above routine repaving. Moreover, shallow fountains and misting pavilions rapidly lose public goodwill if shrinking maintenance budgets leave filters clogged or pumps idle during peak heat. The overarching lesson, planners contend, is straightforward: cities must fund shade and water as essential public-health infrastructure rather than decorative afterthoughts.",
+          "questions": [
+            {
+              "id": "b2_ft_r1_q01",
+              "type": "mcq",
+              "prompt": "According to paragraph 1, why did many European municipalities originally remove trees from central squares?",
+              "options": [
+                "A. Mature tree roots had begun cracking municipal storm drains across historic quarters.",
+                "B. Planners wanted open granite plazas that displayed historic buildings and hosted public events.",
+                "C. Local hospitality associations lobbied for wider parking spaces beside café terraces.",
+                "D. Rising maintenance expenses made caring for urban canopies financially unsustainable."
+              ],
+              "points": 1,
+              "answer": "B",
+              "explanation": "Paragraph 1 explains that municipalities 'cleared mature trees from central squares in favour of sweeping granite plazas designed to showcase historic facades and accommodate weekend markets or open-air concerts.'"
+            },
+            {
+              "id": "b2_ft_r1_q02",
+              "type": "mcq",
+              "prompt": "What combined benefit does paragraph 2 attribute to replacing dark basalt slabs with pale, porous limestone?",
+              "options": [
+                "A. It costs less than standard repaving and prevents utility pipes from overheating.",
+                "B. It expands outdoor terrace capacity while blocking midday glare completely.",
+                "C. It eliminates the need for deciduous trees and timber pergolas in small plazas.",
+                "D. It limits overnight heat retention and directs rainwater towards tree roots rather than drains."
+              ],
+              "points": 1,
+              "answer": "D",
+              "explanation": "Paragraph 2 states: 'Replacing dark basalt slabs with pale, porous limestone also curbs overnight heat retention while allowing sudden summer downpours to nourish tree roots instead of overwhelming municipal drains.'"
+            },
+            {
+              "id": "b2_ft_r1_q03",
+              "type": "true_false",
+              "prompt": "True or False: Municipal footfall surveys cited in paragraph 3 indicate that removing kerbside parking bays to add shade reduced weekday café revenue during July and August.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "False",
+              "explanation": "Paragraph 3 directly contradicts this, noting that 'shaded plazas retain afternoon visitors nearly twice as long during July and August, lifting weekday hospitality turnover even where two or three kerbside parking bays have been removed.'"
+            },
+            {
+              "id": "b2_ft_r1_q04",
+              "type": "short_answer",
+              "prompt": "According to paragraph 2, by how many degrees can deep-rooted trees, shaded pergolas, and shallow water mirrors reduce perceived temperatures?",
+              "points": 1,
+              "answer": "Four to six degrees (or: 4 to 6 degrees / 4–6 degrees)",
+              "explanation": "Paragraph 2 specifies that these cooling features 'can lower perceived temperatures by four to six degrees without obstructing pedestrian sightlines.'"
+            },
+            {
+              "id": "b2_ft_r1_q05",
+              "type": "mcq",
+              "prompt": "What does the writer imply in paragraph 4 by urging cities to fund shade and water 'as essential public-health infrastructure rather than decorative afterthoughts'?",
+              "options": [
+                "A. Cooling features deserve reliable long-term funding and maintenance just like vital civic utilities.",
+                "B. Ornamental fountains should be banned from historic districts with underground cellars.",
+                "C. Hospitals should take over financial responsibility for redesigning municipal squares.",
+                "D. Aesthetic quality no longer matters when reconstructing European city centres."
+              ],
+              "points": 1,
+              "answer": "A",
+              "explanation": "Paragraph 4 warns that features 'lose public goodwill if shrinking maintenance budgets leave filters clogged or pumps idle' and concludes that shade and water require sustained, core infrastructure funding rather than optional decorative spending."
+            },
+            {
+              "id": "b2_ft_r1_q06",
+              "type": "mcq",
+              "prompt": "Which phrase best describes the writer's overall tone and attitude in this article?",
+              "options": [
+                "A. Dismissive of shopkeepers who raise practical concerns about urban redesign.",
+                "B. Uncritically enthusiastic, claiming trees solve urban heat problems effortlessly.",
+                "C. Cautiously supportive and analytical, weighing clear cooling and commercial gains against technical and maintenance limits.",
+                "D. Deeply pessimistic, arguing that historic European squares cannot adapt to warmer summers."
+              ],
+              "points": 1,
+              "answer": "C",
+              "explanation": "The writer presents measurable temperature and hospitality gains in paragraphs 2–3 while explicitly warning in paragraph 4 against viewing greenery as 'an effortless cure-all' due to underground constraints and maintenance budgets."
+            }
+          ]
+        },
+        {
+          "id": "b2_ft_p2",
+          "title": "The Economics of Extended Warranties and Consumer Repair Rights",
+          "source_type": "Consumer economics feature",
+          "text": "Anyone purchasing a television, washing machine, or laptop at an electronics retailer will recognise the familiar checkout pitch: for an extra fifteen to twenty-five per cent of the sticker price, an extended warranty promises total peace of mind for three to five years. Offered both in high-street branches and as pre-ticked options during online checkout, these policies have become a lucrative sideline. Although many shoppers assume these add-on contracts barely cover administrative expenses, financial disclosures reveal a strikingly different reality. Across several appliance categories, retailers earn wider net profit margins on the protection plan than on the physical product itself.\n\nBehavioural economists link this commercial windfall less to frequent mechanical breakdowns than to predictable human psychology. Standing at a checkout counter, buyers picture the sting of an unexpected four-hundred-euro repair bill vividly while underestimating how rarely eligible faults actually occur within the coverage window. Most manufacturing defects emerge during the first twelve months — when appliances are already covered by standard guarantees — whereas heavy wear and tear usually accelerates only after a three-year add-on contract has expired.\n\nAcross the European Union, consumer law already grants buyers a mandatory minimum two-year legal guarantee against defective goods, and in the Netherlands statutory protection can extend even further depending on an item's expected working lifespan. Yet surveys by European consumer associations consistently find that fewer than a third of shoppers can distinguish between free legal rights and paid commercial cover. Sales pitches seldom clarify that overlap, spotlighting instead optional accidental-damage clauses or rapid replacement promises.\n\nClearer European durability labelling and broader access to affordable spare parts may gradually narrow this knowledge gap. Once buyers can compare expected product lifespans openly on retail packaging, anxiety-driven checkout insurance becomes harder to justify. Consumer advisers stop short of labelling every protection plan pointless: for heavily used professional equipment or fragile portable electronics carried daily onto construction sites, accidental-damage cover can be a prudent safeguard. For ordinary household appliances, however, maintaining a modest personal repair reserve almost always outperforms paying steep premiums for overlapping cover.",
+          "questions": [
+            {
+              "id": "b2_ft_r2_q07",
+              "type": "mcq",
+              "prompt": "What surprising commercial finding does paragraph 1 highlight about extended warranties?",
+              "options": [
+                "A. Electronics shops lose money on warranties but use them to attract repeat buyers.",
+                "B. Administrative expenses consume nearly a quarter of every protection plan's price.",
+                "C. Retailers often make higher net profit margins on the warranty contract than on the appliance itself.",
+                "D. Most extended warranties now cost less than five per cent of an appliance's retail price."
+              ],
+              "points": 1,
+              "answer": "C",
+              "explanation": "Paragraph 1 states that 'Across several appliance categories, retailers earn wider net profit margins on the protection plan than on the physical product itself.'"
+            },
+            {
+              "id": "b2_ft_r2_q08",
+              "type": "mcq",
+              "prompt": "According to paragraph 2, why do three-year add-on warranties result in relatively few payouts for ordinary manufacturing faults?",
+              "options": [
+                "A. Manufacturing defects tend to appear in year one under existing guarantees, while wear-and-tear failures usually happen after year three.",
+                "B. Retailers refuse to repair appliances costing more than four hundred euros.",
+                "C. Behavioural economists found that shoppers routinely forget to register their purchase receipts.",
+                "D. Modern household appliances rarely experience mechanical wear even after five years of use."
+              ],
+              "points": 1,
+              "answer": "A",
+              "explanation": "Paragraph 2 explains: 'Most manufacturing defects emerge during the first twelve months — when appliances are already covered by standard guarantees — whereas heavy wear and tear usually accelerates only after a three-year add-on contract has expired.'"
+            },
+            {
+              "id": "b2_ft_r2_q09",
+              "type": "true_false",
+              "prompt": "True or False: In the Netherlands, legal consumer protection for a faulty product can last longer than the EU's two-year minimum based on the item's expected working lifespan.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "True",
+              "explanation": "Paragraph 3 confirms: 'in the Netherlands statutory protection can extend even further depending on an item's expected working lifespan.'"
+            },
+            {
+              "id": "b2_ft_r2_q10",
+              "type": "mcq",
+              "prompt": "In paragraph 3, what does the phrase 'that overlap' refer to?",
+              "options": [
+                "A. The gap between Dutch retail prices and average European Union appliance prices.",
+                "B. The shared responsibility between manufacturers and independent repair workshops.",
+                "C. The similarity between accidental-damage clauses and rapid replacement promises.",
+                "D. The duplication between free statutory consumer rights and paid commercial protection plans."
+              ],
+              "points": 1,
+              "answer": "D",
+              "explanation": "The preceding sentence explains that 'fewer than a third of shoppers can distinguish between free legal rights and paid commercial cover'; 'that overlap' directly refers to paid cover duplicating existing statutory protection."
+            },
+            {
+              "id": "b2_ft_r2_q11",
+              "type": "short_answer",
+              "prompt": "According to paragraph 4, in which specific workplace or usage situations do consumer advisers consider accidental-damage cover a prudent safeguard?",
+              "points": 1,
+              "answer": "For heavily used professional equipment or fragile portable electronics carried daily onto construction sites.",
+              "explanation": "Paragraph 4 notes: 'for heavily used professional equipment or fragile portable electronics carried daily onto construction sites, accidental-damage cover can be a prudent safeguard.'"
+            },
+            {
+              "id": "b2_ft_r2_q12",
+              "type": "mcq",
+              "prompt": "What final financial strategy does the writer endorse for ordinary household appliance buyers?",
+              "options": [
+                "A. Purchasing extended cover only on appliances priced above four hundred euros.",
+                "B. Setting aside a modest personal savings fund for repairs instead of paying for overlapping warranties.",
+                "C. Demanding free replacement appliances rather than accepting spare-part repairs.",
+                "D. Waiting until European durability labels become mandatory before buying household electronics."
+              ],
+              "points": 1,
+              "answer": "B",
+              "explanation": "Paragraph 4 concludes: 'For ordinary household appliances, however, maintaining a modest personal repair reserve almost always outperforms paying steep premiums for overlapping cover.'"
+            }
+          ]
+        }
+      ]
+    },
+    "listening": {
+      "duration_minutes": 35,
+      "instructions_student": "You will hear two English exam recordings. Each recording is played TWICE automatically with a short pause beforehand so you can preview the questions. Answer questions 1 to 6 while listening to Part 1 (Panel Interview) and questions 7 to 12 while listening to Part 2 (Workplace Briefing). Phones, dictionaries, translators, and AI tools are strictly prohibited.",
+      "audio_track_ids": [
+        "b2_final_l1",
+        "b2_final_l2"
+      ],
+      "questions": [
+        {
+          "id": "b2_ft_l1_q01",
+          "type": "mcq",
+          "audio_track_id": "b2_final_l1",
+          "prompt": "What key operational disadvantage does Henrik highlight to explain why overnight sleeper trains face tough economics?",
+          "options": [
+            "A. Overnight trains require double the station staff at every departure platform.",
+            "B. Passenger demand vanishes outside the peak summer holiday months.",
+            "C. Overnight rail corridors carry fewer than twelve routes across the entire continent.",
+            "D. A sleeper train earns fares only once every twenty-four hours, whereas daytime trains run four or five trips daily."
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "Henrik explains: 'Daytime trains earn fares on four or five trips daily; a sleeper runs just once every twenty-four hours.'"
+        },
+        {
+          "id": "b2_ft_l1_q02",
+          "type": "mcq",
+          "audio_track_id": "b2_final_l1",
+          "prompt": "How does Simone respond to Henrik's point about high cross-border track-access fees?",
+          "options": [
+            "A. She denies that track charges make up a large share of ticket revenue.",
+            "B. She argues the competitive imbalance is partly political because airlines pay zero tax on international fuel and offer single-click booking.",
+            "C. She proposes replacing cross-border sleeper trains with overnight regional coaches.",
+            "D. She contends that passengers are happy to pay higher fares as long as emissions fall."
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "Simone replies: 'Fair point, though that imbalance is partly political. Airlines pay zero tax on international fuel and offer single-click booking, whereas sleeper passengers still juggle incompatible national websites.'"
+        },
+        {
+          "id": "b2_ft_l1_q03",
+          "type": "true_false",
+          "audio_track_id": "b2_final_l1",
+          "prompt": "True or False: According to Henrik, rail start-ups can order brand-new sleeper carriages and receive them within twelve months.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "Henrik states: 'Ordering brand-new sleeper coaches takes up to six years, forcing start-ups to lease refurbished nineteen-nineties carriages whose heating glitches frustrate first-time riders.'"
+        },
+        {
+          "id": "b2_ft_l1_q04",
+          "type": "mcq",
+          "audio_track_id": "b2_final_l1",
+          "prompt": "Under what specific condition does Henrik believe public support for night rail can become financially self-sustaining?",
+          "options": [
+            "A. Lowering overnight track fees tightly on routes between 800 and 1,200 kilometres.",
+            "B. Subsidising luxury three-hundred-euro private cabins for university students.",
+            "C. Eliminating all short-haul European flights within ten years.",
+            "D. Requiring national rail operators to share refurbished nineteen-nineties coaches."
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "Henrik states: 'Not if targeted tightly. On corridors between eight hundred and one thousand two hundred kilometres, lower overnight track fees can make modern sleepers financially self-sustaining.'"
+        },
+        {
+          "id": "b2_ft_l1_q05",
+          "type": "short_answer",
+          "audio_track_id": "b2_final_l1",
+          "prompt": "According to Simone, roughly how much do the new capsule-style mini-cabins offering lockable privacy for solo travellers cost?",
+          "points": 1,
+          "answer": "90 euros (or: €90 / ninety euros)",
+          "explanation": "Simone says: 'New capsule-style mini-cabins priced near ninety euros also give solo travellers lockable privacy without suite prices.'"
+        },
+        {
+          "id": "b2_ft_l1_q06",
+          "type": "mcq",
+          "audio_track_id": "b2_final_l1",
+          "prompt": "What realistic conclusion do Henrik and Simone share at the end of the panel discussion?",
+          "options": [
+            "A. Sleeper trains will replace long-distance aviation entirely once new coaches arrive.",
+            "B. Overnight rail will remain a niche service appealing solely to nostalgia travellers.",
+            "C. Night trains will not fully replace flying, yet harmonised booking and border rules can capture 15 to 20 per cent of medium-distance trips.",
+            "D. Operators should focus exclusively on private luxury suites rather than solo cabins."
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "Henrik remarks 'They will never replace aviation entirely across long stretches', and Simone agrees: 'Agreed—yet once European ticketing and border rules are harmonised, capturing fifteen to twenty per cent of medium-distance trips is thoroughly achievable.'"
+        },
+        {
+          "id": "b2_ft_l2_q07",
+          "type": "mcq",
+          "audio_track_id": "b2_final_l2",
+          "prompt": "What triggered the twelve-week trial of overhead vision cameras on assembly line three?",
+          "options": [
+            "A. Customer complaints regarding hairline surface cracks had doubled the previous autumn.",
+            "B. Senior technicians requested automated relief from scanning four thousand brackets daily.",
+            "C. Manual defect detection had dropped below sixty per cent across the whole plant.",
+            "D. Apprenticeship regulators mandated automated inspection tools for second-year trainees."
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "Laura opens the briefing by stating: 'we trialled overhead vision cameras on assembly line three after complaints about hairline surface cracks doubled last autumn.'"
+        },
+        {
+          "id": "b2_ft_l2_q08",
+          "type": "mcq",
+          "audio_track_id": "b2_final_l2",
+          "prompt": "What candid concern does Derek admit he felt when the overhead cameras were first introduced?",
+          "options": [
+            "A. That inspectors would have to attend unpaid evening calibration classes.",
+            "B. That management planned to outsource assembly line three to another plant.",
+            "C. That the software would miss hairline cracks during late afternoon shifts.",
+            "D. That management was quietly preparing to downsize his twelve-person inspection team."
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "Derek says frankly: 'When those cameras arrived, I suspected management was quietly preparing to shrink my twelve-person inspection team.'"
+        },
+        {
+          "id": "b2_ft_l2_q09",
+          "type": "mcq",
+          "audio_track_id": "b2_final_l2",
+          "prompt": "What caused frequent false alarms that halted sound parts during the early weeks of the trial?",
+          "options": [
+            "A. Faulty alert dashboards installed by an external systems contractor.",
+            "B. Worn milling tools vibrating beneath assembly line three.",
+            "C. Afternoon glare and cooling-oil mist interfering with the camera sensors.",
+            "D. Manual inspection overrides entered by second-year apprentices."
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "Derek explains: 'Afternoon glare and cooling-oil mist triggered constant false alarms, halting sound parts until a technician intervened.'"
+        },
+        {
+          "id": "b2_ft_l2_q10",
+          "type": "true_false",
+          "audio_track_id": "b2_final_l2",
+          "prompt": "True or False: Every inspector will complete twelve hours of paid dashboard and calibration training during regular daytime shifts over six weeks.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "Freya confirms: 'Every inspector completes twelve hours of paid dashboard and calibration training during regular daytime shifts over six weeks, co-led by Derek and our systems engineer.'"
+        },
+        {
+          "id": "b2_ft_l2_q11",
+          "type": "short_answer",
+          "audio_track_id": "b2_final_l2",
+          "prompt": "According to Freya, what must apprentices pass during their first block before they are allowed to rotate onto automated vision inspection?",
+          "points": 1,
+          "answer": "Manual micrometer and touch checks.",
+          "explanation": "Freya explains: 'We built Derek's rule into the syllabus: trainees must pass manual micrometer and touch checks during their first block before rotating onto automated vision.'"
+        },
+        {
+          "id": "b2_ft_l2_q12",
+          "type": "mcq",
+          "audio_track_id": "b2_final_l2",
+          "prompt": "Why does Derek say he genuinely backs expanding the camera system to assembly lines one and two next spring?",
+          "options": [
+            "A. Scrapped batches on lines one and two have already fallen by a third.",
+            "B. Management committed to consulting each line's technicians for two weeks before ordering hardware.",
+            "C. Freya arranged flexible evening shifts so teams can swap training slots easily.",
+            "D. Laura promised to hire additional inspectors for both expanded lines."
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "Laura states the expansion will happen 'after a two-week consultation with each line's technicians before ordering hardware', and Derek responds: 'Consulting operators upfront changes everything. Keep that approach, and I genuinely back the rollout.'"
+        }
+      ]
+    },
+    "writing": {
+      "duration_minutes": 50,
+      "word_range": "180–230 words",
+      "ai_policy": "Supervised in-class formal writing exam (180–230 words) completed on paper or locked exam mode without dictionaries, translators, or AI.",
+      "prompt_title": "Formal Advisory Report: Cross-Department Sustainability Projects in Vocational Colleges",
+      "scenario": "A regional European vocational education council is considering making a ten-week, cross-department sustainability project mandatory for all second-year students — pairing trainees from different sectors (such as hospitality, engineering, logistics, and healthcare) to design practical resource-saving solutions for local employers. As a student council representative, write a formal advisory letter or short formal opinion report (180–230 words) addressed to the Education Policy Board Chair, Dr M. Lindqvist, evaluating this proposal and presenting your recommendation.",
+      "requirements": [
+        "Open formally to Dr M. Lindqvist, state your representative role, and clearly define your overall stance on making cross-department sustainability projects mandatory.",
+        "Develop two well-reasoned arguments evaluating the proposal's practical value for trainees and regional employers (for example: multidisciplinary collaboration, problem-solving, or workplace readiness).",
+        "Acknowledge and weigh one realistic counter-argument or operational obstacle (such as tight work-placement schedules, uneven departmental workloads, or assessment fairness).",
+        "Conclude with one concrete, actionable recommendation (such as an initial phased pilot or flexible scheduling framework) and close using matching British English formal conventions.",
+        "Write strictly within 180–230 words in consistent formal register (zero contractions or colloquialisms), using clear paragraphing, diplomatic hedging, and varied B2 cohesive devices."
+      ],
+      "rubric_id": "rubric_b2_final_writing"
+    },
+    "speaking": {
+      "duration_minutes": 12,
+      "format": "Individual live B2 standpoint pitch and critical debate with an assessor (Part 1: 3-minute structured standpoint pitch on a chosen debate card; Part 2: 7–8 minute spontaneous critical follow-up discussion)",
+      "preparation_minutes": 5,
+      "part1_pitch": {
+        "instructions": "Select ONE of the three B2 debate cards below. You have 5 minutes to jot down a maximum of 12 single English keywords or brief cue phrases on paper (strictly no full sentences, phones, dictionaries, or AI tools). Deliver a structured 3-minute standpoint pitch stating your position clearly, supporting it with two developed arguments and concrete examples, and evaluating one realistic counter-argument. Immediately afterwards, engage in a 7–8 minute spontaneous critical discussion with your assessor.",
+        "cards": [
+          "Card A — Micro-Credentials vs. Traditional Diplomas: 'European employers should value short, practical micro-credentials and hands-on trade certificates just as highly as traditional multi-year diplomas when hiring and promoting staff.' Take a clear stance, present two concrete arguments, and evaluate one major counter-argument.",
+          "Card B — Moving Towards Cashless Cities: 'European cities and public services should transition completely to digital cashless payments to improve efficiency and reduce theft, rather than requiring businesses to keep accepting physical cash.' Take a clear stance, present two concrete arguments, and evaluate one major counter-argument.",
+          "Card C — Mandatory Community Volunteering in Vocational Education: 'All European vocational colleges should require students to complete forty hours of local community volunteering before graduation to strengthen social cohesion and real-world empathy.' Take a clear stance, present two concrete arguments, and evaluate one major counter-argument."
+        ]
+      },
+      "part2_questions": [
+        "Card A follow-up — Long-Term Depth: Critics warn that short micro-credentials train workers narrowly for today's tools while leaving them underprepared when an entire sector shifts five years later. How would you prevent that risk?",
+        "Card A follow-up — Funding & Fairness: If employers increasingly expect continuous short certificates alongside or instead of diplomas, who should bear the cost — employees, companies, or public education budgets — and why?",
+        "Card B follow-up — Resilience & Inclusion: Suppose a major banking outage disables payment terminals for twenty-four hours, or an elderly resident struggles with digital wallets. Should public law still guarantee the right to pay in cash?",
+        "Card B follow-up — Privacy & Spending Control: Consumer groups warn that completely cashless systems turn everyday purchases into trackable commercial data and make overspending easier for young adults. How serious do you find those drawbacks?",
+        "Card C follow-up — Genuine Motivation: Does making community volunteering compulsory undermine the authentic spirit of helping others, or do the measurable social benefits outweigh that concern?",
+        "Card C follow-up — Equity & Time Pressure: Many vocational students already balance demanding placements, paid weekend shifts, and family responsibilities. How could a college introduce community service fairly without penalising busy trainees?"
+      ],
+      "assessor_notes": "Administer this summative B2 speaking exam individually in a quiet room (12 minutes live following 5 minutes of supervised preparation). Inspect the candidate's preparation sheet before starting to confirm it holds at most 12 single keywords or brief cues and zero full sentences. Allow the candidate to deliver their 3-minute standpoint pitch uninterrupted unless they stall for over 10 seconds, in which case offer one brief neutral prompt. In Part 2 (7–8 minutes), open with 1–2 spontaneous probes directly testing claims from the candidate's pitch, then ask the two matching confidential follow-up questions for their chosen card (plus one broader synthesis probe if time permits) to evaluate diplomatic concession, counter-argumentation, hedging, and fluent two-way B2 debate. Score immediately across all five 20-point criteria of the B2 Final Exam Speaking Rubric (pass rule across all four final-exam skills: average ≥ 70% with every individual skill ≥ 40%).",
+      "rubric_id": "rubric_b2_final_speaking"
+    }
+  }
+}
