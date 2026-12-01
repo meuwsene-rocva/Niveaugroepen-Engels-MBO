@@ -1,0 +1,360 @@
+{
+  "final_test": {
+    "pass_avg_pct": 70,
+    "min_skill_pct": 40,
+    "reading": {
+      "duration_minutes": 35,
+      "instructions_student": "Lees beide Engelse teksten rustig door en beantwoord alle 12 vragen (6 vragen per tekst). Je mag geen telefoon, woordenboek, laptop of vertaalapp gebruiken. (Read both texts carefully and answer all 12 questions — 6 per text. No phones, dictionaries, or translation tools are allowed.)",
+      "passages": [
+        {
+          "id": "a2_ft_p1",
+          "title": "Volunteer Saturday at Zwolle Urban Farm",
+          "source_type": "Community notice",
+          "text": "Do you enjoy spending time outdoors and meeting friendly people? Every Saturday, Zwolle Urban Farm welcomes student volunteers aged sixteen and over to help look after our vegetable beds, fruit trees, and small animal yard. You do not need any farming experience because our coordinator, Koen, shows every newcomer what to do.\n\nThe volunteer day starts at nine o'clock at the wooden barn next to the main gate and finishes at half past one. In the morning, groups water the tomatoes, pick fresh herbs, and feed our twelve chickens and four goats. At eleven o'clock, everyone takes a twenty-minute break with free tea, coffee, and homemade apple cake.\n\nPlease wear old clothes and strong waterproof boots, as the garden paths can be muddy after rain. We lend gardening gloves and tools for free. After helping, every volunteer can take home a small bag of seasonal vegetables. To join this Saturday, send a short email to hello@zwolleurbanfarm.example before Thursday afternoon.",
+          "questions": [
+            {
+              "id": "a2_ft_r1_q01",
+              "type": "mcq",
+              "prompt": "Who can volunteer at Zwolle Urban Farm on Saturdays?",
+              "options": [
+                "A. Only students who already have farming experience.",
+                "B. Students aged sixteen and over, even without experience.",
+                "C. Only local families with young children under sixteen.",
+                "D. Students who bring their own gardening tools and gloves."
+              ],
+              "points": 1,
+              "answer": "B",
+              "explanation": "Paragraph 1 states that Zwolle Urban Farm welcomes 'student volunteers aged sixteen and over' and adds: 'You do not need any farming experience because our coordinator, Koen, shows every newcomer what to do.'"
+            },
+            {
+              "id": "a2_ft_r1_q02",
+              "type": "mcq",
+              "prompt": "Where do volunteers meet at nine o'clock?",
+              "options": [
+                "A. At the wooden barn next to the main gate.",
+                "B. Inside the chicken and goat yard.",
+                "C. Outside the Zwolle central bus stop.",
+                "D. At the local market square near the farm."
+              ],
+              "points": 1,
+              "answer": "A",
+              "explanation": "Paragraph 2 says: 'The volunteer day starts at nine o'clock at the wooden barn next to the main gate'."
+            },
+            {
+              "id": "a2_ft_r1_q03",
+              "type": "true_false",
+              "prompt": "True or False: Volunteers have to pay for tea, coffee, and homemade apple cake during the eleven o'clock break.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "False",
+              "explanation": "Paragraph 2 explains: 'At eleven o'clock, everyone takes a twenty-minute break with free tea, coffee, and homemade apple cake.'"
+            },
+            {
+              "id": "a2_ft_r1_q04",
+              "type": "short_answer",
+              "prompt": "How many goats live in the small animal yard at the farm?",
+              "points": 1,
+              "answer": "4 (or: four / four goats)",
+              "explanation": "Paragraph 2 states that groups 'feed our twelve chickens and four goats.'"
+            },
+            {
+              "id": "a2_ft_r1_q05",
+              "type": "mcq",
+              "prompt": "Why should volunteers wear strong waterproof boots?",
+              "options": [
+                "A. Because they have to walk five kilometres to the farm.",
+                "B. Because the wooden barn has a cold stone floor.",
+                "C. Because the farm only lends gloves, not coats.",
+                "D. Because the garden paths can be muddy after rain."
+              ],
+              "points": 1,
+              "answer": "D",
+              "explanation": "Paragraph 3 advises: 'Please wear old clothes and strong waterproof boots, as the garden paths can be muddy after rain.'"
+            },
+            {
+              "id": "a2_ft_r1_q06",
+              "type": "mcq",
+              "prompt": "What can every volunteer take home after helping on Saturday?",
+              "options": [
+                "A. A free pair of gardening gloves.",
+                "B. A box of twelve fresh chicken eggs.",
+                "C. A small bag of seasonal vegetables.",
+                "D. A whole homemade apple cake."
+              ],
+              "points": 1,
+              "answer": "C",
+              "explanation": "Paragraph 3 says: 'After helping, every volunteer can take home a small bag of seasonal vegetables.'"
+            }
+          ]
+        },
+        {
+          "id": "a2_ft_p2",
+          "title": "Welcome Leaflet: Amersfoort Evening Bike Repair Club",
+          "source_type": "Club information leaflet",
+          "text": "Has your bicycle got a flat tyre, a noisy chain, or a broken front light? Come to the Amersfoort Evening Bike Repair Club! We are a friendly group of local mechanics and college students who teach you how to fix your own bike step by step.\n\nThe workshop is open every Wednesday evening from six o'clock until half past eight inside the old red brick garage behind Station Street. You do not need to book a place in advance—just wheel your bicycle inside and sign the list at the front desk.\n\nUsing our tools, bike stands, and air pumps is completely free for students with a college card. Other visitors pay three euros per evening. If your bike needs new spare parts, such as an inner tube or a bell, you can buy them at cost price from our repair counter. Remember to bring a cloth for oily hands and pay by bank card only, as we do not keep cash in the workshop.",
+          "questions": [
+            {
+              "id": "a2_ft_r2_q01",
+              "type": "mcq",
+              "prompt": "What is the main aim of the Amersfoort Evening Bike Repair Club?",
+              "options": [
+                "A. To sell second-hand electric bicycles to college students.",
+                "B. To repair bikes overnight while owners leave them at the station.",
+                "C. To teach visitors how to fix their own bicycles step by step.",
+                "D. To organise weekly cycling tours around Amersfoort."
+              ],
+              "points": 1,
+              "answer": "C",
+              "explanation": "Paragraph 1 explains that the club is 'a friendly group of local mechanics and college students who teach you how to fix your own bike step by step.'"
+            },
+            {
+              "id": "a2_ft_r2_q02",
+              "type": "mcq",
+              "prompt": "When is the bike repair workshop open?",
+              "options": [
+                "A. Every Wednesday evening from 18:00 to 20:30.",
+                "B. Every Wednesday afternoon from 14:00 to 18:30.",
+                "C. Every Saturday morning from 09:00 to 13:30.",
+                "D. Every weekday evening from 18:00 to 20:00."
+              ],
+              "points": 1,
+              "answer": "A",
+              "explanation": "Paragraph 2 states: 'The workshop is open every Wednesday evening from six o'clock until half past eight'."
+            },
+            {
+              "id": "a2_ft_r2_q03",
+              "type": "true_false",
+              "prompt": "True or False: Students who show their college card can use the workshop's tools, bike stands, and air pumps for free.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "True",
+              "explanation": "Paragraph 3 confirms: 'Using our tools, bike stands, and air pumps is completely free for students with a college card.'"
+            },
+            {
+              "id": "a2_ft_r2_q04",
+              "type": "short_answer",
+              "prompt": "How much do visitors without a college card pay per evening to use the workshop?",
+              "points": 1,
+              "answer": "3 euros (or: €3 / three euros)",
+              "explanation": "Paragraph 3 says: 'Other visitors pay three euros per evening.'"
+            },
+            {
+              "id": "a2_ft_r2_q05",
+              "type": "mcq",
+              "prompt": "What should you do when you arrive at the workshop?",
+              "options": [
+                "A. Show a printed online booking confirmation at the gate.",
+                "B. Wait outside Station Street until a mechanic calls your name.",
+                "C. Leave your bicycle outside and ask for an air pump.",
+                "D. Wheel your bicycle inside and sign the list at the front desk."
+              ],
+              "points": 1,
+              "answer": "D",
+              "explanation": "Paragraph 2 says: 'You do not need to book a place in advance—just wheel your bicycle inside and sign the list at the front desk.'"
+            },
+            {
+              "id": "a2_ft_r2_q06",
+              "type": "mcq",
+              "prompt": "How must visitors pay if they buy spare parts at the repair counter?",
+              "options": [
+                "A. With exact cash coins only.",
+                "B. By bank card only.",
+                "C. By monthly bank transfer from their college.",
+                "D. Spare parts are always given away for free."
+              ],
+              "points": 1,
+              "answer": "B",
+              "explanation": "Paragraph 3 reminds visitors to 'pay by bank card only, as we do not keep cash in the workshop.'"
+            }
+          ]
+        }
+      ]
+    },
+    "listening": {
+      "duration_minutes": 30,
+      "instructions_student": "Je hoort twee Engelse luisterfragmenten. Elk fragment wordt automatisch TWEE KEER afgespeeld. Lees eerst de vragen goed door en beantwoord alle 10 vragen (vragen 1–5 bij fragment 1 en vragen 6–10 bij fragment 2). Telefoons en woordenboeken zijn niet toegestaan. (You will hear two English recordings, each played TWICE automatically. Read the questions carefully before each track begins and answer all 10 questions.)",
+      "audio_track_ids": [
+        "a2_final_l1",
+        "a2_final_l2"
+      ],
+      "questions": [
+        {
+          "id": "a2_ft_l1_q01",
+          "type": "mcq",
+          "audio_track_id": "a2_final_l1",
+          "prompt": "Why does Claire choose a normal city bike instead of an electric bike?",
+          "options": [
+            "A. An electric bike feels too fast for her.",
+            "B. The shop has no electric bikes left in medium size.",
+            "C. She wants to cycle across Eindhoven for three whole days.",
+            "D. She does not have her passport with her today."
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "Claire says: 'A normal city bike, please. An electric bike feels too fast for me.'"
+        },
+        {
+          "id": "a2_ft_l1_q02",
+          "type": "true_false",
+          "audio_track_id": "a2_final_l1",
+          "prompt": "True or False: A bicycle helmet is included for free with the rental price.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "Pieter explains: 'A strong chain lock and a free town map are included. A helmet costs an extra three euros.'"
+        },
+        {
+          "id": "a2_ft_l1_q03",
+          "type": "short_answer",
+          "audio_track_id": "a2_final_l1",
+          "prompt": "How much does Claire pay altogether for the normal city bike and the helmet?",
+          "points": 1,
+          "answer": "17 euros (or: €17 / seventeen euros)",
+          "explanation": "Claire says: 'I will take a helmet too, so seventeen euros altogether.'"
+        },
+        {
+          "id": "a2_ft_l1_q04",
+          "type": "mcq",
+          "audio_track_id": "a2_final_l1",
+          "prompt": "By what time does Pieter ask Claire to return the bicycle?",
+          "options": [
+            "A. 17:00 (five o'clock)",
+            "B. 17:30 (half past five)",
+            "C. 17:45 (quarter to six)",
+            "D. 18:15 (quarter past six)"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "Pieter tells her: 'We close at six o'clock, so please return the bicycle by quarter to six.'"
+        },
+        {
+          "id": "a2_ft_l1_q05",
+          "type": "mcq",
+          "audio_track_id": "a2_final_l1",
+          "prompt": "Where does the green river path on the map lead?",
+          "options": [
+            "A. To the central train station.",
+            "B. To the Eindhoven outdoor swimming pool.",
+            "C. To the college sports centre.",
+            "D. Past the park to the Design Museum."
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "Pieter suggests: 'Follow the green river path on the map past the park to the Design Museum. It is a flat twenty-minute ride away from traffic.'"
+        },
+        {
+          "id": "a2_ft_l2_q01",
+          "type": "mcq",
+          "audio_track_id": "a2_final_l2",
+          "prompt": "What time do the doors open for visitors at the Autumn Open Morning?",
+          "options": [
+            "A. 08:30 (half past eight)",
+            "B. 09:30 (half past nine)",
+            "C. 12:00 (twelve o'clock)",
+            "D. 13:00 (one o'clock)"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "Noah states: 'Helpers arrive at half past eight, and doors open to visitors at half past nine until one o'clock.'"
+        },
+        {
+          "id": "a2_ft_l2_q02",
+          "type": "mcq",
+          "audio_track_id": "a2_final_l2",
+          "prompt": "Where is the IT and Digital Media workshop held?",
+          "options": [
+            "A. On the ground floor in room eight.",
+            "B. Inside the main canteen.",
+            "C. In the orange tent by the front doors.",
+            "D. Upstairs in room twenty-four."
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "Noah explains: 'Cooking and Hospitality is on the ground floor in room eight, and I T and Digital Media is upstairs in room twenty-four.'"
+        },
+        {
+          "id": "a2_ft_l2_q03",
+          "type": "true_false",
+          "audio_track_id": "a2_final_l2",
+          "prompt": "True or False: Registered visitors receive a free warm cheese sandwich, fresh fruit, tea, and apple juice at twelve o'clock, while espresso coffees cost two euros.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "Noah says: 'At twelve o'clock, every registered visitor gets a free warm cheese sandwich and fresh fruit in the main canteen. Tea and apple juice are free, while espresso coffees cost two euros.'"
+        },
+        {
+          "id": "a2_ft_l2_q04",
+          "type": "short_answer",
+          "audio_track_id": "a2_final_l2",
+          "prompt": "Which bus number goes from platform B outside the central train station to the north entrance?",
+          "points": 1,
+          "answer": "Bus 6 (or: number 6 / six)",
+          "explanation": "Noah says: 'Take bus number six from platform B outside the central station. It runs every ten minutes and stops right outside our north entrance.'"
+        },
+        {
+          "id": "a2_ft_l2_q05",
+          "type": "mcq",
+          "audio_track_id": "a2_final_l2",
+          "prompt": "What should visitors do if they want a ready welcome pack when they arrive?",
+          "options": [
+            "A. Sign up online on the college website before Thursday evening.",
+            "B. Arrive at half past eight with the student helpers.",
+            "C. Phone Campus Sound Radio before Friday afternoon.",
+            "D. Buy a two-euro voucher at the north entrance."
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "Noah advises: 'Sign up online on the college website before Thursday evening for a ready welcome pack, or register on Saturday at the orange tent by the front doors.'"
+        }
+      ]
+    },
+    "writing": {
+      "duration_minutes": 30,
+      "word_range": "60–80 words",
+      "ai_policy": "Individueel en onder direct toezicht in de les geschreven (op papier of in een afgeschermde toetsomgeving). Telefoons, internet, woordenboeken, spellingcontrole, vertaalapps en AI-tools zijn niet toegestaan. (Written individually under direct supervision in class without phones, dictionaries, translation apps, or AI tools.)",
+      "prompt_title": "Informal Message: Inviting Your New Classmate to a Saturday Bowling Night in Breda",
+      "scenario": "A new international classmate, Robin, joined your MBO group this week. You and two friends are going bowling at Starlight Bowling in Breda this Saturday evening. Write a friendly informal message or email (60–80 words) in English to invite Robin. (Een nieuwe internationale klasgenoot, Robin, is deze week bij jouw mbo-groep gekomen. Jij en twee vrienden gaan zaterdagavond bowlen bij Starlight Bowling in Breda. Schrijf een vriendelijk informeel Engels bericht of e-mailtje van 60–80 woorden om Robin uit te nodigen.)",
+      "requirements": [
+        "Start with a friendly greeting and invite Robin to come bowling with you and your friends this Saturday evening. (Begin met een vriendelijke aanhef en nodig Robin uit om zaterdagavond mee te gaan bowlen.)",
+        "Give the practical details: say what time and where you will meet, and how much one game costs. (Noem de praktische details: hoe laat en waar jullie afspreken, en wat één spel kost.)",
+        "Explain why you think it will be a fun evening, using 'because' or 'and'. (Leg uit waarom het een gezellige avond wordt met 'because' of 'and'.)",
+        "Ask Robin one simple question (for example about transport or snacks) and finish with a friendly closing and your name. (Stel Robin één eenvoudige vraag en sluit vriendelijk af met je naam.)"
+      ],
+      "rubric_id": "rubric_a2_final_writing"
+    },
+    "speaking": {
+      "duration_minutes": 8,
+      "format": "Live 1-op-1 gesprek (ca. 8 min): Deel 1 — Korte presentatie over jezelf (2–3 min) + Deel 2 — 3 vervolgvragen van de docent (3–4 min)",
+      "preparation_minutes": 3,
+      "part1_pitch": {
+        "instructions": "Kies ÉÉN van de drie spreekkaarten hieronder. Je hebt 3 minuten voorbereidingstijd om maximaal 8 losse Engelse steekwoorden op papier te schrijven (geen volledige zinnen, geen telefoon en geen woordenboek). Daarna houd je een korte Engelse presentatie van 2–3 minuten over jezelf en beantwoord je 3 korte vervolgvragen van je docent. (Choose ONE card below. Take 3 minutes to write up to 8 single English keywords—no full sentences. Then speak for 2–3 minutes and answer 3 follow-up questions.)",
+        "cards": [
+          "Card A — Me, My College & My Daily Routine (Ik, mijn opleiding & mijn week): Introduce yourself (name, age, hometown, and people you live with). Tell your teacher what MBO programme you study, what a normal college day looks like, and what you like doing after school.",
+          "Card B — My Hobbies, Free Time & Weekend (Mijn hobby's, vrije tijd & weekend): Introduce yourself briefly. Talk about one or two hobbies or sports you enjoy in your free time, explain when and where you do them, and describe what you usually do on Saturday and Sunday.",
+          "Card C — My Part-Time Job, Skills & Future Plans (Mijn bijbaan, talenten & toekomstplannen): Introduce yourself briefly. Talk about a part-time job, work placement, or practical task you enjoy doing, mention two things you are good at, and say what kind of job or study you would like in the future."
+        ]
+      },
+      "part2_questions": [
+        "What do you enjoy most about your MBO study programme, and which lesson or practical task is your favourite?",
+        "How do you usually travel to college each morning, and how long does your journey take?",
+        "What kind of food, music, or films do you like when you relax with friends or family at the weekend?",
+        "Can you tell me about a nice day trip, holiday, or visit to another town that you enjoyed?",
+        "Where would you like to work or live in three years' time, and how can English help you there?"
+      ],
+      "assessor_notes": "Neem deze afsluitende spreektoets individueel af in een rustige ruimte (totaal ca. 8 minuten na 3 minuten gesuperviseerde voorbereidingstijd). Controleer vooraf het kladblaadje van de student: maximaal 8 losse Engelse steekwoorden, geen uitgeschreven zinnen en geen digitale hulpmiddelen. Laat de student in Deel 1 (2–3 minuten) rustig uitspreken over de gekozen spreekkaart; geef alleen een korte bemoedigende hint als de student langer dan 10 seconden stilvalt. Kies in Deel 2 (3–4 minuten) precies 3 passende vervolgvragen uit de vertrouwelijke Part 2-lijst die goed aansluiten op wat de student in Deel 1 vertelde (op A2-niveau mag je een vraag eenmaal langzaam herhalen of eenvoudig herformuleren). Beoordeel direct na afloop op alle vijf criteria van 20 punten in rubric_a2_final_speaking (totaal 100 punten; slaagregel afsluitende toets: gemiddeld ≥ 70% over alle vier vaardigheden en elke losse vaardigheid ≥ 40%).",
+      "rubric_id": "rubric_a2_final_speaking"
+    }
+  }
+}

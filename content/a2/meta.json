@@ -1,0 +1,74 @@
+{
+  "schema_version": "2.0.0",
+  "level_id": "a2",
+  "cefr_code": "A2",
+  "name": "Starters",
+  "title": "Niveau A2 — Starters",
+  "progression_label": "A2 → B1",
+  "instruction_language_mode": "bilingual_nl_en",
+  "instruction_language_note": "Tweetalig (Nederlands & Engels): instructie in het Engels met directe Nederlandse ondersteuning; studenten proberen vragen en antwoorden in het Engels te formuleren.",
+  "lesson_structure": {
+    "total_minutes": 90,
+    "plenary_minutes": 50,
+    "independent_minutes": 40
+  },
+  "curriculum_overview": {
+    "intro_md": "### Visie & Positie van Niveau A2 (*Starters*)\n\nNiveau **A2 — Starters** legt een stevige, praktische basis voor mbo-studenten die de overstap maken van beginnend taalgebruiker (ERK A1/A2) naar een zelfverzekerd A2-basisniveau met een heldere doorstroomroute richting **B1 — Apprentice**. Dit 100% eigen en rechtenvrije pakket (CC BY-SA 4.0) is inzetbaar in het hele mbo — van niveau 2 en 3 (inclusief keuzedelen) tot regulier en tweetalig mbo-4 — en sluit direct aan bij herkenbare situaties op school, tijdens de stage, op een bijbaan en in het dagelijks leven.\n\n### Lesopbouw (50/40-model) & Tweetalige Instructie\n\nElke les van **90 minuten** volgt de vaste A2-structuur: **50 minuten gezamenlijke instructie** (klassikale uitleg, spreek- en luisteroefeningen, uitspraak, spellen, klokkijken en korte rollenspellen) gevolgd door **40 minuten zelfstandige portfoliowerktijd** waarin studenten onder begeleiding in hun eigen tempo aan hun taalportfolio werken. De lessen zijn **tweetalig ingericht**: de docent geeft instructie in toegankelijk, duidelijk Engels en biedt direct Nederlandse uitleg en ondersteunende kaders, terwijl studenten in een veilige leeromgeving stap voor stap worden aangemoedigd om vragen en antwoorden in het Engels te formuleren.\n\n### Taalportfolio, Cesuur & Doorstroomregels\n\nHet A2-taalportfolio bestaat uit **acht verplichte onderdelen** die alle moeten worden afgerond met minimaal **70%** (met maximaal **4 pogingen** per toets of beoordeling):\n\n- **Introducing for Starters (*Hey, this is me!*):** 2 lessen over voorstellen, hobby's, opleiding en toekomstplannen, afgesloten met een live mondelinge presentatie (2–3 minuten) met visuele steekwoorden.\n- **Numbers for Starters (0–100):** 2 lessen over hoofdtelwoorden (0–100), rangtelwoorden, prijzen en data, afgesloten met een live mondelinge telcheck en een korte klassikale schrijfcheck.\n- **Spelling for Starters (*Alphabet & Names*):** 2 lessen over het Engelse alfabet (A–Z), typisch Nederlandse klankvalkuilen, e-mailadressen en het spellen van namen en alledaagse woorden, afgesloten met een klassikaal speldictee en een live mondelinge speltoets.\n- **What's the Time? (*Time-telling*):** 2 lessen over analoge en digitale tijden, kwartieren, het Nederlandse half-uurverschil (*half negen* = *half past eight*), *am/pm*, 24-uursroosters en dagdelen, afgesloten met een live mondelinge tijdtoets over vier heldere deelcriteria.\n- **Vocabulary for Starters:** 15 volledig eigen woordenschatunits verdeeld over drie modules van vijf units (**P1**, **P2** en **P3**; 225 alledaagse A2-kernwoorden), waarvan minimaal **2 van de 3 gecontroleerde woordenschattoetsen** met ≥ 70% moeten worden behaald.\n- **Grammar for Starters:** 8 kernonderwerpen verdeeld over Part 1 (*Indefinite & Definite Articles*, *Too, to & two*, *They're, there & their* en *Adverbs of Time*) en Part 2 (*Prepositions of Time*, *Prepositions of Place*, *Nouns: Countable & Uncountable* en *Basic Verbs: to be, to have & present simple basics*), afgesloten met één centrale grammaticatoets (≥ 70%).\n- **ERK Vaardigheidstraining A2:** 8 thematische vaardigheidsunits met eigen leesteksten, eigen rustig ingesproken luisterfragmenten, korte spreekopdrachten en alledaagse schrijfopdrachten (50–80 woorden).\n- **Boekopdracht A2:** 1 vrij te kiezen Engelstalig boek op A2-niveau (uit de aanbevolen leeslijst of in overleg met de docent), getoetst via een klassikale open-vragen leescheck zonder telefoon en een kort 1-op-1 boekgesprek van 3 minuten.\n\n### AI-Proof Toetsbeleid & Afsluitende Toets A2\n\nGeneratieve AI kan tijdens zelfstudie ondersteunend worden gebruikt om te oefenen, maar elke beoordeling meet wat de student zelfstandig beheerst. Daarom worden alle toetsen, dictees, schrijfopdrachten en boekchecks onder direct toezicht in de les of via live mondelinge beoordeling afgenomen zonder telefoon, vertaalapp, spellingchecker of AI-hulpmiddelen. Zodra een student minimaal **10 weken** onderwijs op niveau A2 heeft gevolgd én alle acht portfolio-onderdelen heeft behaald (≥ 70%), kan de vierdelige **Afsluitende Toets A2** (*Lezen, Luisteren, Schrijven en Spreken*) worden aangevraagd. Voor doorstroom naar **B1 — Apprentice** is een **gemiddelde van minimaal 70%** over alle vier vaardigheden vereist, met een harde **ondergrens van 40%** per deelvaardigheid (inclusief ≥ 40%). De onderstaande planning over vier periodes (**Modules A & B** t/m **Modules G & H**) biedt een overzichtelijk richttempo; gemotiveerde studenten kunnen vanaf week 10 versneld doorstromen.",
+    "cefr_can_do": {
+      "listening": "Kan langzaam en duidelijk gesproken zinnen en veelvoorkomende uitdrukkingen begrijpen over alledaagse zaken zoals persoonsgegevens, cijfers, tijden, school, winkelen, afspraken en eenvoudige werkinstructies.",
+      "reading": "Kan korte, eenvoudige alledaagse teksten op A2-niveau — zoals mededelingen, roosters, menukaarten, korte e-mails, folders en toegankelijke Engelstalige leesboeken — lezen en specifieke informatie snel terugvinden.",
+      "writing": "Kan korte, eenvoudige notities en informele berichten of e-mails (60–80 woorden) schrijven over directe behoeften, dagelijkse routines, hobby's en plannen, met eenvoudige verbindingswoorden zoals 'and', 'but' en 'because'.",
+      "speaking": "Kan zichzelf in eenvoudige zinnen voorstellen en kort vertellen over familie, woonplaats, hobby's, opleiding en toekomstplannen, ondersteund door steekwoorden en visueel materiaal.",
+      "interaction": "Kan deelnemen aan eenvoudige, voorspelbare alledaagse gesprekken — zoals namen spellen aan een balie, tijden en prijzen bespreken en drie korte vervolgvragen beantwoorden over bekende onderwerpen."
+    },
+    "period_planning": [
+      {
+        "period": 1,
+        "modules_label": "Modules A & B",
+        "weeks": "Weken 1–10",
+        "focus": "Sterke start op A2 Starters: jezelf presenteren met visuele steun (Introducing), tellen en getallen spellen 0–100 (Numbers), vocabulairemodule P1 (Units 1–5 + woordenschattoets 1) en ERK Vaardigheidstraining Units 1–2.",
+        "portfolio_targets": [
+          "a2_introducing",
+          "a2_numbers",
+          "a2_vocab",
+          "a2_skills"
+        ]
+      },
+      {
+        "period": 2,
+        "modules_label": "Modules C & D",
+        "weeks": "Weken 11–20",
+        "focus": "Basismodules afronden met het Engelse alfabet, namen en woorden spellen (Spelling) en klokkijken in 12/24-uursnotatie (Time-telling), starten met grammatica Part 1 (lidwoorden, homofonen en tijdsbijwoorden), vocabulairemodule P2 (Units 6–10 + toets 2) en ERK Units 3–4.",
+        "portfolio_targets": [
+          "a2_spelling",
+          "a2_timetelling",
+          "a2_grammar",
+          "a2_vocab",
+          "a2_skills"
+        ]
+      },
+      {
+        "period": 3,
+        "modules_label": "Modules E & F",
+        "weeks": "Weken 21–30",
+        "focus": "Grammatica Part 2 (voorzetsels, telbare/ontelbare naamwoorden en basiswerkwoorden) afronden en de centrale grammaticatoets behalen, vocabulairemodule P3 (Units 11–15 + toets 3 voor min. 2/3 behaald), ERK Units 5–6 en het gekozen A2-boek lezen.",
+        "portfolio_targets": [
+          "a2_grammar",
+          "a2_vocab",
+          "a2_skills",
+          "a2_book1"
+        ]
+      },
+      {
+        "period": 4,
+        "modules_label": "Modules G & H",
+        "weeks": "Weken 31–40",
+        "focus": "Afronding ERK Units 7–8, Boekopdracht A2 voltooien (klassikale leescheck + 3-minuten boekgesprek), eventuele herkansingen afronden en deelname aan de vierdelige Afsluitende Toets A2 voor doorstroom naar B1.",
+        "portfolio_targets": [
+          "a2_skills",
+          "a2_book1"
+        ]
+      }
+    ]
+  }
+}

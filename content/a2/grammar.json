@@ -1,0 +1,1276 @@
+{
+  "grammar_units": [
+    {
+      "id": "a2_g01",
+      "portfolio_item_id": "a2_grammar",
+      "part": "Part 1",
+      "topic": "Indefinite & Definite Articles (a/an/the)",
+      "explanation_en_md": "#### What are articles?\n\nArticles are small words placed before nouns. In English, there are **indefinite articles** (**a** and **an**) and the **definite article** (**the**). Sometimes we use **no article** at all.\n\n#### Overview Table\n\n| Article | When to use it | Examples |\n|---|---|---|\n| **a** | Singular countable noun starting with a **consonant sound** | *a book, a student, a university, a uniform* |\n| **an** | Singular countable noun starting with a **vowel sound** (*a, e, i, o, u*) | *an apple, an email, an umbrella, an hour* |\n| **the** | A **specific** person or thing (both speaker and listener know which one), or something **unique** | *the classroom on the left, the sun, the internet* |\n| **no article** | Plural or uncountable nouns when talking **in general**, plus most languages, meals, and cities | *Dogs are friendly. I like coffee. We live in Utrecht.* |\n\n#### Important Sound Rule (`a` vs. `an`)\n\nAlways listen to the **first sound**, not only the first letter:\n\n- **an hour** / **an honest friend** (the *h* is silent, so it starts with a vowel sound).\n- **a university** / **a uniform** / **a European city** (the *u* / *Eu* sounds like *you*, which starts with a consonant */j/* sound).\n\n#### Talking About Jobs\n\nAlways use **a** or **an** before a singular job title: *My brother is **a** mechanic. Yasmin wants to become **an** electrician.*",
+      "explanation_nl_md": "- **`a` / `an` = *een* (let op de klank!):** In het Nederlands gebruik je altijd *een*, maar in het Engels kies je **`a`** voor een **medeklinkerklank** (*a desk, a teacher*) en **`an`** voor een **klinkerklank** (*an orange, an email*). Let op woorden waarbij de spelling je kan foppen: *an hour* (de *h* spreek je niet uit) en *a uniform* / *a university* (je zegt *joe-niform*, een medeklinkerklank!).\n- **`the` = *de* én *het*:** Goed nieuws! Het Engels maakt geen verschil tussen *de* en *het*. Beide worden gewoon **`the`** (*the table, the house, the students*). Je gebruikt `the` als duidelijk is welke persoon of welk ding je bedoelt (*Close the window, please*).\n- **Beroepen krijgen altijd `a` of `an`:** In het Nederlands zeg je *\"Mijn zus is verpleegkundige\"* zonder lidwoord. In het Engels MOET er `a` of `an` bij: *\"My sister is **a** nurse\"* (NIET *\"My sister is nurse\"*).\n- **Geen lidwoord bij algemene uitspraken:** Praat je over iets in het algemeen (meervoud of ontelbaar)? Laat `the` weg: *\"**Music** helps me relax\"* en *\"**Bicycles** are popular in the Netherlands\"*.",
+      "examples": [
+        "Bram has a blue backpack and an orange umbrella in his locker.",
+        "Our safety lesson starts in an hour, so we still have time for lunch.",
+        "Every trainee in the hotel kitchen wears a clean white uniform.",
+        "Please close the door behind you because the hallway is quite cold.",
+        "Noor is a student in Rotterdam, and her older sister is an office manager."
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "My cousin is nurse at a local clinic.",
+          "right": "My cousin is a nurse at a local clinic.",
+          "why": "In English, singular job titles always require 'a' or 'an' (unlike Dutch 'is verpleegkundige')."
+        },
+        {
+          "wrong": "We waited for a hour outside the train station.",
+          "right": "We waited for an hour outside the train station.",
+          "why": "The 'h' in 'hour' is silent, so the word begins with a vowel sound and takes 'an'."
+        },
+        {
+          "wrong": "Every bakery apprentice wears an uniform during the shift.",
+          "right": "Every bakery apprentice wears a uniform during the shift.",
+          "why": "'Uniform' starts with a 'you' consonant sound (/j/), so it takes 'a', not 'an'."
+        },
+        {
+          "wrong": "The football is my favourite sport at the weekend.",
+          "right": "Football is my favourite sport at the weekend.",
+          "why": "Do not use 'the' before sports or general concepts."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2_g01_q1",
+          "type": "mcq",
+          "prompt": "Choose the correct article: 'Sanne bought ________ new notebook for her English lessons.'",
+          "options": [
+            "A. an",
+            "B. a",
+            "C. the an",
+            "D. these"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "'New' starts with a consonant sound (/n/), and it is one non-specific notebook, so use 'a'."
+        },
+        {
+          "id": "a2_g01_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with 'a', 'an', or 'the': 'Could you send me ________ email with the classroom number?'",
+          "points": 1,
+          "answer": "an",
+          "explanation": "'Email' begins with a vowel sound (/i:/), so the indefinite article is 'an'."
+        },
+        {
+          "id": "a2_g01_q3",
+          "type": "mcq",
+          "prompt": "Choose the correct option: 'My uncle works at ________ university near the city centre.'",
+          "options": [
+            "A. an",
+            "B. no article",
+            "C. a",
+            "D. any"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "'University' begins with a consonant 'you' sound (/j/), so it takes 'a' rather than 'an'."
+        },
+        {
+          "id": "a2_g01_q4",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with 'a', 'an', or 'the': 'Daan's father is ________ mechanic at a bicycle shop.'",
+          "points": 1,
+          "answer": "a",
+          "explanation": "Singular job titles take 'a' or 'an'; 'mechanic' starts with a consonant sound (/m/), so use 'a'."
+        },
+        {
+          "id": "a2_g01_q5",
+          "type": "true_false",
+          "prompt": "True or False: The sentence 'The train arrives in a hour at platform three' is grammatically correct.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "Because the 'h' in 'hour' is silent, the correct phrase is 'in an hour'."
+        },
+        {
+          "id": "a2_g01_q6",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with 'a', 'an', or 'the': 'Can you open ________ window next to your desk? It is very warm in here.'",
+          "points": 1,
+          "answer": "the",
+          "explanation": "Both speaker and listener know which specific window is meant ('next to your desk'), so use 'the'."
+        },
+        {
+          "id": "a2_g01_q7",
+          "type": "mcq",
+          "prompt": "Which sentence uses articles completely correctly?",
+          "options": [
+            "A. I love tea, especially on cold autumn mornings.",
+            "B. I love a tea, especially on cold autumn mornings.",
+            "C. I love the tea, especially on the cold autumn mornings.",
+            "D. I love an tea, especially on cold autumn mornings."
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "Uncountable nouns like 'tea' take no article when speaking about them in general."
+        }
+      ]
+    },
+    {
+      "id": "a2_g02",
+      "portfolio_item_id": "a2_grammar",
+      "part": "Part 1",
+      "topic": "Too, to & two",
+      "explanation_en_md": "#### Three Words, Same Sound, Different Meanings\n\n**Too**, **to**, and **two** sound the same when spoken, so you must pay close attention to spelling when writing.\n\n#### Quick Comparison Table\n\n| Word | Meaning & Use | Examples |\n|---|---|---|\n| **to** | Direction / destination (*towards*); or before a base verb (*infinitive*) | *We walk **to** college. I want **to** practise my English.* |\n| **too** | **Also / as well** (at the end of a sentence); or **more than enough** (before an adjective/adverb) | *Can I come **too**? This jacket is **too** small for me.* |\n| **two** | The **number 2** | *I bought **two** bus tickets and **two** apples.* |\n\n#### Easy Check Before You Write\n\n- Can you replace the word with **2**? Write **two**.\n- Can you replace the word with **also** or **very/excessively**? Write **too**.\n- Does it show **direction** (*go to*) or come right before a **verb** (*like to read*)? Write **to**.",
+      "explanation_nl_md": "- **`to` = *naar* / *aan* / *om te*:** Gebruik `to` met één **o** bij een richting (*go to work, cycle to school*) of direct voor een heel werkwoord (*I want to learn, nice to meet you*).\n- **`too` = *te* (te veel) óf *ook*:** Ezelsbruggetje: **`too`** heeft **twee o's** — één o extra! Gebruik `too` voor een bijvoeglijk naamwoord als iets *te* erg is (*too cold, too expensive, too busy*) óf achteraan de zin als het *ook* betekent (*Me too! / Lotte likes cycling too*).\n- **`two` = *twee* (het getal 2):** Ezelsbruggetje: zowel het Nederlandse *twee* als het Engelse **`two`** beginnen met **`tw-`** (*two brothers, two euros*).\n- **Dubbelcheck in één zin:** *\"I have **two** bags **to** carry, and they are **too** heavy!\"* (Ik heb *twee* tassen *om te* dragen, en ze zijn *te* zwaar!)",
+      "examples": [
+        "Every Tuesday morning, Amir cycles to college with his classmate.",
+        "This winter coat is too expensive for my monthly budget.",
+        "Maya plays the guitar well, and she enjoys singing too.",
+        "We ordered two cups of herbal tea and two cheese sandwiches.",
+        "I have two assignments to finish, so it is too late to go to the cinema."
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "The soup is to hot to eat right now.",
+          "right": "The soup is too hot to eat right now.",
+          "why": "'More than enough / excessively' is always spelled 'too' with two o's."
+        },
+        {
+          "wrong": "We walked too the train station in fifteen minutes.",
+          "right": "We walked to the train station in fifteen minutes.",
+          "why": "Direction towards a place uses the preposition 'to' (one 'o')."
+        },
+        {
+          "wrong": "Please bring to pens and a ruler to the test.",
+          "right": "Please bring two pens and a ruler to the test.",
+          "why": "The number 2 is always spelled 'two'."
+        },
+        {
+          "wrong": "My brother lives in Eindhoven, and my cousin lives there to.",
+          "right": "My brother lives in Eindhoven, and my cousin lives there too.",
+          "why": "'Too' (with two o's) means 'also / as well' at the end of a sentence."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2_g02_q1",
+          "type": "mcq",
+          "prompt": "Choose the right word: 'These trainers are ________ tight; could I try a larger size?'",
+          "options": [
+            "A. to",
+            "B. two",
+            "C. tow",
+            "D. too"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "'Too' before an adjective ('too tight') means 'more than is comfortable / excessively'."
+        },
+        {
+          "id": "a2_g02_q2",
+          "type": "fill_blank",
+          "prompt": "Complete with 'too', 'to', or 'two': 'Koen likes football, and he watches cycling races ________.'",
+          "points": 1,
+          "answer": "too",
+          "explanation": "At the end of a sentence meaning 'also / as well', use 'too'."
+        },
+        {
+          "id": "a2_g02_q3",
+          "type": "mcq",
+          "prompt": "Choose the correct words for both blanks: 'We need ________ return tickets ________ Zwolle, please.'",
+          "options": [
+            "A. two / to",
+            "B. too / to",
+            "C. two / too",
+            "D. to / two"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "'Two' is the number 2 ('two return tickets'), and 'to' shows the destination ('to Zwolle')."
+        },
+        {
+          "id": "a2_g02_q4",
+          "type": "fill_blank",
+          "prompt": "Complete with 'too', 'to', or 'two': 'Our flat has ________ bedrooms and a sunny balcony.'",
+          "points": 1,
+          "answer": "two",
+          "explanation": "The number 2 before a plural noun is spelled 'two'."
+        },
+        {
+          "id": "a2_g02_q5",
+          "type": "true_false",
+          "prompt": "True or False: The sentence 'I would like to invite you to my birthday dinner too' uses 'to' and 'too' correctly.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "'To invite' (before a verb), 'to my birthday dinner' (direction/event), and 'too' (also) are all used correctly."
+        },
+        {
+          "id": "a2_g02_q6",
+          "type": "fill_blank",
+          "prompt": "Complete with 'too', 'to', or 'two': 'Remember ________ charge your laptop before tomorrow's lesson.'",
+          "points": 1,
+          "answer": "to",
+          "explanation": "Before a base verb ('charge'), always use 'to'."
+        },
+        {
+          "id": "a2_g02_q7",
+          "type": "mcq",
+          "prompt": "Which sentence has NO spelling mistakes?",
+          "options": [
+            "A. It is to windy too ride my bicycle today.",
+            "B. It is two windy to ride my bicycle today.",
+            "C. It is too windy to ride my bicycle today.",
+            "D. It is too windy two ride my bicycle today."
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "'Too windy' means excessively windy, and 'to ride' is the infinitive verb form."
+        }
+      ]
+    },
+    {
+      "id": "a2_g03",
+      "portfolio_item_id": "a2_grammar",
+      "part": "Part 1",
+      "topic": "They're, there & their",
+      "explanation_en_md": "#### Three Sound-Alike Words You Use Every Day\n\n**They're**, **there**, and **their** sound almost identical in fast speech, so knowing their grammar roles helps you avoid one of the most common spelling mistakes in English.\n\n#### Quick Comparison Table\n\n| Word | Grammar Role | Replacement Test | Examples |\n|---|---|---|---|\n| **they're** | Contraction of **they are** | Replace with **they are** | ***They're** waiting outside the library.* |\n| **there** | Place (*over there*) or existence (*there is / there are*) | Replace with **here** (place) or check **is/are** | *Put your coat over **there**. **There** are ten desks.* |\n| **their** | Possessive (*belonging to them*) | Replace with **our** or **my** (+ noun) | *The students opened **their** notebooks.* |\n\n#### Golden Rule for Checking Your Answer\n\n1. Try saying **they are** in the sentence. If it makes sense, write **they're**.\n2. Is it followed by a **noun** showing ownership (*... bags, ... teacher, ... flat*)? Write **their**.\n3. Does it show a **place** or stand before **is / are**? Write **there**.",
+      "explanation_nl_md": "- **`they're` = *zij zijn* (afkorting van *they are*):** De apostrof (`'`) laat zien dat de letter `a` is weggelaten. Twijfel je? Vul voluit **`they are`** in! Klopt de zin dan? Dan schrijf je `they're` (*They're very friendly = They are very friendly*).\n- **`there` = *daar* óf *er* (`there is / there are`):** Ezelsbruggetje: in het woord `t-`**`here`** zit het woord **`here`** (*hier*)! Allebei gaan over een **plaats** (*Put the box over there*). Ook bij *\"Er is / Er zijn\"* gebruik je altijd `there` (*There is a bakery on the corner*).\n- **`their` = *hun* (bezit):** Ezelsbruggetje: in **`their`** staat de letter **`i`** (net als in *mijn* en *zijn*), én er komt bijna altijd een zelfstandig naamwoord achter (*their bicycles, their surname, their classroom*).\n- **Alles in één zin:** *\"**They're** parking **their** bicycles over **there**.\"* (*Zij zijn* *hun* fietsen *daar* aan het parkeren.)",
+      "examples": [
+        "They're studying for the vocabulary test in the quiet library.",
+        "There is a small supermarket opposite the bus station.",
+        "All trainees must wear their safety helmets inside the workshop.",
+        "Put the heavy boxes over there next to the storage cupboard.",
+        "My neighbours are friendly; they're painting their front door this weekend."
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "Their waiting for the tram outside the college.",
+          "right": "They're waiting for the tram outside the college.",
+          "why": "You can replace it with 'They are waiting', so you need the contraction 'They're'."
+        },
+        {
+          "wrong": "Tessa and Milan forgot there student cards at home.",
+          "right": "Tessa and Milan forgot their student cards at home.",
+          "why": "The cards belong to them (possessive), so use 'their'."
+        },
+        {
+          "wrong": "They're are fifteen words in every vocabulary unit.",
+          "right": "There are fifteen words in every vocabulary unit.",
+          "why": "To say something exists ('Er zijn...'), always use 'There is' or 'There are'."
+        },
+        {
+          "wrong": "Is that they're new bicycle parked near the gate?",
+          "right": "Is that their new bicycle parked near the gate?",
+          "why": "'Their' shows ownership before the noun phrase 'new bicycle'."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2_g03_q1",
+          "type": "mcq",
+          "prompt": "Choose the correct word: '________ are twenty-four chairs in Classroom B2.'",
+          "options": [
+            "A. Their",
+            "B. There",
+            "C. They're",
+            "D. They"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "Use 'There' with 'is' or 'are' to state that something exists ('There are...')."
+        },
+        {
+          "id": "a2_g03_q2",
+          "type": "fill_blank",
+          "prompt": "Complete with 'they're', 'there', or 'their': 'The hospitality students always keep ________ uniforms clean and tidy.'",
+          "points": 1,
+          "answer": "their",
+          "explanation": "The uniforms belong to the students, so use the possessive 'their'."
+        },
+        {
+          "id": "a2_g03_q3",
+          "type": "mcq",
+          "prompt": "Choose the correct words for both blanks: '________ moving into ________ new flat next Saturday.'",
+          "options": [
+            "A. Their / they're",
+            "B. There / their",
+            "C. They're / there",
+            "D. They're / their"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "'They're' (= They are) moving into 'their' (= belonging to them) new flat."
+        },
+        {
+          "id": "a2_g03_q4",
+          "type": "fill_blank",
+          "prompt": "Complete with 'They're', 'There', or 'Their': '________ is a good chemist just around the corner from my house.'",
+          "points": 1,
+          "answer": "There",
+          "explanation": "Use 'There is' to say a place or thing exists."
+        },
+        {
+          "id": "a2_g03_q5",
+          "type": "true_false",
+          "prompt": "True or False: In the sentence 'Ask my parents — their very helpful with travel plans', the word 'their' is spelled correctly.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "It means 'they are very helpful', so it must be spelled 'they're'."
+        },
+        {
+          "id": "a2_g03_q6",
+          "type": "fill_blank",
+          "prompt": "Complete with 'They're', 'There', or 'Their': '________ my classmates from the morning English group.'",
+          "points": 1,
+          "answer": "They're",
+          "accepted_answers": [
+            "They are"
+          ],
+          "explanation": "'They're' is the contraction of 'They are' ('They are my classmates')."
+        },
+        {
+          "id": "a2_g03_q7",
+          "type": "mcq",
+          "prompt": "Which sentence uses 'there', 'their', and 'they're' completely correctly?",
+          "options": [
+            "A. Leave your wet umbrellas over there by the front door.",
+            "B. Leave your wet umbrellas over their by the front door.",
+            "C. Leave your wet umbrellas over they're by the front door.",
+            "D. Leave they're wet umbrellas over there by the front door."
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "'Over there' indicates a location/place, so 'there' is the correct spelling."
+        }
+      ]
+    },
+    {
+      "id": "a2_g04",
+      "portfolio_item_id": "a2_grammar",
+      "part": "Part 1",
+      "topic": "Adverbs of Time",
+      "explanation_en_md": "#### Two Important Groups of Time Adverbs\n\nAdverbs of time tell us **when** something happens or **how often** something happens. In English, their position in the sentence follows clear rules.\n\n#### 1. Definite Time Adverbs (*When?*)\n\nCommon examples: **today, tomorrow, yesterday, now, tonight, soon, early, late, last week, next Friday**.\n\n- **Normal position:** At the **end** of the sentence: *We have an English lesson **tomorrow**.* / *Bram visited his grandparents **yesterday**.*\n- **Emphasis position:** At the **start** of the sentence (often with a comma): ***Yesterday**, we practised spelling names.*\n- **NEVER** put them between the verb and the object or place!\n\n#### 2. Adverbs of Frequency (*How often?*)\n\n| Adverb | Meaning | Position Rule | Example |\n|---|---|---|---|\n| **always** (100%) | every time | **Before** main verb | *I **always** check my timetable.* |\n| **usually** (80%) | most of the time | **Before** main verb | *She **usually** cycles to college.* |\n| **often** (60%) | many times | **Before** main verb | *We **often** eat lunch together.* |\n| **sometimes** (40%) | on some occasions | **Before** main verb (or start/end) | *He **sometimes** works on Sunday.* |\n| **rarely** (10%) | almost never | **Before** main verb | *They **rarely** watch television.* |\n| **never** (0%) | not at any time | **Before** main verb | *I **never** drink coffee at night.* |\n\n#### Special Rule with *to be* (`am / is / are`)\n\nPlace adverbs of frequency **AFTER** *am / is / are*: *Noor **is always** on time.* / *Our buses **are never** late.*",
+      "explanation_nl_md": "- **Groot verschil in woordvolgorde!** In het Nederlands zetten we een tijdswoord heel vaak midden in de zin (*\"Ik ga **morgen** naar mijn stage\"* of *\"Wij gingen **gisteren** naar de bioscoop\"*). In het Engels mag dat NIET! Bepaalde tijdswoorden (*today, tomorrow, yesterday, now, last week*) staan bijna altijd **helemaal achteraan** de zin: *\"I go to my work placement **tomorrow**\"* (of vooraan voor nadruk: *\"**Tomorrow**, I go to my work placement\"*).\n- **Frequentiewoorden (`always, usually, often, sometimes, rarely, never`):** In het Nederlands staan deze meestal ná het werkwoord (*\"Ik drink **altijd** thee\"*). In het Engels staan ze juist **VÓÓR** het gewone werkwoord: *\"I **always** drink tea\"* (NIET *\"I drink always tea\"*!).\n- **Uitzondering bij `to be` (`am / is / are`):** Staat er een vorm van *to be* in de zin? Dan komt het frequentiewoord **NÁ** *am / is / are*: *\"My teacher **is always** helpful\"* (NIET *\"My teacher always is helpful\"*).\n- **Geen dubbele ontkenning met `never`:** Zeg *\"I **never** eat cheese\"*, NOOIT *\"I don't never eat cheese\"*.",
+      "examples": [
+        "Our English teacher is always patient when we practise new words.",
+        "I usually wake up at seven o'clock on weekdays.",
+        "Eva visited her aunt and uncle in Groningen yesterday.",
+        "The college library closes early on Friday afternoons, so let us go now.",
+        "Samir never forgets to bring his dictionary to the classroom."
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I visit tomorrow my classmate in Leiden.",
+          "right": "I am visiting my classmate in Leiden tomorrow.",
+          "why": "Definite time adverbs like 'tomorrow' go at the end (or start) of the sentence, never between the verb and the object."
+        },
+        {
+          "wrong": "Lotte drinks always herbal tea after dinner.",
+          "right": "Lotte always drinks herbal tea after dinner.",
+          "why": "Adverbs of frequency go BEFORE the main verb ('always drinks'), unlike Dutch ('drinkt altijd')."
+        },
+        {
+          "wrong": "My supervisor never is angry when beginners ask questions.",
+          "right": "My supervisor is never angry when beginners ask questions.",
+          "why": "With the verb 'to be' (am/is/are), place the frequency adverb AFTER 'is' ('is never')."
+        },
+        {
+          "wrong": "We watched yesterday an exciting football match.",
+          "right": "We watched an exciting football match yesterday.",
+          "why": "Place 'yesterday' at the end of the sentence, not right after the verb."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2_g04_q1",
+          "type": "mcq",
+          "prompt": "Choose the sentence with the correct word order:",
+          "options": [
+            "A. Ruben cycles usually to the sports centre.",
+            "B. Usually cycles Ruben to the sports centre.",
+            "C. Ruben usually cycles to the sports centre.",
+            "D. Ruben to the sports centre usually cycles."
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "Place the frequency adverb 'usually' directly before the main verb 'cycles'."
+        },
+        {
+          "id": "a2_g04_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with the correct adverb of frequency (100% of the time): 'Bram ________ arrives before half past eight because he hates being late.'",
+          "points": 1,
+          "answer": "always",
+          "explanation": "'Always' means 100% of the time and stands before the main verb 'arrives'."
+        },
+        {
+          "id": "a2_g04_q3",
+          "type": "mcq",
+          "prompt": "Choose the grammatically correct sentence with 'to be':",
+          "options": [
+            "A. The bakery on the corner is often busy on Saturday mornings.",
+            "B. The bakery on the corner often is busy on Saturday mornings.",
+            "C. The bakery on the corner is busy often on Saturday mornings.",
+            "D. Often is the bakery on the corner busy on Saturday mornings."
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "With 'to be' ('is'), the frequency adverb 'often' comes directly after 'is' ('is often busy')."
+        },
+        {
+          "id": "a2_g04_q4",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with the right time adverb ('today', 'yesterday', or 'tomorrow'): 'I bought a warm woollen scarf at the market ________.'",
+          "points": 1,
+          "answer": "yesterday",
+          "explanation": "The past tense verb 'bought' matches the past time adverb 'yesterday' at the end of the sentence."
+        },
+        {
+          "id": "a2_g04_q5",
+          "type": "true_false",
+          "prompt": "True or False: In English, the sentence 'Tomorrow, our class will visit a local museum' has correct word order.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "Definite time adverbs like 'tomorrow' may be placed either at the end or at the start of a sentence."
+        },
+        {
+          "id": "a2_g04_q6",
+          "type": "fill_blank",
+          "prompt": "Complete with the correct adverb of frequency (0% of the time): 'My sister ________ eats meat because she is a vegetarian.'",
+          "points": 1,
+          "answer": "never",
+          "explanation": "'Never' means 0% of the time and is used with a positive verb ('never eats')."
+        },
+        {
+          "id": "a2_g04_q7",
+          "type": "mcq",
+          "prompt": "Which sentence puts the definite time adverb in the right place?",
+          "options": [
+            "A. We need to finish tonight our grammar homework.",
+            "B. We need tonight to finish our grammar homework.",
+            "C. We tonight need to finish our grammar homework.",
+            "D. We need to finish our grammar homework tonight."
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "Definite time adverbs like 'tonight' belong at the end of the sentence after the object."
+        }
+      ]
+    },
+    {
+      "id": "a2_g05",
+      "portfolio_item_id": "a2_grammar",
+      "part": "Part 2",
+      "topic": "Prepositions of Time",
+      "explanation_en_md": "#### The Core Time Prepositions: `at`, `on`, and `in`\n\nThink of **at → on → in** as moving from **exact moments** to **longer periods of time**.\n\n| Preposition | Used For | Examples |\n|---|---|---|\n| **at** | Exact clock times, meal times, **night**, **the weekend** (British English) | *at 8:30, at noon, at midnight, at lunchtime, at night, at the weekend* |\n| **on** | Specific **days**, **dates**, and **day + part of day** | *on Monday, on 14 May, on my birthday, on Friday afternoon* |\n| **in** | **Months**, **seasons**, **years**, and **parts of the day** | *in October, in autumn, in 2026, in the morning, in the afternoon, in the evening* |\n\n#### Other Useful A2 Time Prepositions\n\n- **before / after:** *Wash your hands **before** cooking. We tidy up **after** the lesson.*\n- **from ... to:** *The shop is open **from** nine **to** six.*\n- **during:** *No mobile phones **during** the test.*\n- **until:** *Wait here **until** four o'clock.*\n\n#### Important Exception (Zero Preposition)\n\nDo **NOT** use *at, on,* or *in* before **this, next, last,** or **every**:\n\n- *See you **next Tuesday*** (NOT *on next Tuesday*).\n- *I practise English **every morning*** (NOT *in every morning*).",
+      "explanation_nl_md": "- **De drie belangrijkste tijdsvoorzetsels (`at / on / in`):**\n  - **`at` = exacte tijdstippen (*om ... uur*) + vaste uitzonderingen:** *at seven o'clock, at half past eight, at noon, at midnight*. Let op twee typische fouten voor Nederlanders: *'s nachts* is **`at night`** (niet *in night*) en *in het weekend* is in Brits Engels **`at the weekend`** (niet *in the weekend*!).\n  - **`on` = dagen en data (*op ...*):** *on Tuesday, on 5 June, on my birthday, on Saturday morning* (zodra er een **dag** bij staat, gebruik je `on`!).\n  - **`in` = langere periodes + dagdelen (*in / 's ...*):** *in March, in winter, in 2025, in the morning, in the afternoon, in the evening*.\n- **Geen voorzetsel bij `this, next, last, every`:** Zeg dus *\"We had a test **last Friday**\"* (NIET *\"on last Friday\"*) en *\"The gym opens **every morning**\"* (NIET *\"in every morning\"*).",
+      "examples": [
+        "My morning shift at the bakery begins at half past six.",
+        "We have our practical speaking check on Wednesday afternoon.",
+        "In the Netherlands, the college year starts in September.",
+        "At the weekend, Iris likes cycling to the beach with her friends.",
+        "The reception desk is open from eight o'clock to five o'clock, and it stays closed at night."
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I usually visit my grandparents in the weekend.",
+          "right": "I usually visit my grandparents at the weekend.",
+          "why": "In British English, 'the weekend' takes the preposition 'at', not 'in' (unlike Dutch 'in het weekend')."
+        },
+        {
+          "wrong": "Our English class starts in nine o'clock at Monday.",
+          "right": "Our English class starts at nine o'clock on Monday.",
+          "why": "Clock times take 'at' ('at nine o'clock') and days of the week take 'on' ('on Monday')."
+        },
+        {
+          "wrong": "The streets are very quiet in night.",
+          "right": "The streets are very quiet at night.",
+          "why": "'In the morning/afternoon/evening' take 'in', but 'night' is an exception and takes 'at night'."
+        },
+        {
+          "wrong": "We have a vocabulary test on next Thursday.",
+          "right": "We have a vocabulary test next Thursday.",
+          "why": "Never put 'on', 'in', or 'at' directly before 'next', 'last', 'this', or 'every'."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2_g05_q1",
+          "type": "mcq",
+          "prompt": "Choose the correct preposition: 'The fast train to Arnhem departs ________ quarter past ten.'",
+          "options": [
+            "A. on",
+            "B. at",
+            "C. in",
+            "D. during"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "Exact clock times always take 'at' ('at quarter past ten')."
+        },
+        {
+          "id": "a2_g05_q2",
+          "type": "fill_blank",
+          "prompt": "Complete with 'at', 'on', or 'in': 'My younger brother's birthday is ________ 12 April.'",
+          "points": 1,
+          "answer": "on",
+          "explanation": "Specific calendar dates always take 'on' ('on 12 April')."
+        },
+        {
+          "id": "a2_g05_q3",
+          "type": "mcq",
+          "prompt": "Choose the correct pair: 'Nina studies best ________ the morning, so she rarely reads ________ night.'",
+          "options": [
+            "A. at / in",
+            "B. on / at",
+            "C. in / on",
+            "D. in / at"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "Use 'in the morning' for daytime parts of the day, and 'at night' for night."
+        },
+        {
+          "id": "a2_g05_q4",
+          "type": "fill_blank",
+          "prompt": "Complete with 'at', 'on', or 'in' (British English): 'What do you like doing ________ the weekend?'",
+          "points": 1,
+          "answer": "at",
+          "explanation": "In British English, use 'at the weekend'."
+        },
+        {
+          "id": "a2_g05_q5",
+          "type": "true_false",
+          "prompt": "True or False: The sentence 'Our college sports day starts on next Friday' is grammatically correct.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "Do not use 'on', 'in', or 'at' directly before 'next', 'last', 'this', or 'every'; write 'next Friday'."
+        },
+        {
+          "id": "a2_g05_q6",
+          "type": "fill_blank",
+          "prompt": "Complete with 'at', 'on', or 'in': 'Many trees lose their orange and brown leaves ________ autumn.'",
+          "points": 1,
+          "answer": "in",
+          "explanation": "Seasons (spring, summer, autumn, winter) take 'in' ('in autumn')."
+        },
+        {
+          "id": "a2_g05_q7",
+          "type": "mcq",
+          "prompt": "Choose the correct sentence using prepositions of time:",
+          "options": [
+            "A. The library stays open from nine until five in Tuesday.",
+            "B. The library stays open at nine to five on Tuesday.",
+            "C. The library stays open from nine to five on Tuesday.",
+            "D. The library stays open during nine to five at Tuesday."
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "Time ranges use 'from ... to ...' and days of the week take 'on'."
+        }
+      ]
+    },
+    {
+      "id": "a2_g06",
+      "portfolio_item_id": "a2_grammar",
+      "part": "Part 2",
+      "topic": "Prepositions of Place",
+      "explanation_en_md": "#### Saying Where People and Things Are (`in`, `on`, `at`)\n\n| Preposition | Core Meaning | Everyday Examples |\n|---|---|---|\n| **in** | Inside an enclosed space, room, town, or country | *in the kitchen, in my backpack, in Breda, in the Netherlands* |\n| **on** | Touching a flat surface, wall, floor of a building, or page | *on the desk, on the wall, on the second floor, on page twelve* |\n| **at** | A specific point, address, event, or regular place | *at the bus stop, at reception, at the corner, at home, at college, at work* |\n\n#### Everyday Position Prepositions\n\n| Preposition | Meaning | Example |\n|---|---|---|\n| **next to** | immediately beside | *The printer is **next to** the whiteboard.* |\n| **between** | in the middle of **two** things (always with *and*) | *The chemist is **between** the bakery **and** the café.* |\n| **opposite** | facing across a street, room, or table (NO *of*!) | *The train station is **opposite** the town square.* |\n| **in front of** | directly ahead of something | *Please park your bicycle **in front of** the main building.* |\n| **behind** | at the back of something | *There is a small garden **behind** our flat.* |\n| **under** | directly below | *My trainers are **under** the bed.* |\n| **above** | higher than (not touching) | *A wooden clock hangs **above** the door.* |",
+      "explanation_nl_md": "- **`in`, `on` en `at` voor plaatsen:**\n  - **`in`** = *in* een ruimte, tas, stad of land (*in the cupboard, in Classroom 12, in Haarlem*).\n  - **`on`** = *op* een oppervlak of *aan* een muur, én bij verdiepingen (*on the table, on the wall, on the first floor*).\n  - **`at`** = *bij* een punt of vaste locatie (*at the entrance, at the traffic lights, at reception, at home, at work, at school*). Let op: zeg *\"He is **at** work\"*, NIET *\"He is on work\"*!\n- **Veelgemaakte Nederlandse vertaalfouten:**\n  - *Tegenover* is gewoon **`opposite`** (ZONDER *of*! Dus *opposite the station*, NIET *opposite of the station*).\n  - *Naast* is **`next to`** (vergeet `to` niet!).\n  - *Tussen twee dingen* is **`between ... and ...`** (*between the gym **and** the library*, NIET *between ... or ...*).",
+      "examples": [
+        "Your dictionary is on the kitchen table next to the kettle.",
+        "Samir is waiting for us at the main entrance of the train station.",
+        "The student canteen is on the second floor, opposite the lifts.",
+        "Our local supermarket sits between the bakery and the flower shop.",
+        "I left my winter gloves in my jacket pocket behind the bedroom door."
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "Please put the clean plates in the table.",
+          "right": "Please put the clean plates on the table.",
+          "why": "Flat surfaces like tables, desks, and shelves take 'on', not 'in'."
+        },
+        {
+          "wrong": "The public library is opposite of the bus stop.",
+          "right": "The public library is opposite the bus stop.",
+          "why": "'Opposite' as a preposition is followed directly by the noun, never 'opposite of'."
+        },
+        {
+          "wrong": "My mother is on work until half past five today.",
+          "right": "My mother is at work until half past five today.",
+          "why": "Fixed expressions for everyday places use 'at': 'at work', 'at home', 'at college'."
+        },
+        {
+          "wrong": "The café is between the cinema or the museum.",
+          "right": "The café is between the cinema and the museum.",
+          "why": "'Between' always pairs two locations with 'and', never 'or'."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2_g06_q1",
+          "type": "mcq",
+          "prompt": "Choose the right preposition: 'There is a bright mirror hanging ________ the hallway wall.'",
+          "options": [
+            "A. on",
+            "B. under",
+            "C. between",
+            "D. at"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "Objects attached to a surface such as a wall take 'on' ('on the hallway wall')."
+        },
+        {
+          "id": "a2_g06_q2",
+          "type": "fill_blank",
+          "prompt": "Complete with 'in', 'on', or 'at': 'The English classrooms are ________ the third floor of Building B.'",
+          "points": 1,
+          "answer": "on",
+          "explanation": "Building floors always use 'on' ('on the ground/first/third floor')."
+        },
+        {
+          "id": "a2_g06_q3",
+          "type": "mcq",
+          "prompt": "Choose the correct sentence describing the location of the pharmacy:",
+          "options": [
+            "A. The chemist is opposite of the main square.",
+            "B. The chemist is next the main square.",
+            "C. The chemist is opposite the main square.",
+            "D. The chemist is in front the main square."
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "'Opposite' takes no extra preposition; 'next to' and 'in front of' were missing 'to' and 'of'."
+        },
+        {
+          "id": "a2_g06_q4",
+          "type": "fill_blank",
+          "prompt": "Complete with one preposition of place: 'In the classroom, Levi sits ________ Roos and Hugo.'",
+          "points": 1,
+          "answer": "between",
+          "explanation": "Use 'between' when someone is in the middle of two people or things ('between Roos and Hugo')."
+        },
+        {
+          "id": "a2_g06_q5",
+          "type": "true_false",
+          "prompt": "True or False: The sentences 'We left our heavy suitcases inside the hotel room' and 'My cousin lives in Delft' both use place prepositions correctly.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "'Inside' is correct for an enclosed room, and 'in' is always used with cities like Delft."
+        },
+        {
+          "id": "a2_g06_q6",
+          "type": "fill_blank",
+          "prompt": "Complete with 'in', 'on', or 'at': 'Please ask for your visitor badge ________ the reception desk.'",
+          "points": 1,
+          "answer": "at",
+          "explanation": "A specific service point like a reception desk or bus stop takes 'at'."
+        },
+        {
+          "id": "a2_g06_q7",
+          "type": "mcq",
+          "prompt": "Choose the best preposition: 'My cat loves sleeping ________ the warm radiator, right below the window.'",
+          "options": [
+            "A. above",
+            "B. under",
+            "C. between",
+            "D. opposite"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "'Under' matches 'right below' (directly beneath something)."
+        }
+      ]
+    },
+    {
+      "id": "a2_g07",
+      "portfolio_item_id": "a2_grammar",
+      "part": "Part 2",
+      "topic": "Nouns: Countable & Uncountable",
+      "explanation_en_md": "#### Countable vs. Uncountable Nouns\n\nIn English, nouns are divided into **countable** (you can count them: *1, 2, 3...*) and **uncountable** (you cannot count them as separate units).\n\n| Feature | Countable Nouns | Uncountable Nouns |\n|---|---|---|\n| **Examples** | *apple, chair, lesson, ticket, classmate, euro* | *water, bread, cheese, milk, rice, money, homework, information, advice, furniture, luggage, weather* |\n| **Singular / Plural** | Has singular & plural (*a chair / two chairs*) | **Singular ONLY** — never add `-s` (*some bread*, NOT *breads*) |\n| **Use of `a / an`** | Yes (*an apple, a ticket*) | **Never** (*some advice*, NOT *an advice*) |\n| **Verb form** | Singular or plural (*The chair is... / The chairs are...*) | **Always singular** (*The information **is** clear.*) |\n| **Quantifiers** | **many, a few, How many...?** | **much, a little, How much...?** |\n| **Works for both** | **some, any, a lot of** | **some, any, a lot of** |\n\n#### Using `some` vs. `any`\n\n- Use **some** in **positive statements** (*We have **some** cheese*) and **polite offers or requests** (*Would you like **some** water?* / *Can I have **some** help?*).\n- Use **any** in **negative sentences** (*I don't have **any** cash*) and **ordinary questions** (*Do you have **any** questions?*).\n\n#### Counting Uncountable Nouns with Containers / Units\n\nUse a countable phrase before an uncountable noun: *a glass of water, a cup of tea, a slice of bread, a piece of advice, a bottle of milk.*",
+      "explanation_nl_md": "- **Telbaar (countable) vs. ontelbaar (uncountable):** Telbare woorden kun je tellen (*one sandwich, two sandwiches*). Ontelbare woorden zijn vaak stoffen, vloeistoffen of verzamelbegrippen (*water, milk, sugar, cheese, bread, money, music, weather*).\n- **Pas op voor Nederlandse 'valse vrienden'!** In het Nederlands kun je *adviezen, meubels, huiswerkopdrachten* of *inlichtingen* in het meervoud zetten, maar in het Engels zijn **`advice`, `information`, `furniture`, `luggage`, `homework`, `bread`** en **`money`** **altijd ontelbaar**! Zet er dus NOOIT `a/an` voor en NOOIT een `-s` achter (*some information*, NIET *an information* of *informations*). Het werkwoord is altijd enkelvoud (*My luggage **is** heavy*).\n- **`many` vs. `much`:** Gebruik **`many`** bij telbaar meervoud (*How many students?*) en **`much`** bij ontelbare woorden (*How much money?*). Twijfel je in een bevestigende zin? **`a lot of`** mag bij allebei!\n- **`some` vs. `any`:** **`some`** in gewone bevestigende zinnen (*I bought some fruit*) en beleefde aanbiedingen (*Would you like some tea?*); **`any`** in ontkenningen (*There isn't any milk*) en gewone vragen (*Do you have any bread?*).",
+      "examples": [
+        "How many notebooks do we need for the new college term?",
+        "We do not have much time before the bus departs, so let us hurry.",
+        "My teacher gave me some helpful advice before the speaking test.",
+        "Is there any cold water in the fridge, or should I fill a bottle?",
+        "All the furniture in our new flat is clean, modern, and comfortable."
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "My supervisor gave me an useful advice about my placement.",
+          "right": "My supervisor gave me some useful advice about my placement.",
+          "why": "'Advice' is uncountable in English, so it cannot take 'a/an'; use 'some advice' or 'a piece of advice'."
+        },
+        {
+          "wrong": "You can find all the informations on the college website.",
+          "right": "You can find all the information on the college website.",
+          "why": "'Information' is uncountable and never takes a plural '-s'."
+        },
+        {
+          "wrong": "How much chairs are there in the workshop?",
+          "right": "How many chairs are there in the workshop?",
+          "why": "'Chairs' is a plural countable noun, so it requires 'How many', not 'How much'."
+        },
+        {
+          "wrong": "Sorry, we don't have some cheese left for sandwiches.",
+          "right": "Sorry, we don't have any cheese left for sandwiches.",
+          "why": "Use 'any' (not 'some') in negative sentences ('don't have any')."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2_g07_q1",
+          "type": "mcq",
+          "prompt": "Which of these nouns is UNCOUNTABLE in English?",
+          "options": [
+            "A. ticket",
+            "B. sandwich",
+            "C. colleague",
+            "D. luggage"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "'Luggage' is an uncountable noun (you cannot say 'two luggages'; say 'two suitcases' or 'pieces of luggage')."
+        },
+        {
+          "id": "a2_g07_q2",
+          "type": "fill_blank",
+          "prompt": "Complete with 'much' or 'many': 'How ________ money does a weekly tram ticket cost?'",
+          "points": 1,
+          "answer": "much",
+          "explanation": "'Money' is uncountable in English, so use 'How much' (unlike countable 'euros')."
+        },
+        {
+          "id": "a2_g07_q3",
+          "type": "mcq",
+          "prompt": "Choose the correct sentence using countable and uncountable nouns:",
+          "options": [
+            "A. Could I have a bread and two milks, please?",
+            "B. Could I have two slices of bread and a glass of milk, please?",
+            "C. Could I have two breads and a milk glass, please?",
+            "D. Could I have an bread and some milks, please?"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "'Bread' and 'milk' are uncountable, so we count them with phrases like 'slices of bread' and 'a glass of milk'."
+        },
+        {
+          "id": "a2_g07_q4",
+          "type": "fill_blank",
+          "prompt": "Complete with 'some' or 'any': 'Do you have ________ homework to finish tonight?'",
+          "points": 1,
+          "answer": "any",
+          "explanation": "Use 'any' in ordinary yes/no questions ('Do you have any...?')."
+        },
+        {
+          "id": "a2_g07_q5",
+          "type": "true_false",
+          "prompt": "True or False: The sentence 'The new furnitures in the library are very comfortable' is grammatically correct.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "'Furniture' is uncountable — it has no plural '-s' and takes a singular verb ('The new furniture ... is')."
+        },
+        {
+          "id": "a2_g07_q6",
+          "type": "fill_blank",
+          "prompt": "Complete with 'is' or 'are': 'The travel information on the timetable ________ very easy to read.'",
+          "points": 1,
+          "answer": "is",
+          "explanation": "'Information' is uncountable and always takes a singular verb ('is')."
+        },
+        {
+          "id": "a2_g07_q7",
+          "type": "mcq",
+          "prompt": "Choose the best word for a polite offer: 'Would you like ________ hot soup after your walk in the rain?'",
+          "options": [
+            "A. some",
+            "B. many",
+            "C. a few",
+            "D. a"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "We use 'some' in polite offers ('Would you like some...?'), and 'soup' is uncountable."
+        }
+      ]
+    },
+    {
+      "id": "a2_g08",
+      "portfolio_item_id": "a2_grammar",
+      "part": "Part 2",
+      "topic": "Basic Verbs (to be, to have, present simple basics)",
+      "explanation_en_md": "#### 1. The Verb `to be` (*am / is / are*)\n\nUse **to be** for names, ages, nationalities, jobs, feelings, and locations. Do **NOT** use *do/does* with *to be*.\n\n| Subject | Affirmative | Negative | Question |\n|---|---|---|---|\n| **I** | am ('m) | am not ('m not) | Am I? |\n| **he / she / it** | is ('s) | is not (isn't) | Is she? |\n| **you / we / they** | are ('re) | are not (aren't) | Are they? |\n\n#### 2. The Verb `to have` (*have / has*)\n\nUse **to have** for possessions, family members, timetables, and illnesses (*have a headache*). Note that in everyday British English you will also hear *have got / has got*.\n\n| Subject | Affirmative | Negative | Question |\n|---|---|---|---|\n| **I / you / we / they** | have | do not (don't) have | Do you have? |\n| **he / she / it** | **has** | does not (doesn't) have | Does he have? |\n\n#### 3. Present Simple Basics (Daily Routines & Facts)\n\n| Subject | Affirmative | Negative | Question |\n|---|---|---|---|\n| **I / you / we / they** | work / live / study | don't work | Do you work? |\n| **he / she / it** | work**s** / live**s** / stud**ies** | **doesn't** work | **Does** she work? |\n\n#### Key Spelling Rules for *he / she / it*\n\n- Most verbs add **-s**: *work → works, play → plays, eat → eats*.\n- Verbs ending in **-ch, -sh, -s, -x, -o** add **-es**: *watch → watches, wash → washes, go → goes*.\n- Verbs ending in **consonant + y** change **-y** to **-ies**: *study → studies, reply → replies*.\n- **Important:** After **does** or **doesn't**, NEVER add **-s** to the main verb (*Does he **live** here?*, NOT *Does he lives?*).",
+      "explanation_nl_md": "- **`to be` (*zijn*: `am / is / are`):** Gebruik *to be* om te vertellen wie je bent, hoe oud je bent, hoe je je voelt en waar je bent. Let op: in het Engels zeg je voor je leeftijd altijd **`am/is/are`**, dus *\"I **am** seventeen years old\"* (en NIET *\"I have seventeen years\"*!). Bij *to be* gebruik je nooit *do/does*: *\"**Are** you ready?\"*.\n- **`to have` (*hebben*: `have / has`):** Bij *he, she, it* (en elk enkelvoudig onderwerp zoals *my brother* of *the classroom*) wordt *have* altijd **`has`**: *\"Sara **has** a part-time job\"*. In een ontkenning of vraag met *does / doesn't* verandert het terug naar **`have`**: *\"Sara **doesn't have** a car\"*.\n- **Present Simple (dagelijkse routines en feiten):** Onthoud de **`he/she/it`-regel (`+s`)**! Bij *he, she, it* en enkelvoudige onderwerpen krijgt het werkwoord een extra `-s`: *I walk*, maar *He walk**s***; *We go*, maar *She go**es***; *They study*, maar *Bram stud**ies***.\n- **Vragen en ontkenningen met `do` / `does`:** In het Nederlands draai je alleen de volgorde om (*\"Woon jij in Zwolle?\"*). In het Engels heb je altijd **`Do`** (*I/you/we/they*) of **`Does`** (*he/she/it*) nodig: *\"**Do** you live in Zwolle?\"* en *\"**Does** your classmate live in Zwolle?\"*. En let op: zodra *does* of *doesn't* in de zin staat, vervalt de `-s` achter het hoofdwerkwoord!",
+      "examples": [
+        "I am eighteen years old, and my classmates are from six different towns.",
+        "Yasmin has a friendly dog and two younger brothers.",
+        "Our college bus leaves at eight o'clock every weekday morning.",
+        "Does your uncle work at the harbour, or does he work in an office?",
+        "Milan doesn't have a car, so he rides his bicycle to his part-time job."
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "My cousin have nineteen years old.",
+          "right": "My cousin is nineteen years old.",
+          "why": "Always use 'to be' (am/is/are) — never 'have' — to state someone's age."
+        },
+        {
+          "wrong": "Emma have a new laptop for her college assignments.",
+          "right": "Emma has a new laptop for her college assignments.",
+          "why": "Third-person singular ('Emma' = she) requires 'has', not 'have'."
+        },
+        {
+          "wrong": "My neighbour walk to the supermarket every morning.",
+          "right": "My neighbour walks to the supermarket every morning.",
+          "why": "'My neighbour' is singular (he/she), so the Present Simple verb needs '-s' ('walks')."
+        },
+        {
+          "wrong": "Does Tim likes cooking pasta for his friends?",
+          "right": "Does Tim like cooking pasta for his friends?",
+          "why": "After 'Does' or 'doesn't', always use the base verb ('like') without '-s'."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2_g08_q1",
+          "type": "mcq",
+          "prompt": "Choose the correct form of 'to be': 'My sister and I ________ very happy with our new flat.'",
+          "options": [
+            "A. am",
+            "B. is",
+            "C. are",
+            "D. be"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "'My sister and I' equals 'we' (plural), so use 'are'."
+        },
+        {
+          "id": "a2_g08_q2",
+          "type": "fill_blank",
+          "prompt": "Complete with 'have' or 'has': 'Our English classroom ________ a large whiteboard and twenty desks.'",
+          "points": 1,
+          "answer": "has",
+          "explanation": "'Our English classroom' is singular (it), so use 'has'."
+        },
+        {
+          "id": "a2_g08_q3",
+          "type": "mcq",
+          "prompt": "Choose the correct Present Simple form: 'Hugo ________ English vocabulary for fifteen minutes every evening.'",
+          "options": [
+            "A. study",
+            "B. studies",
+            "C. studys",
+            "D. is study"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "For third-person singular ('Hugo' = he), verbs ending in consonant + 'y' change '-y' to '-ies' ('studies')."
+        },
+        {
+          "id": "a2_g08_q4",
+          "type": "fill_blank",
+          "prompt": "Complete the question with 'Am', 'Is', or 'Are': '________ your parents at home this evening?'",
+          "points": 1,
+          "answer": "Are",
+          "explanation": "'Your parents' is plural (they), so the question starts with 'Are'."
+        },
+        {
+          "id": "a2_g08_q5",
+          "type": "true_false",
+          "prompt": "True or False: The question 'Does your brother have a part-time job at the supermarket?' is grammatically correct.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "Questions with 'Does' correctly use the base form 'have' (not 'has')."
+        },
+        {
+          "id": "a2_g08_q6",
+          "type": "fill_blank",
+          "prompt": "Complete the negative Present Simple sentence using the words in brackets: 'Noor ________ (not / work) on Sundays.'",
+          "points": 1,
+          "answer": "doesn't work",
+          "accepted_answers": [
+            "does not work"
+          ],
+          "explanation": "Third-person singular ('Noor' = she) forms negatives with 'doesn't / does not' + base verb 'work'."
+        },
+        {
+          "id": "a2_g08_q7",
+          "type": "mcq",
+          "prompt": "Which question is grammatically correct?",
+          "options": [
+            "A. Live you near the train station?",
+            "B. Do you lives near the train station?",
+            "C. Are you live near the train station?",
+            "D. Do you live near the train station?"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "Present Simple questions for 'you' use 'Do' + 'you' + base verb ('live')."
+        }
+      ]
+    }
+  ],
+  "grammar_tests": [
+    {
+      "id": "a2_grammar_final",
+      "portfolio_item_id": "a2_grammar",
+      "subtest_index": 1,
+      "title": "Grammar for Starters — Eindtoets (Part 1 & Part 2)",
+      "topics_covered": [
+        "Indefinite & Definite Articles (a/an/the)",
+        "Too, to & two",
+        "They're, there & their",
+        "Adverbs of Time",
+        "Prepositions of Time",
+        "Prepositions of Place",
+        "Nouns: Countable & Uncountable",
+        "Basic Verbs (to be, to have, present simple basics)"
+      ],
+      "duration_minutes": 30,
+      "pass_pct": 70,
+      "ai_policy": "Gecontroleerde klassikale of afgeschermde digitale grammaticatoets zonder aantekeningen, grammaticaoverzicht, woordenboek, telefoon of AI-hulpmiddelen (cesuur 70%). / Supervised classroom or secured digital grammar test without notes, grammar sheets, dictionaries, mobile phones, or AI tools (minimum score 70% to pass).",
+      "questions": [
+        {
+          "id": "a2_gt_q01",
+          "type": "mcq",
+          "section_label": "Part 1 — Indefinite & Definite Articles (a/an/the)",
+          "prompt": "Choose the correct article: 'Lucas wants to become ________ electrician after college.'",
+          "options": [
+            "A. a",
+            "B. the",
+            "C. an",
+            "D. no article"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "Singular job titles take 'a' or 'an'; 'electrician' begins with a vowel sound (/ɪ/), so use 'an'."
+        },
+        {
+          "id": "a2_gt_q02",
+          "type": "fill_blank",
+          "section_label": "Part 1 — Indefinite & Definite Articles (a/an/the)",
+          "prompt": "Complete with 'a', 'an', or 'the': 'The bus takes half ________ hour from my village to the town centre.'",
+          "points": 1,
+          "answer": "an",
+          "explanation": "The 'h' in 'hour' is silent, so it begins with a vowel sound and takes 'an'."
+        },
+        {
+          "id": "a2_gt_q03",
+          "type": "true_false",
+          "section_label": "Part 1 — Indefinite & Definite Articles (a/an/the)",
+          "prompt": "True or False: In English, we should write 'an European capital' because the word starts with the letter E.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "'European' starts with a consonant 'you' sound (/j/), so the correct form is 'a European capital'."
+        },
+        {
+          "id": "a2_gt_q04",
+          "type": "mcq",
+          "section_label": "Part 1 — Too, to & two",
+          "prompt": "Choose the correct word: 'My backpack is ________ heavy because I packed four textbooks.'",
+          "options": [
+            "A. too",
+            "B. to",
+            "C. two",
+            "D. toe"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "'Too' before an adjective means 'more than enough / excessively'."
+        },
+        {
+          "id": "a2_gt_q05",
+          "type": "fill_blank",
+          "section_label": "Part 1 — Too, to & two",
+          "prompt": "Complete with 'too', 'to', or 'two': 'Every morning, Sara walks ________ the tram stop with her neighbour.'",
+          "points": 1,
+          "answer": "to",
+          "explanation": "Direction towards a place always uses the preposition 'to'."
+        },
+        {
+          "id": "a2_gt_q06",
+          "type": "mcq",
+          "section_label": "Part 1 — Too, to & two",
+          "prompt": "Choose the right pair of words: 'Can I buy ________ cinema tickets for my friend ________?'",
+          "options": [
+            "A. to / too",
+            "B. too / two",
+            "C. two / to",
+            "D. two / too"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "'Two' is the number 2 ('two cinema tickets') and 'too' at the end means 'also / as well'."
+        },
+        {
+          "id": "a2_gt_q07",
+          "type": "mcq",
+          "section_label": "Part 1 — They're, there & their",
+          "prompt": "Choose the correct word: 'All guests must show ________ tickets at the museum entrance.'",
+          "options": [
+            "A. there",
+            "B. their",
+            "C. they're",
+            "D. they"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "'Their' is the possessive word showing that the tickets belong to the guests."
+        },
+        {
+          "id": "a2_gt_q08",
+          "type": "fill_blank",
+          "section_label": "Part 1 — They're, there & their",
+          "prompt": "Complete with 'they're', 'there', or 'their': 'Look at those two trainees — ________ repairing the coffee machine.'",
+          "points": 1,
+          "answer": "they're",
+          "accepted_answers": [
+            "they are"
+          ],
+          "explanation": "'They're' (= they are) fits because the sentence says 'they are repairing'."
+        },
+        {
+          "id": "a2_gt_q09",
+          "type": "true_false",
+          "section_label": "Part 1 — They're, there & their",
+          "prompt": "True or False: The sentence 'There is a quiet study corner on the second floor' uses 'There' correctly.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "'There is' is the correct structure to say that something exists in a place."
+        },
+        {
+          "id": "a2_gt_q10",
+          "type": "mcq",
+          "section_label": "Part 1 — Adverbs of Time",
+          "prompt": "Choose the sentence with the correct English word order:",
+          "options": [
+            "A. My classmates go often to the gym after college.",
+            "B. My classmates to the gym often go after college.",
+            "C. Often go my classmates to the gym after college.",
+            "D. My classmates often go to the gym after college."
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "Place adverbs of frequency like 'often' directly before the main verb ('often go')."
+        },
+        {
+          "id": "a2_gt_q11",
+          "type": "fill_blank",
+          "section_label": "Part 1 — Adverbs of Time",
+          "prompt": "Complete the sentence using the right word order with the words in brackets: 'Our bus driver ________ (be / always) polite to passengers.'",
+          "points": 1,
+          "answer": "is always",
+          "explanation": "Singular subject 'Our bus driver' takes 'is', and the frequency adverb 'always' goes AFTER 'is'."
+        },
+        {
+          "id": "a2_gt_q12",
+          "type": "mcq",
+          "section_label": "Part 1 — Adverbs of Time",
+          "prompt": "Which sentence puts the definite time adverb 'yesterday' in a natural, correct position?",
+          "options": [
+            "A. Amir sent yesterday an email to his teacher.",
+            "B. Amir sent an email to his teacher yesterday.",
+            "C. Amir yesterday sent an email to his teacher.",
+            "D. Amir sent an email yesterday to his teacher."
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "Definite time adverbs such as 'yesterday' belong at the end (or very beginning) of the sentence."
+        },
+        {
+          "id": "a2_gt_q13",
+          "type": "mcq",
+          "section_label": "Part 2 — Prepositions of Time",
+          "prompt": "Choose the correct pair of prepositions: 'The practical cooking lesson starts ________ nine o'clock ________ Thursday.'",
+          "options": [
+            "A. at / on",
+            "B. on / at",
+            "C. in / on",
+            "D. at / in"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "Clock times take 'at' ('at nine o'clock') and days of the week take 'on' ('on Thursday')."
+        },
+        {
+          "id": "a2_gt_q14",
+          "type": "fill_blank",
+          "section_label": "Part 2 — Prepositions of Time",
+          "prompt": "Complete with 'at', 'on', or 'in': 'My family usually goes on holiday ________ July.'",
+          "points": 1,
+          "answer": "in",
+          "explanation": "Months of the year always take 'in' ('in July')."
+        },
+        {
+          "id": "a2_gt_q15",
+          "type": "true_false",
+          "section_label": "Part 2 — Prepositions of Time",
+          "prompt": "True or False: In standard British English, we say 'I play football in the weekend' and 'I work on next Monday'.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "British English uses 'at the weekend' (not 'in'), and we use no preposition before 'next Monday'."
+        },
+        {
+          "id": "a2_gt_q16",
+          "type": "mcq",
+          "section_label": "Part 2 — Prepositions of Place",
+          "prompt": "Choose the correct preposition: 'We are meeting our coach ________ the train station entrance at half past two.'",
+          "options": [
+            "A. on",
+            "B. between",
+            "C. at",
+            "D. under"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "Use 'at' for a specific meeting point such as an entrance or bus stop."
+        },
+        {
+          "id": "a2_gt_q17",
+          "type": "fill_blank",
+          "section_label": "Part 2 — Prepositions of Place",
+          "prompt": "Complete with one preposition of place (meaning 'facing across the street'): 'The college car park is ________ the main entrance.'",
+          "points": 1,
+          "answer": "opposite",
+          "explanation": "'Opposite' means directly facing across a road or space (without 'of')."
+        },
+        {
+          "id": "a2_gt_q18",
+          "type": "mcq",
+          "section_label": "Part 2 — Prepositions of Place",
+          "prompt": "Choose the correct pair of prepositions: 'The clean cups are ________ the cupboard, and the kettle is ________ the kitchen counter.'",
+          "options": [
+            "A. in / on",
+            "B. on / in",
+            "C. at / under",
+            "D. in / at"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "Enclosed storage takes 'in' ('in the cupboard') and flat surfaces take 'on' ('on the counter')."
+        },
+        {
+          "id": "a2_gt_q19",
+          "type": "mcq",
+          "section_label": "Part 2 — Nouns: Countable & Uncountable",
+          "prompt": "Choose the grammatically correct question:",
+          "options": [
+            "A. How many sugar do you take in your coffee?",
+            "B. How much sugar do you take in your coffee?",
+            "C. How a lot sugar do you take in your coffee?",
+            "D. How few sugar do you take in your coffee?"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "'Sugar' is uncountable, so use 'How much sugar' rather than 'How many'."
+        },
+        {
+          "id": "a2_gt_q20",
+          "type": "fill_blank",
+          "section_label": "Part 2 — Nouns: Countable & Uncountable",
+          "prompt": "Complete with 'some' or 'any': 'I looked in the fridge, but there isn't ________ milk left for breakfast.'",
+          "points": 1,
+          "answer": "any",
+          "explanation": "Use 'any' in negative sentences ('there isn't any milk')."
+        },
+        {
+          "id": "a2_gt_q21",
+          "type": "true_false",
+          "section_label": "Part 2 — Nouns: Countable & Uncountable",
+          "prompt": "True or False: The sentence 'My mentor gave me some good advice about the spelling test' is grammatically correct.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "'Advice' is uncountable and is correctly used with 'some' and without a plural '-s'."
+        },
+        {
+          "id": "a2_gt_q22",
+          "type": "mcq",
+          "section_label": "Part 2 — Basic Verbs (to be, to have, present simple basics)",
+          "prompt": "Choose the correct sentence to talk about someone's age:",
+          "options": [
+            "A. My classmate have eighteen years old.",
+            "B. My classmate am eighteen years old.",
+            "C. My classmate are eighteen years old.",
+            "D. My classmate is eighteen years old."
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "Age uses 'to be', and singular 'My classmate' takes 'is'."
+        },
+        {
+          "id": "a2_gt_q23",
+          "type": "fill_blank",
+          "section_label": "Part 2 — Basic Verbs (to be, to have, present simple basics)",
+          "prompt": "Complete with the correct Present Simple form of the verb in brackets: 'Tim ________ (watch) the weather forecast before he cycles to work.'",
+          "points": 1,
+          "answer": "watches",
+          "explanation": "Third-person singular ('Tim' = he) adds '-es' to verbs ending in '-ch' ('watch' -> 'watches')."
+        },
+        {
+          "id": "a2_gt_q24",
+          "type": "mcq",
+          "section_label": "Part 2 — Basic Verbs (to be, to have, present simple basics)",
+          "prompt": "Choose the correct negative sentence:",
+          "options": [
+            "A. Roos don't has a bicycle lock today.",
+            "B. Roos doesn't has a bicycle lock today.",
+            "C. Roos doesn't have a bicycle lock today.",
+            "D. Roos not have a bicycle lock today."
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "Third-person singular negatives use 'doesn't' + base verb 'have' (never 'doesn't has')."
+        }
+      ]
+    }
+  ]
+}

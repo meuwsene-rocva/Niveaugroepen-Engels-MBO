@@ -1,0 +1,789 @@
+{
+  "rubrics": [
+    {
+      "id": "rubric_a2_introducing",
+      "title": "Beoordelingsrubric — Introducing for Starters (Hey, this is me!)",
+      "linked_item_id": "a2_introducing",
+      "total_points": 100,
+      "criteria": [
+        {
+          "name": "Taalprestatie & Basisgrammatica (Language & Accuracy)",
+          "section": "general",
+          "max_points": 50,
+          "bands": [
+            {
+              "points": 50,
+              "label": "Goed (A2+)",
+              "description": "Spreekt duidelijk en goed verstaanbaar Engels, gebruikt basiswerkwoorden en verbindingswoorden (and, but, because) grotendeels correct en herstelt kleine foutjes zelfstandig."
+            },
+            {
+              "points": 35,
+              "label": "Voldoende (A2)",
+              "description": "Vertelt over zichzelf in begrijpelijke, eenvoudige Engelse zinnen; maakt enkele fouten in grammatica of uitspraak die het begrip niet verstoren."
+            },
+            {
+              "points": 20,
+              "label": "Matig (A1)",
+              "description": "Spreekt vooral in losse woorden of zeer korte zinnen met veel basisfouten en schakelt geregeld over op Nederlands om verder te komen."
+            },
+            {
+              "points": 0,
+              "label": "Onvoldoende",
+              "description": "Komt niet tot begrijpelijk Engels of voert de mondelinge presentatie niet uit."
+            }
+          ]
+        },
+        {
+          "name": "Inhoud & Opbouw (Content & Structure)",
+          "section": "general",
+          "max_points": 30,
+          "bands": [
+            {
+              "points": 30,
+              "label": "Goed",
+              "description": "Behandelt alle vijf verplichte onderdelen (persoonsgegevens, dagelijks leven, hobby's, mbo-opleiding en toekomstplan) volledig, logisch opgebouwd en met concrete details."
+            },
+            {
+              "points": 21,
+              "label": "Voldoende",
+              "description": "Behandelt alle verplichte onderdelen herkenbaar met een duidelijke opening en afsluiting; één onderdeel blijft wat kort of algemeen."
+            },
+            {
+              "points": 12,
+              "label": "Matig",
+              "description": "Mist een of twee verplichte onderdelen, geeft erg summiere informatie of presenteert zonder herkenbare opbouw."
+            },
+            {
+              "points": 0,
+              "label": "Onvoldoende",
+              "description": "Voldoet niet aan de opdracht of laat de meeste verplichte onderwerpen weg."
+            }
+          ]
+        },
+        {
+          "name": "Presentatievaardigheden & Visuele Steun (Presentation & Visuals)",
+          "section": "general",
+          "max_points": 20,
+          "bands": [
+            {
+              "points": 20,
+              "label": "Goed",
+              "description": "Gebruikt verzorgde dia's met beelden en korte steekwoorden, kijkt het publiek actief aan, spreekt rustig (2–3 minuten) en leest nergens voor."
+            },
+            {
+              "points": 14,
+              "label": "Voldoende",
+              "description": "Gebruikt overzichtelijke visuele dia's als houvast, houdt geregeld oogcontact en blijft binnen de richttijd met slechts incidenteel opkijken naar steekwoorden."
+            },
+            {
+              "points": 8,
+              "label": "Matig",
+              "description": "Zet te veel tekst op de dia's, leest merendeels voor van scherm of papier, of blijft ruim onder de twee minuten."
+            },
+            {
+              "points": 0,
+              "label": "Onvoldoende",
+              "description": "Geen visuele ondersteuning aanwezig of leest een volledig uitgeschreven tekst monotoon voor."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rubric_a2_numbers",
+      "title": "Beoordelingsrubric — Numbers for Starters (0–100: Mondeling & Schriftelijk)",
+      "linked_item_id": "a2_numbers",
+      "total_points": 100,
+      "criteria": [
+        {
+          "name": "Mondeling Tellen 0–100 & Uitspraak (Oral Counting & Pronunciation)",
+          "section": "general",
+          "max_points": 50,
+          "bands": [
+            {
+              "points": 50,
+              "label": "Goed (A2+)",
+              "description": "Telt vlot en foutloos van 0 tot 100, maakt hoorbaar onderscheid tussen -teen en -ty en spreekt prijzen, telefoonnummers en data duidelijk uit."
+            },
+            {
+              "points": 35,
+              "label": "Voldoende (A2)",
+              "description": "Telt overwegend correct van 0 tot 100 met hooguit enkele kleine aarzelingen of zelfcorrecties bij tientallen, rangtelwoorden of samengestelde getallen."
+            },
+            {
+              "points": 20,
+              "label": "Matig (A1)",
+              "description": "Haalt -teen en -ty geregeld door elkaar, wisselt tientallen en eenheden om of heeft regelmatig hulp nodig bij getallen boven twintig."
+            },
+            {
+              "points": 0,
+              "label": "Onvoldoende",
+              "description": "Kan niet zelfstandig in het Engels tellen tot 100 of neemt niet deel aan de mondelinge check."
+            }
+          ]
+        },
+        {
+          "name": "Schriftelijk Getallen Spellen (Written Number Spelling)",
+          "section": "general",
+          "max_points": 50,
+          "bands": [
+            {
+              "points": 50,
+              "label": "Goed",
+              "description": "Schrijft vrijwel alle gevraagde hoofdtelwoorden en rangtelwoorden foutloos voluit (≥ 90% goed), inclusief valkuilen (forty, fifteen, twelfth) en koppeltekens."
+            },
+            {
+              "points": 35,
+              "label": "Voldoende",
+              "description": "Schrijft 70% tot 89% van de gevraagde getallen correct voluit; incidentele kleine spelfoutjes of een vergeten koppelteken hinderen de herkenbaarheid niet."
+            },
+            {
+              "points": 20,
+              "label": "Matig",
+              "description": "Scoort tussen 45% en 69%; maakt terugkerende spelfouten bij veelvoorkomende getallen (zoals fourty, fiveteen, nineth) of verwart tientallen."
+            },
+            {
+              "points": 0,
+              "label": "Onvoldoende",
+              "description": "Scoort onder 45% of levert de schriftelijke getallentoets niet in."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rubric_a2_spelling",
+      "title": "Beoordelingsrubric — Spelling for Starters (Alfabet, Namen & Woorden)",
+      "linked_item_id": "a2_spelling",
+      "total_points": 100,
+      "criteria": [
+        {
+          "name": "Het Engelse Alfabet A–Z (The English Alphabet)",
+          "section": "general",
+          "max_points": 40,
+          "bands": [
+            {
+              "points": 40,
+              "label": "Goed (A2+)",
+              "description": "Beheerst alle 26 letters van het Engelse alfabet foutloos bij uitspreken en luisteren, inclusief lastige klanken (A/E/I, G/J, K/Q, H/R/Y/W en Z)."
+            },
+            {
+              "points": 28,
+              "label": "Voldoende (A2)",
+              "description": "Spreekt en herkent vrijwel het hele alfabet correct (minimaal 22 van 26 letters en 3 van 4 dictee-lettergroepen), met hooguit een enkele zelfcorrectie."
+            },
+            {
+              "points": 16,
+              "label": "Matig (A1)",
+              "description": "Haalt meerdere typische letterparen (zoals E/I, G/J of K/Q) door elkaar tijdens de mondelinge check en het speldictee."
+            },
+            {
+              "points": 0,
+              "label": "Onvoldoende",
+              "description": "Beheerst het Engelse alfabet onvoldoende om losse letters betrouwbaar te noemen of te noteren."
+            }
+          ]
+        },
+        {
+          "name": "Namen Spellen (Spelling Names)",
+          "section": "general",
+          "max_points": 30,
+          "bands": [
+            {
+              "points": 30,
+              "label": "Goed",
+              "description": "Spelt en noteert alle opgegeven voor- en achternamen foutloos, gebruikt 'capital', 'space' en 'double' natuurlijk en controleert eigen notities zorgvuldig."
+            },
+            {
+              "points": 21,
+              "label": "Voldoende",
+              "description": "Spelt en noteert de meeste namen correct (minimaal 70%); incidentele letterverwisseling wordt snel hersteld na één herhaling."
+            },
+            {
+              "points": 12,
+              "label": "Matig",
+              "description": "Maakt herhaaldelijk fouten bij het spellen of noteren van voor- en achternamen en vergeet hoofdletters of woordscheiding."
+            },
+            {
+              "points": 0,
+              "label": "Onvoldoende",
+              "description": "Kan opgegeven namen niet herkenbaar spellen of opschrijven in het Engels."
+            }
+          ]
+        },
+        {
+          "name": "Alledaagse Woorden Spellen (Spelling Everyday Words)",
+          "section": "general",
+          "max_points": 30,
+          "bands": [
+            {
+              "points": 30,
+              "label": "Goed",
+              "description": "Spelt alle opgegeven alledaagse school- en werkplekwoorden foutloos, zowel mondeling als in het speldictee, in een rustig en duidelijk tempo."
+            },
+            {
+              "points": 21,
+              "label": "Voldoende",
+              "description": "Spelt minimaal 70% van de alledaagse woorden correct in het dictee en de live check; kleine aarzelingen verstoren het begrip niet."
+            },
+            {
+              "points": 12,
+              "label": "Matig",
+              "description": "Spelt slechts ongeveer de helft van de alledaagse woorden correct en raakt bij langere woorden geregeld de tel kwijt."
+            },
+            {
+              "points": 0,
+              "label": "Onvoldoende",
+              "description": "Spelt minder dan de helft van de alledaagse woorden correct of rondt het onderdeel niet af."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rubric_a2_timetelling",
+      "title": "Beoordelingsrubric — What's the Time? (Mondelinge Tijdtoets)",
+      "linked_item_id": "a2_timetelling",
+      "total_points": 100,
+      "criteria": [
+        {
+          "name": "AM/PM & 24-uursklok (AM/PM & 24-Hour Clock)",
+          "section": "general",
+          "max_points": 25,
+          "bands": [
+            {
+              "points": 25,
+              "label": "Goed (A2+)",
+              "description": "Zet 24-uurstijden foutloos en vlot om naar natuurlijk 12-uurs Engels met correct gebruik van am, pm, noon en midnight."
+            },
+            {
+              "points": 18,
+              "label": "Voldoende (A2)",
+              "description": "Gebruikt am en pm en de 24-uursomrekening overwegend correct; hooguit één korte aarzeling of zelfcorrectie bij 12:00 of 00:00."
+            },
+            {
+              "points": 10,
+              "label": "Matig (A1)",
+              "description": "Verwart am en pm geregeld of rekent middag- en avondtijden op de 24-uursklok herhaaldelijk verkeerd om."
+            },
+            {
+              "points": 0,
+              "label": "Onvoldoende",
+              "description": "Kan 24-uurstijden en am/pm niet correct toepassen tijdens de mondelinge toets."
+            }
+          ]
+        },
+        {
+          "name": "Analoge & Digitale Tijd (Analogue & Digital Time)",
+          "section": "general",
+          "max_points": 25,
+          "bands": [
+            {
+              "points": 25,
+              "label": "Goed",
+              "description": "Leest zowel analoge wijzerplaten als digitale tijden vloeiend en foutloos hardop voor met correct gebruik van o'clock, past en to."
+            },
+            {
+              "points": 18,
+              "label": "Voldoende",
+              "description": "Leest analoge en digitale klokken grotendeels juist voor; kleine versprekingen bij losse minuten worden vlot hersteld."
+            },
+            {
+              "points": 10,
+              "label": "Matig",
+              "description": "Haalt past en to of de kleine en grote wijzer geregeld door elkaar en heeft zichtbaar moeite met minuten tussen :20 en :55."
+            },
+            {
+              "points": 0,
+              "label": "Onvoldoende",
+              "description": "Kan analoge en digitale tijden niet begrijpelijk in het Engels benoemen."
+            }
+          ]
+        },
+        {
+          "name": "Halven & Kwartieren (Half Past, Quarter Past & Quarter To)",
+          "section": "general",
+          "max_points": 25,
+          "bands": [
+            {
+              "points": 25,
+              "label": "Goed",
+              "description": "Past half past, quarter past en quarter to consequent foutloos toe en vermijdt de Nederlandse half-uurvalkuil bij alle klokken."
+            },
+            {
+              "points": 17,
+              "label": "Voldoende",
+              "description": "Gebruikt half past, quarter past en quarter to grotendeels juist; corrigeert een incidentele Nederlandse half-uurfout direct zelfstandig."
+            },
+            {
+              "points": 10,
+              "label": "Matig",
+              "description": "Trapt herhaaldelijk in het Nederlandse half-uurverschil (zegt bijvoorbeeld half past nine voor 08:30) of verwart quarter past met quarter to."
+            },
+            {
+              "points": 0,
+              "label": "Onvoldoende",
+              "description": "Kan halve uren en kwartieren niet betrouwbaar in het Engels aangeven."
+            }
+          ]
+        },
+        {
+          "name": "Dagdelen & Tijdsaanduidingen (Parts of the Day)",
+          "section": "general",
+          "max_points": 25,
+          "bands": [
+            {
+              "points": 25,
+              "label": "Goed",
+              "description": "Combineert kloktijden natuurlijk met in the morning, in the afternoon, in the evening, at night, at noon en at midnight met de juiste voorzetsels."
+            },
+            {
+              "points": 17,
+              "label": "Voldoende",
+              "description": "Gebruikt de juiste Engelse dagdelen bij vrijwel alle voorbeelden, met hooguit een enkel foutje in een voorzetsel (in/at)."
+            },
+            {
+              "points": 10,
+              "label": "Matig",
+              "description": "Verwart dagdelen (zoals afternoon en evening) of laat voorzetsels en vaste combinaties regelmatig weg."
+            },
+            {
+              "points": 0,
+              "label": "Onvoldoende",
+              "description": "Kan tijden niet koppelen aan de juiste Engelse dagdelen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rubric_a2_book1",
+      "title": "Beoordelingsrubric — Boekopdracht A2 (Klassikale Leescheck & 3-Minuten Boekgesprek)",
+      "linked_item_id": "a2_book1",
+      "total_points": 100,
+      "criteria": [
+        {
+          "name": "Begrip & Leescheck (Reading Comprehension & Check)",
+          "section": "general",
+          "max_points": 25,
+          "bands": [
+            {
+              "points": 25,
+              "label": "Goed (A2+)",
+              "description": "Beantwoordt alle vragen van de klassikale leescheck volledig en juist, met duidelijke voorbeelden die overtuigend aantonen dat het hele boek is gelezen."
+            },
+            {
+              "points": 18,
+              "label": "Voldoende (A2)",
+              "description": "Beantwoordt de meeste vragen juist en laat voldoende begrip van het hoofdverhaal zien, met enkele concrete voorbeelden uit het boek."
+            },
+            {
+              "points": 10,
+              "label": "Matig (A1)",
+              "description": "Antwoorden blijven vaag of onvolledig en bevatten meerdere fouten over de hoofdlijn van het verhaal."
+            },
+            {
+              "points": 0,
+              "label": "Onvoldoende",
+              "description": "Geen aantoonbaar bewijs dat het boek is gelezen of de leescheck is grotendeels oningevuld."
+            }
+          ]
+        },
+        {
+          "name": "Kennis van Personages & Gebeurtenissen (Characters & Events)",
+          "section": "general",
+          "max_points": 25,
+          "bands": [
+            {
+              "points": 25,
+              "label": "Goed",
+              "description": "Beschrijft hoofdpersonen, belangrijke plaatsen en minstens twee sleutelgebeurtenissen accuraat en verbindt ze logisch met het verloop van het boek."
+            },
+            {
+              "points": 18,
+              "label": "Voldoende",
+              "description": "Noemt de belangrijkste personages en hoofdlijn correct, al blijven sommige details over bijpersonen of de afloop eenvoudig."
+            },
+            {
+              "points": 10,
+              "label": "Matig",
+              "description": "Haalt namen of gebeurtenissen door elkaar en kan belangrijke scènes slechts oppervlakkig beschrijven."
+            },
+            {
+              "points": 0,
+              "label": "Onvoldoende",
+              "description": "Kan personages en gebeurtenissen uit het gekozen boek niet correct benoemen."
+            }
+          ]
+        },
+        {
+          "name": "3-Minuten Boekgesprek & Interactie (3-Minute Book Talk & Interaction)",
+          "section": "general",
+          "max_points": 20,
+          "bands": [
+            {
+              "points": 20,
+              "label": "Goed",
+              "description": "Vertelt tijdens het 1-op-1 gesprek vlot en verstaanbaar over het boek en beantwoordt onvoorbereide vervolgvragen van de docent passend in het Engels."
+            },
+            {
+              "points": 14,
+              "label": "Voldoende",
+              "description": "Begrijpt de vragen van de docent (eventueel na één herhaling) en reageert begrijpelijk in eenvoudige Engelse zinnen."
+            },
+            {
+              "points": 8,
+              "label": "Matig",
+              "description": "Heeft veel aansporing nodig, antwoordt vooral met losse woorden of wijkt bij doorvragen uit naar Nederlands."
+            },
+            {
+              "points": 0,
+              "label": "Onvoldoende",
+              "description": "Kan tijdens het korte boekgesprek niet op eenvoudige vragen over het boek reageren."
+            }
+          ]
+        },
+        {
+          "name": "Woordenschat & Eenvoudige Zinnen (Vocabulary & Simple Sentences)",
+          "section": "general",
+          "max_points": 15,
+          "bands": [
+            {
+              "points": 15,
+              "label": "Goed",
+              "description": "Gebruikt passende A2-woordenschat en volledige, eenvoudige Engelse zinnen met verbindingswoorden (and, but, because) in zowel leescheck als gesprek."
+            },
+            {
+              "points": 10,
+              "label": "Voldoende",
+              "description": "Beschikt over voldoende basiswoordenschat om het boek begrijpelijk te bespreken; enkele foutjes in grammatica of spelling verstoren het begrip niet."
+            },
+            {
+              "points": 5,
+              "label": "Matig",
+              "description": "Beperkte woordenschat met veel herhaling, onvolledige zinnen of letterlijk vertaalde Nederlandse woorden."
+            },
+            {
+              "points": 0,
+              "label": "Onvoldoende",
+              "description": "Te beperkte Engelse taalbeheersing om de antwoorden begrijpelijk te verwoorden."
+            }
+          ]
+        },
+        {
+          "name": "Eigen Mening & Verificatie (Personal Opinion & Verification)",
+          "section": "general",
+          "max_points": 15,
+          "bands": [
+            {
+              "points": 15,
+              "label": "Goed",
+              "description": "Geeft een duidelijke eigen mening met een concrete reden uit het boek en bevestigt met een persoonlijk favoriet moment dat het werk eigen is."
+            },
+            {
+              "points": 10,
+              "label": "Voldoende",
+              "description": "Geeft een begrijpelijke eigen mening en noemt kort welk onderdeel aansprak of juist tegenviel."
+            },
+            {
+              "points": 5,
+              "label": "Matig",
+              "description": "Blijft steken in een algemene uitspraak ('it was nice') zonder reden of eigen voorbeeld uit het verhaal."
+            },
+            {
+              "points": 0,
+              "label": "Onvoldoende",
+              "description": "Geeft geen eigen mening of kan schriftelijke antwoorden mondeling niet toelichten."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rubric_a2_final_writing",
+      "title": "Beoordelingsrubric — Afsluitende Toets A2 Schrijven (Writing)",
+      "linked_item_id": "a2_final_writing",
+      "total_points": 100,
+      "criteria": [
+        {
+          "name": "Inhoud & Opdrachtvervulling (Content & Task Completion)",
+          "section": "general",
+          "max_points": 25,
+          "bands": [
+            {
+              "points": 25,
+              "label": "Goed (A2+)",
+              "description": "Alle vier verplichte inhoudspunten zijn volledig, helder en met passende details uitgewerkt binnen de woordgrens (60–80 woorden)."
+            },
+            {
+              "points": 18,
+              "label": "Voldoende (A2)",
+              "description": "Alle vier opdrachtpunten zijn herkenbaar verwerkt, al is één punt wat kort of wijkt het woordenaantal licht af (50–90 woorden)."
+            },
+            {
+              "points": 10,
+              "label": "Matig (A1)",
+              "description": "Een of twee verplichte punten ontbreken, blijven onduidelijk of de tekst is veel te kort (onder 45 woorden)."
+            },
+            {
+              "points": 0,
+              "label": "Onvoldoende",
+              "description": "De schrijfopdracht is niet uitgevoerd, gaat niet over het scenario of is onbegrijpelijk."
+            }
+          ]
+        },
+        {
+          "name": "Structuur & Informele Opmaak (Structure & Informal Layout)",
+          "section": "general",
+          "max_points": 25,
+          "bands": [
+            {
+              "points": 25,
+              "label": "Goed",
+              "description": "Heldere informele opmaak met passende aanhef, logische zinsvolgorde, eenvoudige verbindingswoorden (and, but, because, so) en een vriendelijke afsluiting."
+            },
+            {
+              "points": 18,
+              "label": "Voldoende",
+              "description": "Herkenbare opbouw van een informeel bericht of e-mail met aanhef, afsluiting en basisverbinding tussen de zinnen."
+            },
+            {
+              "points": 10,
+              "label": "Matig",
+              "description": "Aanhef of afsluiting ontbreekt, zinnen staan onsamenhangend onder elkaar of de toon past niet bij een informeel bericht."
+            },
+            {
+              "points": 0,
+              "label": "Onvoldoende",
+              "description": "Geen herkenbare berichtstructuur of samenhang aanwezig."
+            }
+          ]
+        },
+        {
+          "name": "Woordenschat A2 (A2 Vocabulary)",
+          "section": "general",
+          "max_points": 20,
+          "bands": [
+            {
+              "points": 20,
+              "label": "Goed",
+              "description": "Gebruikt passende en gevarieerde alledaagse A2-woordenschat zonder Nederlandse woorden of storende letterlijke vertalingen."
+            },
+            {
+              "points": 14,
+              "label": "Voldoende",
+              "description": "Beschikt over voldoende basiswoordenschat om alle gevraagde informatie helder over te brengen; lichte herhaling hindert het lezen niet."
+            },
+            {
+              "points": 8,
+              "label": "Matig",
+              "description": "Beperkte woordenschat met veel herhaling, onjuiste woordkeus of enkele Nederlandse woorden in de Engelse tekst."
+            },
+            {
+              "points": 0,
+              "label": "Onvoldoende",
+              "description": "Te beperkte Engelse woordenschat om de boodschap duidelijk te maken."
+            }
+          ]
+        },
+        {
+          "name": "Grammatica & Zinsbouw (Grammar & Sentence Structure)",
+          "section": "general",
+          "max_points": 15,
+          "bands": [
+            {
+              "points": 15,
+              "label": "Goed",
+              "description": "Gebruikt basiswerkwoorden (to be, to have, present simple), lidwoorden en voorzetsels van tijd en plaats grotendeels foutloos in volledige zinnen."
+            },
+            {
+              "points": 10,
+              "label": "Voldoende",
+              "description": "Maakt enkele fouten in werkwoordsvormen, lidwoorden of woordvolgorde, maar elke zin blijft zonder moeite te begrijpen."
+            },
+            {
+              "points": 5,
+              "label": "Matig",
+              "description": "Veel elementaire fouten en onvolledige zinnen waardoor de lezer regelmatig moet raden naar de bedoeling."
+            },
+            {
+              "points": 0,
+              "label": "Onvoldoende",
+              "description": "Ernstige grammaticale fouten maken de tekst grotendeels onbegrijpelijk."
+            }
+          ]
+        },
+        {
+          "name": "Spelling & Interpunctie (Spelling & Punctuation)",
+          "section": "general",
+          "max_points": 15,
+          "bands": [
+            {
+              "points": 15,
+              "label": "Goed",
+              "description": "Spelt alledaagse woorden vrijwel foutloos en past hoofdletters (zinsbegin, 'I', dagen), punten en vraagtekens consequent correct toe."
+            },
+            {
+              "points": 10,
+              "label": "Voldoende",
+              "description": "Enkele spelfouten of gemiste leestekens, maar de tekst blijft prettig leesbaar zonder begripsproblemen."
+            },
+            {
+              "points": 5,
+              "label": "Matig",
+              "description": "Regelmatige spelfouten in basiswoorden (zoals to/too/two of their/there) en slordig gebruik van hoofdletters of punten."
+            },
+            {
+              "points": 0,
+              "label": "Onvoldoende",
+              "description": "Zoveel spelfouten en ontbrekende interpunctie dat de tekst nauwelijks te lezen is."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rubric_a2_final_speaking",
+      "title": "Beoordelingsrubric — Afsluitende Toets A2 Spreken (Speaking)",
+      "linked_item_id": "a2_final_speaking",
+      "total_points": 100,
+      "criteria": [
+        {
+          "name": "Voorstellen & Opdrachtvervulling (Self-Introduction & Task Completion)",
+          "section": "general",
+          "max_points": 20,
+          "bands": [
+            {
+              "points": 20,
+              "label": "Goed (A2+)",
+              "description": "Geeft een volledige, zelfverzekerde korte presentatie over zichzelf en behandelt alle gevraagde punten van de opdrachtkaart helder en concreet."
+            },
+            {
+              "points": 14,
+              "label": "Voldoende (A2)",
+              "description": "Stelt zichzelf duidelijk voor en bespreekt alle hoofdpunten van de kaart, al blijft één onderdeel beknopt."
+            },
+            {
+              "points": 8,
+              "label": "Matig (A1)",
+              "description": "Zeer korte voorstelling waarbij verplichte punten ontbreken of alleen na herhaalde hints van de assessor aan bod komen."
+            },
+            {
+              "points": 0,
+              "label": "Onvoldoende",
+              "description": "Voert de presentatie niet uit of komt niet tot herkenbare inhoud."
+            }
+          ]
+        },
+        {
+          "name": "Interactie & 3 Vervolgvragen (Interaction & Follow-Up Questions)",
+          "section": "general",
+          "max_points": 20,
+          "bands": [
+            {
+              "points": 20,
+              "label": "Goed",
+              "description": "Begrijpt alle drie de vervolgvragen direct en geeft volledige, relevante Engelse antwoorden met een korte uitleg of voorbeeld."
+            },
+            {
+              "points": 14,
+              "label": "Voldoende",
+              "description": "Begrijpt de drie vervolgvragen (eventueel na één rustige herhaling) en geeft passende, eenvoudige Engelse antwoorden."
+            },
+            {
+              "points": 8,
+              "label": "Matig",
+              "description": "Heeft moeite met het begrijpen van de vragen en reageert voornamelijk met losse ja/nee-antwoorden of enkele woorden."
+            },
+            {
+              "points": 0,
+              "label": "Onvoldoende",
+              "description": "Kan niet reageren op de vervolgvragen in het Engels."
+            }
+          ]
+        },
+        {
+          "name": "Woordenschat A2 (A2 Vocabulary)",
+          "section": "general",
+          "max_points": 20,
+          "bands": [
+            {
+              "points": 20,
+              "label": "Goed",
+              "description": "Gebruikt geschikte en gevarieerde A2-woordenschat over dagelijks leven, hobby's, school en werk zonder terug te vallen op Nederlands."
+            },
+            {
+              "points": 14,
+              "label": "Voldoende",
+              "description": "Voldoende alledaagse woordenschat om alles begrijpelijk te vertellen; af en toe een herhaling of eenvoudig gezocht woord."
+            },
+            {
+              "points": 8,
+              "label": "Matig",
+              "description": "Beperkte basiswoordenschat met veel herhaling en herhaaldelijk gebruik van Nederlandse woorden."
+            },
+            {
+              "points": 0,
+              "label": "Onvoldoende",
+              "description": "Onvoldoende Engelse woordenschat om eenvoudige antwoorden te geven."
+            }
+          ]
+        },
+        {
+          "name": "Basisgrammatica (Basic Grammar)",
+          "section": "general",
+          "max_points": 20,
+          "bands": [
+            {
+              "points": 20,
+              "label": "Goed",
+              "description": "Gebruikt eenvoudige zinnen met to be, to have, present simple en verbindingswoorden (and, but, because) grotendeels correct."
+            },
+            {
+              "points": 14,
+              "label": "Voldoende",
+              "description": "Maakt zichtbare fouten in werkwoordsvormen of woordvolgorde, maar de boodschap blijft steeds helder en goed te volgen."
+            },
+            {
+              "points": 8,
+              "label": "Matig",
+              "description": "Spreekt vrijwel uitsluitend in onvolledige zinnen of losse woordgroepen met veel storende basisfouten."
+            },
+            {
+              "points": 0,
+              "label": "Onvoldoende",
+              "description": "Grammaticale tekortkomingen verhinderen begrip tijdens het hele gesprek."
+            }
+          ]
+        },
+        {
+          "name": "Uitspraak & Spreektempo (Pronunciation & Pace)",
+          "section": "general",
+          "max_points": 20,
+          "bands": [
+            {
+              "points": 20,
+              "label": "Goed",
+              "description": "Duidelijke, goed verstaanbare uitspraak in een rustig en natuurlijk spreektempo; een licht Nederlands accent stoort nergens."
+            },
+            {
+              "points": 14,
+              "label": "Voldoende",
+              "description": "Over het algemeen goed verstaanbaar met korte denkpauzes en incidentele uitspraakfouten bij minder bekende woorden."
+            },
+            {
+              "points": 8,
+              "label": "Matig",
+              "description": "Veel lange stiltes, stokkend spreektempo of uitspraakfouten waardoor de luisteraar geregeld extra moet opletten."
+            },
+            {
+              "points": 0,
+              "label": "Onvoldoende",
+              "description": "Grotendeels onverstaanbaar of komt nauwelijks tot gesproken Engels."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

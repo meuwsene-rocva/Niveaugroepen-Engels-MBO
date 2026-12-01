@@ -1,0 +1,978 @@
+{
+  "modules": [
+    {
+      "id": "a2_introducing",
+      "name": "Introducing for Starters (Hey, this is me!)",
+      "category": "basis",
+      "period": 1,
+      "weeks": 3,
+      "ai_policy": "Live 2–3 minute classroom presentation with visual slides (short keywords only, no full written script); no phones, translators, or AI tools are permitted during the live talk.",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "title": "Personal Details, Greetings, Hobbies & Daily Life",
+          "objectives": [
+            "Introduce yourself politely in English with your name, age, home town, and family.",
+            "Describe your hobbies, favourite activities, and daily routines using simple Present Simple sentences.",
+            "Connect short ideas clearly using 'and', 'but', and 'because'."
+          ],
+          "theory_md": "Introducing yourself is often the very first conversation you have in English — with a new classmate, a foreign visitor, or a colleague on your work placement. Clear, short sentences make a warm and confident first impression.\n\n#### 1. Greetings & Personal Information\n\n| Topic | Useful A2 Sentence Starters | Example |\n|---|---|---|\n| **Greeting** | *Hello everyone!* · *Good morning!* · *Hi, my name is...* | *Good morning everyone! My name is Lotte.* |\n| **Age** | *I am ... years old.* | *I am seventeen years old.* |\n| **Home & Origin** | *I live in...* · *I am from...* · *I come from...* | *I live in Breda with my parents and my younger brother.* |\n| **Hobbies & Free Time** | *In my free time, I like...* · *My favourite hobby is...* · *I enjoy...* | *In my free time, I enjoy cycling and baking cakes.* |\n| **Daily Routine & Job** | *On weekdays, I...* · *On Saturdays, I work at...* | *On Saturdays, I work part-time at a local bakery.* |\n\n#### 2. Connecting Your Ideas (`and`, `but`, `because`)\n\nInstead of speaking in tiny, separate sentences, link two ideas together:\n\n- **`and`** adds similar information: *I live in Zwolle **and** I cycle to college every morning.*\n- **`but`** shows a contrast or difference: *I like football, **but** I do not have much free time on weekdays.*\n- **`because`** gives a clear reason: *I enjoy cooking **because** I love making fresh meals for my friends.*",
+          "theory_nl_support_md": "- **Leeftijd zeggen in het Engels:** Gebruik altijd **`I am`** (*I am 17 years old*), nooit *I have 17 years*! Net als in het Nederlands zeg je dus *ik ben*.\n- **Hoofdletter `I`:** Het Engelse woordje **`I`** (*ik*) schrijf je **altijd** met een hoofdletter, ook midden in een zin (*My name is Daan and **I** live in Groningen*).\n- **Hobby's benoemen:** Na *I like* en *I enjoy* gebruik je vaak de `-ing`-vorm van een werkwoord (*I enjoy cycling*, *I like playing football*, *I like listening to music*).\n- **Zinnen langer maken:** Koppel korte zinnen met **`and`** (*en*), **`but`** (*maar*) en **`because`** (*omdat*). Zo klinkt je verhaal meteen rustiger en natuurlijker.",
+          "model_example_md": "Good morning everyone! My name is Lotte and I am seventeen years old. I live in a quiet street in Breda with my parents, my younger brother, and our small dog.\n\nIn my free time, I enjoy cycling along the canal and baking bread at home. I also like watching comedy series, but I never stay up late on school nights because my first lesson starts early. On Saturdays, I work part-time at a local bakery near the town square. I really like my job because the customers are friendly and I learn new practical skills every weekend.",
+          "exercises": [
+            {
+              "id": "a2_int_l1_q1",
+              "type": "mcq",
+              "prompt": "Choose the sentence that states a student's age and home town accurately in English.",
+              "options": [
+                "A. I have seventeen years old and i live in Tilburg.",
+                "B. I am seventeen years and I am live in Tilburg.",
+                "C. I am seventeen years old and I live in Tilburg.",
+                "D. I have seventeen years and I live in Tilburg."
+              ],
+              "points": 1,
+              "answer": "C",
+              "explanation": "In English, age always uses 'to be' ('I am seventeen years old'), the pronoun 'I' is always capitalised, and 'live' is a Present Simple verb ('I live in Tilburg')."
+            },
+            {
+              "id": "a2_int_l1_q2",
+              "type": "fill_blank",
+              "prompt": "Complete the sentence with 'and', 'but', or 'because': \"I enjoy cooking ________ I like making fresh food for my family.\"",
+              "points": 1,
+              "answer": "because",
+              "explanation": "Use 'because' to explain the reason why you enjoy cooking."
+            },
+            {
+              "id": "a2_int_l1_q3",
+              "type": "true_false",
+              "prompt": "In standard English, it is correct to say 'I have eighteen years' when telling someone your age.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "False",
+              "explanation": "English uses 'to be' for age: say 'I am eighteen' or 'I am eighteen years old', never 'I have eighteen years'."
+            },
+            {
+              "id": "a2_int_l1_q4",
+              "type": "mcq",
+              "prompt": "Choose the best linking word to show a contrast: \"I love playing football, ________ I do not have time to train on weekdays.\"",
+              "options": [
+                "A. but",
+                "B. because",
+                "C. and",
+                "D. so"
+              ],
+              "points": 1,
+              "answer": "A",
+              "explanation": "'But' connects two contrasting ideas: loving football versus not having time on weekdays."
+            },
+            {
+              "id": "a2_int_l1_q5",
+              "type": "fill_blank",
+              "prompt": "Complete the introduction with the correct form of 'to be' (am / is / are): \"Hello everyone! My name is Daan and I ________ from Groningen.\"",
+              "points": 1,
+              "answer": "am",
+              "explanation": "With the subject 'I', the Present Simple form of 'to be' is always 'am'."
+            },
+            {
+              "id": "a2_int_l1_q6",
+              "type": "short_answer",
+              "prompt": "Write three short English sentences introducing yourself: state (1) your name and age, (2) where you live, and (3) one hobby or weekend activity using 'because'.",
+              "points": 2,
+              "answer": "Hello! My name is Samir and I am eighteen years old. I live in Utrecht with my parents and my sister. In my free time, I enjoy playing basketball because it keeps me fit and I see my friends.",
+              "explanation": "A strong A2 response uses 'I am ... years old', capital 'I', 'I live in ...', and a simple reason introduced by 'because'."
+            }
+          ]
+        },
+        {
+          "lesson_number": 2,
+          "title": "Your Study Programme, Future Career & Visual Presentation Skills",
+          "objectives": [
+            "Talk simply about your MBO study programme, favourite subjects, and future workplace goals.",
+            "Design clean visual slides with photos and short keywords instead of full paragraphs.",
+            "Open, structure, and close a short 2–3 minute presentation clearly while keeping eye contact."
+          ],
+          "theory_md": "In the second part of your presentation, you tell your classmates and teacher about your study programme and your plans for the future. Clear signposting phrases and simple visual slides help you speak calmly without reading from paper.\n\n#### 1. Talking About Your Study Programme & Future Job\n\n| Focus | Useful A2 Phrases | Example |\n|---|---|---|\n| **Study programme** | *I am studying...* · *I am a first-year student in...* | *I am studying electrical engineering at college.* |\n| **Why you chose it** | *I chose this programme because...* · *My favourite part is...* | *I chose this programme because I enjoy practical work.* |\n| **Work placement** | *Next period, I start my work placement at...* | *Next spring, I want to do my work placement at a local hotel.* |\n| **Future career** | *In the future, I would like to work as...* · *My dream job is...* | *In the future, I would like to work as a solar panel technician.* |\n\n#### 2. Visual Slides & Confident Delivery\n\n- **Keep slides visual and clean:** Use **4 to 6 slides** with clear photos or icons and **maximum 3–5 short keywords** per slide — never copy full sentences onto a slide!\n- **Use simple signposts:** *First, I will tell you about my family... Next, let's look at my hobbies... Finally, here are my plans for the future.*\n- **Open & close politely:** Open with *Good morning everyone, today I want to introduce myself.* Close with *Thank you for listening. Do you have any questions?*\n- **Delivery habits:** Stand comfortably, look at your classmates, speak slowly and clearly, and use your slide keywords only as gentle reminders.",
+          "theory_nl_support_md": "- **Handige mbo-woorden in het Engels:** *opleiding* = **`study programme`** of **`vocational course`**; *stage* = **`work placement`** of **`internship`**; *vak* = **`subject`**; *droombaan* = **`dream job`**.\n- **Gouden dia-regel (géén tekstmuur!):** Zet op elke dia alleen een passende foto en **hooguit 3 tot 5 korte steekwoorden** (bijvoorbeeld: *Zwolle · 18 · Solar panels*). Als je hele zinnen op je dia zet, ga je automatisch voorlezen — en voorlezen kost punten op presentatievaardigheden.\n- **Zenuwachtig voor presenteren?** Oefen je eerste twee zinnen en je slotzin (*Thank you for listening. Do you have any questions?*) een paar keer hardop. Een sterke start geeft direct rust!",
+          "model_example_md": "Slide Plan (4 Visual Slides — Keywords Only):\n- Slide 1 (Photo of Zwolle station): Youssef · 18 · Zwolle\n- Slide 2 (Photo of a football pitch & headphones): Football · Music · Family\n- Slide 3 (Photo of a technical workshop): Electrical Engineering · Practical lessons\n- Slide 4 (Photo of solar panels on a roof): Future goal · Green energy · Own van\n\nSpoken Excerpt (Slides 3 & 4):\n\"Next, I want to tell you about my study programme. I am studying electrical engineering in Zwolle. I chose this course because I like working with my hands and solving small technical problems. My favourite lessons are in the workshop. Finally, here is my goal for the future. After college, I would like to install solar panels for houses and small businesses because clean energy is very important. Thank you for listening! Do you have any questions?\"",
+          "exercises": [
+            {
+              "id": "a2_int_l2_q1",
+              "type": "mcq",
+              "prompt": "Which slide design follows good visual presentation rules for an A2 Starters talk?",
+              "options": [
+                "A. One slide with twelve full sentences copied from a written script.",
+                "B. A blank white slide with tiny grey text explaining every detail.",
+                "C. A slide filled with six paragraphs so you can read every word aloud.",
+                "D. One clear photo of a kitchen plus three short keywords: 'Cooking · Bakery · Saturdays'."
+              ],
+              "points": 1,
+              "answer": "D",
+              "explanation": "Good slides support your speech visually with images and 3–5 short keywords so you speak naturally instead of reading paragraphs."
+            },
+            {
+              "id": "a2_int_l2_q2",
+              "type": "true_false",
+              "prompt": "Using short keywords and clear photos on your slides helps you keep eye contact with your classmates and teacher.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "True",
+              "explanation": "Short keywords act as quick memory cues so you can look at your audience rather than staring at long lines of text."
+            },
+            {
+              "id": "a2_int_l2_q3",
+              "type": "fill_blank",
+              "prompt": "Complete this polite closing phrase for the end of your presentation: \"Thank you very much for ________. Do you have any questions?\"",
+              "points": 1,
+              "answer": "listening",
+              "explanation": "'Thank you for listening' is the standard polite phrase to finish a presentation in English."
+            },
+            {
+              "id": "a2_int_l2_q4",
+              "type": "mcq",
+              "prompt": "Choose the clearest and most accurate way to talk about your MBO study programme.",
+              "options": [
+                "A. I am study hospitality because help guests is fun.",
+                "B. I am studying hospitality because I enjoy helping guests.",
+                "C. I studying hospitality and because I enjoy help guests.",
+                "D. I am studied hospitality because I am enjoy guests."
+              ],
+              "points": 1,
+              "answer": "B",
+              "explanation": "Use 'I am studying ...' for your current course and 'I enjoy + -ing' ('helping') to explain why you like it."
+            },
+            {
+              "id": "a2_int_l2_q5",
+              "type": "true_false",
+              "prompt": "Reading a full written script aloud from your phone is a good way to score high points for presentation skills.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "False",
+              "explanation": "Phones are not allowed during the live presentation, and reading a full script prevents eye contact and natural speaking."
+            },
+            {
+              "id": "a2_int_l2_q6",
+              "type": "short_answer",
+              "prompt": "Write three short English sentences about your study programme and future job goal, and list 3 short slide keywords to display behind you.",
+              "points": 2,
+              "answer": "Keywords: Childcare · Creative games · Primary school. Speech: I am studying childcare at college. I chose this programme because I love helping young children learn and play. In the future, I would like to work in a friendly after-school club.",
+              "explanation": "Includes 3 concise slide keywords plus three clear A2 sentences covering study programme, reason ('because'), and future goal ('would like to')."
+            }
+          ]
+        }
+      ],
+      "assessment": {
+        "type": "speaking_rubric",
+        "title": "Introducing for Starters — Live Presentation (Hey, this is me!)",
+        "duration_minutes": 15,
+        "time_limit_desc": "2–3 minutes live presentation + 1–2 short questions",
+        "student_instructions_md": "#### What to Prepare (*Wat bereid je voor?*)\n\nShow your teacher and classmates who you are in a **2 to 3 minute live presentation** in English, supported by **4 to 6 visual slides** (PowerPoint, Canva, or printed visual cue cards). Your slides may contain **photos, icons, and maximum 5 short keywords per slide** — no full sentences!\n\nMake sure you cover all **five required topics**:\n\n1. **Personal details:** your name, age, home town, and who you live with.\n2. **Daily life:** what a normal college day or weekend looks like for you.\n3. **Hobbies & free time:** at least one hobby, sport, or part-time job and why you like it (using *because*).\n4. **Study programme:** which MBO programme you follow and what you enjoy about it.\n5. **Future plan:** what job, work placement, or goal you would like to reach in the future.\n\n#### Assessment Conditions & Pass Rule (*Toetsregels & Cesuur*)\n\n- Delivered **live in class** (or 1-on-1 with your teacher) **without** phones, translators, AI tools, or a written script.\n- After your talk, your teacher will ask **1 or 2 short, friendly follow-up questions** in English.\n- Assessed using the official 100-point **Introducing for Starters** rubric in your Assessment Booklet (*Beoordelingsboekje*): you need at least **70 / 100 points (70%)** to pass (maximum **4 attempts**).",
+        "teacher_instructions_md": "#### Afnameprotocol — Introducing for Starters (Live Presentatie · AI-proof)\n\n1. **Condities:** Live mondelinge afname in de klas of in een kleine groep (ca. 15 min voorbereidingscheck + presentatieslot van 2–3 minuten per student + 1–2 korte vragen). Studenten mogen **uitsluitend** hun visuele dia's met steekwoorden (max. 5 woorden per dia) gebruiken — géén volledig uitgeschreven spreektekst, telefoon, vertaalapp of AI.\n2. **Poging 1 — Live Checklijst (5 verplichte inhoudspunten):**\n   - Persoonsgegevens (naam, leeftijd, woonplaats, thuissituatie).\n   - Dagelijks leven / week- of weekendritme.\n   - Hobby's, sport of bijbaan (met korte reden met *because*).\n   - Huidige mbo-opleiding en voorkeur.\n   - Toekomstplan of stagewens.\n3. **Spontane Verificatievragen (kies 1–2 korte A2-vragen na afloop):**\n   - *\"What do you usually do on Sunday morning?\"*\n   - *\"Which lesson at college do you enjoy most, and why?\"*\n   - *\"Would you like to work in the Netherlands or abroad in the future?\"*\n   - *\"How do you travel to college every day?\"*\n4. **Herkansing (Poging 2–4):** Laat de student eerst de dia's aanpassen (alle volledige zinnen verwijderen, uitsluitend steekwoorden) en voeg één extra verplicht detail toe (bijvoorbeeld een typisch weekend of een korte beschrijving van een bijbaan/stage-ervaring), plus 2 andere korte vervolgvragen.\n5. **Koppeling aan `rubric_a2_introducing` (100 punten, cesuur ≥ 70p):**\n   - *Taalprestatie & Basisgrammatica (50p):* 50 / 35 / 20 / 0.\n   - *Inhoud & Opbouw (30p):* 30 / 21 / 12 / 0.\n   - *Presentatievaardigheden & Visuele Steun (20p):* 20 / 14 / 8 / 0.\n   - *Band 2 (Voldoende A2):* 35 + 21 + 14 = **70 punten**.",
+        "rubric_id": "rubric_a2_introducing"
+      }
+    },
+    {
+      "id": "a2_numbers",
+      "name": "Numbers for Starters (0–100)",
+      "category": "basis",
+      "period": 1,
+      "weeks": 3,
+      "ai_policy": "Live oral counting check (0–100) with the teacher plus a supervised in-class written number-spelling test; no phones, calculators, dictionaries, or AI tools are permitted.",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "title": "Cardinal Numbers 0–100, Spelling Traps, Prices & Phone Numbers",
+          "objectives": [
+            "Count and pronounce all English cardinal numbers from 0 to 100 accurately, distinguishing '-teen' from '-ty'.",
+            "Spell high-frequency trap numbers (fourteen/forty, fifteen/fifty, eighteen/eighty) and hyphenated compounds (21–99) correctly.",
+            "Understand and state everyday prices, room or locker numbers, and phone numbers in English."
+          ],
+          "theory_md": "You use numbers every day at college, in shops, and at work — from locker numbers and bus routes to prices and phone numbers. Learning a few core patterns makes all numbers from 0 to 100 easy to say and spell.\n\n#### 1. Numbers 0–20 & Tens 20–100\n\n| 0–9 | 10–19 | Tens (20–100) |\n|---|---|---|\n| 0 **zero** (*oh* in phone numbers) | 10 **ten** | 20 **twenty** |\n| 1 **one** · 2 **two** · 3 **three** | 11 **eleven** · 12 **twelve** · 13 **thirteen** | 30 **thirty** · 40 **forty** *(no 'u'!)* |\n| 4 **four** · 5 **five** · 6 **six** | 14 **fourteen** · 15 **fifteen** · 16 **sixteen** | 50 **fifty** · 60 **sixty** · 70 **seventy** |\n| 7 **seven** · 8 **eight** · 9 **nine** | 17 **seventeen** · 18 **eighteen** · 19 **nineteen** | 80 **eighty** · 90 **ninety** · 100 **one hundred** |\n\n#### 2. Hyphens, Spelling Traps & Practical Use\n\n- **Compound numbers (21–99):** Always put the **ten first**, then a **hyphen (`-`)**, then the unit: `21` = **twenty-one**, `47` = **forty-seven**, `89` = **eighty-nine**, `99` = **ninety-nine**.\n- **Four spelling traps to memorise:**\n  - `4` *four* and `14` *fourteen* have a `u`, but **`40` is `forty`** (NO `u`!).\n  - `5` *five* changes to **`fifteen`** (15) and **`fifty`** (50).\n  - `8` *eight* has only **one `t`** in **`eighteen`** (18) and **`eighty`** (80).\n  - `9` *nine* keeps the `e` in **`nineteen`** (19) and **`ninety`** (90).\n- **Pronunciation (`-teen` vs. `-ty`):** Stress the end on `-teen` (*thir-**TEEN***, *fif-**TEEN***) and stress the start on `-ty` (***THIR**-ty*, ***FIF**-ty*).\n- **Prices & Phone Numbers:** Say `€15` as *fifteen euros*, `€4.50` as *four euros fifty*. Read phone numbers digit by digit, using *oh* or *zero* and *double* for two identical digits (`06-44-29` → *oh-six, double four, two-nine*).",
+          "theory_nl_support_md": "- **Volgorde precies andersom dan in het Nederlands:** In het Nederlands zeg je *zevenenveertig* (eerst 7, dan 40), maar in het Engels zeg je altijd eerst het tiental met een **koppelteken**: **`forty-seven`** (47), **`sixty-seven`** (67), **`eighty-nine`** (89).\n- **Grootste spelfout (`forty`):** Schrijf **`forty`** (40) altijd **zonder `u`**! Alleen *four* (4) en *fourteen* (14) hebben een `u`.\n- **Hoorbaar verschil `-teen` / `-ty`:** Zeg de klemtoon duidelijk mee: *four-**TEEN*** (14) tegenover ***FOR**-ty* (40); *fif-**TEEN*** (15) tegenover ***FIF**-ty* (50). Zo ontstaat er nooit verwarring bij prijzen of busnummers!\n- **Prijzen & telefoonnummers:** Bij telefoonnummers lees je cijfer voor cijfer op (*zero* of *oh*), nooit in tientallen zoals in het Nederlands.",
+          "model_example_md": "College Reception Desk — Short Practical Exchange:\n- Receptionist: \"Good morning! Welcome to the hospitality workshop. What is your student card number?\"\n- Anouk: \"It is three-eight, double five, zero-nine.\"\n- Receptionist: \"Thank you, Anouk. Your practical kitchen is room thirty-eight on the second floor. Do you need a spare apron today?\"\n- Anouk: \"Yes, please. How much does it cost to buy one?\"\n- Receptionist: \"It costs fourteen euros fifty. And remember: bus sixty-two stops right outside the front gate after class.\"",
+          "exercises": [
+            {
+              "id": "a2_num_l1_q1",
+              "type": "mcq",
+              "prompt": "Which row spells ALL four English numbers correctly?",
+              "options": [
+                "A. fourteen, forty, fifteen, fifty",
+                "B. fourteen, fourty, fifteen, fifty",
+                "C. forteen, forty, fiveteen, fifty",
+                "D. fourteen, fourty, fiveteen, fifthty"
+              ],
+              "points": 1,
+              "answer": "A",
+              "explanation": "'Fourteen' keeps the 'u', 'forty' drops the 'u', and 'five' changes to 'fifteen' and 'fifty'."
+            },
+            {
+              "id": "a2_num_l1_q2",
+              "type": "fill_blank",
+              "prompt": "Read this college front-desk dialogue: Samir: \"Hi! I am Samir, a new student. Could I collect my locker key, please?\" — Receptionist: \"Sure, Samir. Your new student locker number is forty-seven, near the main stairs.\" What is Samir's new student locker number? Write the number in English words (or digits).",
+              "points": 1,
+              "answer": "forty-seven",
+              "accepted_answers": [
+                "47"
+              ],
+              "explanation": "In the front-desk dialogue, the receptionist gives Samir locker number forty-seven (47)."
+            },
+            {
+              "id": "a2_num_l1_q3",
+              "type": "fill_blank",
+              "prompt": "Read this college front-desk dialogue: Samir: \"Locker forty-seven. Great! Is there a fee for the key?\" — Receptionist: \"Yes, a refundable deposit of fifteen euros. You pay by card now and get it back in June.\" How much is the refundable deposit for the locker key?",
+              "points": 1,
+              "answer": "fifteen euros",
+              "accepted_answers": [
+                "15 euros",
+                "€15",
+                "15",
+                "fifteen"
+              ],
+              "explanation": "The receptionist tells Samir that the refundable deposit for the locker key is fifteen euros (€15)."
+            },
+            {
+              "id": "a2_num_l1_q4",
+              "type": "true_false",
+              "prompt": "The English number 40 is spelt 'fourty' with a letter 'u', just like 'four' and 'fourteen'.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "False",
+              "explanation": "40 is always spelt 'forty' without a 'u'."
+            },
+            {
+              "id": "a2_num_l1_q5",
+              "type": "fill_blank",
+              "prompt": "Write the number 89 in full English words (remember the hyphen): ________.",
+              "points": 1,
+              "answer": "eighty-nine",
+              "explanation": "Compound numbers from 21 to 99 put the ten first, followed by a hyphen and the unit: 'eighty-nine'."
+            },
+            {
+              "id": "a2_num_l1_q6",
+              "type": "mcq",
+              "prompt": "Which English number matches the Dutch number 'zevenenzestig'?",
+              "options": [
+                "A. seventy-six",
+                "B. sixty-six",
+                "C. sixty-seven",
+                "D. seventeen-six"
+              ],
+              "points": 1,
+              "answer": "C",
+              "explanation": "'Zevenenzestig' is 67: in English you always state the ten first ('sixty') and then the unit ('seven') → 'sixty-seven'."
+            }
+          ]
+        },
+        {
+          "lesson_number": 2,
+          "title": "Ordinal Numbers (1st–31st), Dates, Birthdays & Schedules",
+          "objectives": [
+            "Form and spell English ordinal numbers from first (1st) to thirty-first (31st) accurately.",
+            "Write and pronounce British English dates and birthdays using the right prepositions ('on' and 'in').",
+            "Read simple college event calendars, room floors, and appointment dates."
+          ],
+          "theory_md": "Ordinal numbers show order and position — such as dates (*the twelfth of October*), building floors (*on the second floor*), and competition results (*first place*).\n\n#### 1. Key Ordinal Numbers (1st–31st)\n\n| Number | Short Form | Full Spelling | Spelling Watch-Out |\n|---|---|---|---|\n| 1 / 2 / 3 | **1st / 2nd / 3rd** | **first / second / third** | Completely irregular endings (`-st`, `-nd`, `-rd`). |\n| 4 / 5 / 6 / 7 | **4th / 5th / 6th / 7th** | **fourth / fifth / sixth / seventh** | `five` → **`fifth`** (not *fiveth*). |\n| 8 / 9 / 10 | **8th / 9th / 10th** | **eighth / ninth / tenth** | `eight` → **`eighth`** (one `t`); `nine` → **`ninth`** (drop `-e`). |\n| 11 / 12 / 13 | **11th / 12th / 13th** | **eleventh / twelfth / thirteenth** | All three end in **`-th`**! `twelve` → **`twelfth`** (`-ve` → `-f`). |\n| 20 / 30 | **20th / 30th** | **twentieth / thirtieth** | Change `-y` to **`-ieth`**. |\n| 21 / 22 / 23 / 31 | **21st / 22nd / 23rd / 31st** | **twenty-first / twenty-second / twenty-third / thirty-first** | Only the final digit changes to ordinal, with a hyphen! |\n\n#### 2. British English Dates & Birthdays\n\n- **How to write British dates:** Day first, then month (capitalised!): `14 October` or `14th October`.\n- **How to say British dates aloud:** Always add **`the`** and **`of`**: `14th October` → *the fourteenth of October*; `23rd April` → *the twenty-third of April*.\n- **Prepositions for dates:** Use **`on`** for an exact date or day (*My birthday is **on** 20 June*) and **`in`** for a month alone (*Our sports day is **in** October*).",
+          "theory_nl_support_md": "- **Vier veelgetoetste rangtelwoorden om uit je hoofd te leren:** **`fifth`** (5e, nooit *fiveth*), **`eighth`** (8e, slechts één `t`), **`ninth`** (9e, géén `e`) en **`twelfth`** (12e, `ve` verandert in `f`).\n- **Let op 11th, 12th en 13th:** Deze drie eindigen **altijd op `-th`** (*eleventh, twelfth, thirteenth*) — gebruik hier nooit `-st`, `-nd` of `-rd`!\n- **Tientallen op `-y`:** `twenty` wordt **`twentieth`** en `thirty` wordt **`thirtieth`** (`y` → `ie` + `th`).\n- **Data uitspreken:** Je schrijft vaak `12 May`, maar je zegt hardop altijd *the twelfth of May*. Gebruik **`on`** bij een exacte datum (*on 12 May*) en **`in`** bij alleen een maand (*in May*).",
+          "model_example_md": "Student Council Notice — Autumn College Calendar:\n- Welcome Coffee Morning: 3rd September (on the second floor, Student Lounge)\n- Annual Sports Day: 12th October (meet at the main sports hall)\n- Work Placement Information Fair: 21st November (ground floor hall)\n- Winter Charity Market: 15th December (main courtyard)\n\nSpoken reminder: \"Don't forget! Our Welcome Coffee is on the third of September on the second floor, and the Work Placement Fair is on the twenty-first of November.\"",
+          "exercises": [
+            {
+              "id": "a2_num_l2_q1",
+              "type": "mcq",
+              "prompt": "Choose the group in which ALL four ordinal numbers are spelt correctly.",
+              "options": [
+                "A. fiveth, eighth, nineth, twelfth",
+                "B. fifth, eightth, ninth, twelveth",
+                "C. fifth, eighth, nineth, twelveth",
+                "D. fifth, eighth, ninth, twelfth"
+              ],
+              "points": 1,
+              "answer": "D",
+              "explanation": "The four tricky spellings are 'fifth' (-ve → -fth), 'eighth' (one 't'), 'ninth' (drop silent -e), and 'twelfth' (-ve → -fth)."
+            },
+            {
+              "id": "a2_num_l2_q2",
+              "type": "fill_blank",
+              "prompt": "Write the ordinal number for 12th in full English words: \"Our college open evening is on the ________ of November.\"",
+              "points": 1,
+              "answer": "twelfth",
+              "explanation": "'Twelve' changes -ve to -f before adding -th: 'twelfth'."
+            },
+            {
+              "id": "a2_num_l2_q3",
+              "type": "mcq",
+              "prompt": "How do you say the British English date '23rd April' aloud?",
+              "options": [
+                "A. twenty-three April",
+                "B. the twenty-third of April",
+                "C. the twenty-threeth of April",
+                "D. April twenty-thirdth"
+              ],
+              "points": 1,
+              "answer": "B",
+              "explanation": "In spoken British English, say 'the' + ordinal number + 'of' + month: 'the twenty-third of April'."
+            },
+            {
+              "id": "a2_num_l2_q4",
+              "type": "true_false",
+              "prompt": "The correct short forms for 11, 12, and 13 as ordinal numbers are 11th, 12th, and 13th — NOT 11st, 12nd, or 13rd.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "True",
+              "explanation": "Eleventh, twelfth, and thirteenth all end in -th, so their short forms are 11th, 12th, and 13th."
+            },
+            {
+              "id": "a2_num_l2_q5",
+              "type": "fill_blank",
+              "prompt": "Write the ordinal number for 20th in full English words: \"My birthday is on the ________ of June.\"",
+              "points": 1,
+              "answer": "twentieth",
+              "explanation": "For tens ending in -y ('twenty', 'thirty'), change -y to -ie and add -th: 'twentieth'."
+            },
+            {
+              "id": "a2_num_l2_q6",
+              "type": "short_answer",
+              "prompt": "Write two complete English sentences: (1) state your birthday (or an example birthday) using an ordinal number in words and the preposition 'on', and (2) state which floor your classroom is on.",
+              "points": 2,
+              "answer": "My birthday is on the ninth of May. Our English classroom is on the second floor.",
+              "explanation": "Uses 'on' + 'the [ordinal] of [Capitalised Month]' and an ordinal floor number ('first/second/third floor')."
+            }
+          ]
+        }
+      ],
+      "assessment": {
+        "type": "speaking_writing_test",
+        "title": "Numbers for Starters — Oral Counting & Written Number Spelling Test",
+        "duration_minutes": 25,
+        "student_instructions_md": "#### What to Expect (*Wat kun je verwachten?*)\n\nThis assessment checks whether you can both **say** and **spell** English numbers from 0 to 100 and common ordinal numbers accurately. It consists of two supervised parts:\n\n- **Part 1 — Oral Counting & Pronunciation (50 points · approx. 3–4 minutes):** Individually with your teacher, you will count clearly in English across 0–100 (including tens and selected numbers such as 13/30, 14/40, 15/50, and compound numbers) and read a few everyday prices, dates, and phone numbers aloud.\n- **Part 2 — Written Number Spelling Test (50 points · approx. 15–20 minutes):** Under teacher supervision in class, write the requested cardinal numbers (0–100) and key ordinal numbers accurately in full English words, paying close attention to spelling traps (*forty*, *fifteen*, *ninth*, *twelfth*) and hyphens (*twenty-one* to *ninety-nine*).\n\n#### Assessment Conditions & Pass Rule (*Toetsregels & Cesuur*)\n\n- Taken individually under direct teacher supervision **without** phones, calculators, dictionaries, spellcheckers, or AI tools.\n- Assessed using the official 100-point **Numbers for Starters** rubric in your Assessment Booklet (*Beoordelingsboekje*): you need at least **70 / 100 points (70%)** to pass (maximum **4 attempts**).",
+        "teacher_instructions_md": "#### Afnameprotocol — Numbers for Starters (0–100 · AI-proof)\n\n1. **Condities:** Individuele mondelinge telcheck + gecontroleerde klassikale/digitale schrijftoets zonder telefoon, rekenmachine, woordenboek, spellingchecker of AI.\n2. **Deel 1 — Mondeling Tellen 0–100 & Uitspraak (50 punten · ca. 3–4 min per student):**\n   - **Poging 1 — Mondelinge Set A:**\n     - *Stap 1:* Tel vloeiend van `0` t/m `20` en vervolgens in tientallen van `30` t/m `100`.\n     - *Stap 2 (10 steekproefgetallen — let op `-teen`/`-ty` en tiental-eerst):* `13`, `30`, `14`, `40`, `15`, `50`, `68`, `74`, `89`, `92`.\n     - *Stap 3 (4 praktijkitems):* prijs `€18.50`, datum `12th May`, kluisje `47`, telefoonnummer `06-33-81-20`.\n   - **Herkansing (Poging 2–4) — Mondelinge Set B:**\n     - *Stap 1:* Tel `0–20` en tientallen `20–100`.\n     - *Stap 2:* `12`, `20`, `16`, `60`, `17`, `70`, `19`, `90`, `53`, `84`.\n     - *Stap 3:* prijs `€24.90`, datum `21st March`, lokaal `79`, telefoonnummer `06-55-19-40`.\n3. **Deel 2 — Schriftelijk Getallen Spellen (50 punten · ca. 15–20 min):**\n   - **Optie A — Digitale / Korte Kerncheck (12 items `a2_num_test_q01` t/m `q12` = 20 punten totaal):** Omrekening naar de 50-punts rubricschaal: `18–20p (90–100%) = 50p (Goed)`; `14–17p (70–85%) = 35p (Voldoende)`; `9–13p (45–65%) = 20p (Matig)`; `≤ 8p (<45%) = 0p (Onvoldoende)`.\n   - **Optie B — Volledige 50-Item Papieren Schrijfcheck (1 punt per goed gespeld getal = 50 punten):**\n     - *Poging 1 (50 items):* `0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 24, 29, 30, 33, 38, 40, 42, 47, 50, 55, 59, 60, 64, 67, 70, 76, 80, 84, 88, 90, 95, 99, 100, 1st, 3rd, 5th, 9th, 12th`.\n     - *Herkansing Set B (50 alternatieve items):* `0, 2, 4, 5, 8, 9, 11, 12, 13, 14, 15, 18, 19, 20, 22, 25, 28, 30, 31, 34, 39, 40, 43, 46, 49, 50, 52, 57, 60, 61, 68, 70, 73, 77, 79, 80, 82, 85, 89, 90, 91, 94, 98, 100, 2nd, 8th, 11th, 20th, 21st, 31st`.\n     - *Beoordeling 50-item lijst:* `45–50 goed = 50p (Goed)`; `35–44 goed = 35p (Voldoende)`; `22–34 goed = 20p (Matig)`; `≤ 21 goed = 0p (Onvoldoende)`.\n4. **Koppeling aan `rubric_a2_numbers` (100 punten, cesuur ≥ 70p):**\n   - *Mondeling Tellen 0–100 & Uitspraak (50p):* 50 / 35 / 20 / 0.\n   - *Schriftelijk Getallen Spellen (50p):* 50 / 35 / 20 / 0.\n   - *Band 2 (Voldoende A2):* 35 + 35 = **70 punten**.",
+        "questions": [
+          {
+            "id": "a2_num_test_q01",
+            "type": "fill_blank",
+            "section_label": "Part A — Core Cardinal Numbers (1 point each)",
+            "prompt": "Write the number 12 in full English words.",
+            "points": 1,
+            "answer": "twelve",
+            "explanation": "12 is spelt 'twelve' (ending in -ve)."
+          },
+          {
+            "id": "a2_num_test_q02",
+            "type": "fill_blank",
+            "section_label": "Part A — Core Cardinal Numbers (1 point each)",
+            "prompt": "Write the number 14 in full English words.",
+            "points": 1,
+            "answer": "fourteen",
+            "explanation": "14 keeps the 'u' from 'four': 'fourteen'."
+          },
+          {
+            "id": "a2_num_test_q03",
+            "type": "fill_blank",
+            "section_label": "Part A — Core Cardinal Numbers (1 point each)",
+            "prompt": "Write the number 40 in full English words.",
+            "points": 1,
+            "answer": "forty",
+            "explanation": "40 is spelt 'forty' without a 'u'."
+          },
+          {
+            "id": "a2_num_test_q04",
+            "type": "fill_blank",
+            "section_label": "Part A — Core Cardinal Numbers (1 point each)",
+            "prompt": "Write the number 15 in full English words.",
+            "points": 1,
+            "answer": "fifteen",
+            "explanation": "'Five' changes to 'fif-' before '-teen': 'fifteen'."
+          },
+          {
+            "id": "a2_num_test_q05",
+            "type": "fill_blank",
+            "section_label": "Part B — Compound Cardinals & Ordinal Numbers (2 points each)",
+            "prompt": "Write the number 39 in full English words (include the hyphen).",
+            "points": 2,
+            "answer": "thirty-nine",
+            "explanation": "Compound numbers 21–99 place the ten first with a hyphen: 'thirty-nine'."
+          },
+          {
+            "id": "a2_num_test_q06",
+            "type": "fill_blank",
+            "section_label": "Part B — Compound Cardinals & Ordinal Numbers (2 points each)",
+            "prompt": "Write the number 58 in full English words (include the hyphen).",
+            "points": 2,
+            "answer": "fifty-eight",
+            "explanation": "50 is 'fifty' (not 'fivety') and 8 is 'eight': 'fifty-eight'."
+          },
+          {
+            "id": "a2_num_test_q07",
+            "type": "fill_blank",
+            "section_label": "Part B — Compound Cardinals & Ordinal Numbers (2 points each)",
+            "prompt": "Write the number 76 in full English words (include the hyphen).",
+            "points": 2,
+            "answer": "seventy-six",
+            "explanation": "Put the ten first ('seventy'), then a hyphen and the unit ('six'): 'seventy-six'."
+          },
+          {
+            "id": "a2_num_test_q08",
+            "type": "fill_blank",
+            "section_label": "Part B — Compound Cardinals & Ordinal Numbers (2 points each)",
+            "prompt": "Write the number 84 in full English words (include the hyphen).",
+            "points": 2,
+            "answer": "eighty-four",
+            "explanation": "'Eighty' has only one 't', followed by a hyphen and 'four': 'eighty-four'."
+          },
+          {
+            "id": "a2_num_test_q09",
+            "type": "fill_blank",
+            "section_label": "Part B — Compound Cardinals & Ordinal Numbers (2 points each)",
+            "prompt": "Write the number 99 in full English words (include the hyphen).",
+            "points": 2,
+            "answer": "ninety-nine",
+            "explanation": "'Ninety' keeps the 'e' from 'nine': 'ninety-nine'."
+          },
+          {
+            "id": "a2_num_test_q10",
+            "type": "fill_blank",
+            "section_label": "Part B — Compound Cardinals & Ordinal Numbers (2 points each)",
+            "prompt": "Write the ordinal number 5th in full English words.",
+            "points": 2,
+            "answer": "fifth",
+            "explanation": "'Five' changes -ve to -f before -th: 'fifth' (never 'fiveth')."
+          },
+          {
+            "id": "a2_num_test_q11",
+            "type": "fill_blank",
+            "section_label": "Part B — Compound Cardinals & Ordinal Numbers (2 points each)",
+            "prompt": "Write the ordinal number 9th in full English words.",
+            "points": 2,
+            "answer": "ninth",
+            "explanation": "'Nine' drops the silent 'e' before -th: 'ninth' (never 'nineth')."
+          },
+          {
+            "id": "a2_num_test_q12",
+            "type": "fill_blank",
+            "section_label": "Part B — Compound Cardinals & Ordinal Numbers (2 points each)",
+            "prompt": "Write the ordinal number 12th in full English words.",
+            "points": 2,
+            "answer": "twelfth",
+            "explanation": "'Twelve' changes -ve to -f before -th: 'twelfth' (never 'twelveth')."
+          }
+        ],
+        "rubric_id": "rubric_a2_numbers"
+      }
+    },
+    {
+      "id": "a2_spelling",
+      "name": "Spelling for Starters (Alphabet & Names)",
+      "category": "basis",
+      "period": 2,
+      "weeks": 3,
+      "ai_policy": "Live oral alphabet, name, and everyday word spelling check with the teacher plus a supervised classroom audio dictation; no phones, dictionaries, spellcheckers, or AI tools are permitted.",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "title": "The English Alphabet A–Z & Dutch-L1 Sound Traps",
+          "objectives": [
+            "Pronounce and recognise all 26 letters of the English alphabet (A–Z) accurately.",
+            "Avoid common Dutch-English alphabet traps (A/E/I, G/J, K/Q, H/R/Y/W, and British Z).",
+            "Use helpful spoken spelling cues such as 'capital', 'double', and 'space'."
+          ],
+          "theory_md": "At reception desks, on the phone, or when registering an international guest, you often have to spell names and words aloud using the English alphabet. Grouping the 26 letters into **seven sound families** makes them much faster to remember.\n\n#### 1. The English Alphabet Grouped by Sound Family\n\n| Sound Family | Rhymes With | Letters in This Group |\n|---|---|---|\n| `/eɪ/` | *day* | **A, H, J, K** |\n| `/iː/` | *see* | **B, C, D, E, G, P, T, V** |\n| `/e/` | *bed* | **F, L, M, N, S, X, Z** *(British English: `zed`)* |\n| `/aɪ/` | *my* | **I, Y** |\n| `/əʊ/` | *go* | **O** |\n| `/juː/` | *you* | **Q, U, W** |\n| `/ɑː/` | *car* | **R** |\n\n#### 2. Key Traps & Useful Spelling Helpers\n\n- **Watch the vowel chain `A – E – I`:** `A` rhymes with *day*, `E` rhymes with *see*, and `I` rhymes with *my*.\n- **Watch `G` vs. `J`:** `G` rhymes with *see* (`/dʒiː/`), while `J` rhymes with *day* (`/dʒeɪ/`).\n- **Watch `K`, `Q`, `H`, `R`, `Y`, `W`, `Z`:** `K` (*kay*), `Q` (*cue*), `H` (*aitch*), `R` (*are*), `Y` (*why*), `W` (*double-u*), and British `Z` (**`zed`**).\n- **Helpful spoken cues:** Say **`capital B`** for an uppercase letter, **`double l`** for two identical letters in a row (*Zwolle* → *capital Z, W, O, double L, E*), and **`space`** between two words.",
+          "theory_nl_support_md": "- **De drie grootste Nederlandse alfabetvalkuilen:**\n  1. **`A – E – I`:** `A` klinkt als *eej* (niet *aa*), `E` klinkt als *ie* (niet *ee*) en `I` klinkt als *aai* (niet *ie*).\n  2. **`G` en `J` precies andersom:** `G` = *dzjie* (rijmt op *see*), `J` = *dzjeej* (rijmt op *day*).\n  3. **`Y`, `W`, `H`, `Q`, `R` en `Z`:** `Y` = *waai* (zoals *why*), `W` = *dubbel-joe* (nooit *wee*!), `H` = *eetsj* (niet *haa*), `Q` = *kjoe*, `R` = *aar*, en in Brits Engels is `Z` altijd **`zed`**.\n- **Dubbele letters spellen:** Zeg bij twee dezelfde letters achter elkaar altijd **`double`** (*double e* in *Vermeer*, *double o* in *Apeldoorn*) — nooit *two times o*.",
+          "model_example_md": "Classroom Alphabet Warm-Up:\n- Teacher: \"Let's practise three tricky letter groups, Mila. Ready? First group: G, J.\"\n- Mila: \"G as in green — /dʒiː/ — and J as in jacket — /dʒeɪ/.\"\n- Teacher: \"Spot on! Now how do you spell the city 'Zwolle' in British English?\"\n- Mila: \"Capital Z — zed — W, O, double L, E.\"\n- Teacher: \"Excellent! Clear, calm, and easy to write down.\"",
+          "exercises": [
+            {
+              "id": "a2_sp_l1_q1",
+              "type": "mcq",
+              "prompt": "Which group of English letters ALL rhyme with the vowel sound in 'day' (/eɪ/)?",
+              "options": [
+                "A. A, E, I, O",
+                "B. A, H, J, K",
+                "C. B, C, D, G",
+                "D. Q, U, W, Y"
+              ],
+              "points": 1,
+              "answer": "B",
+              "explanation": "A, H, J, and K all share the /eɪ/ sound (rhyming with 'day')."
+            },
+            {
+              "id": "a2_sp_l1_q2",
+              "type": "true_false",
+              "prompt": "In the English alphabet, the letter 'E' sounds like Dutch 'ee' and the letter 'I' sounds like Dutch 'ie'.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "False",
+              "explanation": "In English, 'E' sounds like /iː/ ('ee' in 'see') and 'I' sounds like /aɪ/ ('eye')."
+            },
+            {
+              "id": "a2_sp_l1_q3",
+              "type": "mcq",
+              "prompt": "How are the letters 'G' and 'J' pronounced in the English alphabet?",
+              "options": [
+                "A. 'G' rhymes with 'day' and 'J' rhymes with 'see'.",
+                "B. Both 'G' and 'J' rhyme with 'day'.",
+                "C. 'G' rhymes with 'my' and 'J' rhymes with 'you'.",
+                "D. 'G' rhymes with 'see' (/dʒiː/) and 'J' rhymes with 'day' (/dʒeɪ/)."
+              ],
+              "points": 1,
+              "answer": "D",
+              "explanation": "'G' belongs to the /iː/ ('see') group and 'J' belongs to the /eɪ/ ('day') group."
+            },
+            {
+              "id": "a2_sp_l1_q4",
+              "type": "fill_blank",
+              "prompt": "In standard British English, how is the final letter of the alphabet (Z) pronounced? Write the three-letter word: ________.",
+              "points": 1,
+              "answer": "zed",
+              "explanation": "British English pronounces the letter Z as 'zed' (rhyming with 'bed')."
+            },
+            {
+              "id": "a2_sp_l1_q5",
+              "type": "mcq",
+              "prompt": "How should you say the double letter in the Dutch city name 'Apeldoorn' when spelling it in English?",
+              "options": [
+                "A. double o",
+                "B. two times o",
+                "C. twin o",
+                "D. repeat o"
+              ],
+              "points": 1,
+              "answer": "A",
+              "explanation": "Use 'double' before a repeated letter in English ('double o', 'double l', 'double k')."
+            },
+            {
+              "id": "a2_sp_l1_q6",
+              "type": "true_false",
+              "prompt": "The English letters 'I' and 'Y' belong to the same rhyme family (both end with the /aɪ/ sound, as in 'my').",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "True",
+              "explanation": "Both 'I' (/aɪ/) and 'Y' (/waɪ/) share the /aɪ/ vowel sound."
+            }
+          ]
+        },
+        {
+          "lesson_number": 2,
+          "title": "Spelling Names, Email Addresses, Postcodes & Everyday Words",
+          "objectives": [
+            "Spell first names, surnames, street names, and Dutch postcodes clearly at reception or on the telephone.",
+            "Say common English email symbols ('at', 'dot', 'hyphen', 'underscore') accurately.",
+            "Ask politely for spelling or repetition and double-check letters calmly."
+          ],
+          "theory_md": "In real college and workplace situations, spelling is always part of a polite conversation. Knowing how to ask for spelling, read email symbols, and confirm what you heard prevents costly mistakes on bookings and forms.\n\n#### 1. Useful Reception & Telephone Phrases\n\n| Situation | Natural A2 Phrase |\n|---|---|\n| **Asking someone to spell** | *Could you spell your surname, please?* · *How do you spell that?* |\n| **Checking a letter** | *Is that with one 'k' or double 'k'?* · *Was that 'G' or 'J'?* |\n| **Asking to repeat** | *Sorry, could you repeat the last two letters, please?* · *Could you spell that a bit more slowly?* |\n| **Confirming accuracy** | *Let me check that: V-E-R-M-E-E-R. Is that right?* |\n\n#### 2. Reading Email Addresses & Postcodes Aloud\n\n| Symbol | Spoken English | Example |\n|---|---|---|\n| **`@`** | **at** | `bram@mail.nl` → *bram **at** mail dot N-L* |\n| **`.`** | **dot** | `clara.jansen@college.nl` → *clara **dot** jansen at college **dot** N-L* |\n| **`-`** | **hyphen** (or **dash**) | `jan-willem` → *J-A-N **hyphen** W-I-double-L-E-M* |\n| **`_`** | **underscore** | `nadia_bakker` → *nadia **underscore** bakker* |\n| **Dutch postcode** | Digits + clear letters | `2611 GH` → *two, six, double one, G, H* |\n\n#### 3. Everyday Words to Practise Spelling Aloud\n\nPractise spelling useful college and workplace words letter by letter: **station**, **kitchen**, **bicycle**, **manager**, **student**, **address**, **coffee**, **reception**, **teacher**, and **hospital**.",
+          "theory_nl_support_md": "- **E-mailtekens in het Engels:** Zeg bij `@` altijd **`at`** (nooit *apenstaartje*) en bij `.` altijd **`dot`** (nooit *punt* of *point*). Een liggend streepje `-` is **`hyphen`** of **`dash`**, en een laag streepje `_` is **`underscore`**.\n- **Nederlandse tussenvoegsels:** Spel namen zoals *de Vries* of *van Dijk* met een duidelijke pauze: *D, E — space — capital V, R, I, E, S*.\n- **Professioneel checken:** Als iemand te snel spelt, mag je altijd beleefd vragen: *\"Sorry, could you repeat that slowly, please?\"* Herhaal daarna wat je hebt opgeschreven om zeker te zijn dat elke letter klopt.",
+          "model_example_md": "Front Desk Visitor Registration:\n- Receptionist: \"Good afternoon! Could I take your full name for a visitor pass, please?\"\n- Visitor: \"Yes, it is Sanne de Vries.\"\n- Receptionist: \"Thank you. Could you spell your surname, please?\"\n- Visitor: \"Of course. That is D, E, space, capital V, R, I, E, S.\"\n- Receptionist: \"Great — and what is your email address and postcode?\"\n- Visitor: \"My email is sanne dot devries at studentmail dot N, L, and my postcode is two, six, double one, G, H.\"\n- Receptionist: \"Let me check that: two, six, one, one, G, H. Perfect, here is your pass!\"",
+          "exercises": [
+            {
+              "id": "a2_sp_l2_q1",
+              "type": "mcq",
+              "prompt": "How do you read the email address 't.bakker@college.nl' aloud in English?",
+              "options": [
+                "A. T point bakker monkeytail college point N-L",
+                "B. T comma bakker at college stop N-L",
+                "C. T dot bakker at college dot N-L",
+                "D. T dot bakker in college dot N-L"
+              ],
+              "points": 1,
+              "answer": "C",
+              "explanation": "In English email addresses, '.' is always pronounced 'dot' and '@' is pronounced 'at'."
+            },
+            {
+              "id": "a2_sp_l2_q2",
+              "type": "fill_blank",
+              "prompt": "What is the English word for the symbol '_' in an email address such as 'bram_jansen@mail.nl'?",
+              "points": 1,
+              "answer": "underscore",
+              "explanation": "The symbol '_' is called an 'underscore' in English."
+            },
+            {
+              "id": "a2_sp_l2_q3",
+              "type": "true_false",
+              "prompt": "Saying 'Could you spell your surname, please?' is a polite and natural way to ask a visitor to spell their last name.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "True",
+              "explanation": "'Could you ... please?' is polite and standard in customer service and college conversations."
+            },
+            {
+              "id": "a2_sp_l2_q4",
+              "type": "mcq",
+              "prompt": "A guest spells their street name quickly on the phone and you miss the last two letters. What is the most polite response?",
+              "options": [
+                "A. Stop talking! You are too fast.",
+                "B. Sorry, could you repeat the last two letters, please?",
+                "C. Say again the end now.",
+                "D. I don't know your letters."
+              ],
+              "points": 1,
+              "answer": "B",
+              "explanation": "'Sorry, could you repeat the last two letters, please?' is polite, clear, and professional."
+            },
+            {
+              "id": "a2_sp_l2_q5",
+              "type": "fill_blank",
+              "prompt": "Complete the spoken email address with one word: \"My email is nadia ________ vermeer at workmail dot com.\"",
+              "points": 1,
+              "answer": "dot",
+              "explanation": "Use 'dot' for the full stop ('.') in an email address."
+            },
+            {
+              "id": "a2_sp_l2_q6",
+              "type": "short_answer",
+              "prompt": "Write out in full how you would spell an example surname (such as 'Bakker' or your own) and an email address aloud to a receptionist in English, using words like 'capital', 'double', 'dot', and 'at'.",
+              "points": 2,
+              "answer": "My surname is Bakker: capital B, A, double K, E, R. My email address is nadia dot bakker at college dot N, L.",
+              "explanation": "Demonstrates clear spoken spelling cues ('capital', 'double') and accurate email symbols ('dot', 'at')."
+            }
+          ]
+        }
+      ],
+      "assessment": {
+        "type": "speaking_rubric",
+        "title": "Spelling for Starters — Oral Spelling Check & Classroom Dictation",
+        "duration_minutes": 25,
+        "student_instructions_md": "#### What to Expect (*Wat kun je verwachten?*)\n\nThis portfolio assessment checks how accurately you recognise and spell the English alphabet, everyday names, and common words. It has two supervised parts:\n\n- **Part 1 — Classroom Spelling Dictation (approx. 15 minutes):** Listen carefully to the teacher's classroom audio recording (played twice with writing pauses) and write down exactly what you hear across three short parts:\n  - **Part A (Items 1–4):** Four short letter groups testing tricky English alphabet sounds.\n  - **Part B (Items 5–8):** Four everyday full names spelt aloud letter by letter.\n  - **Part C (Items 9–12):** Four everyday college and workplace words heard in a short sentence and spelt aloud.\n- **Part 2 — Live Oral Spelling Check (approx. 3–4 minutes):** Individually with your teacher, you will recite the English alphabet (or selected tricky letters) and spell **3 names** and **4 everyday words** aloud clearly using English letter names (and cues such as *capital*, *space*, and *double*).\n\n#### Assessment Conditions & Pass Rule (*Toetsregels & Cesuur*)\n\n- Completed individually under direct teacher supervision **without** phones, dictionaries, spellcheckers, translators, or AI tools.\n- Assessed using the official 100-point **Spelling for Starters** rubric in your Assessment Booklet (*Beoordelingsboekje*): you need at least **70 / 100 points (70%)** to pass (maximum **4 attempts**).",
+        "teacher_instructions_md": "#### Afnameprotocol — Spelling for Starters (Dictee & Live Speltoets · AI-proof)\n\n1. **Condities:** Klassikaal speldictee + individuele live mondelinge speltoets onder direct toezicht zonder telefoon, woordenboek, spellingchecker of AI.\n2. **Deel 1 — Klassikaal Speldictee (~15 min):** Speel de officiële opname `dist/audio/a2/a2_spelling_dictation.mp3` af. De opname speelt alle 12 items (Part A: 4 lettergroepen × 1p; Part B: 4 volledige namen × 2p; Part C: 4 alledaagse woorden × 2p = 20 punten totaal) automatisch tweemaal af met schrijfpauzes. Nakijken gebeurt met onderstaande antwoordsleutel.\n3. **Deel 2 — Live Mondelinge Speltoets (~3–4 min per student):**\n   - **Poging 1 — Live Set A:**\n     - *Alfabet A–Z:* Laat de student het alfabet opzeggen en toets extra 6 gerichte valkuilletters (`A, E, I, G, J, K, Q, H, R, Y, W, Z`).\n     - *Namen (3 stuks):* `Lotte Visser`, `Daan Kuiper`, `Fatima El Amrani`.\n     - *Alledaagse woorden (4 stuks):* `student`, `address`, `coffee`, `hospital`.\n   - **Herkansing (Poging 2–4) — Live Set B:**\n     - *Alfabet A–Z:* Doorlopend + steekproef (`E, G, H, I, J, K, Q, R, W, Y, Z`).\n     - *Namen (3 stuks):* `Sanne de Groot`, `Timo Hendriks`, `Mila Peeters`.\n     - *Alledaagse woorden (4 stuks):* `teacher`, `receipt`, `library`, `holiday`.\n4. **Koppeling aan `rubric_a2_spelling` (100 punten, cesuur ≥ 70p):**\n   - *Criterium 1 — Het Engelse Alfabet A–Z (40p):* combineer dictee Part A (Items 1–4) en de live alfabetcheck (40 / 28 / 16 / 0).\n   - *Criterium 2 — Namen Spellen (30p):* combineer dictee Part B (Items 5–8) en de 3 live namen (30 / 21 / 12 / 0).\n   - *Criterium 3 — Alledaagse Woorden Spellen (30p):* combineer dictee Part C (Items 9–12) en de 4 live woorden (30 / 21 / 12 / 0).\n   - *Band 2 (Voldoende A2):* 28 + 21 + 21 = **70 punten**.",
+        "audio_track_id": "a2_spelling_dictation",
+        "questions": [
+          {
+            "id": "a2_sp_dict_q01",
+            "type": "fill_blank",
+            "section_label": "Part A — Alphabet Letter Groups (1 point each)",
+            "prompt": "Dictation Item 1: Listen carefully and write down the exact two letters you hear.",
+            "points": 1,
+            "answer": "GJ",
+            "accepted_answers": [
+              "G-J",
+              "G J"
+            ],
+            "explanation": "Spoken item: 'Write these two letters: G, J.' Tests the classic Dutch-L1 contrast between G (/dʒiː/) and J (/dʒeɪ/)."
+          },
+          {
+            "id": "a2_sp_dict_q02",
+            "type": "fill_blank",
+            "section_label": "Part A — Alphabet Letter Groups (1 point each)",
+            "prompt": "Dictation Item 2: Listen carefully and write down the exact three letters you hear.",
+            "points": 1,
+            "answer": "EIA",
+            "accepted_answers": [
+              "E-I-A",
+              "E I A"
+            ],
+            "explanation": "Spoken item: 'Write these three letters: E, I, A.' Tests the three English vowels most often confused by Dutch speakers."
+          },
+          {
+            "id": "a2_sp_dict_q03",
+            "type": "fill_blank",
+            "section_label": "Part A — Alphabet Letter Groups (1 point each)",
+            "prompt": "Dictation Item 3: Listen carefully and write down the exact three letters you hear.",
+            "points": 1,
+            "answer": "KQW",
+            "accepted_answers": [
+              "K-Q-W",
+              "K Q W"
+            ],
+            "explanation": "Spoken item: 'Write these three letters: K, Q, W.' Tests K (/keɪ/), Q (/kjuː/), and W (double-u)."
+          },
+          {
+            "id": "a2_sp_dict_q04",
+            "type": "fill_blank",
+            "section_label": "Part A — Alphabet Letter Groups (1 point each)",
+            "prompt": "Dictation Item 4: Listen carefully and write down the exact three letters you hear.",
+            "points": 1,
+            "answer": "HRY",
+            "accepted_answers": [
+              "H-R-Y",
+              "H R Y"
+            ],
+            "explanation": "Spoken item: 'Write these three letters: H, R, Y.' Tests H (/eɪtʃ/), R (/ɑː/), and Y (/waɪ/)."
+          },
+          {
+            "id": "a2_sp_dict_q05",
+            "type": "fill_blank",
+            "section_label": "Part B — Everyday Names (2 points each)",
+            "prompt": "Dictation Item 5: Listen to the student's full name spelt aloud and write it accurately (with capitals and a space).",
+            "points": 2,
+            "answer": "Bram Vermeer",
+            "explanation": "Spoken item: 'A student's name: Bram Vermeer. B, R, A, M. Space. V, E, R, M, E, E, R.'"
+          },
+          {
+            "id": "a2_sp_dict_q06",
+            "type": "fill_blank",
+            "section_label": "Part B — Everyday Names (2 points each)",
+            "prompt": "Dictation Item 6: Listen to the colleague's full name spelt aloud and write it accurately (with capitals and a space).",
+            "points": 2,
+            "answer": "Nadia Bakker",
+            "explanation": "Spoken item: 'A colleague's name: Nadia Bakker. N, A, D, I, A. Space. B, A, K, K, E, R.'"
+          },
+          {
+            "id": "a2_sp_dict_q07",
+            "type": "fill_blank",
+            "section_label": "Part B — Everyday Names (2 points each)",
+            "prompt": "Dictation Item 7: Listen to the visitor's full name spelt aloud and write it accurately (with capitals and a space).",
+            "points": 2,
+            "answer": "Owen Davies",
+            "explanation": "Spoken item: 'A visitor's name: Owen Davies. O, W, E, N. Space. D, A, V, I, E, S.'"
+          },
+          {
+            "id": "a2_sp_dict_q08",
+            "type": "fill_blank",
+            "section_label": "Part B — Everyday Names (2 points each)",
+            "prompt": "Dictation Item 8: Listen to the customer's full name spelt aloud and write it accurately (with capitals and a space).",
+            "points": 2,
+            "answer": "Clara Jansen",
+            "explanation": "Spoken item: 'A customer's name: Clara Jansen. C, L, A, R, A. Space. J, A, N, S, E, N.'"
+          },
+          {
+            "id": "a2_sp_dict_q09",
+            "type": "fill_blank",
+            "section_label": "Part C — Everyday Words (2 points each)",
+            "prompt": "Dictation Item 9: Listen to the everyday word, context sentence, and spelling, then write the exact word.",
+            "points": 2,
+            "answer": "station",
+            "explanation": "Spoken item: 'Station. Meet me outside the train station. S, T, A, T, I, O, N.'"
+          },
+          {
+            "id": "a2_sp_dict_q10",
+            "type": "fill_blank",
+            "section_label": "Part C — Everyday Words (2 points each)",
+            "prompt": "Dictation Item 10: Listen to the everyday word, context sentence, and spelling, then write the exact word.",
+            "points": 2,
+            "answer": "kitchen",
+            "explanation": "Spoken item: 'Kitchen. Please clean the shared kitchen after lunch. K, I, T, C, H, E, N.'"
+          },
+          {
+            "id": "a2_sp_dict_q11",
+            "type": "fill_blank",
+            "section_label": "Part C — Everyday Words (2 points each)",
+            "prompt": "Dictation Item 11: Listen to the everyday word, context sentence, and spelling, then write the exact word.",
+            "points": 2,
+            "answer": "bicycle",
+            "explanation": "Spoken item: 'Bicycle. I ride my bicycle to college every morning. B, I, C, Y, C, L, E.'"
+          },
+          {
+            "id": "a2_sp_dict_q12",
+            "type": "fill_blank",
+            "section_label": "Part C — Everyday Words (2 points each)",
+            "prompt": "Dictation Item 12: Listen to the everyday word, context sentence, and spelling, then write the exact word.",
+            "points": 2,
+            "answer": "manager",
+            "explanation": "Spoken item: 'Manager. Ask the shop manager for your new badge. M, A, N, A, G, E, R.'"
+          }
+        ],
+        "rubric_id": "rubric_a2_spelling"
+      }
+    },
+    {
+      "id": "a2_timetelling",
+      "name": "What's the Time? (Time-telling)",
+      "category": "basis",
+      "period": 2,
+      "weeks": 3,
+      "ai_policy": "Live oral time-telling assessment with the teacher using analogue clocks, digital displays, and 24-hour timetables; no phones, translators, or AI tools are permitted.",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "title": "Analogue & Digital Clocks, Quarters & the Half-Hour Trap",
+          "objectives": [
+            "Ask and tell the time accurately using 'o'clock', 'past', 'to', 'quarter past', 'quarter to', and 'half past'.",
+            "Avoid the Dutch half-hour trap by always counting half hours past the current hour (08:30 = 'half past eight').",
+            "Read both analogue clock faces and digital displays naturally in British English."
+          ],
+          "theory_md": "Telling the time accurately helps you catch the right bus, arrive on time for lessons and work shifts, and confirm appointments with international guests. To ask the time politely, say *What's the time?*, *What time is it?*, or *Excuse me, have you got the time?*\n\n#### 1. Analogue & Digital Clock Guide\n\n| Digital Time | British English Analogue Style | Digital Spoken Style |\n|---|---|---|\n| `08:00` | **eight o'clock** | *eight* |\n| `08:05` | **five past eight** | *eight oh five* |\n| `08:10` | **ten past eight** | *eight ten* |\n| `08:15` | **quarter past eight** *(or: a quarter past eight)* | *eight fifteen* |\n| `08:20` | **twenty past eight** | *eight twenty* |\n| `08:25` | **twenty-five past eight** | *eight twenty-five* |\n| `08:30` | **half past eight** *(NOT half past nine!)* | *eight thirty* |\n| `08:35` | **twenty-five to nine** | *eight thirty-five* |\n| `08:40` | **twenty to nine** | *eight forty* |\n| `08:45` | **quarter to nine** *(or: a quarter to nine)* | *eight forty-five* |\n| `08:50` | **ten to nine** | *eight fifty* |\n| `08:55` | **five to nine** | *eight fifty-five* |\n\n#### 2. Two Golden Rules to Remember\n\n- **`past` vs. `to`:** For minutes **01 to 30**, use **`past`** (counting forwards from the current hour). For minutes **31 to 59**, use **`to`** (counting the minutes left until the **next** hour).\n- **The Half-Hour Rule:** English always looks **back** at the hour that has just passed: `07:30` = **half past seven**, `08:30` = **half past eight**, `13:30` = **half past one**.",
+          "theory_nl_support_md": "- **DE GROOTSTE NEDERLANDSE VALKUIL — het halve uur!** In het Nederlands kijken we bij `:30` vooruit naar het volgende uur (*half negen* = `08:30`). In het Engels kijk je bij `:30` **altijd terug** (*half **past** eight* = een half uur **ná** achten = `08:30`)!\n  - `07:30` (*half acht*) = **`half past seven`**\n  - `08:30` (*half negen*) = **`half past eight`**\n  - `12:30` (*half één*) = **`half past twelve`**\n- **Kwartieren:** *kwart over* = **`quarter past`** (`09:15` = *quarter past nine*); *kwart voor* = **`quarter to`** (`09:45` = *quarter to ten*).\n- **Geen 'vijf/tien voor of over half' in het Engels!** Reken altijd vanaf het hele uur: `08:20` (*tien voor half negen*) = **`twenty past eight`**; `08:25` (*vijf voor half negen*) = **`twenty-five past eight`**; `08:35` (*vijf over half negen*) = **`twenty-five to nine`**.",
+          "model_example_md": "At the Bus Stop — Morning Commute:\n- Evi: \"Excuse me, Timo, have you got the time? My phone battery is flat.\"\n- Timo: \"Sure! It is ten past eight right now. Our bus arrives at quarter past eight.\"\n- Evi: \"Great, so we only have five minutes to wait. Does our first lesson start at half past eight?\"\n- Timo: \"Yes, at half past eight — that is eight thirty — and our coffee break is at quarter to eleven.\"",
+          "exercises": [
+            {
+              "id": "a2_tm_l1_q1",
+              "type": "mcq",
+              "prompt": "How do you say the Dutch time 'half negen' (08:30) accurately in British English?",
+              "options": [
+                "A. half past eight",
+                "B. half past nine",
+                "C. half to nine",
+                "D. half nine past"
+              ],
+              "points": 1,
+              "answer": "A",
+              "explanation": "English counts half hours PAST the current hour: 08:30 ('half negen' in Dutch) is always 'half past eight'."
+            },
+            {
+              "id": "a2_tm_l1_q2",
+              "type": "fill_blank",
+              "prompt": "Read this college front-desk dialogue: Samir: \"Here is my card. What time is my morning safety workshop tomorrow?\" — Receptionist: \"It starts at half past eight. Remember, in English half past eight is thirty minutes after eight, not half past nine!\" What time does the morning safety workshop start?",
+              "points": 1,
+              "answer": "half past eight",
+              "accepted_answers": [
+                "08:30",
+                "8:30",
+                "8:30 am",
+                "eight thirty"
+              ],
+              "explanation": "In the front-desk dialogue, the receptionist clarifies that the morning safety workshop starts at half past eight (08:30)."
+            },
+            {
+              "id": "a2_tm_l1_q3",
+              "type": "fill_blank",
+              "prompt": "Read this college front-desk dialogue: Receptionist: \"Also, the shuttle bus to the sports centre leaves at quarter to two in the afternoon from the main gate.\" — Samir: \"Quarter to two in the afternoon. Thanks very much!\" What time does the shuttle bus to the sports centre leave?",
+              "points": 1,
+              "answer": "quarter to two",
+              "accepted_answers": [
+                "quarter to two in the afternoon",
+                "13:45",
+                "1:45 pm",
+                "1:45",
+                "one forty-five"
+              ],
+              "explanation": "The receptionist tells Samir that the shuttle bus to the sports centre leaves at quarter to two in the afternoon (13:45)."
+            },
+            {
+              "id": "a2_tm_l1_q4",
+              "type": "true_false",
+              "prompt": "In English, 'half past six' means 05:30 ('half zes' in Dutch).",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "False",
+              "explanation": "'Half past six' means thirty minutes AFTER six o'clock (06:30, 'half zeven' in Dutch). 05:30 is 'half past five'."
+            },
+            {
+              "id": "a2_tm_l1_q5",
+              "type": "mcq",
+              "prompt": "Which British English analogue time matches the digital display '10:45'?",
+              "options": [
+                "A. quarter past ten",
+                "B. quarter to ten",
+                "C. quarter past eleven",
+                "D. quarter to eleven"
+              ],
+              "points": 1,
+              "answer": "D",
+              "explanation": "10:45 is fifteen minutes before eleven o'clock, so it is 'quarter to eleven'."
+            },
+            {
+              "id": "a2_tm_l1_q6",
+              "type": "fill_blank",
+              "prompt": "Write the digital time '04:25' in British English analogue words using 'past' (no digits): ________.",
+              "points": 1,
+              "answer": "twenty-five past four",
+              "explanation": "Minutes 01–30 count past the current hour: 04:25 is 'twenty-five past four' (with a hyphen in 'twenty-five')."
+            }
+          ]
+        },
+        {
+          "lesson_number": 2,
+          "title": "AM/PM, 24-Hour Timetables & Parts of the Day",
+          "objectives": [
+            "Distinguish 'am' (midnight to noon) and 'pm' (noon to midnight) accurately, including 12:00 and 00:00.",
+            "Convert 24-hour timetable times (such as 14:30 and 20:45) into natural spoken 12-hour English.",
+            "Combine times with English parts of the day using the right prepositions ('in the morning', 'at night', 'at noon', 'at midnight')."
+          ],
+          "theory_md": "Train timetables, college schedules, and shop opening hours often use the **24-hour clock** (`14:30`, `19:15`). When speaking English, however, people almost always switch to the **12-hour clock** with **`am`/`pm`** or a clear **part of the day**.\n\n#### 1. Converting 24-Hour Timetables to 12-Hour English\n\n| 24-Hour Clock | 12-Hour (`am`/`pm`) | Natural Spoken English + Part of the Day |\n|---|---|---|\n| `00:00` | **12:00 am** | **midnight** (*at midnight*) |\n| `08:30` | **8:30 am** | **half past eight in the morning** |\n| `12:00` | **12:00 pm** | **noon** / **midday** (*at noon*) |\n| `14:30` | **2:30 pm** | **half past two in the afternoon** |\n| `19:15` | **7:15 pm** | **quarter past seven in the evening** |\n| `22:45` | **10:45 pm** | **quarter to eleven at night** |\n\n#### 2. Conversion Tip & Preposition Rules\n\n- **Quick 24-hour trick:** For any time from `13:00` to `23:59`, **subtract 12** from the hour to find the `pm` time (`16:15` → `16 − 12 = 4` → *quarter past four in the afternoon* / `4:15 pm`).\n- **Use `in`** with **`the morning`**, **`the afternoon`**, and **`the evening`** (*My shift starts at nine o'clock **in the morning***).\n- **Use `at`** with exact clock times, **`night`**, **`noon`**, **`midday`**, and **`midnight`** (*The last train leaves **at** half past eleven **at night***).\n- **Never mix `o'clock` with `am` or `pm`:** Say *eight o'clock in the morning* OR *8 am* — never *eight o'clock am*.",
+          "theory_nl_support_md": "- **Handig geheugensteuntje `am` / `pm`:** **`am`** = **A**lles vóór 12:00 's middags (`00:00–11:59`: nacht en ochtend); **`pm`** = **P**as na 12:00 's middags (`12:00–23:59`: middag en avond).\n- **Let extra op twaalf uur!** `12:00` overdag (lunchtijd) is **`12 pm` (`noon` / `midday`)**; `00:00` 's nachts is **`12 am` (`midnight`)**.\n- **24-uursrooster omrekenen:** Zie je `16:15` of `20:45` op een rooster staan? Trek er 12 af (`16 − 12 = 4` → *quarter past four in the afternoon*; `20 − 12 = 8` → *quarter to nine in the evening*).\n- **Voorzetsels bij dagdelen:** **`in`** *the morning / the afternoon / the evening*, maar **`at`** *night*, **`at`** *noon* en **`at`** *midnight*!",
+          "model_example_md": "Community Sports Centre — Opening Hours & Timetable:\n- Morning Swim: 07:30 – 12:00\n- Afternoon Fitness: 13:15 – 17:45\n- Evening Group Classes: 18:30 – 21:45\n- Building Closed: 00:00 (midnight)\n\nReceptionist Hanna explains the timetable: \"Our pool opens at half past seven in the morning and morning swimming finishes at noon. Afternoon fitness runs from quarter past one to quarter to six in the afternoon. Our evening classes finish at quarter to ten in the evening, and the building locks at midnight.\"",
+          "exercises": [
+            {
+              "id": "a2_tm_l2_q1",
+              "type": "mcq",
+              "prompt": "Which spoken 12-hour time matches '16:15' on a 24-hour train timetable?",
+              "options": [
+                "A. quarter to four in the afternoon",
+                "B. quarter past six in the evening",
+                "C. quarter past four in the afternoon",
+                "D. quarter past four in the morning"
+              ],
+              "points": 1,
+              "answer": "C",
+              "explanation": "Subtract 12 from 16 to get 4 pm, and :15 is 'quarter past': 'quarter past four in the afternoon'."
+            },
+            {
+              "id": "a2_tm_l2_q2",
+              "type": "true_false",
+              "prompt": "On the 12-hour clock, 12:00 in the middle of the day is '12 pm' (noon/midday), and 00:00 in the middle of the night is '12 am' (midnight).",
+              "options": [
+                "True",
+                "False"
+              ],
+              "points": 1,
+              "answer": "True",
+              "explanation": "12:00 midday is 12 pm (noon) and 00:00 is 12 am (midnight)."
+            },
+            {
+              "id": "a2_tm_l2_q3",
+              "type": "fill_blank",
+              "prompt": "Fill in the correct preposition ('in' or 'at'): \"My older brother works a security shift ________ night.\"",
+              "points": 1,
+              "answer": "at",
+              "explanation": "English uses 'in' for morning/afternoon/evening, but always 'at' for 'night', 'noon', and 'midnight'."
+            },
+            {
+              "id": "a2_tm_l2_q4",
+              "type": "mcq",
+              "prompt": "Choose the sentence that uses clock times, parts of the day, and prepositions accurately.",
+              "options": [
+                "A. Our English lesson starts at nine o'clock am and ends at half past ten in morning.",
+                "B. Our English lesson starts at nine o'clock in the morning and ends at half past ten.",
+                "C. Our English lesson starts in nine o'clock at the morning and ends at half eleven.",
+                "D. Our English lesson starts on nine am and ends in half past ten."
+              ],
+              "points": 1,
+              "answer": "B",
+              "explanation": "Use 'at' before clock times, 'in the morning' (never 'o'clock am'), and 'half past ten' for 10:30."
+            },
+            {
+              "id": "a2_tm_l2_q5",
+              "type": "fill_blank",
+              "prompt": "Convert the 24-hour timetable time '20:45' into spoken British English using 'quarter to' (do not add the part of the day): ________.",
+              "points": 1,
+              "answer": "quarter to nine",
+              "accepted_answers": [
+                "quarter to nine in the evening"
+              ],
+              "explanation": "20:45 is 8:45 pm — fifteen minutes before nine o'clock → 'quarter to nine' (in the evening)."
+            },
+            {
+              "id": "a2_tm_l2_q6",
+              "type": "short_answer",
+              "prompt": "Look at these two 24-hour times — '08:30' and '19:45' — and write two complete English sentences explaining what you normally do at each time, using analogue words and the correct part of the day.",
+              "points": 2,
+              "answer": "At half past eight in the morning, I arrive at college for my first lesson. At quarter to eight in the evening, I watch a series or go to football training.",
+              "explanation": "Accurately converts 08:30 to 'half past eight in the morning' and 19:45 to 'quarter to eight in the evening' with 'at'."
+            }
+          ]
+        }
+      ],
+      "assessment": {
+        "type": "speaking_rubric",
+        "title": "What's the Time? — Live Oral Time-Telling Assessment",
+        "duration_minutes": 10,
+        "time_limit_desc": "5–6 minutes individual oral check",
+        "student_instructions_md": "#### What to Expect (*Wat kun je verwachten?*)\n\nIn this short **5 to 6 minute live oral check** with your teacher, you show that you can read and explain English times accurately across four practical areas:\n\n1. **AM/PM & 24-Hour Timetables:** Convert 24-hour times (such as `14:30`, `19:15`, `00:00`, `12:00`) into spoken 12-hour English using `am`, `pm`, `noon`, and `midnight`.\n2. **Analogue & Digital Clocks:** Read analogue clock faces and digital displays aloud clearly using `o'clock`, `past`, and `to`.\n3. **Half Hours & Quarters:** Tell `quarter past`, `quarter to`, and `half past` accurately — watch out for the Dutch half-hour difference (`08:30` = *half past eight*)!\n4. **Parts of the Day:** Combine times naturally with `in the morning`, `in the afternoon`, `in the evening`, `at night`, `at noon`, and `at midnight`.\n\n#### Assessment Conditions & Pass Rule (*Toetsregels & Cesuur*)\n\n- Conducted individually and **live with your teacher** without phones, watches set to English text, translators, or AI tools.\n- Assessed using the official 100-point **What's the Time?** rubric in your Assessment Booklet (*Beoordelingsboekje*): you need at least **70 / 100 points (70%)** to pass (maximum **4 attempts**).",
+        "teacher_instructions_md": "#### Afnameprotocol — What's the Time? (Live Mondelinge Tijdtoets · AI-proof)\n\n1. **Condities:** Individuele live mondelinge afname (ca. 5–6 minuten per student) met analoge klokplaatjes/demonstratieklok en een digitaal 24-uursrooster. Geen telefoon, vertaalapp of AI toegestaan.\n2. **Poging 1 — Klokkenset A (12 items, 3 per rubriccriterium):**\n   - *Onderdeel 1 — AM/PM & 24-uursklok (25p):* `14:00` (*2 pm / two o'clock in the afternoon*), `21:10` (*9:10 pm / ten past nine in the evening*), `12:00` vs. `00:00` (*12 pm noon/midday* vs. *12 am midnight*).\n   - *Onderdeel 2 — Analoge & Digitale Tijd (25p):* `09:00` (*nine o'clock*), `04:20` (*twenty past four*), `11:50` (*ten to twelve*).\n   - *Onderdeel 3 — Halven & Kwartieren (25p — toetst expliciet de half-uurvalkuil!):* `08:30` (*half past eight*), `07:15` (*quarter past seven*), `10:45` (*quarter to eleven*).\n   - *Onderdeel 4 — Dagdelen & Voorzetsels (25p):* laat de student volledige korte zinnen maken bij `07:45` (*in the morning*), `15:30` (*in the afternoon*), `23:00` (*at night*).\n3. **Herkansing (Poging 2–4) — Klokkenset B (12 alternatieve items):**\n   - *AM/PM & 24u:* `16:00`, `19:25`, `00:00` vs. `12:00`.\n   - *Analoog & Digitaal:* `06:00`, `02:10`, `05:55`.\n   - *Halven & Kwartieren:* `06:30` (*half past six*), `03:15` (*quarter past three*), `09:45` (*quarter to ten*).\n   - *Dagdelen:* `08:15` (*in the morning*), `18:30` (*in the evening*), `22:30` (*at night*).\n4. **Koppeling aan `rubric_a2_timetelling` (100 punten, cesuur ≥ 70p):**\n   - *AM/PM & 24-uursklok (25p):* 25 / 18 / 10 / 0.\n   - *Analoge & Digitale Tijd (25p):* 25 / 18 / 10 / 0.\n   - *Halven & Kwartieren (25p):* 25 / 17 / 10 / 0.\n   - *Dagdelen & Tijdsaanduidingen (25p):* 25 / 17 / 10 / 0.\n   - *Band 2 (Voldoende A2):* 18 + 18 + 17 + 17 = **70 punten**.",
+        "rubric_id": "rubric_a2_timetelling"
+      }
+    }
+  ]
+}

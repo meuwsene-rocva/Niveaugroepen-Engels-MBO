@@ -1,0 +1,3151 @@
+{
+  "vocabulary_units": [
+    {
+      "id": "a2_v01",
+      "part": "P1",
+      "unit_number": 1,
+      "theme": "Greetings, People & Personal Info",
+      "words": [
+        {
+          "word": "greeting",
+          "pos": "noun",
+          "definition_en": "a polite word or phrase you say when you meet someone",
+          "translation_nl": "begroeting",
+          "example": "'Good morning' is a friendly greeting to use at reception."
+        },
+        {
+          "word": "introduce",
+          "pos": "verb",
+          "definition_en": "to tell someone your name or another person's name for the first time",
+          "translation_nl": "voorstellen",
+          "example": "Let me introduce my classmate Noor before the lesson begins."
+        },
+        {
+          "word": "surname",
+          "pos": "noun",
+          "definition_en": "your family name, written after your first name",
+          "translation_nl": "achternaam",
+          "example": "Could you please spell your surname for the visitor list?"
+        },
+        {
+          "word": "address",
+          "pos": "noun",
+          "definition_en": "the street name, house number, and town where someone lives or works",
+          "translation_nl": "adres",
+          "example": "Please write your home address clearly on the registration form."
+        },
+        {
+          "word": "postcode",
+          "pos": "noun",
+          "definition_en": "the group of numbers and letters that identifies your street for mail",
+          "translation_nl": "postcode",
+          "example": "The delivery driver checked the postcode before leaving the warehouse."
+        },
+        {
+          "word": "nationality",
+          "pos": "noun",
+          "definition_en": "the country that a person officially belongs to",
+          "translation_nl": "nationaliteit",
+          "example": "My classmate has Dutch nationality, and her grandmother is Belgian."
+        },
+        {
+          "word": "birthday",
+          "pos": "noun",
+          "definition_en": "the day each year that marks the date you were born",
+          "translation_nl": "verjaardag",
+          "example": "Bram brought fresh stroopwafels to college for his nineteenth birthday."
+        },
+        {
+          "word": "age",
+          "pos": "noun",
+          "definition_en": "the number of years a person has lived",
+          "translation_nl": "leeftijd",
+          "example": "Please write your full name and age at the top of the card."
+        },
+        {
+          "word": "hometown",
+          "pos": "noun",
+          "definition_en": "the town or city where you grew up or live",
+          "translation_nl": "woonplaats / geboorteplaats",
+          "example": "My hometown is Alkmaar, which is famous for its Friday cheese market."
+        },
+        {
+          "word": "polite",
+          "pos": "adj",
+          "definition_en": "speaking and behaving in a kind, respectful way towards others",
+          "translation_nl": "beleefd",
+          "example": "Saying 'please' and 'thank you' is a polite habit in every workplace."
+        },
+        {
+          "word": "friendly",
+          "pos": "adj",
+          "definition_en": "kind, warm, and pleasant to talk to",
+          "translation_nl": "vriendelijk",
+          "example": "Our new English teacher is very friendly and always smiles in the morning."
+        },
+        {
+          "word": "visitor",
+          "pos": "noun",
+          "definition_en": "a person who comes to see a place or another person for a short time",
+          "translation_nl": "bezoeker",
+          "example": "Every visitor must sign in at the front desk and wear a badge."
+        },
+        {
+          "word": "welcome",
+          "pos": "verb",
+          "definition_en": "to greet someone warmly when they arrive at a place",
+          "translation_nl": "verwelkomen",
+          "example": "Hospitality students welcome guests at the entrance of the college."
+        },
+        {
+          "word": "signature",
+          "pos": "noun",
+          "definition_en": "your name written in your own personal handwriting on a document",
+          "translation_nl": "handtekening",
+          "example": "Do not forget to put your signature at the bottom of the agreement."
+        },
+        {
+          "word": "nice to meet you",
+          "pos": "phrase",
+          "definition_en": "a polite phrase you say when meeting someone for the first time",
+          "translation_nl": "aangenaam kennis te maken",
+          "example": "Hello, I am Sanne — it is really nice to meet you!"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2_v01_q1",
+          "type": "mcq",
+          "prompt": "Choose the best word to complete the sentence: 'Please write your first name and your ________ on the attendance sheet.'",
+          "options": [
+            "A. greeting",
+            "B. surname",
+            "C. visitor",
+            "D. polite"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "A 'surname' is your family name (achternaam), written next to your first name."
+        },
+        {
+          "id": "a2_v01_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 1: 'My ________ (starts with 'h' — town where you grew up) is Haarlem, just twenty minutes from the sea.'",
+          "points": 1,
+          "answer": "hometown",
+          "explanation": "'Hometown' means the town or city where you grew up or live."
+        },
+        {
+          "id": "a2_v01_q3",
+          "type": "mcq",
+          "prompt": "What does it mean to 'introduce' someone?",
+          "options": [
+            "A. To ask them to leave the classroom.",
+            "B. To write their postcode on an envelope.",
+            "C. To celebrate their birthday with cake.",
+            "D. To tell another person their name for the first time."
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "'Introduce' means presenting yourself or another person by name for the first time."
+        },
+        {
+          "id": "a2_v01_q4",
+          "type": "true_false",
+          "prompt": "True or False: Saying 'Good afternoon, how can I help you?' is a polite greeting for a visitor.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "A respectful welcome phrase like 'Good afternoon' is a polite greeting."
+        },
+        {
+          "id": "a2_v01_q5",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 1: 'After reading the form, please add your ________ (starts with 's' — handwritten name) on the last line.'",
+          "points": 1,
+          "answer": "signature",
+          "explanation": "A 'signature' is your handwritten name confirming a document."
+        }
+      ]
+    },
+    {
+      "id": "a2_v02",
+      "part": "P1",
+      "unit_number": 2,
+      "theme": "Family, Friends & Relationships",
+      "words": [
+        {
+          "word": "parent",
+          "pos": "noun",
+          "definition_en": "a person's mother or father",
+          "translation_nl": "ouder",
+          "example": "One parent usually comes with younger students to the college open evening."
+        },
+        {
+          "word": "cousin",
+          "pos": "noun",
+          "definition_en": "the son or daughter of your aunt or uncle",
+          "translation_nl": "neef / nicht (kind van oom of tante)",
+          "example": "My cousin Lukas lives in Tilburg and studies electrical engineering."
+        },
+        {
+          "word": "aunt",
+          "pos": "noun",
+          "definition_en": "the sister of your mother or father, or the wife of your uncle",
+          "translation_nl": "tante",
+          "example": "My aunt owns a small flower shop near the central square."
+        },
+        {
+          "word": "uncle",
+          "pos": "noun",
+          "definition_en": "the brother of your mother or father, or the husband of your aunt",
+          "translation_nl": "oom",
+          "example": "We had Sunday lunch with my uncle and his two lively children."
+        },
+        {
+          "word": "grandparent",
+          "pos": "noun",
+          "definition_en": "the mother or father of your parent; a grandmother or grandfather",
+          "translation_nl": "grootouder",
+          "example": "Eva visits her favourite grandparent every Saturday morning for tea."
+        },
+        {
+          "word": "sibling",
+          "pos": "noun",
+          "definition_en": "a brother or a sister",
+          "translation_nl": "broer of zus",
+          "example": "Do you have an older sibling, or are you the eldest child in your family?"
+        },
+        {
+          "word": "neighbour",
+          "pos": "noun",
+          "definition_en": "a person who lives next door or very close to your home",
+          "translation_nl": "buur / buurman / buurvrouw",
+          "example": "Our kind neighbour watered our garden plants while we were away."
+        },
+        {
+          "word": "partner",
+          "pos": "noun",
+          "definition_en": "the person you are married to or in a close relationship with",
+          "translation_nl": "partner",
+          "example": "Daan and his partner are looking for a quiet flat near the station."
+        },
+        {
+          "word": "couple",
+          "pos": "noun",
+          "definition_en": "two people who are married or in a romantic relationship together",
+          "translation_nl": "stel / paar",
+          "example": "The friendly young couple next door invited us over for coffee."
+        },
+        {
+          "word": "married",
+          "pos": "adj",
+          "definition_en": "having a husband or wife",
+          "translation_nl": "getrouwd",
+          "example": "My older sister got married last summer in a small town hall."
+        },
+        {
+          "word": "single",
+          "pos": "adj",
+          "definition_en": "not married and not currently in a romantic relationship",
+          "translation_nl": "alleenstaand / vrijgezel",
+          "example": "At the moment I am single and focused on finishing my vocational diploma."
+        },
+        {
+          "word": "helpful",
+          "pos": "adj",
+          "definition_en": "willing to assist other people and make things easier for them",
+          "translation_nl": "behulpzaam",
+          "example": "Amir is a very helpful friend who always explains difficult homework."
+        },
+        {
+          "word": "honest",
+          "pos": "adj",
+          "definition_en": "always telling the truth and not lying or cheating",
+          "translation_nl": "eerlijk",
+          "example": "Good friends are honest with each other even when the truth is hard."
+        },
+        {
+          "word": "trust",
+          "pos": "verb",
+          "definition_en": "to believe that someone is reliable, honest, and will not hurt you",
+          "translation_nl": "vertrouwen",
+          "example": "I trust my best friend completely with my secrets and my spare keys."
+        },
+        {
+          "word": "get along with",
+          "pos": "phrase",
+          "definition_en": "to have a friendly, easy relationship with someone",
+          "translation_nl": "goed kunnen opschieten met",
+          "example": "I get along with almost everyone in my English group."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2_v02_q1",
+          "type": "mcq",
+          "prompt": "Choose the right family word: 'My mother's brother is my ________.'",
+          "options": [
+            "A. uncle",
+            "B. cousin",
+            "C. neighbour",
+            "D. sibling"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "Your mother's or father's brother is your 'uncle' (oom)."
+        },
+        {
+          "id": "a2_v02_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 2: 'Our ________ (starts with 'n' — person living next door) collects our parcels when we are at college.'",
+          "points": 1,
+          "answer": "neighbour",
+          "explanation": "'Neighbour' (British English spelling with -our) means the person living next door."
+        },
+        {
+          "id": "a2_v02_q3",
+          "type": "mcq",
+          "prompt": "Which adjective describes a friend who always tells you the truth?",
+          "options": [
+            "A. single",
+            "B. married",
+            "C. honest",
+            "D. busy"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "'Honest' means truthful and trustworthy (eerlijk)."
+        },
+        {
+          "id": "a2_v02_q4",
+          "type": "true_false",
+          "prompt": "True or False: If you 'get along with' your colleagues, it means you argue with them every day.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "'Get along with' means having a friendly, positive relationship with someone."
+        },
+        {
+          "id": "a2_v02_q5",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 2: 'Because Lotte always keeps her promises, I ________ (starts with 't' — believe and rely on) her completely.'",
+          "points": 1,
+          "answer": "trust",
+          "explanation": "'Trust' means believing that someone is honest and reliable."
+        }
+      ]
+    },
+    {
+      "id": "a2_v03",
+      "part": "P1",
+      "unit_number": 3,
+      "theme": "Home, Rooms & Furniture",
+      "words": [
+        {
+          "word": "flat",
+          "pos": "noun",
+          "definition_en": "a set of rooms for living in on one floor of a larger building",
+          "translation_nl": "appartement / flat",
+          "example": "My older brother rents a bright one-bedroom flat in the city centre."
+        },
+        {
+          "word": "kitchen",
+          "pos": "noun",
+          "definition_en": "the room in a home where people prepare and cook food",
+          "translation_nl": "keuken",
+          "example": "We cleaned the shared kitchen together after cooking pasta."
+        },
+        {
+          "word": "bedroom",
+          "pos": "noun",
+          "definition_en": "a room used mainly for sleeping",
+          "translation_nl": "slaapkamer",
+          "example": "I put a small study desk next to the window in my bedroom."
+        },
+        {
+          "word": "bathroom",
+          "pos": "noun",
+          "definition_en": "a room with a shower or bath, a sink, and often a toilet",
+          "translation_nl": "badkamer",
+          "example": "Please hang the wet towels on the rail inside the bathroom."
+        },
+        {
+          "word": "hallway",
+          "pos": "noun",
+          "definition_en": "the narrow passage just inside the front door that leads to other rooms",
+          "translation_nl": "gang / hal",
+          "example": "Leave your muddy trainers on the mat in the hallway."
+        },
+        {
+          "word": "balcony",
+          "pos": "noun",
+          "definition_en": "a small outdoor platform with a railing attached to an upper floor",
+          "translation_nl": "balkon",
+          "example": "In summer, we drink morning coffee on our sunny balcony."
+        },
+        {
+          "word": "garden",
+          "pos": "noun",
+          "definition_en": "an area of grass, flowers, or plants next to a house",
+          "translation_nl": "tuin",
+          "example": "My grandparents grow fresh tomatoes and herbs in their back garden."
+        },
+        {
+          "word": "cupboard",
+          "pos": "noun",
+          "definition_en": "a piece of furniture with doors and shelves for storing dishes, food, or items",
+          "translation_nl": "kast / keukenkastje",
+          "example": "The clean mugs and tea bags are in the top cupboard above the sink."
+        },
+        {
+          "word": "wardrobe",
+          "pos": "noun",
+          "definition_en": "a tall piece of furniture where you hang your clothes",
+          "translation_nl": "kledingkast",
+          "example": "Samir hung his clean work uniform neatly inside the wardrobe."
+        },
+        {
+          "word": "armchair",
+          "pos": "noun",
+          "definition_en": "a large, soft chair with side supports for your arms",
+          "translation_nl": "leunstoel / fauteuil",
+          "example": "After a long shift, I love reading my A2 book in the green armchair."
+        },
+        {
+          "word": "curtain",
+          "pos": "noun",
+          "definition_en": "a piece of cloth hanging over a window to block light or give privacy",
+          "translation_nl": "gordijn",
+          "example": "Could you close the curtain so the sun does not shine on the screen?"
+        },
+        {
+          "word": "mirror",
+          "pos": "noun",
+          "definition_en": "a piece of glass that reflects your image so you can see yourself",
+          "translation_nl": "spiegel",
+          "example": "There is a round wooden mirror hanging above the bathroom sink."
+        },
+        {
+          "word": "blanket",
+          "pos": "noun",
+          "definition_en": "a thick, warm cover used on a bed or sofa",
+          "translation_nl": "deken",
+          "example": "It is chilly tonight, so I put an extra wool blanket on my bed."
+        },
+        {
+          "word": "tidy",
+          "pos": "adj",
+          "definition_en": "clean, neat, and with everything put in its proper place",
+          "translation_nl": "netjes / opgeruimd",
+          "example": "Keeping your study desk tidy makes it much easier to find your notes."
+        },
+        {
+          "word": "comfortable",
+          "pos": "adj",
+          "definition_en": "pleasant and relaxing to sit on, lie in, or wear",
+          "translation_nl": "comfortabel / lekker zittend",
+          "example": "Our living room sofa is so comfortable that guests never want to leave."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2_v03_q1",
+          "type": "mcq",
+          "prompt": "Where do you normally hang coats, shirts, and trousers in your bedroom?",
+          "options": [
+            "A. in a mirror",
+            "B. on a balcony",
+            "C. in a wardrobe",
+            "D. in a hallway"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "A 'wardrobe' is a tall cupboard specifically designed for hanging clothes."
+        },
+        {
+          "id": "a2_v03_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 3: 'The plates and bowls are stored in the white ________ (starts with 'c' — cabinet with doors and shelves) next to the fridge.'",
+          "points": 1,
+          "answer": "cupboard",
+          "explanation": "A 'cupboard' is a cabinet with doors used for storing dishes or kitchen items."
+        },
+        {
+          "id": "a2_v03_q3",
+          "type": "mcq",
+          "prompt": "Choose the right adjective: 'Every Sunday afternoon, Milan puts away his books and clothes so his room looks ________.'",
+          "options": [
+            "A. tidy",
+            "B. friendly",
+            "C. chilly",
+            "D. single"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "'Tidy' means clean, organised, and neatly arranged (opgeruimd)."
+        },
+        {
+          "id": "a2_v03_q4",
+          "type": "true_false",
+          "prompt": "True or False: In British English, a 'flat' is a home on one floor inside a larger residential building.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "'Flat' is the standard British English word for an apartment."
+        },
+        {
+          "id": "a2_v03_q5",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 3: 'When it gets dark outside, please pull the ________ (starts with 'c' — fabric window covering) across the window.'",
+          "points": 1,
+          "answer": "curtain",
+          "explanation": "A 'curtain' is the piece of cloth hung across a window."
+        }
+      ]
+    },
+    {
+      "id": "a2_v04",
+      "part": "P1",
+      "unit_number": 4,
+      "theme": "Daily Routines & Free Time",
+      "words": [
+        {
+          "word": "wake up",
+          "pos": "phrase",
+          "definition_en": "to stop sleeping and open your eyes in the morning",
+          "translation_nl": "wakker worden",
+          "example": "I wake up at half past six on college days so I do not have to rush."
+        },
+        {
+          "word": "shower",
+          "pos": "noun",
+          "definition_en": "a wash standing under a spray of warm or cool water",
+          "translation_nl": "douche",
+          "example": "Koen takes a quick five-minute shower right after cycling home."
+        },
+        {
+          "word": "breakfast",
+          "pos": "noun",
+          "definition_en": "the first meal you eat in the morning",
+          "translation_nl": "ontbijt",
+          "example": "A healthy breakfast of yoghurt and fruit gives me energy for class."
+        },
+        {
+          "word": "commute",
+          "pos": "verb",
+          "definition_en": "to travel regularly between your home and your workplace or college",
+          "translation_nl": "heen en weer reizen (naar school of werk)",
+          "example": "Many MBO students commute by train and bicycle every weekday."
+        },
+        {
+          "word": "schedule",
+          "pos": "noun",
+          "definition_en": "a written plan showing the times of your lessons, shifts, or tasks",
+          "translation_nl": "rooster / dagschema",
+          "example": "Check your weekly schedule on Sunday night so you know your room numbers."
+        },
+        {
+          "word": "chore",
+          "pos": "noun",
+          "definition_en": "a small everyday job you do at home, such as washing dishes or cleaning",
+          "translation_nl": "huishoudelijk klusje",
+          "example": "Taking out the rubbish is my main household chore on Tuesdays."
+        },
+        {
+          "word": "laundry",
+          "pos": "noun",
+          "definition_en": "dirty clothes and sheets that need washing, or clothes that have just been washed",
+          "translation_nl": "wasgoed / de was",
+          "example": "On Saturday morning, I always do my laundry and hang it on the balcony."
+        },
+        {
+          "word": "vacuum",
+          "pos": "verb",
+          "definition_en": "to clean a floor or carpet using an electric machine that sucks up dust",
+          "translation_nl": "stofzuigen",
+          "example": "We vacuum the living room rug once a week to keep dust away."
+        },
+        {
+          "word": "relax",
+          "pos": "verb",
+          "definition_en": "to rest and feel calm after working or studying",
+          "translation_nl": "ontspannen",
+          "example": "After a busy week, I like to relax with music and a cup of tea."
+        },
+        {
+          "word": "nap",
+          "pos": "noun",
+          "definition_en": "a short sleep during the daytime, usually twenty or thirty minutes",
+          "translation_nl": "dutje",
+          "example": "My grandfather often takes a short nap in his armchair after lunch."
+        },
+        {
+          "word": "weekday",
+          "pos": "noun",
+          "definition_en": "any day of the working week from Monday to Friday",
+          "translation_nl": "doordeweekse dag",
+          "example": "Every weekday, our first plenary lesson begins at nine o'clock."
+        },
+        {
+          "word": "weekend",
+          "pos": "noun",
+          "definition_en": "Saturday and Sunday, when most schools and offices are closed",
+          "translation_nl": "weekend",
+          "example": "At the weekend, Iris works a six-hour shift at a local bakery."
+        },
+        {
+          "word": "early",
+          "pos": "adv",
+          "definition_en": "before the usual or expected time, or near the start of the day",
+          "translation_nl": "vroeg",
+          "example": "My alarm rings early so I can catch the seven-thirty bus."
+        },
+        {
+          "word": "usually",
+          "pos": "adv",
+          "definition_en": "most of the time; in a normal everyday routine",
+          "translation_nl": "meestal",
+          "example": "We usually practise speaking in pairs during the first half of the lesson."
+        },
+        {
+          "word": "busy",
+          "pos": "adj",
+          "definition_en": "having a lot of work, tasks, or people in one place",
+          "translation_nl": "druk",
+          "example": "Wednesday is always a very busy day for our class because we have four lessons."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2_v04_q1",
+          "type": "mcq",
+          "prompt": "Choose the best word: 'Every Saturday, Ruben helps his parents with one household ________, such as cleaning the kitchen.'",
+          "options": [
+            "A. breakfast",
+            "B. nap",
+            "C. shower",
+            "D. chore"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "A 'chore' is a regular everyday job at home like tidying or washing up."
+        },
+        {
+          "id": "a2_v04_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 4: 'Before buying my train ticket, I checked my college ________ (starts with 's' — timetable/plan of classes) for Monday.'",
+          "points": 1,
+          "answer": "schedule",
+          "explanation": "A 'schedule' is a list or plan showing when lessons, work, or tasks take place."
+        },
+        {
+          "id": "a2_v04_q3",
+          "type": "mcq",
+          "prompt": "What does the verb 'commute' mean?",
+          "options": [
+            "A. To sleep for twenty minutes in the afternoon.",
+            "B. To travel regularly between home and work or college.",
+            "C. To wash dirty clothes in a machine.",
+            "D. To eat your first meal of the day."
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "'Commute' means making a regular journey between your home and your workplace or school."
+        },
+        {
+          "id": "a2_v04_q4",
+          "type": "true_false",
+          "prompt": "True or False: Saturday and Sunday are examples of a 'weekday'.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "Monday to Friday are weekdays; Saturday and Sunday make up the 'weekend'."
+        },
+        {
+          "id": "a2_v04_q5",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 4: 'After finishing all my assignments on Friday evening, I like to ________ (starts with 'r' — rest and feel calm) on the sofa.'",
+          "points": 1,
+          "answer": "relax",
+          "explanation": "'Relax' means taking a rest and letting go of stress after work or study."
+        }
+      ]
+    },
+    {
+      "id": "a2_v05",
+      "part": "P1",
+      "unit_number": 5,
+      "theme": "Food, Drink & Cooking",
+      "words": [
+        {
+          "word": "ingredient",
+          "pos": "noun",
+          "definition_en": "one of the separate food items used to make a dish",
+          "translation_nl": "ingrediënt",
+          "example": "Fresh basil is the final ingredient we add to our homemade tomato sauce."
+        },
+        {
+          "word": "recipe",
+          "pos": "noun",
+          "definition_en": "a set of written instructions explaining how to cook a meal",
+          "translation_nl": "recept",
+          "example": "My grandmother wrote down her favourite apple pie recipe for me."
+        },
+        {
+          "word": "vegetable",
+          "pos": "noun",
+          "definition_en": "a plant or part of a plant eaten as food, such as a carrot, onion, or pepper",
+          "translation_nl": "groente",
+          "example": "Try to include at least one fresh vegetable in every evening meal."
+        },
+        {
+          "word": "bread",
+          "pos": "noun",
+          "definition_en": "a common baked food made from flour, water, and yeast",
+          "translation_nl": "brood",
+          "example": "We bought a warm loaf of brown bread from the corner bakery."
+        },
+        {
+          "word": "cheese",
+          "pos": "noun",
+          "definition_en": "a solid yellow or white food made from milk",
+          "translation_nl": "kaas",
+          "example": "Sara made two wholemeal sandwiches with Dutch cheese and cucumber."
+        },
+        {
+          "word": "soup",
+          "pos": "noun",
+          "definition_en": "a hot liquid food made by cooking vegetables, meat, or beans in water or stock",
+          "translation_nl": "soep",
+          "example": "A bowl of warm lentil soup is wonderful on a rainy winter afternoon."
+        },
+        {
+          "word": "snack",
+          "pos": "noun",
+          "definition_en": "a small amount of food eaten quickly between main meals",
+          "translation_nl": "tussendoortje / snack",
+          "example": "I keep an apple and a handful of nuts in my bag as a healthy snack."
+        },
+        {
+          "word": "kettle",
+          "pos": "noun",
+          "definition_en": "an electric or metal pot used for boiling water for tea or coffee",
+          "translation_nl": "waterkoker",
+          "example": "Switch on the kettle, please — I will make us both a cup of mint tea."
+        },
+        {
+          "word": "plate",
+          "pos": "noun",
+          "definition_en": "a flat, round dish that you serve and eat food from",
+          "translation_nl": "bord",
+          "example": "The chef placed the grilled vegetables neatly on a warm white plate."
+        },
+        {
+          "word": "knife",
+          "pos": "noun",
+          "definition_en": "a sharp metal tool with a handle used for cutting food",
+          "translation_nl": "mes",
+          "example": "Always use a sharp kitchen knife carefully on a wooden chopping board."
+        },
+        {
+          "word": "boil",
+          "pos": "verb",
+          "definition_en": "to heat water or another liquid until it bubbles strongly",
+          "translation_nl": "koken (in water)",
+          "example": "First, boil a large pan of salted water before adding the pasta."
+        },
+        {
+          "word": "bake",
+          "pos": "verb",
+          "definition_en": "to cook food such as bread, cakes, or potatoes inside a hot oven",
+          "translation_nl": "bakken (in de oven)",
+          "example": "On Sunday afternoons, Nina and her sister like to bake banana muffins."
+        },
+        {
+          "word": "taste",
+          "pos": "verb",
+          "definition_en": "to try a small amount of food or drink to check its flavour",
+          "translation_nl": "proeven",
+          "example": "Always taste the sauce before serving to see if it needs a pinch of salt."
+        },
+        {
+          "word": "delicious",
+          "pos": "adj",
+          "definition_en": "having a very pleasant, enjoyable flavour",
+          "translation_nl": "heerlijk / erg lekker",
+          "example": "Thank you for cooking dinner — the spicy vegetable curry is delicious!"
+        },
+        {
+          "word": "hungry",
+          "pos": "adj",
+          "definition_en": "wanting or needing food because your stomach feels empty",
+          "translation_nl": "hongerig / trek hebben",
+          "example": "After two hours of practical training, everyone in the group felt hungry."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2_v05_q1",
+          "type": "mcq",
+          "prompt": "Choose the right word: 'We followed a simple online ________ to cook mushroom risotto for the first time.'",
+          "options": [
+            "A. recipe",
+            "B. kettle",
+            "C. plate",
+            "D. knife"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "A 'recipe' is the list of ingredients and step-by-step instructions for cooking a dish."
+        },
+        {
+          "id": "a2_v05_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 5: 'Put some cold water in the ________ (starts with 'k' — electric appliance to boil water) so we can make tea.'",
+          "points": 1,
+          "answer": "kettle",
+          "explanation": "A 'kettle' (waterkoker) is used to heat water to boiling point."
+        },
+        {
+          "id": "a2_v05_q3",
+          "type": "mcq",
+          "prompt": "Which verb means 'to cook bread or cake inside a hot oven'?",
+          "options": [
+            "A. boil",
+            "B. commute",
+            "C. taste",
+            "D. bake"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "'Bake' means cooking dough or dishes using dry heat inside an oven."
+        },
+        {
+          "id": "a2_v05_q4",
+          "type": "true_false",
+          "prompt": "True or False: If a meal is 'delicious', it tastes very good and you enjoy eating it.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "'Delicious' describes food or drink with a wonderfully pleasant flavour."
+        },
+        {
+          "id": "a2_v05_q5",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 5: 'I skipped lunch during our busy shift, so now I am really ________ (starts with 'h' — needing food).'",
+          "points": 1,
+          "answer": "hungry",
+          "explanation": "'Hungry' describes the feeling of wanting or needing something to eat."
+        }
+      ]
+    },
+    {
+      "id": "a2_v06",
+      "part": "P2",
+      "unit_number": 6,
+      "theme": "Shops, Money & Everyday Prices",
+      "words": [
+        {
+          "word": "supermarket",
+          "pos": "noun",
+          "definition_en": "a large self-service shop selling food, drinks, and household items",
+          "translation_nl": "supermarkt",
+          "example": "We walk to the local supermarket after college to buy fresh fruit."
+        },
+        {
+          "word": "bakery",
+          "pos": "noun",
+          "definition_en": "a shop where fresh bread, rolls, and cakes are made and sold",
+          "translation_nl": "bakkerij",
+          "example": "The smell of warm rolls from the corner bakery is wonderful in the morning."
+        },
+        {
+          "word": "chemist",
+          "pos": "noun",
+          "definition_en": "a shop where you buy medicines, soap, plasters, and personal care items",
+          "translation_nl": "drogist / apotheek",
+          "example": "Yasmin stopped at the chemist on her way home to buy cough syrup."
+        },
+        {
+          "word": "cashier",
+          "pos": "noun",
+          "definition_en": "the shop worker who scans your items and takes your payment at the till",
+          "translation_nl": "kassamedewerker",
+          "example": "The polite cashier asked if I wanted a paper bag for my groceries."
+        },
+        {
+          "word": "customer",
+          "pos": "noun",
+          "definition_en": "a person who buys goods or services from a shop or business",
+          "translation_nl": "klant",
+          "example": "Every retail trainee learns how to greet a customer with a warm smile."
+        },
+        {
+          "word": "receipt",
+          "pos": "noun",
+          "definition_en": "a small printed or digital note showing what you bought and how much you paid",
+          "translation_nl": "kassabon",
+          "example": "Keep your receipt in case you need to return the shoes for a different size."
+        },
+        {
+          "word": "discount",
+          "pos": "noun",
+          "definition_en": "a reduction in the usual price of an item",
+          "translation_nl": "korting",
+          "example": "Students receive a ten per cent discount at the bookshop with their college card."
+        },
+        {
+          "word": "price",
+          "pos": "noun",
+          "definition_en": "the amount of money you must pay to buy something",
+          "translation_nl": "prijs",
+          "example": "Could you tell me the price of this blue notebook, please?"
+        },
+        {
+          "word": "change",
+          "pos": "noun",
+          "definition_en": "the coins or notes returned to you when you pay with more money than the cost",
+          "translation_nl": "wisselgeld",
+          "example": "I paid with a twenty-euro note and received three euros fifty in change."
+        },
+        {
+          "word": "wallet",
+          "pos": "noun",
+          "definition_en": "a small folding case kept in a pocket or bag for holding bank cards and cash",
+          "translation_nl": "portemonnee",
+          "example": "Always zip your backpack so your wallet stays safe on busy trams."
+        },
+        {
+          "word": "basket",
+          "pos": "noun",
+          "definition_en": "a hand-held container used for carrying shopping items inside a shop",
+          "translation_nl": "winkelmandje",
+          "example": "Since we only needed milk and bread, I picked up a small basket instead of a trolley."
+        },
+        {
+          "word": "queue",
+          "pos": "noun",
+          "definition_en": "a line of people waiting patiently for their turn at a counter or bus stop",
+          "translation_nl": "rij (wachtrij)",
+          "example": "There was a long queue at the canteen till during the midday break."
+        },
+        {
+          "word": "cheap",
+          "pos": "adj",
+          "definition_en": "costing very little money; low in price",
+          "translation_nl": "goedkoop",
+          "example": "Buying a second-hand bicycle is a cheap and practical way to travel to college."
+        },
+        {
+          "word": "expensive",
+          "pos": "adj",
+          "definition_en": "costing a large amount of money; high in price",
+          "translation_nl": "duur",
+          "example": "Eating out every evening is too expensive for most first-year students."
+        },
+        {
+          "word": "pay by card",
+          "pos": "phrase",
+          "definition_en": "to pay for goods using a bank debit card instead of cash",
+          "translation_nl": "pinnen / met de pas betalen",
+          "example": "In the Netherlands, almost every small café lets you pay by card."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2_v06_q1",
+          "type": "mcq",
+          "prompt": "Choose the right word: 'Please keep your ________ so you can exchange the jacket if it does not fit.'",
+          "options": [
+            "A. basket",
+            "B. receipt",
+            "C. queue",
+            "D. bakery"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "A 'receipt' (kassabon) proves what you bought and paid, which shops ask for when returning items."
+        },
+        {
+          "id": "a2_v06_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 6: 'Show your student pass at the museum desk to get a twenty per cent ________ (starts with 'd' — lower price / reduction).'",
+          "points": 1,
+          "answer": "discount",
+          "explanation": "A 'discount' (korting) is an amount taken off the normal price."
+        },
+        {
+          "id": "a2_v06_q3",
+          "type": "mcq",
+          "prompt": "In British English, what is a 'queue'?",
+          "options": [
+            "A. A shop that sells fresh bread and cakes.",
+            "B. A small bag for carrying bank cards.",
+            "C. A line of people waiting for their turn.",
+            "D. A coin returned after paying cash."
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "A 'queue' (wachtrij) is a line of people waiting at a shop till, ticket desk, or stop."
+        },
+        {
+          "id": "a2_v06_q4",
+          "type": "true_false",
+          "prompt": "True or False: If a pair of headphones is 'expensive', it costs very little money.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "'Expensive' means high in price (duur); the opposite is 'cheap'."
+        },
+        {
+          "id": "a2_v06_q5",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 6: 'At the checkout, the friendly ________ (starts with 'c' — person who scans items and takes payment) wished us a nice weekend.'",
+          "points": 1,
+          "answer": "cashier",
+          "explanation": "A 'cashier' (kassamedewerker) operates the till and helps customers pay."
+        }
+      ]
+    },
+    {
+      "id": "a2_v07",
+      "part": "P2",
+      "unit_number": 7,
+      "theme": "Town, Directions & Public Transport",
+      "words": [
+        {
+          "word": "centre",
+          "pos": "noun",
+          "definition_en": "the main middle area of a town or city where shops and stations are",
+          "translation_nl": "centrum",
+          "example": "It takes only ten minutes by tram to reach the historic town centre."
+        },
+        {
+          "word": "square",
+          "pos": "noun",
+          "definition_en": "an open flat space in a town, usually surrounded by buildings or cafés",
+          "translation_nl": "plein",
+          "example": "Every Saturday, local farmers set up food stalls on the market square."
+        },
+        {
+          "word": "bridge",
+          "pos": "noun",
+          "definition_en": "a structure built over a river, canal, or road so people and vehicles can cross",
+          "translation_nl": "brug",
+          "example": "Cycle across the stone bridge and turn left towards the college."
+        },
+        {
+          "word": "corner",
+          "pos": "noun",
+          "definition_en": "the point where two streets or two walls meet",
+          "translation_nl": "hoek",
+          "example": "Meet me on the corner of Station Street next to the green postbox."
+        },
+        {
+          "word": "traffic lights",
+          "pos": "phrase",
+          "definition_en": "red, amber, and green street lights that control when vehicles and cyclists stop or go",
+          "translation_nl": "stoplichten / verkeerslichten",
+          "example": "Always wait behind the white line when the traffic lights turn red."
+        },
+        {
+          "word": "roundabout",
+          "pos": "noun",
+          "definition_en": "a circular road junction where traffic moves around a central island",
+          "translation_nl": "rotonde",
+          "example": "Take the second exit at the roundabout to reach the sports hall."
+        },
+        {
+          "word": "pavement",
+          "pos": "noun",
+          "definition_en": "the raised path beside a road where people walk safely on foot",
+          "translation_nl": "stoep / trottoir",
+          "example": "Please walk on the pavement and do not block the cycle lane."
+        },
+        {
+          "word": "platform",
+          "pos": "noun",
+          "definition_en": "the raised area in a train station where passengers wait to board a train",
+          "translation_nl": "perron",
+          "example": "The intercity train to Leiden leaves from platform four in five minutes."
+        },
+        {
+          "word": "timetable",
+          "pos": "noun",
+          "definition_en": "a chart showing the exact times when buses, trains, or lessons start and leave",
+          "translation_nl": "dienstregeling",
+          "example": "Check the evening bus timetable before staying late at the library."
+        },
+        {
+          "word": "tram",
+          "pos": "noun",
+          "definition_en": "an electric passenger vehicle that runs on metal tracks along city streets",
+          "translation_nl": "tram",
+          "example": "Noor takes tram number nine directly from her neighbourhood to campus."
+        },
+        {
+          "word": "bicycle",
+          "pos": "noun",
+          "definition_en": "a two-wheeled vehicle powered by pedals",
+          "translation_nl": "fiets",
+          "example": "Lock your bicycle securely in the covered rack outside Building A."
+        },
+        {
+          "word": "straight ahead",
+          "pos": "phrase",
+          "definition_en": "directly forward without turning left or right",
+          "translation_nl": "rechtdoor",
+          "example": "Walk straight ahead for two hundred metres and you will see the museum."
+        },
+        {
+          "word": "opposite",
+          "pos": "prep",
+          "definition_en": "directly across from someone or something on the other side",
+          "translation_nl": "tegenover",
+          "example": "The student accommodation block stands directly opposite the bus station."
+        },
+        {
+          "word": "cross",
+          "pos": "verb",
+          "definition_en": "to walk or travel from one side of a street, bridge, or square to the other",
+          "translation_nl": "oversteken",
+          "example": "Look carefully both ways before you cross the busy main road."
+        },
+        {
+          "word": "nearby",
+          "pos": "adv",
+          "definition_en": "a short distance away; close to where you are",
+          "translation_nl": "dichtbij / in de buurt",
+          "example": "Is there a cash machine or a quiet café nearby?"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2_v07_q1",
+          "type": "mcq",
+          "prompt": "Choose the right British English word: 'Pedestrians should always walk safely on the ________ beside the road.'",
+          "options": [
+            "A. roundabout",
+            "B. platform",
+            "C. pavement",
+            "D. timetable"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "In British English, the 'pavement' (stoep) is the path for walkers alongside a street."
+        },
+        {
+          "id": "a2_v07_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 7: 'Our train to Utrecht departs from ________ (starts with 'p' — area next to the train track) six at nine-fifteen.'",
+          "points": 1,
+          "answer": "platform",
+          "explanation": "Passengers wait on a station 'platform' (perron) to board their train."
+        },
+        {
+          "id": "a2_v07_q3",
+          "type": "mcq",
+          "prompt": "Someone asks for directions and you say 'Go straight ahead.' What should they do?",
+          "options": [
+            "A. Turn back and walk the other way.",
+            "B. Continue moving directly forward without turning.",
+            "C. Take the first small street on the right.",
+            "D. Wait for the next tram at the bridge."
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "'Straight ahead' (rechtdoor) means continuing directly forward."
+        },
+        {
+          "id": "a2_v07_q4",
+          "type": "true_false",
+          "prompt": "True or False: If the bakery is 'opposite' the post office, it is on the other side of the street facing it.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "'Opposite' means directly facing across a road, room, or square."
+        },
+        {
+          "id": "a2_v07_q5",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 7: 'Use the zebra crossing when you ________ (starts with 'c' — walk from one side to the other) a busy road.'",
+          "points": 1,
+          "answer": "cross",
+          "explanation": "'Cross' (oversteken) means moving from one side of a street or bridge to the other."
+        }
+      ]
+    },
+    {
+      "id": "a2_v08",
+      "part": "P2",
+      "unit_number": 8,
+      "theme": "Weather, Seasons & Nature",
+      "words": [
+        {
+          "word": "forecast",
+          "pos": "noun",
+          "definition_en": "a report saying what the weather will probably be like over the next few days",
+          "translation_nl": "weersverwachting",
+          "example": "According to the morning weather forecast, it will rain heavily after four o'clock."
+        },
+        {
+          "word": "sunshine",
+          "pos": "noun",
+          "definition_en": "bright, warm light coming directly from the sun",
+          "translation_nl": "zonneschijn",
+          "example": "After a week of grey skies, everyone enjoyed sitting outside in the sunshine."
+        },
+        {
+          "word": "cloud",
+          "pos": "noun",
+          "definition_en": "a white or grey shape floating high in the sky that can bring rain",
+          "translation_nl": "wolk",
+          "example": "A dark cloud moved over the coast just before the shower started."
+        },
+        {
+          "word": "storm",
+          "pos": "noun",
+          "definition_en": "very bad weather with strong winds, heavy rain, and sometimes thunder",
+          "translation_nl": "storm / onweer",
+          "example": "Several coastal ferries stopped running because of the autumn storm."
+        },
+        {
+          "word": "fog",
+          "pos": "noun",
+          "definition_en": "thick low mist near the ground that makes it difficult to see far ahead",
+          "translation_nl": "mist",
+          "example": "Switch on your bicycle lights early when there is thick morning fog."
+        },
+        {
+          "word": "umbrella",
+          "pos": "noun",
+          "definition_en": "a folding cover with a handle that you hold over your head to stay dry in the rain",
+          "translation_nl": "paraplu",
+          "example": "I always keep a small umbrella in my bag because Dutch weather changes fast."
+        },
+        {
+          "word": "degree",
+          "pos": "noun",
+          "definition_en": "a unit used to measure how hot or cold the air is (for example, Celsius)",
+          "translation_nl": "graad (temperatuur)",
+          "example": "Last night the temperature dropped to one degree below zero."
+        },
+        {
+          "word": "spring",
+          "pos": "noun",
+          "definition_en": "the season between winter and summer when flowers begin to bloom",
+          "translation_nl": "lente",
+          "example": "In spring, the parks fill with bright yellow daffodils and fresh green leaves."
+        },
+        {
+          "word": "autumn",
+          "pos": "noun",
+          "definition_en": "the season between summer and winter when leaves fall from trees",
+          "translation_nl": "herfst",
+          "example": "October is my favourite month of autumn because the forest looks orange and gold."
+        },
+        {
+          "word": "windy",
+          "pos": "adj",
+          "definition_en": "with a lot of strong moving air blowing outside",
+          "translation_nl": "winderig",
+          "example": "Cycling along the canal is hard work on a very windy morning."
+        },
+        {
+          "word": "chilly",
+          "pos": "adj",
+          "definition_en": "uncomfortably cool, though not completely freezing",
+          "translation_nl": "frisjes / kil",
+          "example": "Take a warm jumper with you because the evenings turn chilly near the sea."
+        },
+        {
+          "word": "freezing",
+          "pos": "adj",
+          "definition_en": "extremely cold, at or below zero degrees Celsius",
+          "translation_nl": "ijskoud / vriezend",
+          "example": "Wear thick gloves today — it is freezing outside and the cycle path is icy."
+        },
+        {
+          "word": "forest",
+          "pos": "noun",
+          "definition_en": "a large area of land covered with many trees and wildlife",
+          "translation_nl": "bos",
+          "example": "On Sunday afternoon, our family went for a peaceful walk in the forest."
+        },
+        {
+          "word": "river",
+          "pos": "noun",
+          "definition_en": "a large natural stream of fresh water flowing across land towards the sea",
+          "translation_nl": "rivier",
+          "example": "Cargo boats sail slowly down the wide river through Rotterdam."
+        },
+        {
+          "word": "beach",
+          "pos": "noun",
+          "definition_en": "an area of sand or pebbles beside the sea",
+          "translation_nl": "strand",
+          "example": "When July is sunny, thousands of visitors take the train to the beach."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2_v08_q1",
+          "type": "mcq",
+          "prompt": "Choose the right word: 'Before planning our Saturday picnic, let us check the weather ________ on the app.'",
+          "options": [
+            "A. umbrella",
+            "B. forest",
+            "C. degree",
+            "D. forecast"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "A 'forecast' (weersverwachting) predicts what the weather will be like."
+        },
+        {
+          "id": "a2_v08_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a British English season word from Unit 8: 'In ________ (starts with 'a' — season after summer), the days grow shorter and leaves fall from the trees.'",
+          "points": 1,
+          "answer": "autumn",
+          "explanation": "'Autumn' (herfst) is the standard British English word for the season between summer and winter."
+        },
+        {
+          "id": "a2_v08_q3",
+          "type": "mcq",
+          "prompt": "What kind of weather makes it very difficult for drivers and cyclists to see the road ahead?",
+          "options": [
+            "A. thick fog",
+            "B. bright sunshine",
+            "C. warm spring",
+            "D. a sandy beach"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "'Fog' (mist) sits low to the ground and greatly reduces visibility."
+        },
+        {
+          "id": "a2_v08_q4",
+          "type": "true_false",
+          "prompt": "True or False: If the weather outside is 'freezing', it is hot enough to swim in the sea without a coat.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "'Freezing' means extremely cold (at or below zero degrees Celsius)."
+        },
+        {
+          "id": "a2_v08_q5",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 8: 'It is slightly ________ (starts with 'c' — cool / a bit cold) this evening, so bring a light jacket.'",
+          "points": 1,
+          "answer": "chilly",
+          "explanation": "'Chilly' (frisjes) describes cool weather where you need an extra layer."
+        }
+      ]
+    },
+    {
+      "id": "a2_v09",
+      "part": "P2",
+      "unit_number": 9,
+      "theme": "Clothes, Colours & Personal Appearance",
+      "words": [
+        {
+          "word": "jacket",
+          "pos": "noun",
+          "definition_en": "a short outer coat worn over a shirt or jumper",
+          "translation_nl": "jas / jasje",
+          "example": "Bram put on his waterproof jacket before cycling through the rain."
+        },
+        {
+          "word": "jumper",
+          "pos": "noun",
+          "definition_en": "a warm knitted piece of clothing with long sleeves worn on the upper body",
+          "translation_nl": "trui",
+          "example": "In November, I love wearing a soft grey jumper to college."
+        },
+        {
+          "word": "trousers",
+          "pos": "noun",
+          "definition_en": "a piece of clothing that covers your legs from the waist to the ankles",
+          "translation_nl": "broek",
+          "example": "Hotel reception staff wear neat dark blue trousers and a white shirt."
+        },
+        {
+          "word": "trainers",
+          "pos": "noun",
+          "definition_en": "comfortable soft shoes designed for sports or everyday walking",
+          "translation_nl": "sportschoenen",
+          "example": "Bring clean indoor trainers for the sports hall activity on Thursday."
+        },
+        {
+          "word": "scarf",
+          "pos": "noun",
+          "definition_en": "a long strip of warm cloth worn around your neck in cold weather",
+          "translation_nl": "sjaal",
+          "example": "Maya wrapped a bright yellow scarf around her neck before going outside."
+        },
+        {
+          "word": "pocket",
+          "pos": "noun",
+          "definition_en": "a small cloth bag sewn into trousers or a coat for carrying small items",
+          "translation_nl": "zak (in kleding)",
+          "example": "I always keep my student travel card in my inside jacket pocket."
+        },
+        {
+          "word": "size",
+          "pos": "noun",
+          "definition_en": "a standard measurement showing how big or small a piece of clothing or shoe is",
+          "translation_nl": "maat",
+          "example": "Excuse me, do you have these dark trousers in size medium?"
+        },
+        {
+          "word": "colour",
+          "pos": "noun",
+          "definition_en": "the visual shade of something, such as red, green, navy, or yellow",
+          "translation_nl": "kleur",
+          "example": "What colour is your new bicycle — dark green or silver?"
+        },
+        {
+          "word": "striped",
+          "pos": "adj",
+          "definition_en": "having a pattern of straight lines of different colours",
+          "translation_nl": "gestreept",
+          "example": "Lucas wore a blue-and-white striped shirt to his uncle's birthday party."
+        },
+        {
+          "word": "cotton",
+          "pos": "noun",
+          "definition_en": "a soft, light natural fabric commonly used for T-shirts and shirts",
+          "translation_nl": "katoen",
+          "example": "Light cotton T-shirts are much cooler to wear in summer workshops."
+        },
+        {
+          "word": "glasses",
+          "pos": "noun",
+          "definition_en": "two lenses held in a frame worn in front of your eyes to help you see clearly",
+          "translation_nl": "bril",
+          "example": "Eva wears reading glasses whenever she studies small print on her screen."
+        },
+        {
+          "word": "beard",
+          "pos": "noun",
+          "definition_en": "hair that grows on a man's chin and cheeks",
+          "translation_nl": "baard",
+          "example": "Our workshop supervisor is easy to recognise because he has a neat short beard."
+        },
+        {
+          "word": "curly",
+          "pos": "adj",
+          "definition_en": "shaped in tight waves or spiral rings, especially when describing hair",
+          "translation_nl": "krullend",
+          "example": "My younger cousin has thick curly hair just like our grandmother."
+        },
+        {
+          "word": "wear",
+          "pos": "verb",
+          "definition_en": "to have clothes, shoes, or accessories on your body",
+          "translation_nl": "dragen (kleding)",
+          "example": "Every trainee must wear sturdy shoes when working in the stockroom."
+        },
+        {
+          "word": "try on",
+          "pos": "phrase",
+          "definition_en": "to put on clothes or shoes in a shop to check if they fit and look good",
+          "translation_nl": "passen (kleding)",
+          "example": "May I try on this black waterproof jacket in the fitting room?"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2_v09_q1",
+          "type": "mcq",
+          "prompt": "Which British English word means a warm knitted top worn in autumn or winter?",
+          "options": [
+            "A. jumper",
+            "B. pocket",
+            "C. trainers",
+            "D. trousers"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "A 'jumper' (trui) is the standard British English word for a warm knitted top."
+        },
+        {
+          "id": "a2_v09_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 9: 'Excuse me, do you have these black ________ (starts with 't' — British English word for sports shoes) in forty-two?'",
+          "points": 1,
+          "answer": "trainers",
+          "explanation": "'Trainers' (sportschoenen) is the standard British English term."
+        },
+        {
+          "id": "a2_v09_q3",
+          "type": "mcq",
+          "prompt": "What do you do when you 'try on' a coat in a clothing shop?",
+          "options": [
+            "A. You wash it in cold water at home.",
+            "B. You ask the cashier for a student discount.",
+            "C. You put it on to check if the size fits well.",
+            "D. You fold it neatly into your backpack."
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "'Try on' (passen) means putting an item of clothing on before buying to check the fit."
+        },
+        {
+          "id": "a2_v09_q4",
+          "type": "true_false",
+          "prompt": "True or False: A 'striped' shirt has a pattern of straight lines across or down the fabric.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "'Striped' (gestreept) describes fabric decorated with straight stripes."
+        },
+        {
+          "id": "a2_v09_q5",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 9: 'Green is my favourite ________ (starts with 'c' — British English spelling for red, blue, yellow, etc.) for winter coats.'",
+          "points": 1,
+          "answer": "colour",
+          "explanation": "'Colour' (kleur) is spelled with '-our' in British English."
+        }
+      ]
+    },
+    {
+      "id": "a2_v10",
+      "part": "P2",
+      "unit_number": 10,
+      "theme": "Body, Health & Visiting the Doctor",
+      "words": [
+        {
+          "word": "headache",
+          "pos": "noun",
+          "definition_en": "a continuous dull or sharp pain inside your head",
+          "translation_nl": "hoofdpijn",
+          "example": "Drinking plenty of water often helps when you have a mild headache."
+        },
+        {
+          "word": "stomach",
+          "pos": "noun",
+          "definition_en": "the organ inside your body where food goes after you eat it",
+          "translation_nl": "maag / buik",
+          "example": "Tim stayed home from class because his stomach felt upset."
+        },
+        {
+          "word": "throat",
+          "pos": "noun",
+          "definition_en": "the inside front part of your neck through which food and air pass",
+          "translation_nl": "keel",
+          "example": "Warm tea with honey feels soothing when you have a sore throat."
+        },
+        {
+          "word": "shoulder",
+          "pos": "noun",
+          "definition_en": "the joint connecting the top of your arm to your upper body",
+          "translation_nl": "schouder",
+          "example": "Carrying a heavy laptop bag on one shoulder can cause stiffness."
+        },
+        {
+          "word": "ankle",
+          "pos": "noun",
+          "definition_en": "the joint connecting your foot to the lower part of your leg",
+          "translation_nl": "enkel",
+          "example": "Levi twisted his left ankle during Wednesday's football training."
+        },
+        {
+          "word": "cough",
+          "pos": "noun",
+          "definition_en": "the sound and action of pushing air suddenly out of your throat and lungs",
+          "translation_nl": "hoest",
+          "example": "Because Roos still had a bad cough, the doctor advised her to rest."
+        },
+        {
+          "word": "fever",
+          "pos": "noun",
+          "definition_en": "a body temperature higher than normal, usually a sign of illness",
+          "translation_nl": "koorts",
+          "example": "If you wake up with a high fever, please email your mentor and stay in bed."
+        },
+        {
+          "word": "cold",
+          "pos": "noun",
+          "definition_en": "a common mild illness that gives you a runny nose and sneezing",
+          "translation_nl": "verkoudheid",
+          "example": "Wash your hands regularly in winter to avoid catching a bad cold."
+        },
+        {
+          "word": "medicine",
+          "pos": "noun",
+          "definition_en": "a tablet, liquid, or cream you take to treat an illness or reduce pain",
+          "translation_nl": "medicijn",
+          "example": "Always read the label carefully before taking any new medicine."
+        },
+        {
+          "word": "plaster",
+          "pos": "noun",
+          "definition_en": "a small sticky strip put over a minor cut on your skin to keep it clean",
+          "translation_nl": "pleister",
+          "example": "Let me fetch a clean plaster from the first-aid cupboard for that small cut on your finger."
+        },
+        {
+          "word": "appointment",
+          "pos": "noun",
+          "definition_en": "an arranged time to meet a doctor, dentist, or tutor",
+          "translation_nl": "afspraak (bijv. bij de huisarts)",
+          "example": "I called the local clinic to make a doctor's appointment for Tuesday morning."
+        },
+        {
+          "word": "dentist",
+          "pos": "noun",
+          "definition_en": "a qualified medical person who checks and treats your teeth",
+          "translation_nl": "tandarts",
+          "example": "Most people in the Netherlands visit the dentist twice a year for a check-up."
+        },
+        {
+          "word": "healthy",
+          "pos": "adj",
+          "definition_en": "physically well and strong, or good for your body",
+          "translation_nl": "gezond",
+          "example": "Cycling twenty minutes a day is a simple way to stay healthy."
+        },
+        {
+          "word": "tired",
+          "pos": "adj",
+          "definition_en": "needing rest or sleep because you have used a lot of energy",
+          "translation_nl": "moe",
+          "example": "After a busy eight-hour shift, Emma felt too tired to watch a film."
+        },
+        {
+          "word": "hurt",
+          "pos": "verb",
+          "definition_en": "to feel painful, or to injure part of your body",
+          "translation_nl": "pijn doen",
+          "example": "My feet always hurt if I wear brand-new shoes for a full day."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2_v10_q1",
+          "type": "mcq",
+          "prompt": "Choose the right word: 'I have a toothache, so I need to book an ________ with my dentist tomorrow.'",
+          "options": [
+            "A. umbrella",
+            "B. appointment",
+            "C. shoulder",
+            "D. plaster"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "An 'appointment' (afspraak) is a scheduled time to see a doctor, dentist, or advisor."
+        },
+        {
+          "id": "a2_v10_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 10: 'I cut my thumb slightly while slicing bread; do we have a clean ________ (starts with 'p' — British English sticky strip for a small cut)?'",
+          "points": 1,
+          "answer": "plaster",
+          "explanation": "'Plaster' (pleister) is the British English word for an adhesive strip placed over a minor cut."
+        },
+        {
+          "id": "a2_v10_q3",
+          "type": "mcq",
+          "prompt": "Which word describes a body temperature that is higher than normal when you are ill?",
+          "options": [
+            "A. ankle",
+            "B. dentist",
+            "C. healthy",
+            "D. fever"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "A 'fever' (koorts) means your body temperature has risen above normal due to illness."
+        },
+        {
+          "id": "a2_v10_q4",
+          "type": "true_false",
+          "prompt": "True or False: Your 'ankle' is the joint between your neck and your arm.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "Your 'ankle' (enkel) connects your foot and lower leg; your 'shoulder' connects your arm to your upper body."
+        },
+        {
+          "id": "a2_v10_q5",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 10: 'Staring at a bright screen all afternoon often gives me a mild ________ (starts with 'h' — pain in your head).'",
+          "points": 1,
+          "answer": "headache",
+          "explanation": "A 'headache' (hoofdpijn) is an ache or pain felt inside the head."
+        }
+      ]
+    },
+    {
+      "id": "a2_v11",
+      "part": "P3",
+      "unit_number": 11,
+      "theme": "College, Classroom & Study Basics",
+      "words": [
+        {
+          "word": "classroom",
+          "pos": "noun",
+          "definition_en": "a room in a school or college where lessons take place",
+          "translation_nl": "klaslokaal",
+          "example": "Our English group meets in classroom twelve on the second floor."
+        },
+        {
+          "word": "teacher",
+          "pos": "noun",
+          "definition_en": "a person whose job is to explain subjects and help students learn",
+          "translation_nl": "docent / leraar",
+          "example": "Ask your teacher if you are not sure how to pronounce a new word."
+        },
+        {
+          "word": "classmate",
+          "pos": "noun",
+          "definition_en": "another student who is in the same class or level group as you",
+          "translation_nl": "klasgenoot",
+          "example": "Practise the short speaking dialogue with a classmate before the check."
+        },
+        {
+          "word": "notebook",
+          "pos": "noun",
+          "definition_en": "a small book of blank or lined pages for writing lesson notes",
+          "translation_nl": "schrift / notitieboek",
+          "example": "Keep a separate notebook for your weekly English word lists and grammar tips."
+        },
+        {
+          "word": "dictionary",
+          "pos": "noun",
+          "definition_en": "a book or digital tool that lists words and explains their meanings or translations",
+          "translation_nl": "woordenboek",
+          "example": "During self-study, a good dictionary helps you check spelling and examples."
+        },
+        {
+          "word": "homework",
+          "pos": "noun",
+          "definition_en": "practice tasks given by a teacher to complete outside lesson hours",
+          "translation_nl": "huiswerk",
+          "example": "Finishing fifteen minutes of English homework each day builds steady confidence."
+        },
+        {
+          "word": "assignment",
+          "pos": "noun",
+          "definition_en": "a specific piece of work or project that a student must complete for a portfolio",
+          "translation_nl": "opdracht",
+          "example": "Our first speaking assignment is a two-minute presentation introducing ourselves."
+        },
+        {
+          "word": "lesson",
+          "pos": "noun",
+          "definition_en": "a planned period of time when a teacher guides students in learning a topic",
+          "translation_nl": "les",
+          "example": "Every ninety-minute English lesson combines group teaching with independent practice."
+        },
+        {
+          "word": "break",
+          "pos": "noun",
+          "definition_en": "a short rest between lessons or working hours to stretch and eat",
+          "translation_nl": "pauze",
+          "example": "Let us grab a glass of water in the canteen during our fifteen-minute break."
+        },
+        {
+          "word": "library",
+          "pos": "noun",
+          "definition_en": "a quiet building or room where you can borrow books and study",
+          "translation_nl": "bibliotheek",
+          "example": "You can borrow graded A2 novels for free from the local public library."
+        },
+        {
+          "word": "whiteboard",
+          "pos": "noun",
+          "definition_en": "a smooth white board at the front of a classroom that teachers write on with markers",
+          "translation_nl": "whiteboard / schrijfbord",
+          "example": "Our teacher wrote the key spelling rules clearly on the whiteboard."
+        },
+        {
+          "word": "practise",
+          "pos": "verb",
+          "definition_en": "to do an activity regularly so that you become better and more confident at it",
+          "translation_nl": "oefenen",
+          "example": "If you practise speaking aloud for five minutes daily, your pronunciation improves fast."
+        },
+        {
+          "word": "explain",
+          "pos": "verb",
+          "definition_en": "to make something clear by describing it in simple words or giving examples",
+          "translation_nl": "uitleggen",
+          "example": "Could you please explain the difference between 'there' and 'their' one more time?"
+        },
+        {
+          "word": "remember",
+          "pos": "verb",
+          "definition_en": "to keep facts, words, or plans in your mind and recall them when needed",
+          "translation_nl": "onthouden / zich herinneren",
+          "example": "Writing flashcards by hand helps me remember new English words much faster."
+        },
+        {
+          "word": "understand",
+          "pos": "verb",
+          "definition_en": "to know the meaning of what someone says or writes",
+          "translation_nl": "begrijpen",
+          "example": "Please raise your hand whenever you do not understand an instruction."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2_v11_q1",
+          "type": "mcq",
+          "prompt": "Choose the right word: 'Borrow an A2 graded reader from the college ________ before starting your book check.'",
+          "options": [
+            "A. whiteboard",
+            "B. break",
+            "C. library",
+            "D. homework"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "A 'library' (bibliotheek) is the place where you can borrow books and study quietly."
+        },
+        {
+          "id": "a2_v11_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a British English verb from Unit 11: 'The best way to feel confident before a speaking test is to ________ (starts with 'p' — train / do repeatedly, verb spelling with -se) with a partner.'",
+          "points": 1,
+          "answer": "practise",
+          "explanation": "In British English, the verb 'practise' is spelled with '-se' (while the noun is 'practice')."
+        },
+        {
+          "id": "a2_v11_q3",
+          "type": "mcq",
+          "prompt": "Who is your 'classmate'?",
+          "options": [
+            "A. Another student who attends the same class as you.",
+            "B. The shop cashier near the bus station.",
+            "C. A book that translates Dutch words into English.",
+            "D. A written task you hand in for your portfolio."
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "A 'classmate' (klasgenoot) is a fellow student in your class."
+        },
+        {
+          "id": "a2_v11_q4",
+          "type": "true_false",
+          "prompt": "True or False: When a teacher decides to 'explain' a grammar rule, they make it easier for students to understand.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "'Explain' (uitleggen) means making an idea or rule clear through simple wording and examples."
+        },
+        {
+          "id": "a2_v11_q5",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 11: 'If you forget the spelling of a word during self-study, look it up in your ________ (starts with 'd' — reference book of word meanings).'",
+          "points": 1,
+          "answer": "dictionary",
+          "explanation": "A 'dictionary' (woordenboek) gives definitions, spellings, and translations of words."
+        }
+      ]
+    },
+    {
+      "id": "a2_v12",
+      "part": "P3",
+      "unit_number": 12,
+      "theme": "Jobs, Workplaces & Tools",
+      "words": [
+        {
+          "word": "office",
+          "pos": "noun",
+          "definition_en": "a room or building where people work at desks with computers and files",
+          "translation_nl": "kantoor",
+          "example": "My aunt works in a bright modern office near Utrecht Central Station."
+        },
+        {
+          "word": "warehouse",
+          "pos": "noun",
+          "definition_en": "a large building where boxes and goods are stored before delivery",
+          "translation_nl": "magazijn",
+          "example": "Logistics trainees learn how to label parcels safely inside the warehouse."
+        },
+        {
+          "word": "workshop",
+          "pos": "noun",
+          "definition_en": "a practical room equipped with benches and tools for making or fixing things",
+          "translation_nl": "werkplaats",
+          "example": "Keep the floor clean and tidy before leaving the engineering workshop."
+        },
+        {
+          "word": "receptionist",
+          "pos": "noun",
+          "definition_en": "the person at the front desk of a hotel, clinic, or company who greets visitors",
+          "translation_nl": "receptioniste / baliemedewerker",
+          "example": "The welcoming receptionist checked our names and showed us to Meeting Room 2."
+        },
+        {
+          "word": "mechanic",
+          "pos": "noun",
+          "definition_en": "a skilled worker who checks and repairs cars, bicycles, or machines",
+          "translation_nl": "monteur",
+          "example": "The bicycle mechanic replaced my flat back tyre in fifteen minutes."
+        },
+        {
+          "word": "nurse",
+          "pos": "noun",
+          "definition_en": "a trained healthcare professional who looks after sick or injured patients",
+          "translation_nl": "verpleegkundige",
+          "example": "Yasmin is training to become a community nurse because she loves helping people."
+        },
+        {
+          "word": "chef",
+          "pos": "noun",
+          "definition_en": "a trained professional cook who prepares meals in a restaurant or hotel kitchen",
+          "translation_nl": "kok / chef-kok",
+          "example": "Our head chef checks every fresh vegetable delivery at seven o'clock."
+        },
+        {
+          "word": "manager",
+          "pos": "noun",
+          "definition_en": "the person responsible for organising a team, shop, or department",
+          "translation_nl": "manager / leidinggevende",
+          "example": "Ask the shift manager if you need to swap your Saturday working hours."
+        },
+        {
+          "word": "uniform",
+          "pos": "noun",
+          "definition_en": "special matching clothes worn by workers in a particular job or company",
+          "translation_nl": "werkkleding / uniform",
+          "example": "Every kitchen trainee wears a clean white uniform and non-slip shoes."
+        },
+        {
+          "word": "helmet",
+          "pos": "noun",
+          "definition_en": "a hard protective hat worn to keep your head safe at work or while cycling",
+          "translation_nl": "veiligheidshelm",
+          "example": "Visitors on the building site must wear a yellow safety helmet at all times."
+        },
+        {
+          "word": "gloves",
+          "pos": "noun",
+          "definition_en": "protective coverings worn over your hands and fingers for safety or warmth",
+          "translation_nl": "handschoenen",
+          "example": "Put on thick work gloves before carrying rough wooden boards."
+        },
+        {
+          "word": "ladder",
+          "pos": "noun",
+          "definition_en": "a tall frame with steps used for climbing up to reach high shelves or walls",
+          "translation_nl": "ladder",
+          "example": "Ask a colleague to hold the wooden ladder steady while you change the light bulb."
+        },
+        {
+          "word": "hammer",
+          "pos": "noun",
+          "definition_en": "a heavy hand tool with a metal head used for hitting nails into wood",
+          "translation_nl": "hamer",
+          "example": "Please return the steel hammer to the tool board when you finish."
+        },
+        {
+          "word": "repair",
+          "pos": "verb",
+          "definition_en": "to fix something that is broken or damaged so it works again",
+          "translation_nl": "repareren",
+          "example": "In our practical module, we learn how to repair simple electrical faults safely."
+        },
+        {
+          "word": "part-time",
+          "pos": "adj",
+          "definition_en": "working for only some days or hours of the week rather than full-time",
+          "translation_nl": "parttime / deeltijd",
+          "example": "Hugo has a part-time job at a garden centre on Saturdays to save money."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2_v12_q1",
+          "type": "mcq",
+          "prompt": "Choose the right workplace word: 'Large boxes of stock are kept in the ________ until delivery vans collect them.'",
+          "options": [
+            "A. helmet",
+            "B. ladder",
+            "C. receptionist",
+            "D. warehouse"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "A 'warehouse' (magazijn) is a large building used to store goods before transport."
+        },
+        {
+          "id": "a2_v12_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 12: 'The skilled ________ (starts with 'm' — person who fixes cars, bikes, or engines) checked our brakes before the long trip.'",
+          "points": 1,
+          "answer": "mechanic",
+          "explanation": "A 'mechanic' (monteur) inspects and repairs vehicles or machinery."
+        },
+        {
+          "id": "a2_v12_q3",
+          "type": "mcq",
+          "prompt": "What does the verb 'repair' mean?",
+          "options": [
+            "A. To throw away something old.",
+            "B. To fix something broken so it works properly again.",
+            "C. To store clean clothes in a wardrobe.",
+            "D. To greet visitors at a front desk."
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "'Repair' (repareren) means mending or fixing a damaged object or machine."
+        },
+        {
+          "id": "a2_v12_q4",
+          "type": "true_false",
+          "prompt": "True or False: A 'part-time' job means working fifty hours every week with no free days.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "'Part-time' means working fewer hours than a standard full-time working week."
+        },
+        {
+          "id": "a2_v12_q5",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 12: 'To protect your head on a construction site, always put on a hard safety ________ (starts with 'h' — protective headgear).'",
+          "points": 1,
+          "answer": "helmet",
+          "explanation": "A 'helmet' (veiligheidshelm) protects your head from falling objects or knocks."
+        }
+      ]
+    },
+    {
+      "id": "a2_v13",
+      "part": "P3",
+      "unit_number": 13,
+      "theme": "Phones, Computers & Everyday Messages",
+      "words": [
+        {
+          "word": "laptop",
+          "pos": "noun",
+          "definition_en": "a portable computer that you can easily carry in a backpack",
+          "translation_nl": "laptop",
+          "example": "Bring your fully charged laptop to college for Thursday's self-study hour."
+        },
+        {
+          "word": "keyboard",
+          "pos": "noun",
+          "definition_en": "the set of letter and number keys you press to type on a computer",
+          "translation_nl": "toetsenbord",
+          "example": "Keep drinks well away from your laptop keyboard so nothing spills on it."
+        },
+        {
+          "word": "screen",
+          "pos": "noun",
+          "definition_en": "the flat glass surface on a phone or computer where text and pictures appear",
+          "translation_nl": "scherm",
+          "example": "Turn down the brightness on your phone screen in the evening to rest your eyes."
+        },
+        {
+          "word": "charger",
+          "pos": "noun",
+          "definition_en": "a cable and plug used to put electrical power back into a phone or laptop",
+          "translation_nl": "oplader",
+          "example": "Excuse me, could I borrow a USB-C charger for ten minutes?"
+        },
+        {
+          "word": "battery",
+          "pos": "noun",
+          "definition_en": "the part inside a phone, laptop, or e-bike that stores electrical power",
+          "translation_nl": "batterij / accu",
+          "example": "My phone battery is down to five per cent, so I will call you once I get home."
+        },
+        {
+          "word": "password",
+          "pos": "noun",
+          "definition_en": "a secret mix of letters and numbers used to log in to an account safely",
+          "translation_nl": "wachtwoord",
+          "example": "Never share your college portal password with anyone else."
+        },
+        {
+          "word": "message",
+          "pos": "noun",
+          "definition_en": "a short piece of written or spoken information sent to another person",
+          "translation_nl": "bericht",
+          "example": "Sanne sent a quick text message to let her classmates know the train was delayed."
+        },
+        {
+          "word": "email",
+          "pos": "noun",
+          "definition_en": "an electronic letter sent over the internet from one address to another",
+          "translation_nl": "e-mail",
+          "example": "Check your student email every weekday morning for timetable updates."
+        },
+        {
+          "word": "folder",
+          "pos": "noun",
+          "definition_en": "a digital or paper container used to keep related files organised together",
+          "translation_nl": "map (digitaal)",
+          "example": "Save all your A2 portfolio drafts in one clearly named English folder."
+        },
+        {
+          "word": "printer",
+          "pos": "noun",
+          "definition_en": "a machine connected to a computer that puts text and images onto paper",
+          "translation_nl": "printer",
+          "example": "The college printer near the library ran out of A4 paper this morning."
+        },
+        {
+          "word": "website",
+          "pos": "noun",
+          "definition_en": "a set of connected pages on the internet belonging to an organisation or service",
+          "translation_nl": "website",
+          "example": "You can check bus departures directly on the regional transport website."
+        },
+        {
+          "word": "download",
+          "pos": "verb",
+          "definition_en": "to copy a file, audio track, or document from the internet onto your own device",
+          "translation_nl": "downloaden",
+          "example": "Students can download the practice listening files from the course page."
+        },
+        {
+          "word": "reply",
+          "pos": "verb",
+          "definition_en": "to write or speak an answer back to someone's message or question",
+          "translation_nl": "antwoorden / terugmailen",
+          "example": "Try to reply politely to placement emails within twenty-four hours."
+        },
+        {
+          "word": "delete",
+          "pos": "verb",
+          "definition_en": "to remove text, a photo, or a file from a computer or phone",
+          "translation_nl": "verwijderen",
+          "example": "Check carefully before you delete an old folder so you do not lose important notes."
+        },
+        {
+          "word": "send",
+          "pos": "verb",
+          "definition_en": "to make an email, message, or parcel go to another person",
+          "translation_nl": "versturen",
+          "example": "Read your informal email once more before you click send."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2_v13_q1",
+          "type": "mcq",
+          "prompt": "Choose the right word: 'Choose a strong ________ with letters and numbers so nobody else can open your account.'",
+          "options": [
+            "A. printer",
+            "B. password",
+            "C. screen",
+            "D. keyboard"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "A 'password' (wachtwoord) keeps your personal account secure."
+        },
+        {
+          "id": "a2_v13_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 13: 'My phone ________ (starts with 'b' — power source inside a device) is nearly empty, so I need to plug it in.'",
+          "points": 1,
+          "answer": "battery",
+          "explanation": "A 'battery' (batterij / accu) supplies power to portable devices like phones and laptops."
+        },
+        {
+          "id": "a2_v13_q3",
+          "type": "mcq",
+          "prompt": "What happens when you 'delete' a document on your laptop?",
+          "options": [
+            "A. You print ten copies of it on paper.",
+            "B. You copy it from a website onto your device.",
+            "C. You remove it from your computer.",
+            "D. You send a polite answer to your teacher."
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "'Delete' (verwijderen) means erasing or removing a file or message."
+        },
+        {
+          "id": "a2_v13_q4",
+          "type": "true_false",
+          "prompt": "True or False: When you 'reply' to an email, you write an answer back to the person who emailed you.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "'Reply' (antwoorden / terugmailen) means responding to a message or email."
+        },
+        {
+          "id": "a2_v13_q5",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 13: 'Please save all your reading notes inside one neat digital ________ (starts with 'f' — container for organising files).'",
+          "points": 1,
+          "answer": "folder",
+          "explanation": "A 'folder' (map) keeps related documents grouped together neatly."
+        }
+      ]
+    },
+    {
+      "id": "a2_v14",
+      "part": "P3",
+      "unit_number": 14,
+      "theme": "Hobbies, Sports & Local Events",
+      "words": [
+        {
+          "word": "football",
+          "pos": "noun",
+          "definition_en": "a popular team sport played by kicking a round ball into the opponent's goal",
+          "translation_nl": "voetbal",
+          "example": "Daan plays amateur football every Tuesday evening and Saturday morning."
+        },
+        {
+          "word": "swimming",
+          "pos": "noun",
+          "definition_en": "the sport or activity of moving through water using your arms and legs",
+          "translation_nl": "zwemmen",
+          "example": "Indoor swimming is a relaxing hobby that builds strength without hurting your knees."
+        },
+        {
+          "word": "cycling",
+          "pos": "noun",
+          "definition_en": "the sport or free-time activity of riding a bicycle",
+          "translation_nl": "fietsen / wielrennen",
+          "example": "On sunny Sundays, my uncle loves long-distance cycling along the coastal dunes."
+        },
+        {
+          "word": "gym",
+          "pos": "noun",
+          "definition_en": "a building or club with fitness machines and weights for exercise",
+          "translation_nl": "sportschool",
+          "example": "Three classmates from our group go to the local gym twice a week."
+        },
+        {
+          "word": "team",
+          "pos": "noun",
+          "definition_en": "a group of people playing a sport or working together towards one goal",
+          "translation_nl": "team / ploeg",
+          "example": "Our college volleyball team won its first regional tournament in May."
+        },
+        {
+          "word": "match",
+          "pos": "noun",
+          "definition_en": "an organised sports game between two players or two teams",
+          "translation_nl": "wedstrijd",
+          "example": "Over two hundred local supporters watched Saturday's hockey match."
+        },
+        {
+          "word": "concert",
+          "pos": "noun",
+          "definition_en": "a live musical performance by singers or musicians for an audience",
+          "translation_nl": "concert",
+          "example": "Lotte saved up her weekend wages to buy tickets for an outdoor rock concert."
+        },
+        {
+          "word": "cinema",
+          "pos": "noun",
+          "definition_en": "a theatre building where people go to watch films on a large screen",
+          "translation_nl": "bioscoop",
+          "example": "On Friday evening, we went to the local cinema to watch an English comedy."
+        },
+        {
+          "word": "museum",
+          "pos": "noun",
+          "definition_en": "a public building that displays art, historical objects, or science exhibits",
+          "translation_nl": "museum",
+          "example": "Our group visited the maritime museum in Rotterdam to learn about shipping history."
+        },
+        {
+          "word": "market",
+          "pos": "noun",
+          "definition_en": "an outdoor or indoor place with many stalls selling fresh food, flowers, or crafts",
+          "translation_nl": "markt",
+          "example": "Every Wednesday, you can buy fresh strawberries and warm bread at the town market."
+        },
+        {
+          "word": "guitar",
+          "pos": "noun",
+          "definition_en": "a wooden musical instrument with six strings played with your fingers or a pick",
+          "translation_nl": "gitaar",
+          "example": "Samir practises acoustic guitar for twenty minutes every night after homework."
+        },
+        {
+          "word": "painting",
+          "pos": "noun",
+          "definition_en": "the hobby of creating pictures with paint, or a finished picture made with paint",
+          "translation_nl": "schilderen / schilderij",
+          "example": "Iris attends a relaxed evening painting club at the community centre."
+        },
+        {
+          "word": "favourite",
+          "pos": "adj",
+          "definition_en": "liked more than all the other choices of the same kind",
+          "translation_nl": "favoriet",
+          "example": "What is your favourite free-time activity when it rains at the weekend?"
+        },
+        {
+          "word": "exciting",
+          "pos": "adj",
+          "definition_en": "making you feel happy, energetic, and eager to see what happens next",
+          "translation_nl": "spannend / opwindend",
+          "example": "The final five minutes of the cup match were truly exciting!"
+        },
+        {
+          "word": "join",
+          "pos": "verb",
+          "definition_en": "to become a member of a club, team, or group activity",
+          "translation_nl": "lid worden van / meedoen met",
+          "example": "New students are always welcome to join our college running club."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2_v14_q1",
+          "type": "mcq",
+          "prompt": "Choose the right British English word: 'Our friends are meeting outside the ________ at half past seven to watch the new film.'",
+          "options": [
+            "A. cinema",
+            "B. market",
+            "C. gym",
+            "D. guitar"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "In British English, 'cinema' (bioscoop) is the place where films are shown."
+        },
+        {
+          "id": "a2_v14_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 14: 'You do not need any experience to ________ (starts with 'j' — become a member of / take part in) our weekly badminton club.'",
+          "points": 1,
+          "answer": "join",
+          "explanation": "'Join' (lid worden van / meedoen met) means becoming part of a club, team, or group."
+        },
+        {
+          "id": "a2_v14_q3",
+          "type": "mcq",
+          "prompt": "Which British English word means an organised sports game between two teams?",
+          "options": [
+            "A. concert",
+            "B. museum",
+            "C. painting",
+            "D. match"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "A 'match' (wedstrijd) is an organised competitive sports game."
+        },
+        {
+          "id": "a2_v14_q4",
+          "type": "true_false",
+          "prompt": "True or False: If a live concert is 'exciting', it is boring and makes everyone fall asleep.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "'Exciting' (spannend / opwindend) means thrilling, lively, and full of positive energy."
+        },
+        {
+          "id": "a2_v14_q5",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a British English adjective from Unit 14: 'Basketball is my ________ (starts with 'f' — best-liked, British spelling with -our) team sport to watch.'",
+          "points": 1,
+          "answer": "favourite",
+          "explanation": "'Favourite' (favoriet) is spelled with '-our' in British English."
+        }
+      ]
+    },
+    {
+      "id": "a2_v15",
+      "part": "P3",
+      "unit_number": 15,
+      "theme": "Travel, Tickets & Weekend Trips",
+      "words": [
+        {
+          "word": "holiday",
+          "pos": "noun",
+          "definition_en": "a period of time away from college or work for rest and travel",
+          "translation_nl": "vakantie",
+          "example": "During the summer holiday, our family rented a small cottage in Friesland."
+        },
+        {
+          "word": "journey",
+          "pos": "noun",
+          "definition_en": "the act of travelling from one place to another, especially over a longer distance",
+          "translation_nl": "reis",
+          "example": "The direct train journey from Rotterdam to Antwerp takes about one hour."
+        },
+        {
+          "word": "ticket",
+          "pos": "noun",
+          "definition_en": "a printed or digital pass showing you have paid for transport or entry",
+          "translation_nl": "kaartje / ticket",
+          "example": "Always buy your train ticket before stepping onto the platform."
+        },
+        {
+          "word": "suitcase",
+          "pos": "noun",
+          "definition_en": "a large flat bag with a handle and often wheels used to pack clothes for a trip",
+          "translation_nl": "koffer",
+          "example": "Pack light so your suitcase is easy to lift onto the luggage rack."
+        },
+        {
+          "word": "backpack",
+          "pos": "noun",
+          "definition_en": "a sturdy bag carried on your back with two shoulder straps",
+          "translation_nl": "rugzak",
+          "example": "For a two-day trip to Ghent, a small backpack is much easier than a big bag."
+        },
+        {
+          "word": "passport",
+          "pos": "noun",
+          "definition_en": "an official government booklet proving your identity when travelling abroad",
+          "translation_nl": "paspoort",
+          "example": "Check the expiry date on your passport at least two months before flying."
+        },
+        {
+          "word": "hotel",
+          "pos": "noun",
+          "definition_en": "a building where travellers pay for a private room and sometimes breakfast",
+          "translation_nl": "hotel",
+          "example": "We stayed in a clean, affordable hotel ten minutes from the central station."
+        },
+        {
+          "word": "hostel",
+          "pos": "noun",
+          "definition_en": "a low-cost place for young travellers with shared bedrooms and kitchens",
+          "translation_nl": "hostel / jeugdherberg",
+          "example": "Our student group booked four beds at a friendly youth hostel in York."
+        },
+        {
+          "word": "campsite",
+          "pos": "noun",
+          "definition_en": "an outdoor area with toilets and showers where people put up tents or caravans",
+          "translation_nl": "camping",
+          "example": "We pitched our green tent at a peaceful campsite near the Veluwe forest."
+        },
+        {
+          "word": "map",
+          "pos": "noun",
+          "definition_en": "a drawing showing roads, rivers, towns, and landmarks to help you find your way",
+          "translation_nl": "plattegrond / kaart",
+          "example": "The tourist desk gave us a free paper map of the old city."
+        },
+        {
+          "word": "guide",
+          "pos": "noun",
+          "definition_en": "a person who shows visitors around a place and shares interesting facts",
+          "translation_nl": "gids",
+          "example": "Our walking tour guide told lively stories about the historic harbour."
+        },
+        {
+          "word": "airport",
+          "pos": "noun",
+          "definition_en": "a large transport hub where aeroplanes take off and land",
+          "translation_nl": "luchthaven / vliegveld",
+          "example": "Arrive at the airport at least two hours before an international flight."
+        },
+        {
+          "word": "arrive",
+          "pos": "verb",
+          "definition_en": "to reach the place you were travelling towards",
+          "translation_nl": "aankomen",
+          "example": "What time does the evening coach arrive in Maastricht?"
+        },
+        {
+          "word": "depart",
+          "pos": "verb",
+          "definition_en": "to leave a station, airport, or harbour to begin a journey",
+          "translation_nl": "vertrekken",
+          "example": "All morning ferries to Texel depart on the half hour."
+        },
+        {
+          "word": "book",
+          "pos": "verb",
+          "definition_en": "to arrange and reserve a room, seat, or ticket in advance",
+          "translation_nl": "boeken / reserveren",
+          "example": "It is usually cheaper if you book your train tickets two weeks early."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2_v15_q1",
+          "type": "mcq",
+          "prompt": "Choose the right word: 'We are travelling with a tent this July, so we reserved a sunny spot at a coastal ________.'",
+          "options": [
+            "A. airport",
+            "B. passport",
+            "C. campsite",
+            "D. suitcase"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "A 'campsite' (camping) is an outdoor site equipped for pitching tents or parking caravans."
+        },
+        {
+          "id": "a2_v15_q2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 15: 'The bus will ________ (starts with 'd' — leave to start a trip) from Bay Three at exactly nine o'clock.'",
+          "points": 1,
+          "answer": "depart",
+          "explanation": "'Depart' (vertrekken) means leaving a station, stop, or port at the start of a journey."
+        },
+        {
+          "id": "a2_v15_q3",
+          "type": "mcq",
+          "prompt": "What does the verb 'book' mean when planning a weekend trip?",
+          "options": [
+            "A. To pack warm jumpers into a backpack.",
+            "B. To reserve a hotel room, seat, or ticket in advance.",
+            "C. To read a street map outside the station.",
+            "D. To carry your suitcase to the hotel lift."
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "As a verb, 'book' (boeken / reserveren) means reserving accommodation, seats, or tickets ahead of time."
+        },
+        {
+          "id": "a2_v15_q4",
+          "type": "true_false",
+          "prompt": "True or False: A 'hostel' is normally a budget-friendly place where students and young travellers can share rooms and save money.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "A 'hostel' (jeugdherberg) offers affordable accommodation, often with shared rooms and kitchens."
+        },
+        {
+          "id": "a2_v15_q5",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence with a word from Unit 15: 'Do not forget your valid ________ (starts with 'p' — official travel identity document) before taking the ferry to Britain.'",
+          "points": 1,
+          "answer": "passport",
+          "explanation": "A 'passport' (paspoort) is required for crossing international borders outside the Schengen area."
+        }
+      ]
+    }
+  ],
+  "vocabulary_tests": [
+    {
+      "id": "a2_vocab_test_p1",
+      "part": "P1",
+      "title": "Vocabulary Test P1 (Units 1–5)",
+      "duration_minutes": 20,
+      "pass_pct": 70,
+      "ai_policy": "Klassikale of afgeschermde digitale woordenschattoets onder toezicht, zonder woordenboek, woordenlijst, aantekeningen, telefoon of AI-hulpmiddelen (cesuur 70%; aanvraagbaar na minimaal 10 weken op niveau A2). / Supervised classroom or secured digital vocabulary assessment without dictionaries, wordlists, notes, mobile phones, or AI tools (minimum score 70% to pass; eligible after at least 10 weeks on level A2).",
+      "questions": [
+        {
+          "id": "a2_vt_p1_q01",
+          "type": "mcq",
+          "section_label": "Unit 1 — Greetings, People & Personal Info",
+          "prompt": "To make sure the parcel reaches the right street, please type your house number and ________ carefully.",
+          "options": [
+            "A. birthday",
+            "B. nationality",
+            "C. postcode",
+            "D. age"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "A 'postcode' is the combination of numbers and letters that identifies your street for mail."
+        },
+        {
+          "id": "a2_vt_p1_q02",
+          "type": "fill_blank",
+          "section_label": "Unit 1 — Greetings, People & Personal Info",
+          "prompt": "During the college open morning, two Starters students stand by the front door to ________ (starts with 'w' — greet warmly on arrival) visitors.",
+          "points": 1,
+          "answer": "welcome",
+          "explanation": "'Welcome' (verwelkomen) means greeting guests warmly when they arrive."
+        },
+        {
+          "id": "a2_vt_p1_q03",
+          "type": "true_false",
+          "section_label": "Unit 1 — Greetings, People & Personal Info",
+          "prompt": "True or False: Saying 'nice to meet you' is a polite phrase to use when you meet someone for the first time.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "'Nice to meet you' (aangenaam kennis te maken) is a standard polite first-meeting phrase."
+        },
+        {
+          "id": "a2_vt_p1_q04",
+          "type": "mcq",
+          "section_label": "Unit 2 — Family, Friends & Relationships",
+          "prompt": "Which single English word can mean either a brother or a sister?",
+          "options": [
+            "A. sibling",
+            "B. parent",
+            "C. couple",
+            "D. partner"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "A 'sibling' is a brother or sister."
+        },
+        {
+          "id": "a2_vt_p1_q05",
+          "type": "fill_blank",
+          "section_label": "Unit 2 — Family, Friends & Relationships",
+          "prompt": "Thank you for carrying those heavy books up the stairs — you are always so ________ (starts with 'h' — willing to assist others)!",
+          "points": 1,
+          "answer": "helpful",
+          "explanation": "'Helpful' (behulpzaam) describes someone who readily helps others."
+        },
+        {
+          "id": "a2_vt_p1_q06",
+          "type": "mcq",
+          "section_label": "Unit 2 — Family, Friends & Relationships",
+          "prompt": "My aunt's daughter is the same age as me, so my ________ and I often visit concerts together.",
+          "options": [
+            "A. grandparent",
+            "B. uncle",
+            "C. neighbour",
+            "D. cousin"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "The child of your aunt or uncle is your 'cousin' (neef of nicht)."
+        },
+        {
+          "id": "a2_vt_p1_q07",
+          "type": "mcq",
+          "section_label": "Unit 3 — Home, Rooms & Furniture",
+          "prompt": "Our fourth-floor flat does not have a garden, but we can sit outside on our small ________ in the sun.",
+          "options": [
+            "A. hallway",
+            "B. balcony",
+            "C. bathroom",
+            "D. kitchen"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "A 'balcony' (balkon) is a small outdoor space attached to an upper floor of a building."
+        },
+        {
+          "id": "a2_vt_p1_q08",
+          "type": "fill_blank",
+          "section_label": "Unit 3 — Home, Rooms & Furniture",
+          "prompt": "Because the wind was icy outside, Lars pulled a warm wool ________ (starts with 'b' — soft bed/sofa cover) over his legs.",
+          "points": 1,
+          "answer": "blanket",
+          "explanation": "A 'blanket' (deken) is a warm fabric cover used on a bed or sofa."
+        },
+        {
+          "id": "a2_vt_p1_q09",
+          "type": "true_false",
+          "section_label": "Unit 3 — Home, Rooms & Furniture",
+          "prompt": "True or False: An 'armchair' is a glass object on the bathroom wall that lets you see your face.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "An 'armchair' is a large, comfortable chair with armrests; a 'mirror' reflects your image."
+        },
+        {
+          "id": "a2_vt_p1_q10",
+          "type": "mcq",
+          "section_label": "Unit 4 — Daily Routines & Free Time",
+          "prompt": "After sports training, Tim puts his muddy football shirts into the washing machine to do the ________.",
+          "options": [
+            "A. breakfast",
+            "B. weekend",
+            "C. laundry",
+            "D. nap"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "'Laundry' (wasgoed / de was) refers to clothes and linens that need washing."
+        },
+        {
+          "id": "a2_vt_p1_q11",
+          "type": "fill_blank",
+          "section_label": "Unit 4 — Daily Routines & Free Time",
+          "prompt": "Emma ________ (starts with 'u' — most of the time) cycles to college, though she takes the bus during storms.",
+          "points": 1,
+          "answer": "usually",
+          "explanation": "'Usually' (meestal) describes what happens on most normal days."
+        },
+        {
+          "id": "a2_vt_p1_q12",
+          "type": "fill_blank",
+          "section_label": "Unit 4 — Daily Routines & Free Time",
+          "prompt": "Before guests arrive on Friday evening, could you please ________ (starts with 'v' — clean carpets with an electric machine) the living room floor?",
+          "points": 1,
+          "answer": "vacuum",
+          "explanation": "'Vacuum' (stofzuigen) means cleaning dust from floors or rugs using a vacuum cleaner."
+        },
+        {
+          "id": "a2_vt_p1_q13",
+          "type": "mcq",
+          "section_label": "Unit 5 — Food, Drink & Cooking",
+          "prompt": "Olive oil is an important ________ in almost every Mediterranean salad dressing.",
+          "options": [
+            "A. ingredient",
+            "B. kettle",
+            "C. knife",
+            "D. plate"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "An 'ingredient' is one of the individual foods used to make a recipe."
+        },
+        {
+          "id": "a2_vt_p1_q14",
+          "type": "fill_blank",
+          "section_label": "Unit 5 — Food, Drink & Cooking",
+          "prompt": "To make soft-cooked eggs, ________ (starts with 'b' — heat liquid until it bubbles) water in a saucepan for six minutes.",
+          "points": 1,
+          "answer": "boil",
+          "explanation": "'Boil' (koken in water) means heating water until it reaches 100 degrees Celsius and bubbles."
+        },
+        {
+          "id": "a2_vt_p1_q15",
+          "type": "true_false",
+          "section_label": "Unit 5 — Food, Drink & Cooking",
+          "prompt": "True or False: Eating a banana or a small biscuit between lunch and dinner is an example of a 'snack'.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "A 'snack' (tussendoortje) is a small item of food eaten between regular meals."
+        }
+      ]
+    },
+    {
+      "id": "a2_vocab_test_p2",
+      "part": "P2",
+      "title": "Vocabulary Test P2 (Units 6–10)",
+      "duration_minutes": 20,
+      "pass_pct": 70,
+      "ai_policy": "Klassikale of afgeschermde digitale woordenschattoets onder toezicht, zonder woordenboek, woordenlijst, aantekeningen, telefoon of AI-hulpmiddelen (cesuur 70%; aanvraagbaar na minimaal 10 weken op niveau A2). / Supervised classroom or secured digital vocabulary assessment without dictionaries, wordlists, notes, mobile phones, or AI tools (minimum score 70% to pass; eligible after at least 10 weeks on level A2).",
+      "questions": [
+        {
+          "id": "a2_vt_p2_q01",
+          "type": "mcq",
+          "section_label": "Unit 6 — Shops, Money & Everyday Prices",
+          "prompt": "In Britain, which shop do you visit to buy cough medicine, plasters, and toothpaste?",
+          "options": [
+            "A. bakery",
+            "B. basket",
+            "C. customer",
+            "D. chemist"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "A 'chemist' (drogist / apotheek) sells medicines and personal healthcare items."
+        },
+        {
+          "id": "a2_vt_p2_q02",
+          "type": "fill_blank",
+          "section_label": "Unit 6 — Shops, Money & Everyday Prices",
+          "prompt": "Before paying at the café counter, Amir opened his leather ________ (starts with 'w' — small case for cards and cash) to find his debit card.",
+          "points": 1,
+          "answer": "wallet",
+          "explanation": "A 'wallet' (portemonnee) holds your money, bank cards, and ID card."
+        },
+        {
+          "id": "a2_vt_p2_q03",
+          "type": "true_false",
+          "section_label": "Unit 6 — Shops, Money & Everyday Prices",
+          "prompt": "True or False: When you 'pay by card' in a shop, you use your bank card instead of coins and paper notes.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "'Pay by card' (pinnen) means paying electronically with a debit or bank card."
+        },
+        {
+          "id": "a2_vt_p2_q04",
+          "type": "mcq",
+          "section_label": "Unit 7 — Town, Directions & Public Transport",
+          "prompt": "Drive slowly around the circular ________ and leave at the third exit towards the hospital.",
+          "options": [
+            "A. pavement",
+            "B. roundabout",
+            "C. corner",
+            "D. tram"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "A 'roundabout' (rotonde) is a circular road junction where traffic travels around a central island."
+        },
+        {
+          "id": "a2_vt_p2_q05",
+          "type": "fill_blank",
+          "section_label": "Unit 7 — Town, Directions & Public Transport",
+          "prompt": "Look at the printed ________ (starts with 't' — chart of bus or train departure times) at the stop to see when bus 42 arrives.",
+          "points": 1,
+          "answer": "timetable",
+          "explanation": "A 'timetable' (dienstregeling) lists exact departure and arrival times."
+        },
+        {
+          "id": "a2_vt_p2_q06",
+          "type": "mcq",
+          "section_label": "Unit 7 — Town, Directions & Public Transport",
+          "prompt": "Every morning, cyclists cross the wide wooden ________ over the canal to reach the town centre.",
+          "options": [
+            "A. bridge",
+            "B. square",
+            "C. platform",
+            "D. centre"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "A 'bridge' (brug) crosses over water, railway lines, or another road."
+        },
+        {
+          "id": "a2_vt_p2_q07",
+          "type": "mcq",
+          "section_label": "Unit 8 — Weather, Seasons & Nature",
+          "prompt": "Stay indoors until the heavy ________ passes, because strong winds are blowing branches onto the cycle lane.",
+          "options": [
+            "A. sunshine",
+            "B. beach",
+            "C. storm",
+            "D. river"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "A 'storm' brings dangerous winds, heavy rain, and sometimes thunder."
+        },
+        {
+          "id": "a2_vt_p2_q08",
+          "type": "fill_blank",
+          "section_label": "Unit 8 — Weather, Seasons & Nature",
+          "prompt": "Dark grey clouds are gathering above the station, so take your folding ________ (starts with 'u' — handheld rain cover) with you.",
+          "points": 1,
+          "answer": "umbrella",
+          "explanation": "An 'umbrella' (paraplu) keeps you dry while walking in the rain."
+        },
+        {
+          "id": "a2_vt_p2_q09",
+          "type": "true_false",
+          "section_label": "Unit 8 — Weather, Seasons & Nature",
+          "prompt": "True or False: 'Spring' is the coldest season of the year when snow and ice cover the streets.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "'Spring' (lente) is the mild season after winter when days get longer and flowers bloom."
+        },
+        {
+          "id": "a2_vt_p2_q10",
+          "type": "mcq",
+          "section_label": "Unit 9 — Clothes, Colours & Personal Appearance",
+          "prompt": "When it is windy in January, wrap a warm woollen ________ around your neck before cycling.",
+          "options": [
+            "A. pocket",
+            "B. glasses",
+            "C. trousers",
+            "D. scarf"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "A 'scarf' (sjaal) keeps your neck warm in cold weather."
+        },
+        {
+          "id": "a2_vt_p2_q11",
+          "type": "fill_blank",
+          "section_label": "Unit 9 — Clothes, Colours & Personal Appearance",
+          "prompt": "My uncle shaved off his long winter ________ (starts with 'b' — hair growing on a man's chin and cheeks) before our summer family photo.",
+          "points": 1,
+          "answer": "beard",
+          "explanation": "A 'beard' (baard) is facial hair grown on the chin and lower cheeks."
+        },
+        {
+          "id": "a2_vt_p2_q12",
+          "type": "fill_blank",
+          "section_label": "Unit 9 — Clothes, Colours & Personal Appearance",
+          "prompt": "This soft white T-shirt is made from one hundred per cent organic ________ (starts with 'c' — light natural clothing fabric).",
+          "points": 1,
+          "answer": "cotton",
+          "explanation": "'Cotton' (katoen) is a breathable natural fibre widely used for everyday clothes."
+        },
+        {
+          "id": "a2_vt_p2_q13",
+          "type": "mcq",
+          "section_label": "Unit 10 — Body, Health & Visiting the Doctor",
+          "prompt": "Sara could barely speak during class today because she had a very sore ________.",
+          "options": [
+            "A. shoulder",
+            "B. throat",
+            "C. ankle",
+            "D. stomach"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "A sore 'throat' (keel) makes swallowing or talking uncomfortable."
+        },
+        {
+          "id": "a2_vt_p2_q14",
+          "type": "fill_blank",
+          "section_label": "Unit 10 — Body, Health & Visiting the Doctor",
+          "prompt": "The clinic nurse reminded the patient to take one spoonful of ________ (starts with 'm' — liquid or tablet treating illness) after dinner.",
+          "points": 1,
+          "answer": "medicine",
+          "explanation": "'Medicine' (medicijn) is a treatment taken to help you recover from illness or pain."
+        },
+        {
+          "id": "a2_vt_p2_q15",
+          "type": "true_false",
+          "section_label": "Unit 10 — Body, Health & Visiting the Doctor",
+          "prompt": "True or False: Saying someone is 'healthy' means they are seriously ill and need to stay in hospital.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "'Healthy' (gezond) means being physically well and strong, not seriously ill."
+        }
+      ]
+    },
+    {
+      "id": "a2_vocab_test_p3",
+      "part": "P3",
+      "title": "Vocabulary Test P3 (Units 11–15)",
+      "duration_minutes": 20,
+      "pass_pct": 70,
+      "ai_policy": "Klassikale of afgeschermde digitale woordenschattoets onder toezicht, zonder woordenboek, woordenlijst, aantekeningen, telefoon of AI-hulpmiddelen (cesuur 70%; aanvraagbaar na minimaal 10 weken op niveau A2). / Supervised classroom or secured digital vocabulary assessment without dictionaries, wordlists, notes, mobile phones, or AI tools (minimum score 70% to pass; eligible after at least 10 weeks on level A2).",
+      "questions": [
+        {
+          "id": "a2_vt_p3_q01",
+          "type": "mcq",
+          "section_label": "Unit 11 — College, Classroom & Study Basics",
+          "prompt": "Bram opened his lined ________ and wrote down five new English phrases from the whiteboard.",
+          "options": [
+            "A. notebook",
+            "B. teacher",
+            "C. classroom",
+            "D. break"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "A 'notebook' (schrift / notitieboek) is used for writing down lesson notes and new words."
+        },
+        {
+          "id": "a2_vt_p3_q02",
+          "type": "fill_blank",
+          "section_label": "Unit 11 — College, Classroom & Study Basics",
+          "prompt": "Reviewing flashcards twice a week helps you ________ (starts with 'r' — keep in mind / recall later) new vocabulary for the test.",
+          "points": 1,
+          "answer": "remember",
+          "explanation": "'Remember' (onthouden) means keeping facts or words in your memory."
+        },
+        {
+          "id": "a2_vt_p3_q03",
+          "type": "true_false",
+          "section_label": "Unit 11 — College, Classroom & Study Basics",
+          "prompt": "True or False: If you 'understand' a teacher's explanation, it means you are completely confused and have no idea what to do.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "False",
+          "explanation": "'Understand' (begrijpen) means knowing the meaning clearly."
+        },
+        {
+          "id": "a2_vt_p3_q04",
+          "type": "mcq",
+          "section_label": "Unit 12 — Jobs, Workplaces & Tools",
+          "prompt": "When guests arrive at the hotel lobby, the friendly ________ checks their booking and hands them their room key.",
+          "options": [
+            "A. hammer",
+            "B. nurse",
+            "C. receptionist",
+            "D. ladder"
+          ],
+          "points": 1,
+          "answer": "C",
+          "explanation": "A 'receptionist' (baliemedewerker) greets visitors and handles check-ins at the front desk."
+        },
+        {
+          "id": "a2_vt_p3_q05",
+          "type": "fill_blank",
+          "section_label": "Unit 12 — Jobs, Workplaces & Tools",
+          "prompt": "Protect your hands from sharp metal edges by wearing sturdy work ________ (starts with 'g' — protective hand coverings).",
+          "points": 1,
+          "answer": "gloves",
+          "explanation": "'Gloves' (handschoenen) cover and protect your hands and fingers."
+        },
+        {
+          "id": "a2_vt_p3_q06",
+          "type": "mcq",
+          "section_label": "Unit 12 — Jobs, Workplaces & Tools",
+          "prompt": "Who leads the restaurant kitchen and plans the daily lunch menu?",
+          "options": [
+            "A. the workshop",
+            "B. the chef",
+            "C. the office",
+            "D. the uniform"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "A 'chef' (kok / chef-kok) is a trained professional cook in a restaurant or hotel."
+        },
+        {
+          "id": "a2_vt_p3_q07",
+          "type": "mcq",
+          "section_label": "Unit 13 — Phones, Computers & Everyday Messages",
+          "prompt": "My tablet is almost out of power, and I left my ________ plugged in beside my bed at home.",
+          "options": [
+            "A. website",
+            "B. message",
+            "C. email",
+            "D. charger"
+          ],
+          "points": 1,
+          "answer": "D",
+          "explanation": "A 'charger' (oplader) supplies electrical power to refill a device's battery."
+        },
+        {
+          "id": "a2_vt_p3_q08",
+          "type": "fill_blank",
+          "section_label": "Unit 13 — Phones, Computers & Everyday Messages",
+          "prompt": "Click the blue link to ________ (starts with 'd' — copy a file from the internet to your device) the A2 practice sheet onto your laptop.",
+          "points": 1,
+          "answer": "download",
+          "explanation": "'Download' means saving a file from an online page directly to your own computer or phone."
+        },
+        {
+          "id": "a2_vt_p3_q09",
+          "type": "true_false",
+          "section_label": "Unit 13 — Phones, Computers & Everyday Messages",
+          "prompt": "True or False: You can check train times, opening hours, and college news on an official 'website'.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "A 'website' is a collection of online pages published by an organisation or company."
+        },
+        {
+          "id": "a2_vt_p3_q10",
+          "type": "mcq",
+          "section_label": "Unit 14 — Hobbies, Sports & Local Events",
+          "prompt": "On rainy Sundays, Maya likes visiting the local art ________ to see paintings and old photographs.",
+          "options": [
+            "A. museum",
+            "B. football",
+            "C. swimming",
+            "D. cycling"
+          ],
+          "points": 1,
+          "answer": "A",
+          "explanation": "A 'museum' displays artworks, historical collections, or science exhibitions for the public."
+        },
+        {
+          "id": "a2_vt_p3_q11",
+          "type": "fill_blank",
+          "section_label": "Unit 14 — Hobbies, Sports & Local Events",
+          "prompt": "All eleven players in our local football ________ (starts with 't' — group playing a sport together) wear bright orange shirts.",
+          "points": 1,
+          "answer": "team",
+          "explanation": "A 'team' (ploeg / team) is a group of players competing together."
+        },
+        {
+          "id": "a2_vt_p3_q12",
+          "type": "fill_blank",
+          "section_label": "Unit 14 — Hobbies, Sports & Local Events",
+          "prompt": "Hundreds of music fans cheered when the band came on stage at Friday's live ________ (starts with 'c' — public musical performance).",
+          "points": 1,
+          "answer": "concert",
+          "explanation": "A 'concert' is a live performance of music for an audience."
+        },
+        {
+          "id": "a2_vt_p3_q13",
+          "type": "mcq",
+          "section_label": "Unit 15 — Travel, Tickets & Weekend Trips",
+          "prompt": "The scenic coach ________ from Amsterdam to Bruges took just over three hours.",
+          "options": [
+            "A. suitcase",
+            "B. journey",
+            "C. ticket",
+            "D. map"
+          ],
+          "points": 1,
+          "answer": "B",
+          "explanation": "A 'journey' (reis) is the act of travelling from one place to another."
+        },
+        {
+          "id": "a2_vt_p3_q14",
+          "type": "fill_blank",
+          "section_label": "Unit 15 — Travel, Tickets & Weekend Trips",
+          "prompt": "Text your parents as soon as you ________ (starts with 'a' — reach your destination) safely at the hotel.",
+          "points": 1,
+          "answer": "arrive",
+          "explanation": "'Arrive' (aankomen) means reaching the place you were travelling to."
+        },
+        {
+          "id": "a2_vt_p3_q15",
+          "type": "true_false",
+          "section_label": "Unit 15 — Travel, Tickets & Weekend Trips",
+          "prompt": "True or False: A tour 'guide' shows visitors around interesting sights and explains local history.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "points": 1,
+          "answer": "True",
+          "explanation": "A 'guide' (gids) leads tourists and shares helpful stories and practical facts."
+        }
+      ]
+    }
+  ],
+  "collocation_modules": []
+}

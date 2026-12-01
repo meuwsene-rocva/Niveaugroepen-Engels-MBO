@@ -1,0 +1,138 @@
+{
+  "reading_list": [
+    {
+      "title": "Charlie and the Chocolate Factory",
+      "author": "Roald Dahl",
+      "approx_pages": 140,
+      "genre": "Classic young-reader fantasy",
+      "public_domain_eu": false,
+      "public_domain_global": false,
+      "availability_note": "Leen dit boek bij de schoolmediatheek of openbare bibliotheek (ook vaak beschikbaar als e-book of Engels luisterboek via de bibliotheek-app), of schaf een eigen exemplaar aan. (Borrow from your college media centre or public library, or purchase your own copy.)"
+    },
+    {
+      "title": "Matilda",
+      "author": "Roald Dahl",
+      "approx_pages": 150,
+      "genre": "Humorous young-reader fiction",
+      "public_domain_eu": false,
+      "public_domain_global": false,
+      "availability_note": "Leen dit boek bij de schoolmediatheek of openbare bibliotheek (ook verkrijgbaar als e-book of Engels luisterboek), of schaf een eigen exemplaar aan. (Borrow from your college media centre or public library, or purchase a paperback or e-book copy.)"
+    },
+    {
+      "title": "The Hound of the Baskervilles (graded A2)",
+      "author": "Arthur Conan Doyle",
+      "approx_pages": 96,
+      "genre": "Classic detective mystery (graded A2)",
+      "public_domain_eu": true,
+      "public_domain_global": true,
+      "availability_note": "De oorspronkelijke roman uit 1902 is publiek domein (gratis digitaal via Project Gutenberg en als luisterboek via LibriVox); een vereenvoudigde graded A2-editie kun je lenen bij de schoolmediatheek of openbare bibliotheek. (The original 1902 novel is public domain via Project Gutenberg and LibriVox; borrow a graded A2 edition from your college media centre or public library.)"
+    },
+    {
+      "title": "A Christmas Carol (abridged)",
+      "author": "Charles Dickens",
+      "approx_pages": 90,
+      "genre": "Classic festive ghost story (abridged)",
+      "public_domain_eu": true,
+      "public_domain_global": true,
+      "availability_note": "Publiek domein: gratis en legaal digitaal te lezen via Project Gutenberg en Standard Ebooks en gratis te beluisteren via LibriVox; voor een verkorte A2-editie kun je ook lenen bij de bibliotheek. (Public domain: free digital editions via Project Gutenberg and Standard Ebooks and free audio on LibriVox, or borrow an abridged library edition.)"
+    },
+    {
+      "title": "Alice's Adventures in Wonderland",
+      "author": "Lewis Carroll",
+      "approx_pages": 112,
+      "genre": "Classic fantasy adventure",
+      "public_domain_eu": true,
+      "public_domain_global": true,
+      "availability_note": "Publiek domein: gratis en legaal digitaal verkrijgbaar (EPUB, PDF, HTML) via Project Gutenberg en Standard Ebooks, en als gratis Engelstalig luisterboek via LibriVox. (Public domain: free legal digital editions via Project Gutenberg and Standard Ebooks, plus free English audio on LibriVox.)"
+    },
+    {
+      "title": "The Wonderful Wizard of Oz",
+      "author": "L. Frank Baum",
+      "approx_pages": 128,
+      "genre": "Classic adventure fantasy",
+      "public_domain_eu": true,
+      "public_domain_global": true,
+      "availability_note": "Publiek domein: gratis en legaal digitaal verkrijgbaar (EPUB, PDF, HTML) via Project Gutenberg en Standard Ebooks, en als gratis Engelstalig luisterboek via LibriVox. (Public domain: free legal digital editions via Project Gutenberg and Standard Ebooks, plus free English audio on LibriVox.)"
+    }
+  ],
+  "book_assignments": [
+    {
+      "id": "a2_book1",
+      "book_number": 1,
+      "title": "Boekopdracht A2 — Leescheck & 3-Minuten Boekgesprek (A2 Book Check & Short Talk)",
+      "assessment_type": "in_class_book_check",
+      "pass_pct": 70,
+      "ai_policy": "Klassikale open-vragen leescheck onder direct toezicht van de docent (20 minuten) + kort 1-op-1 boekgesprek (3 minuten). Telefoons, laptops, woordenboeken, vertaalapps en AI-tools zijn niet toegestaan. Je mag maximaal ÉÉN enkelzijdig handgeschreven A4-vel met eigen leesnotities (steekwoorden, namen en een korte tijdlijn — geen uitgeschreven alinea's) meenemen. (Supervised in-class check without phones, translators, or AI; maximum one single-sided handwritten A4 notes sheet + live 3-minute 1-on-1 talk with unprepared verification questions.)",
+      "requires_oral_defence": false,
+      "student_instructions_md": "#### 1. Een A2-boek kiezen & lezen (Choosing & Reading Your A2 Book)\n\nVoor **Boekopdracht A2** kies je **één compleet Engelstalig boek** van de aanbevolen A2-leeslijst hierboven, of je stelt een ander passend boek op A2-niveau voor (richtlijn: **80–150 pagina's**, bijvoorbeeld een toegankelijke jeugdroman of een *graded reader* op A2/B1-niveau). Laat jouw boekkeuze altijd eerst goedkeuren door je docent voordat je begint.\n\nJe mag een papieren boek lezen, een e-book gebruiken of tijdens het lezen meeluisteren met een Engelstalig luisterboek. Zorg wel dat je het hele Engelse verhaal zelf leest en niet alleen een Nederlandse vertaling, film of korte internet-samenvatting bekijkt.\n\n#### 2. Jouw handgeschreven A4-leesblad (Your Handwritten A4 Reading Notes)\n\nTijdens het lezen maak je **één enkelzijdig, handgeschreven A4-vel** met persoonlijke leesnotities. Dit blad mag je meenemen naar de leescheck in de les. Schrijf alleen **steekwoorden en korte lijstjes** op — dus **geen uitgeschreven alinea's en geen geprinte teksten**:\n\n- **Boekgegevens (*Book basics*):** Exacte titel, schrijver en waar en wanneer het verhaal zich afspeelt.\n- **Personages (*Characters*):** Hoofdpersoon en 2–3 belangrijke bijpersonen (met een paar korte steekwoorden over wie ze zijn).\n- **Korte tijdlijn (*Timeline*):** Begin van het verhaal, hoofdprobleem, twee belangrijke gebeurtenissen uit het midden en hoe het boek eindigt.\n- **Nieuwe woorden (*New words*):** 3 tot 5 nieuwe Engelse woorden die je tijdens het lezen bent tegengekomen.\n- **Eigen mening (*My opinion*):** Een paar steekwoorden over jouw favoriete moment en waarom je het boek wel of niet leuk vond.\n\nJe docent bekijkt en parafeert jouw A4-blad vóór de start van de toets.\n\n#### 3. De twee onderdelen van de toets (Two Parts of the Assessment)\n\n- **Deel 1 — Klassikale leescheck (20 minuten / In-Class Reading Check):** Je krijgt in de les **4 open vragen** over jouw boek. Je beantwoordt elke vraag in **2 tot 4 eenvoudige, volledige Engelse zinnen** zonder telefoon, laptop, woordenboek of AI.\n- **Deel 2 — 3-minuten 1-op-1 boekgesprek (3-Minute 1-on-1 Book Talk):** Je voert een kort, vriendelijk gesprekje van ongeveer **3 minuten** in het Engels met je docent. Je vertelt kort over jouw boek en beantwoordt een paar onvoorbereide vervolgvragen over personages, gebeurtenissen en jouw eigen mening. Weet je een Engels woord even niet? Geen probleem: omschrijf het rustig met makkelijke Engelse woorden of vraag om één keer herhalen.\n\n#### 4. Handige Engelse zinnen voor het boekgesprek (Useful English Phrases)\n\n- *\"The title of my book is ... and the author is ...\"*\n- *\"The story takes place in ...\"*\n- *\"The main character is ... He / She is very ...\"*\n- *\"In the middle of the story, ... happens.\"*\n- *\"My favourite part of the book is when ... because ...\"*\n- *\"I liked / did not like the ending because ...\"*\n- *\"Sorry, could you repeat that question, please?\"*\n\n#### 5. Hoe word je beoordeeld? (How You Are Assessed — Pass ≥ 70%)\n\nJe docent beoordeelt zowel de leescheck als het korte boekgesprek samen op 100 punten (geslaagd bij **≥ 70 punten**) met de officiële A2-boekrubric uit **het Beoordelingsboekje (Assessment Booklet)**:\n\n- **Begrip & Leescheck (25 pt):** Duidelijke, juiste antwoorden op de leescheck met voorbeelden uit het hele boek.\n- **Kennis van Personages & Gebeurtenissen (25 pt):** Goede kennis van hoofdpersonen, plekken en minstens twee belangrijke gebeurtenissen (ook uit de tweede helft en het einde).\n- **3-Minuten Boekgesprek & Interactie (20 pt):** Verstaanbaar vertellen en reageren op korte, onvoorbereide vervolgvragen in het Engels.\n- **Woordenschat & Eenvoudige Zinnen (15 pt):** Passende A2-woordenschat en volledige basiszinnen met `and`, `but` en `because`.\n- **Eigen Mening & Verificatie (15 pt):** Een eigen mening met concrete reden en een persoonlijk favoriet moment dat laat zien dat het werk van jouzelf is.",
+      "teacher_guide_md": "#### Afnameprotocol & AI-preventie — Boekopdracht A2 (20 min Leescheck + 3 min Boekgesprek)\n\n1. **Boekkeuze vooraf goedkeuren:** Controleer vooraf of de student een passend Engelstalig boek op A2-niveau leest (richtlijn 80–150 pagina's, een titel van de aanbevolen leeslijst of een goedgekeurde *graded reader* A2–B1; geen Nederlandse vertaling en geen losse samenvatting).\n2. **Controle A4-leesblad (verplicht vóór start):** Iedere student mag maximaal **één enkelzijdig handgeschreven A4-vel** met eigen leesnotities meenemen (steekwoorden, personagelijst, korte tijdlijn en 3–5 nieuwe woorden; geen uitgeschreven alinea's en geen geprinte samenvattingen). Telefoons, laptops, woordenboeken, vertaalapps en AI-tools blijven in de tas. Parafeer elk goedgekeurd A4-vel vóór aanvang.\n3. **Deel 1 — Klassikale open-vragen leescheck (20 minuten):** Geef de student de 4 geschreven kernvragen uit de vragenbank hieronder (`a2_bk1_uq01`–`a2_bk1_uq04`). Bij herkansingen (poging 2–4) wisselt de docent de focus of kiest een nieuwe combinatie uit de bank zodat studenten antwoorden niet uit het hoofd kunnen leren. Studenten schrijven 2–4 eenvoudige, volledige Engelse zinnen per vraag.\n4. **Deel 2 — Live 3-minuten 1-op-1 boekgesprek (met onvoorbereide verificatie):** Voer aansluitend (of binnen hetzelfde lesblok) een laagdrempelig 1-op-1 gesprek van ca. 3 minuten in rustig A2-Engels. Start warm met `a2_bk1_uq05` (boekkeuze & favoriete scène) en stel vervolgens **minimaal twee onvoorbereide verificatievragen** uit `a2_bk1_uq06`–`a2_bk1_uq08` (of haak direct in op een geschreven antwoord uit Deel 1). Op A2-niveau mag de docent een vraag eenmaal rustig herhalen of in eenvoudiger Engels herformuleren. Kan een student geschreven antwoorden mondeling niet toelichten of geen detail uit de tweede helft noemen, dan weegt dat direct zwaar mee op criterium 2 en 5.\n\n#### Beoordeling & Kalibratie (`rubric_a2_book1` — 100p, cesuur ≥ 70p)\n\nDe richtpunten bij de universele vragen (`5p` per vraag) helpen om tijdens afname snel overzicht te houden. Het definitieve resultaat (0–100 punten, geslaagd bij **≥ 70p**; band *Voldoende* = `18 + 18 + 14 + 10 + 10 = 70p`) wordt altijd vastgesteld op de vijf criteria van `rubric_a2_book1`:\n\n- **Begrip & Leescheck (25p — 25/18/10/0):** Volledige en juiste antwoorden op de klassikale leescheck met concrete voorbeelden uit het hele boek.\n- **Kennis van Personages & Gebeurtenissen (25p — 25/18/10/0):** Accuraat noemen van hoofdpersonen, belangrijke plekken en minstens twee sleutelgebeurtenissen, inclusief de tweede helft en het einde.\n- **3-Minuten Boekgesprek & Interactie (20p — 20/14/8/0):** Verstaanbaar vertellen in eenvoudig Engels en passend reageren op onvoorbereide vervolgvragen (op niveau *Voldoende* is eenmaal rustig herhalen toegestaan).\n- **Woordenschat & Eenvoudige Zinnen (15p — 15/10/5/0):** Passende A2-woordenschat en volledige basiszinnen met verbindingswoorden (`and`, `but`, `because`) zonder storend Nederlands.\n- **Eigen Mening & Verificatie (15p — 15/10/5/0):** Concrete eigen mening met reden en authentieke mondelinge bevestiging van een persoonlijk favoriet moment.",
+      "universal_questions": [
+        {
+          "id": "a2_bk1_uq01",
+          "prompt": "Write the title and author of your book. Where and when does the story take place? Give two details about this place. (Schrijf de titel en schrijver op. Waar en wanneer speelt het verhaal zich af? Noem twee details.)",
+          "focus": "Written Check — Book Basics & Setting",
+          "is_unprepared_probing": false,
+          "points": 5,
+          "assessor_guidance": "Controleer of titel, auteur en plaats/tijd kloppen en of de student twee concrete details over de omgeving beschrijft in begrijpelijke A2-zinnen."
+        },
+        {
+          "id": "a2_bk1_uq02",
+          "prompt": "Who is the main character in your book? Describe this person in three or four simple English sentences: what are they like, and what do they want in the story? (Wie is de hoofdpersoon? Beschrijf deze persoon in 3–4 eenvoudige Engelse zinnen.)",
+          "focus": "Written Check — Main Character",
+          "is_unprepared_probing": false,
+          "points": 5,
+          "assessor_guidance": "Student noemt de hoofdpersoon bij naam, geeft minstens twee passende kenmerken of eigenschappen en legt eenvoudig uit wat deze persoon wil of probeert te doen."
+        },
+        {
+          "id": "a2_bk1_uq03",
+          "prompt": "What is the main problem in the story, and what are two important things that happen before the ending? Write in complete English sentences. (Wat is het hoofdprobleem en welke twee belangrijke dingen gebeuren er vóór het einde?)",
+          "focus": "Written Check — Main Problem & Key Events",
+          "is_unprepared_probing": false,
+          "points": 5,
+          "assessor_guidance": "Let op of het hoofdprobleem klopt en of de student twee herkenbare gebeurtenissen (bij voorkeur ook uit het midden/tweede deel) in logische volgorde noteert."
+        },
+        {
+          "id": "a2_bk1_uq04",
+          "prompt": "How does the book end? Did you like this ending? Give one clear reason using 'because'. (Hoe eindigt het boek? Vond je het einde goed? Geef een duidelijke reden met 'because'.)",
+          "focus": "Written Check — Ending & Personal Opinion",
+          "is_unprepared_probing": false,
+          "points": 5,
+          "assessor_guidance": "Controleer of het werkelijke einde accuraat wordt beschreven (bewijs dat het boek is uitgelezen) en of de student een eigen mening geeft met een concrete reden na 'because'."
+        },
+        {
+          "id": "a2_bk1_uq05",
+          "prompt": "Why did you choose this book, and which moment or scene did you enjoy the most?",
+          "focus": "3-Min Book Talk — Book Choice & Favourite Moment",
+          "is_unprepared_probing": false,
+          "points": 5,
+          "assessor_guidance": "Vriendelijke openingsvraag voor het 3-minuten gesprek. Stimuleer de student om in 2–3 korte Engelse zinnen een concreet moment uit het verhaal te beschrijven in plaats van alleen 'it was nice'."
+        },
+        {
+          "id": "a2_bk1_uq06",
+          "prompt": "Tell me about one other character in the book—not the main character. How do they help or cause trouble for the main character?",
+          "focus": "3-Min Book Talk — Supporting Character Verification",
+          "is_unprepared_probing": true,
+          "points": 5,
+          "assessor_guidance": "Verplichte onvoorbereide verificatievraag: controleert kennis van bijpersonages buiten een korte flaptekst. Herhaal de vraag zo nodig één keer langzaam op A2-niveau."
+        },
+        {
+          "id": "a2_bk1_uq07",
+          "prompt": "Which part in the second half of the book surprised you, or felt funny, sad, or exciting? What happened right before that moment?",
+          "focus": "3-Min Book Talk — Second-Half Scene Verification",
+          "is_unprepared_probing": true,
+          "points": 5,
+          "assessor_guidance": "Onvoorbereide authenticiteitscheck op de tweede helft van het boek. Kijk of de student zonder voorlezen een echte scène kan noemen en kort kan vertellen wat eraan voorafging."
+        },
+        {
+          "id": "a2_bk1_uq08",
+          "prompt": "Would you recommend this book to a classmate in the A2 group? Why or why not? Also tell me one new English word you learned while reading it.",
+          "focus": "3-Min Book Talk — Recommendation & New Vocabulary",
+          "is_unprepared_probing": true,
+          "points": 5,
+          "assessor_guidance": "Onvoorbereide afrondingsvraag: test eigen oordeel en authentieke leeservaring. Beloon een eerlijke aanbeveling met reden plus een echt Engels woord uit het boek (met korte uitleg)."
+        }
+      ],
+      "rubric_id": "rubric_a2_book1"
+    }
+  ]
+}

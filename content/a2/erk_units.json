@@ -1,0 +1,1407 @@
+{
+  "erk_units": [
+    {
+      "id": "a2_erk_01",
+      "unit_number": 1,
+      "title": "First Day at College & Classmates",
+      "theme": "College Life, Introductions & Daily Timetables",
+      "can_do_goal": "I can read a short college welcome notice, understand classmates introducing themselves, ask simple questions to get to know someone, and write a short welcome message. (NL: Ik kan een kort welkomstbericht lezen, klasgenoten verstaan die zich voorstellen, eenvoudige kennismakingsvragen stellen en een kort welkomstbericht schrijven.)",
+      "reading": {
+        "title": "Welcome to Northpark College — First Week Guide",
+        "source_type": "College welcome notice",
+        "text": "Welcome to Northpark College! We are very happy to have you in our first-year group this autumn. Please read these practical details before Monday morning.\n\nOur welcome programme starts on Monday at 08:45 in Hall B on the ground floor. Please arrive ten minutes early so you can find your group table. After the short talk from the head teacher, new students collect their college student card at Desk 3. Do not forget to bring your passport or ID card!\n\nAt 10:15, there is a free cup of tea or coffee in the canteen so you can meet your new classmates. For your lessons this week, please bring a paper notebook and two pens. You do not need to buy a new laptop straight away, because computers are provided in all computer rooms.\n\nIf you have any questions about your timetable, visit your study coach, Eva Brouwer, in Room 14 on Tuesdays and Thursdays between 13:00 and 15:00.",
+        "questions": [
+          {
+            "id": "a2_erk01_r_q1",
+            "type": "mcq",
+            "prompt": "Where does the Monday morning welcome programme start?",
+            "options": [
+              "A. In Hall B on the ground floor.",
+              "B. In Room 14 on the first floor.",
+              "C. In the main canteen next to Desk 3.",
+              "D. In one of the college computer rooms."
+            ],
+            "points": 1,
+            "answer": "A",
+            "explanation": "Paragraph 2 says: 'Our welcome programme starts on Monday at 08:45 in Hall B on the ground floor.'"
+          },
+          {
+            "id": "a2_erk01_r_q2",
+            "type": "mcq",
+            "prompt": "What must new students bring to collect their college student card at Desk 3?",
+            "options": [
+              "A. Two pens and a paper notebook.",
+              "B. Their own laptop and charger.",
+              "C. Their passport or ID card.",
+              "D. A printed copy of their timetable."
+            ],
+            "points": 1,
+            "answer": "C",
+            "explanation": "Paragraph 2 states: 'new students collect their college student card at Desk 3. Do not forget to bring your passport or ID card!'"
+          },
+          {
+            "id": "a2_erk01_r_q3",
+            "type": "true_false",
+            "prompt": "True or False: Free tea or coffee is available in the canteen at 10:15 so new students can meet classmates.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "True",
+            "explanation": "Paragraph 3 confirms: 'At 10:15, there is a free cup of tea or coffee in the canteen so you can meet your new classmates.'"
+          },
+          {
+            "id": "a2_erk01_r_q4",
+            "type": "mcq",
+            "prompt": "When can students visit study coach Eva Brouwer in Room 14?",
+            "options": [
+              "A. Every Monday morning at 08:45.",
+              "B. Every weekday from 09:00 to 12:00.",
+              "C. On Wednesdays and Fridays in the morning.",
+              "D. On Tuesdays and Thursdays between 13:00 and 15:00."
+            ],
+            "points": 1,
+            "answer": "D",
+            "explanation": "Paragraph 4 explains you can visit Eva Brouwer 'in Room 14 on Tuesdays and Thursdays between 13:00 and 15:00'."
+          },
+          {
+            "id": "a2_erk01_r_q5",
+            "type": "short_answer",
+            "prompt": "Why do students not need to buy a new laptop straight away?",
+            "points": 1,
+            "answer": "Because computers are provided in all computer rooms.",
+            "explanation": "Paragraph 3 states: 'You do not need to buy a new laptop straight away, because computers are provided in all computer rooms.'"
+          }
+        ]
+      },
+      "listening": {
+        "audio_track_id": "a2_erk_01_audio",
+        "instructions": "Listen to two new college students, Lotte and Omar, meeting during their morning break. Read questions 1 to 5 first. (NL: Luister naar het gesprek tussen twee nieuwe studenten, Lotte en Omar, tijdens de pauze. Lees eerst vraag 1 t/m 5 goed door.)",
+        "questions": [
+          {
+            "id": "a2_erk01_l_q1",
+            "type": "mcq",
+            "audio_track_id": "a2_erk_01_audio",
+            "prompt": "Which study programme is Omar following?",
+            "options": [
+              "A. Business Administration",
+              "B. IT Support",
+              "C. Photography and Media",
+              "D. Sports Coaching"
+            ],
+            "points": 1,
+            "answer": "B",
+            "explanation": "Omar says: 'I am studying I T Support. I really enjoy fixing laptops and helping people with computers.'"
+          },
+          {
+            "id": "a2_erk01_l_q2",
+            "type": "mcq",
+            "audio_track_id": "a2_erk_01_audio",
+            "prompt": "How long does Lotte's bus journey from Utrecht take?",
+            "options": [
+              "A. Forty minutes",
+              "B. Twenty-five minutes",
+              "C. Fifteen minutes",
+              "D. Eleven minutes"
+            ],
+            "points": 1,
+            "answer": "A",
+            "explanation": "Lotte says: 'I live in Utrecht and take the bus, which takes forty minutes when the roads are busy.'"
+          },
+          {
+            "id": "a2_erk01_l_q3",
+            "type": "true_false",
+            "audio_track_id": "a2_erk_01_audio",
+            "prompt": "True or False: Omar plays indoor football every Saturday morning.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "False",
+            "explanation": "False. Omar says: 'I play indoor football with my friends every Wednesday evening.'"
+          },
+          {
+            "id": "a2_erk01_l_q4",
+            "type": "mcq",
+            "audio_track_id": "a2_erk_01_audio",
+            "prompt": "What hobby does Lotte enjoy at the weekend?",
+            "options": [
+              "A. Fixing laptops for friends.",
+              "B. Cooking warm meals with her sister.",
+              "C. Taking photos of old buildings.",
+              "D. Watching football matches."
+            ],
+            "points": 1,
+            "answer": "C",
+            "explanation": "Lotte explains: 'Yes, I love photography. I take photos of old buildings at the weekend.'"
+          },
+          {
+            "id": "a2_erk01_l_q5",
+            "type": "fill_blank",
+            "audio_track_id": "a2_erk_01_audio",
+            "prompt": "Their next English lesson starts at eleven o'clock in room ______ on the second floor.",
+            "points": 1,
+            "answer": "twenty-two",
+            "accepted_answers": [
+              "22"
+            ],
+            "explanation": "Lotte checks her timetable and says: 'It starts at eleven o'clock in room twenty-two, on the second floor, with Mister Green.'"
+          }
+        ]
+      },
+      "speaking": {
+        "task_format": "Paired getting-to-know-you dialogue (2–3 min)",
+        "prompt_md": "**Situation / Situatie:** It is your first week at college and you sit next to a new classmate during break time. *(Het is je eerste week op school en je zit naast een nieuwe klasgenoot in de pauze.)*\n\n- **Role A & Role B (Take turns asking and answering / Stel om de beurt vragen):**\n  1. Say hello and give your name.\n  2. Ask which study programme the other student is doing.\n  3. Ask where they live and how they travel to college (train, bus, bicycle) and how long it takes.\n  4. Share one hobby you like doing after college or at the weekend.\n  5. Agree on a time to walk to the next lesson together.\n\n**Tip (NL):** Gebruik korte, duidelijke zinnen en spreek rustig. Vraag gerust *\"Could you repeat that, please?\"* als je iets niet direct verstaat.",
+        "useful_phrases": [
+          "Hi! Is this seat free?",
+          "Nice to meet you. My name is...",
+          "What study programme are you doing?",
+          "Where do you live, and how do you travel to college?",
+          "My journey takes about twenty minutes by bus / train / bike.",
+          "In my free time, I really enjoy...",
+          "Shall we walk to the next classroom together?"
+        ]
+      },
+      "writing": {
+        "prompt_md": "**Task / Opdracht:** Write a short welcome message for your new English class buddy chat to introduce yourself. *(Schrijf een kort kennismakingsbericht voor de nieuwe klassenchat van Engels.)*\n\nInclude all four points *(verwerk alle vier de punten)*:\n- Give your first name, age, and hometown.\n- Mention which vocational programme you are studying and one thing you like about it.\n- Tell your classmates how you travel to college each morning.\n- Share one hobby or free-time activity and end with a friendly greeting.",
+        "word_range": "50–70 words",
+        "model_checklist": [
+          "Starts with a friendly greeting (e.g. Hi everyone! / Hello classmates!).",
+          "Includes all four required points clearly in short A2 sentences.",
+          "Uses capital letters correctly for I, names, towns, and days of the week.",
+          "Uses basic connectors like and, but, or because to link simple ideas.",
+          "Stays within 50–70 words and ends with a warm sign-off (e.g. See you in class!)."
+        ]
+      }
+    },
+    {
+      "id": "a2_erk_02",
+      "unit_number": 2,
+      "title": "Home, Family & Weekend Routines",
+      "theme": "Daily Life, Family & Shared Households",
+      "can_do_goal": "I can understand house rules and everyday family routines in short texts and dialogues, talk about my weekend habits, and write a short friendly email about my home life. (NL: Ik kan huisregels en dagelijkse routines begrijpen in korte teksten en gesprekken, vertellen over mijn weekend en een korte vriendelijke e-mail schrijven over thuis.)",
+      "reading": {
+        "title": "House Rules & Weekly Chores — 18 Canal Street",
+        "source_type": "Shared house noticeboard message",
+        "text": "Hi Sara, Daan, and Mila! Welcome to our shared student flat at 18 Canal Street. Here is a short reminder of our house plan so living together stays easy and pleasant.\n\nFirst, please keep the shared kitchen tidy every day and wash your own plates straight after eating. Our deeper kitchen cleaning rota is on Tuesdays and Fridays—check the fridge door to see whose turn it is.\n\nSecond, because we all have early college classes, please keep music and television quiet after 22:30 from Sunday to Thursday. Remember to put the rubbish and recycling bins outside every Wednesday morning before 08:00.\n\nFinally, on Sunday evenings we cook a simple flat dinner together at 18:30 to chat about the week. If you ever forget your front-door key, our friendly neighbour Mrs Bakker at number 20 keeps a spare set for us.",
+        "questions": [
+          {
+            "id": "a2_erk02_r_q1",
+            "type": "mcq",
+            "prompt": "On which two days does the deeper kitchen cleaning rota take place?",
+            "options": [
+              "A. Mondays and Thursdays.",
+              "B. Tuesdays and Fridays.",
+              "C. Wednesdays and Saturdays.",
+              "D. Saturdays and Sundays."
+            ],
+            "points": 1,
+            "answer": "B",
+            "explanation": "Paragraph 2 says: 'Our deeper kitchen cleaning rota is on Tuesdays and Fridays—check the fridge door to see whose turn it is.'"
+          },
+          {
+            "id": "a2_erk02_r_q2",
+            "type": "mcq",
+            "prompt": "When must the flatmates put the rubbish and recycling bins outside?",
+            "options": [
+              "A. Every Monday evening before 22:30.",
+              "B. Every Tuesday afternoon after college.",
+              "C. Every Sunday evening at 18:30.",
+              "D. Every Wednesday morning before 08:00."
+            ],
+            "points": 1,
+            "answer": "D",
+            "explanation": "Paragraph 3 states: 'Remember to put the rubbish and recycling bins outside every Wednesday morning before 08:00.'"
+          },
+          {
+            "id": "a2_erk02_r_q3",
+            "type": "true_false",
+            "prompt": "True or False: Music and television must be quiet after 22:30 on Friday and Saturday nights.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "False",
+            "explanation": "False. Paragraph 3 specifies quiet hours after 22:30 'from Sunday to Thursday', not on Friday and Saturday nights."
+          },
+          {
+            "id": "a2_erk02_r_q4",
+            "type": "mcq",
+            "prompt": "What do the flatmates do together on Sunday evenings at 18:30?",
+            "options": [
+              "A. Cook a simple flat dinner and chat about the week.",
+              "B. Clean the kitchen floor and fridge.",
+              "C. Visit their neighbour Mrs Bakker for tea.",
+              "D. Buy groceries at the local supermarket."
+            ],
+            "points": 1,
+            "answer": "A",
+            "explanation": "Paragraph 4 explains: 'on Sunday evenings we cook a simple flat dinner together at 18:30 to chat about the week.'"
+          },
+          {
+            "id": "a2_erk02_r_q5",
+            "type": "fill_blank",
+            "prompt": "If someone forgets their front-door key, neighbour Mrs Bakker at number ______ keeps a spare set.",
+            "points": 1,
+            "answer": "20",
+            "accepted_answers": [
+              "twenty"
+            ],
+            "explanation": "Paragraph 4 says: 'our friendly neighbour Mrs Bakker at number 20 keeps a spare set for us.'"
+          }
+        ]
+      },
+      "listening": {
+        "audio_track_id": "a2_erk_02_audio",
+        "instructions": "Listen to Tessa and Liam talking about their homes, families, and weekend routines. Read questions 1 to 5 before you listen. (NL: Luister naar Tessa en Liam over hun thuissituatie, familie en weekendplannen. Lees eerst de vragen.)",
+        "questions": [
+          {
+            "id": "a2_erk02_l_q1",
+            "type": "mcq",
+            "audio_track_id": "a2_erk_02_audio",
+            "prompt": "Where does Tessa's father work?",
+            "options": [
+              "A. At the local hospital.",
+              "B. At a supermarket in Tilburg.",
+              "C. In a bakery.",
+              "D. Near the canal in South Park."
+            ],
+            "points": 1,
+            "answer": "C",
+            "explanation": "Tessa says: 'My mum is a nurse at the local hospital, and my dad works in a bakery. He wakes up at five o'clock to bake fresh bread.'"
+          },
+          {
+            "id": "a2_erk02_l_q2",
+            "type": "mcq",
+            "audio_track_id": "a2_erk_02_audio",
+            "prompt": "Why does Tessa help her grandmother on Saturday mornings at ten o'clock?",
+            "options": [
+              "A. Because her grandmother cannot cook pasta.",
+              "B. Because the supermarket bags are heavy.",
+              "C. Because her grandmother needs help cleaning the kitchen.",
+              "D. Because her younger brothers are playing football."
+            ],
+            "points": 1,
+            "answer": "B",
+            "explanation": "Tessa explains: 'I always help my grandmother with her weekly food shopping because the supermarket bags are heavy.'"
+          },
+          {
+            "id": "a2_erk02_l_q3",
+            "type": "true_false",
+            "audio_track_id": "a2_erk_02_audio",
+            "prompt": "True or False: Liam shares a small flat near the canal with his older sister.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "True",
+            "explanation": "True. Liam says: 'I share a small flat near the canal with my older sister.'"
+          },
+          {
+            "id": "a2_erk02_l_q4",
+            "type": "mcq",
+            "audio_track_id": "a2_erk_02_audio",
+            "prompt": "What does Tessa plan to do on Sunday afternoon at two o'clock?",
+            "options": [
+              "A. Watch a comedy film at home.",
+              "B. Tidy the kitchen with her brothers.",
+              "C. Bake fresh bread with her dad.",
+              "D. Walk her dog Max in South Park."
+            ],
+            "points": 1,
+            "answer": "D",
+            "explanation": "Tessa asks Liam: 'Are you free on Sunday afternoon? I am walking my dog Max in South Park at two o'clock.'"
+          },
+          {
+            "id": "a2_erk02_l_q5",
+            "type": "short_answer",
+            "audio_track_id": "a2_erk_02_audio",
+            "prompt": "What meal does Tessa usually cook for her family on Saturday evenings?",
+            "points": 1,
+            "answer": "Vegetable pasta.",
+            "explanation": "Tessa states: 'I usually cook vegetable pasta for the whole family, and then we watch a comedy film together.'"
+          }
+        ]
+      },
+      "speaking": {
+        "task_format": "Pair conversation about home & weekends (2–3 min)",
+        "prompt_md": "**Situation / Situatie:** You and a classmate are chatting on Friday afternoon about home life and weekend routines. *(Jij en een klasgenoot praten op vrijdagmiddag over thuis en het weekend.)*\n\n- **Both students (Ask and answer / Vraag en antwoord):**\n  1. Say who you live with (parents, brothers/sisters, or flatmates) and describe your home briefly.\n  2. Mention one household chore you help with at home.\n  3. Tell your partner what you usually do on Saturday morning and Saturday evening.\n  4. Invite your partner to do one simple thing together on Sunday afternoon.\n\n**Tip (NL):** Gebruik tijdswoorden zoals *always, usually, sometimes, on Saturday mornings* om je verhaal natuurlijk te laten klinken.",
+        "useful_phrases": [
+          "I live in a house / flat with...",
+          "At home, I usually help with cooking / tidying the kitchen / shopping.",
+          "On Saturday mornings, I always...",
+          "In the evening, my family and I often...",
+          "What do you usually do at the weekend?",
+          "Are you free on Sunday afternoon?",
+          "I would love to join you!"
+        ]
+      },
+      "writing": {
+        "prompt_md": "**Task / Opdracht:** Write a short friendly email to your English penfriend **Sam** describing your home, your family (or flatmates), and a normal Saturday. *(Schrijf een korte, vriendelijke e-mail aan je Engelse penvriend Sam over je huis, je familie of huisgenoten en een gewone zaterdag.)*\n\nInclude all four points *(verwerk alle vier de punten)*:\n- Say where you live and who lives with you.\n- Describe one room or detail you like about your home.\n- Explain what you usually do on Saturday morning and afternoon.\n- Ask Sam one question about his home or weekend.",
+        "word_range": "50–70 words",
+        "model_checklist": [
+          "Uses a clear informal email greeting (e.g. Hi Sam,) and closing (e.g. Best wishes,).",
+          "Covers all four required points clearly and logically.",
+          "Uses present simple verbs accurately (e.g. I live, my mum works, we cook).",
+          "Includes at least two frequency or time expressions (e.g. usually, on Saturday).",
+          "Stays within 50–70 words with clean spelling and punctuation."
+        ]
+      }
+    },
+    {
+      "id": "a2_erk_03",
+      "unit_number": 3,
+      "title": "Shopping, Cafés & Ordering Food",
+      "theme": "Everyday Shopping, Prices & Eating Out",
+      "can_do_goal": "I can read a café menu and lunch deals, understand a customer ordering food and checking ingredients, order politely in a café, and invite a friend for lunch. (NL: Ik kan een menukaart en aanbiedingen lezen, een bestelling in een café verstaan, beleefd bestellen en een vriend uitnodigen voor de lunch.)",
+      "reading": {
+        "title": "Corner Bean Café — Student Lunch Menu",
+        "source_type": "Café menu and customer notice",
+        "text": "Welcome to Corner Bean Café, just two minutes from the college entrance! We are open Monday to Saturday from 08:00 to 17:00, and closed on Sundays. Whether you want a quick breakfast or a warm lunch with friends, you are always welcome here.\n\nOur fresh daily lunch options include a grilled cheese and tomato toastie (€4.50), a warm chicken salad wrap (€5.50), and homemade vegetable soup served with crusty bread (€4.00). Gluten-free bread is available for any sandwich or toastie—just ask at the counter.\n\nStudents save money with our Student Lunch Deal: choose any lunch item plus a pot of tea or a glass of fresh orange juice for €6.50. Simply show your valid college student card when you order.\n\nPlease note that we accept bank cards all day, and after 15:00 we only take card payments—no cash. Free tap water and Wi-Fi are available for all guests.",
+        "questions": [
+          {
+            "id": "a2_erk03_r_q1",
+            "type": "mcq",
+            "prompt": "On which day is Corner Bean Café closed?",
+            "options": [
+              "A. Monday",
+              "B. Friday",
+              "C. Sunday",
+              "D. Saturday"
+            ],
+            "points": 1,
+            "answer": "C",
+            "explanation": "Paragraph 1 says: 'We are open Monday to Saturday from 08:00 to 17:00, and closed on Sundays.'"
+          },
+          {
+            "id": "a2_erk03_r_q2",
+            "type": "mcq",
+            "prompt": "How much does the Student Lunch Deal cost?",
+            "options": [
+              "A. €6.50",
+              "B. €5.50",
+              "C. €4.50",
+              "D. €4.00"
+            ],
+            "points": 1,
+            "answer": "A",
+            "explanation": "Paragraph 3 states: 'choose any lunch item plus a pot of tea or a glass of fresh orange juice for €6.50.'"
+          },
+          {
+            "id": "a2_erk03_r_q3",
+            "type": "true_false",
+            "prompt": "True or False: Customers can ask for gluten-free bread with any sandwich or toastie.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "True",
+            "explanation": "True. Paragraph 2 confirms: 'Gluten-free bread is available for any sandwich or toastie—just ask at the counter.'"
+          },
+          {
+            "id": "a2_erk03_r_q4",
+            "type": "mcq",
+            "prompt": "What payment rule applies after 15:00?",
+            "options": [
+              "A. Customers must pay in cash only.",
+              "B. Customers can only pay by bank card.",
+              "C. Students cannot use their student card.",
+              "D. Tap water costs €1.00 after 15:00."
+            ],
+            "points": 1,
+            "answer": "B",
+            "explanation": "Paragraph 4 says: 'after 15:00 we only take card payments—no cash.'"
+          },
+          {
+            "id": "a2_erk03_r_q5",
+            "type": "short_answer",
+            "prompt": "What must a student show at the counter to get the Student Lunch Deal?",
+            "points": 1,
+            "answer": "A valid college student card.",
+            "explanation": "Paragraph 3 says: 'Simply show your valid college student card when you order.'"
+          }
+        ]
+      },
+      "listening": {
+        "audio_track_id": "a2_erk_03_audio",
+        "instructions": "Listen to Yusuf ordering lunch at Market Square Bakery. Read questions 1 to 5 carefully before you listen. (NL: Luister naar Yusuf die lunch bestelt bij Market Square Bakery. Lees eerst vraag 1 t/m 5.)",
+        "questions": [
+          {
+            "id": "a2_erk03_l_q1",
+            "type": "mcq",
+            "audio_track_id": "a2_erk_03_audio",
+            "prompt": "What sandwich does Yusuf order?",
+            "options": [
+              "A. A cheese and tomato toastie on white bread.",
+              "B. A cold chicken sandwich to take away.",
+              "C. A vegetable wrap with salad.",
+              "D. A warm tuna sandwich on brown bread."
+            ],
+            "points": 1,
+            "answer": "D",
+            "explanation": "Yusuf asks: 'Could I have a warm tuna sandwich on brown bread, please?'"
+          },
+          {
+            "id": "a2_erk03_l_q2",
+            "type": "mcq",
+            "audio_track_id": "a2_erk_03_audio",
+            "prompt": "Why does Yusuf NOT choose the homemade carrot cake?",
+            "options": [
+              "A. It is sold out for the afternoon.",
+              "B. It costs too much money.",
+              "C. It contains walnuts and he is allergic to nuts.",
+              "D. He does not like sweet snacks."
+            ],
+            "points": 1,
+            "answer": "C",
+            "explanation": "Yusuf says he is allergic to nuts, and the barista replies: 'Yes, there are walnuts in the carrot cake.'"
+          },
+          {
+            "id": "a2_erk03_l_q3",
+            "type": "true_false",
+            "audio_track_id": "a2_erk_03_audio",
+            "prompt": "True or False: Yusuf takes his lunch away to eat outside in the square.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "False",
+            "explanation": "False. Yusuf says: 'I will eat inside, please. There is a nice quiet table by the window.'"
+          },
+          {
+            "id": "a2_erk03_l_q4",
+            "type": "mcq",
+            "audio_track_id": "a2_erk_03_audio",
+            "prompt": "Which sweet snack does Yusuf buy instead of carrot cake?",
+            "options": [
+              "A. A fresh apple muffin.",
+              "B. A chocolate brownie.",
+              "C. A banana pancake.",
+              "D. A butter croissant."
+            ],
+            "points": 1,
+            "answer": "A",
+            "explanation": "The barista recommends the fresh apple muffin with no nuts, and Yusuf says: 'An apple muffin sounds perfect, thank you.'"
+          },
+          {
+            "id": "a2_erk03_l_q5",
+            "type": "fill_blank",
+            "audio_track_id": "a2_erk_03_audio",
+            "prompt": "Yusuf's whole lunch order comes to ______ euros in total.",
+            "points": 1,
+            "answer": "nine",
+            "accepted_answers": [
+              "9",
+              "9.00"
+            ],
+            "explanation": "The barista adds up four fifty, two fifty, and two euros and says: 'That comes to nine euros in total.'"
+          }
+        ]
+      },
+      "speaking": {
+        "task_format": "Café ordering roleplay (2–3 min)",
+        "prompt_md": "**Situation / Situatie:** You are ordering lunch in a small English-speaking bakery café during your break. *(Je bestelt lunch in een Engels sprekend bakkerij-café tijdens je pauze.)*\n\n- **Role A (Customer / Klant):** Greet the server, order one food item and one drink, ask one question about an ingredient or price (e.g. vegetarian / nuts / student discount), say if you want to eat in or take away, and pay politely.\n- **Role B (Café Server / Medewerker):** Welcome the customer, confirm the order and prices, suggest one sweet snack or lunch deal, give the total price, and offer a receipt.\n\n**Swap roles / Wissel van rol:** Switch after two minutes and choose different food items!",
+        "useful_phrases": [
+          "Hello! Could I have a..., please?",
+          "Would you like to eat here or take away?",
+          "Does this sandwich / cake have nuts or meat in it?",
+          "How much is that altogether, please?",
+          "Do you offer a student discount?",
+          "Can I pay by bank card, please?",
+          "Could I have a receipt, please?",
+          "Thank you very much—have a nice day!"
+        ]
+      },
+      "writing": {
+        "prompt_md": "**Task / Opdracht:** Write a short message to your classmate **Mila** inviting her to have lunch with you at a nice, affordable café near college tomorrow. *(Schrijf een kort bericht aan je klasgenoot Mila waarin je haar uitnodigt om morgen samen te lunchen bij een leuk, betaalbaar café vlak bij school.)*\n\nInclude all four points *(verwerk alle vier de punten)*:\n- Suggest the café name and say where it is.\n- Mention what time you would like to meet.\n- Recommend one dish or drink and give its price.\n- Ask Mila if she can come and if she has any food preferences or allergies.",
+        "word_range": "50–70 words",
+        "model_checklist": [
+          "Opens with a warm, friendly greeting (e.g. Hi Mila,).",
+          "Clearly mentions the café, location, meeting time, and a recommended dish with price.",
+          "Uses polite invitation language (e.g. Would you like to...? / Shall we meet at...?).",
+          "Asks about Mila's availability or food preferences.",
+          "Stays within 50–70 words using natural British English spelling."
+        ]
+      }
+    },
+    {
+      "id": "a2_erk_04",
+      "unit_number": 4,
+      "title": "Finding Your Way & Local Transport",
+      "theme": "Directions, Public Transport & Getting Around Town",
+      "can_do_goal": "I can read simple local transport information, follow spoken street directions, explain how to reach a building in town, and write clear directions from a station. (NL: Ik kan eenvoudige reisinformatie lezen, een routebeschrijving verstaan, de weg uitleggen en een duidelijke routebeschrijving schrijven vanaf een station.)",
+      "reading": {
+        "title": "Getting Around Riverside Town Easily",
+        "source_type": "Local visitor travel guide",
+        "text": "Welcome to Riverside Town! Our compact town centre is easy to explore on foot, by bicycle, or by public transport.\n\nThe central train station is only a ten-minute walk from the Old Market Square. If you are travelling to the College Campus, catch Bus 12 from Stop A outside the station. Bus 12 runs every fifteen minutes on weekdays and stops right outside the public library on the way.\n\nA single bus ticket costs €2.80 when you tap your contactless bank card, or you can buy an all-day bus pass for €6.00 from the driver. Please note that buses do not accept €20 or €50 notes.\n\nPrefer cycling? There is free guarded bicycle parking underneath the train station, open every day until 23:00. To visit the River Museum on the opposite bank, pedestrians should cross the green footbridge behind the market.",
+        "questions": [
+          {
+            "id": "a2_erk04_r_q1",
+            "type": "mcq",
+            "prompt": "How often does Bus 12 run to the College Campus on weekdays?",
+            "options": [
+              "A. Every five minutes.",
+              "B. Every ten minutes.",
+              "C. Every thirty minutes.",
+              "D. Every fifteen minutes."
+            ],
+            "points": 1,
+            "answer": "D",
+            "explanation": "Paragraph 2 says: 'Bus 12 runs every fifteen minutes on weekdays and stops right outside the public library on the way.'"
+          },
+          {
+            "id": "a2_erk04_r_q2",
+            "type": "mcq",
+            "prompt": "How much does an all-day bus pass cost?",
+            "options": [
+              "A. €2.80",
+              "B. €6.00",
+              "C. €12.00",
+              "D. €20.00"
+            ],
+            "points": 1,
+            "answer": "B",
+            "explanation": "Paragraph 3 says: 'you can buy an all-day bus pass for €6.00 from the driver.'"
+          },
+          {
+            "id": "a2_erk04_r_q3",
+            "type": "true_false",
+            "prompt": "True or False: Cyclists have to pay a daily fee to park their bicycles underneath the train station.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "False",
+            "explanation": "False. Paragraph 4 states: 'There is free guarded bicycle parking underneath the train station, open every day until 23:00.'"
+          },
+          {
+            "id": "a2_erk04_r_q4",
+            "type": "mcq",
+            "prompt": "How should pedestrians reach the River Museum?",
+            "options": [
+              "A. By taking Bus 12 from Stop A.",
+              "B. By walking ten minutes past the college.",
+              "C. By crossing the green footbridge behind the market.",
+              "D. By walking through the station bicycle garage."
+            ],
+            "points": 1,
+            "answer": "C",
+            "explanation": "Paragraph 4 explains: 'To visit the River Museum on the opposite bank, pedestrians should cross the green footbridge behind the market.'"
+          },
+          {
+            "id": "a2_erk04_r_q5",
+            "type": "fill_blank",
+            "prompt": "Walking from the central train station to the Old Market Square takes ______ minutes.",
+            "points": 1,
+            "answer": "ten",
+            "accepted_answers": [
+              "10"
+            ],
+            "explanation": "Paragraph 2 says: 'The central train station is only a ten-minute walk from the Old Market Square.'"
+          }
+        ]
+      },
+      "listening": {
+        "audio_track_id": "a2_erk_04_audio",
+        "instructions": "Listen to a visitor asking Daan for directions to the Town Library. Read questions 1 to 5 before you listen. (NL: Luister naar een bezoeker die Daan de weg vraagt naar de Town Library. Lees eerst de vragen.)",
+        "questions": [
+          {
+            "id": "a2_erk04_l_q1",
+            "type": "mcq",
+            "audio_track_id": "a2_erk_04_audio",
+            "prompt": "Where should the visitor turn left on the way to the Town Library?",
+            "options": [
+              "A. At the big bakery on the corner.",
+              "B. Directly outside the bus station.",
+              "C. Right in front of the post office.",
+              "D. Just after the chemist."
+            ],
+            "points": 1,
+            "answer": "A",
+            "explanation": "Daan says: 'Walk straight down this street and go past the post office. When you reach the big bakery on the corner, turn left.'"
+          },
+          {
+            "id": "a2_erk04_l_q2",
+            "type": "mcq",
+            "audio_track_id": "a2_erk_04_audio",
+            "prompt": "What shop is right next to the Town Library?",
+            "options": [
+              "A. A post office",
+              "B. A big bakery",
+              "C. A bookshop",
+              "D. A chemist"
+            ],
+            "points": 1,
+            "answer": "D",
+            "explanation": "Daan tells the visitor: 'Right after the bridge, you will see the Town Library on your right, next to a chemist.'"
+          },
+          {
+            "id": "a2_erk04_l_q3",
+            "type": "true_false",
+            "audio_track_id": "a2_erk_04_audio",
+            "prompt": "True or False: On Thursdays, the Town Library stays open until six o'clock.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "True",
+            "explanation": "True. Daan says: 'Today is Thursday, so it stays open late until six o'clock. On other weekdays it closes at five o'clock.'"
+          },
+          {
+            "id": "a2_erk04_l_q4",
+            "type": "mcq",
+            "audio_track_id": "a2_erk_04_audio",
+            "prompt": "Which bus stops right outside the library entrance if it starts to rain?",
+            "options": [
+              "A. Bus number five from stop A.",
+              "B. Bus number seven from stop C.",
+              "C. Bus number eight from stop B.",
+              "D. Bus number six from stop D."
+            ],
+            "points": 1,
+            "answer": "B",
+            "explanation": "Daan says: 'Bus number seven leaves from stop C over there and stops right outside the library entrance.'"
+          },
+          {
+            "id": "a2_erk04_l_q5",
+            "type": "short_answer",
+            "audio_track_id": "a2_erk_04_audio",
+            "prompt": "How many minutes does it take to walk from the bus station to the Town Library?",
+            "points": 1,
+            "answer": "About eight minutes.",
+            "explanation": "Daan says: 'It takes about eight minutes on foot.'"
+          }
+        ]
+      },
+      "speaking": {
+        "task_format": "Street directions roleplay (2–3 min)",
+        "prompt_md": "**Situation / Situatie:** An international visitor stops you outside the train station to ask for directions to a local place (e.g. the college, a museum, a sports hall, or the town centre). *(Een buitenlandse bezoeker vraagt jou buiten het station de weg.)*\n\n- **Role A (Visitor / Bezoeker):** Excuse yourself politely, ask how to reach the building, check how long it takes on foot, and ask if there is a bus option.\n- **Role B (Local Student / Student):** Give 3–4 clear step-by-step directions (*go straight on, walk past..., turn left/right, cross the bridge, on your left/right*), state the walking time, and mention one bus number.\n\n**Swap roles / Wissel van rol:** Change roles and pick a new destination!",
+        "useful_phrases": [
+          "Excuse me, could you tell me the way to...?",
+          "Is it far from the station on foot?",
+          "Walk straight down this street and go past the...",
+          "Turn left / right at the traffic lights / corner.",
+          "Cross the bridge and you will see it on your right.",
+          "It takes about ten minutes to walk.",
+          "You can also catch bus number ... from stop B.",
+          "Thanks very much for your help!"
+        ]
+      },
+      "writing": {
+        "prompt_md": "**Task / Opdracht:** Your friend **Owen** is visiting you by train on Saturday afternoon. Write him a short message explaining how to get from the train station to your home (or college). *(Je vriend Owen komt zaterdagmiddag met de trein langs. Schrijf een kort bericht met de route vanaf het station.)*\n\nInclude all four points *(verwerk alle vier de punten)*:\n- Say which station exit he should use.\n- Give at least three clear walking or bus steps (landmarks, turns, or bus number).\n- Mention how many minutes the journey takes.\n- Say where you will meet him or tell him to message you when his train arrives.",
+        "word_range": "50–70 words",
+        "model_checklist": [
+          "Starts with a friendly greeting and stays clear and easy to follow.",
+          "Uses imperative direction verbs (e.g. Walk straight, Turn left, Cross the bridge, Take bus 4).",
+          "Mentions travel time and at least two clear landmarks or bus details.",
+          "Uses prepositions of place correctly (e.g. opposite, next to, on the right).",
+          "Stays within 50–70 words with accurate spelling."
+        ]
+      }
+    },
+    {
+      "id": "a2_erk_05",
+      "unit_number": 5,
+      "title": "Hobbies, Sports & Free Time",
+      "theme": "Clubs, Sports & Social Activities",
+      "can_do_goal": "I can read a sports club schedule, understand phone enquiries about joining a club, plan a free-time activity with a friend, and write a short email asking about membership. (NL: Ik kan een sportrooster lezen, een telefoongesprek over een club verstaan, samen een vrije-tijdsactiviteit plannen en een korte e-mail schrijven met vragen over lid worden.)",
+      "reading": {
+        "title": "Greenfield Youth & Sports Club — New Term Schedule",
+        "source_type": "Community club flyer",
+        "text": "Looking for a fun way to stay active and meet new people after college? Join Greenfield Youth & Sports Club! Everyone aged sixteen to twenty-five is welcome, from complete beginners to regular players. Our friendly coaches explain every game clearly.\n\nOur weekly timetable starts next Monday:\n- Five-a-side football: Mondays, 19:00–20:30 on Outdoor Pitch 2. Please wear sports trainers and bring a water bottle.\n- Beginner badminton: Wednesdays, 18:00–19:30 in the Main Hall. Rackets and shuttlecocks are free to borrow.\n- Saturday running group: meets every Saturday at 09:30 by the East Park gate for a friendly 5 km run at an easy pace.\n\nStudent membership costs only €12 per month and includes full access to changing rooms, lockers, and hot showers. Your first trial session is completely free! Simply sign up at the club reception desk before Friday at 17:00 or email info@greenfieldclub.example.",
+        "questions": [
+          {
+            "id": "a2_erk05_r_q1",
+            "type": "mcq",
+            "prompt": "When and where does the beginner badminton group meet?",
+            "options": [
+              "A. On Wednesdays from 18:00 to 19:30 in the Main Hall.",
+              "B. On Mondays from 19:00 to 20:30 on Outdoor Pitch 2.",
+              "C. On Saturdays at 09:30 by the East Park gate.",
+              "D. On Fridays at 17:00 at the reception desk."
+            ],
+            "points": 1,
+            "answer": "A",
+            "explanation": "The schedule states: 'Beginner badminton: Wednesdays, 18:00–19:30 in the Main Hall.'"
+          },
+          {
+            "id": "a2_erk05_r_q2",
+            "type": "mcq",
+            "prompt": "How much does student membership cost each month?",
+            "options": [
+              "A. €5",
+              "B. €16",
+              "C. €25",
+              "D. €12"
+            ],
+            "points": 1,
+            "answer": "D",
+            "explanation": "Paragraph 3 states: 'Student membership costs only €12 per month'."
+          },
+          {
+            "id": "a2_erk05_r_q3",
+            "type": "true_false",
+            "prompt": "True or False: Beginner badminton players can borrow rackets and shuttlecocks for free.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "True",
+            "explanation": "True. The flyer says: 'Rackets and shuttlecocks are free to borrow.'"
+          },
+          {
+            "id": "a2_erk05_r_q4",
+            "type": "mcq",
+            "prompt": "What is special about a student's very first session at the club?",
+            "options": [
+              "A. They receive a free club T-shirt.",
+              "B. The first trial session is completely free.",
+              "C. They must run 5 km before joining a team.",
+              "D. They have to bring two friends with them."
+            ],
+            "points": 1,
+            "answer": "B",
+            "explanation": "Paragraph 3 confirms: 'Your first trial session is completely free!'"
+          },
+          {
+            "id": "a2_erk05_r_q5",
+            "type": "short_answer",
+            "prompt": "Where does the Saturday running group meet at 09:30?",
+            "points": 1,
+            "answer": "By the East Park gate.",
+            "explanation": "The timetable says: 'Saturday running group: meets every Saturday at 09:30 by the East Park gate'."
+          }
+        ]
+      },
+      "listening": {
+        "audio_track_id": "a2_erk_05_audio",
+        "instructions": "Listen to Fleur phoning a sports coach about joining a beginner volleyball group. Read questions 1 to 5 first. (NL: Luister naar Fleur die een sportcoach belt over de beginnersgroep volleybal. Lees eerst vraag 1 t/m 5.)",
+        "questions": [
+          {
+            "id": "a2_erk05_l_q1",
+            "type": "mcq",
+            "audio_track_id": "a2_erk_05_audio",
+            "prompt": "Which evening does the beginner volleyball group train?",
+            "options": [
+              "A. Monday evening",
+              "B. Thursday evening",
+              "C. Tuesday evening",
+              "D. Wednesday evening"
+            ],
+            "points": 1,
+            "answer": "C",
+            "explanation": "The coach says: 'Our beginner group trains every Tuesday evening from seven o'clock until half past eight in Hall Three.'"
+          },
+          {
+            "id": "a2_erk05_l_q2",
+            "type": "mcq",
+            "audio_track_id": "a2_erk_05_audio",
+            "prompt": "Why does Fleur NOT need to buy knee pads straight away?",
+            "options": [
+              "A. The club lends knee pads for the first month.",
+              "B. Beginners are not allowed to wear knee pads.",
+              "C. Her friend already gave her a spare pair.",
+              "D. Knee pads are only used for outdoor matches."
+            ],
+            "points": 1,
+            "answer": "A",
+            "explanation": "The coach says: 'You do not need to buy knee pads yet because the club lends them for your first month.'"
+          },
+          {
+            "id": "a2_erk05_l_q3",
+            "type": "true_false",
+            "audio_track_id": "a2_erk_05_audio",
+            "prompt": "True or False: A ten-week student pass costs fifteen euros.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "False",
+            "explanation": "False. The coach states: 'a ten-week student pass costs thirty euros.'"
+          },
+          {
+            "id": "a2_erk05_l_q4",
+            "type": "mcq",
+            "audio_track_id": "a2_erk_05_audio",
+            "prompt": "Why does the coach ask Fleur to arrive ten minutes early next Tuesday?",
+            "options": [
+              "A. To pay for her ten-week pass in cash.",
+              "B. To help set up the volleyball net in Hall Three.",
+              "C. To take a quick fitness test outside.",
+              "D. So the coach can show her the changing rooms."
+            ],
+            "points": 1,
+            "answer": "D",
+            "explanation": "The coach tells Fleur: 'Please arrive ten minutes early so I can show you the changing rooms.'"
+          },
+          {
+            "id": "a2_erk05_l_q5",
+            "type": "fill_blank",
+            "audio_track_id": "a2_erk_05_audio",
+            "prompt": "The beginner volleyball session takes place in Hall ______.",
+            "points": 1,
+            "answer": "Three",
+            "accepted_answers": [
+              "3"
+            ],
+            "explanation": "The coach says the group trains 'from seven o'clock until half past eight in Hall Three'."
+          }
+        ]
+      },
+      "speaking": {
+        "task_format": "Paired free-time planning dialogue (3 min)",
+        "prompt_md": "**Situation / Situatie:** You and your classmate want to try a new sport or hobby club together next week. *(Jij en een klasgenoot willen volgende week samen een nieuwe sport- of hobbyclub proberen.)*\n\n- **Work together / Overleg samen:**\n  1. Suggest two different activities (for example: badminton, indoor climbing, football, photography, or gym training).\n  2. Compare the days, times, and prices—mention which days you are free after college.\n  3. Check what clothes or equipment you need to bring.\n  4. Agree on one activity and decide when to book a free trial session.\n\n**Tip (NL):** Gebruik zinnen om voorstellen te doen (*How about...? / Shall we try...?*) en om vriendelijk te reageren (*That sounds fun! / I am busy on Monday, so Tuesday is better.*).",
+        "useful_phrases": [
+          "Would you like to join a sports or hobby club with me?",
+          "How about trying badminton or volleyball?",
+          "I am busy on Mondays, but I am free on Tuesday evenings.",
+          "How much does a student pass cost?",
+          "Do we need to bring our own equipment?",
+          "Let us book a free trial lesson first!",
+          "That sounds like a great plan—shall we go together?"
+        ]
+      },
+      "writing": {
+        "prompt_md": "**Task / Opdracht:** You saw a poster for a local sports or hobby club (for example, a badminton club, music workshop, or cycling group). Write a short polite email to the club organiser asking for information. *(Schrijf een korte, beleefde e-mail naar een lokale sport- of hobbyclub om informatie te vragen.)*\n\nInclude all four points *(verwerk alle vier de punten)*:\n- Introduce yourself briefly (name, student) and say which beginner activity you want to join.\n- Ask what days and times the group meets.\n- Ask about the student price and whether a free trial session is possible.\n- Ask what clothes or equipment you need to bring, and close politely.",
+        "word_range": "60–80 words",
+        "model_checklist": [
+          "Uses a clear subject line and polite opening (e.g. Dear Organiser, / Hello,).",
+          "Asks all three practical questions clearly (times, student price/trial, equipment).",
+          "Uses polite question forms (e.g. Could you tell me...? / Do I need to bring...?).",
+          "Groups ideas into two or three short, tidy paragraphs.",
+          "Stays within 60–80 words and ends politely (e.g. Kind regards, + name)."
+        ]
+      }
+    },
+    {
+      "id": "a2_erk_06",
+      "unit_number": 6,
+      "title": "Part-Time Jobs & Simple Workplace Tasks",
+      "theme": "Work Shifts, Duties & Teamwork",
+      "can_do_goal": "I can understand a short workplace shift email and spoken task instructions, explain simple shift duties in a roleplay, and write a polite message asking to swap a shift. (NL: Ik kan een werkrooster-e-mail en korte werkinstructies begrijpen, eenvoudige werktaken bespreken en beleefd vragen om een dienst te ruilen.)",
+      "reading": {
+        "title": "Saturday Shift Notes — Bright Supermarket",
+        "source_type": "Workplace shift email",
+        "text": "Subject: Saturday Morning Team — Practical Notes\n\nHi everyone,\n\nThank you for working this Saturday at Bright Supermarket! Please read these quick notes before your shift.\n\nThe store opens to customers at 08:00, so our Saturday morning team starts at 07:30 to unpack fresh fruit, vegetables, and bakery bread. Please arrive on time wearing your dark blue polo shirt and your name badge. Leave coats and phones locked in the staff room.\n\nEveryone has a paid 30-minute break at 11:30 in the upstairs staff room, where free tea and water are ready. On the shop floor, always greet customers with a smile. If a shelf price label is missing, call me on radio channel 2 so I can print a new one.\n\nIf you cannot work next Saturday, please swap your shift in the staff app before Wednesday evening.\n\nBest wishes,\nBen de Vries (Shift Leader)",
+        "questions": [
+          {
+            "id": "a2_erk06_r_q1",
+            "type": "mcq",
+            "prompt": "Why does the Saturday morning team start at 07:30?",
+            "options": [
+              "A. To clean the upstairs staff room.",
+              "B. To unpack fresh fruit, vegetables, and bakery bread before opening.",
+              "C. To have a 30-minute team breakfast together.",
+              "D. To print new price labels for the whole shop."
+            ],
+            "points": 1,
+            "answer": "B",
+            "explanation": "Paragraph 2 says: 'our Saturday morning team starts at 07:30 to unpack fresh fruit, vegetables, and bakery bread.'"
+          },
+          {
+            "id": "a2_erk06_r_q2",
+            "type": "mcq",
+            "prompt": "What should staff do if a shelf price label is missing?",
+            "options": [
+              "A. Call Ben de Vries on radio channel 2.",
+              "B. Write the price on a piece of paper.",
+              "C. Ask the customer to check the website.",
+              "D. Leave the product in the staff room."
+            ],
+            "points": 1,
+            "answer": "A",
+            "explanation": "Paragraph 3 states: 'If a shelf price label is missing, call me on radio channel 2 so I can print a new one.'"
+          },
+          {
+            "id": "a2_erk06_r_q3",
+            "type": "true_false",
+            "prompt": "True or False: Staff are allowed to carry their personal mobile phones on the shop floor during their shift.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "False",
+            "explanation": "False. Paragraph 2 says: 'Leave coats and phones locked in the staff room.'"
+          },
+          {
+            "id": "a2_erk06_r_q4",
+            "type": "mcq",
+            "prompt": "By when must staff swap a shift in the staff app if they cannot work next Saturday?",
+            "options": [
+              "A. Before Friday morning.",
+              "B. Before Saturday at 07:30.",
+              "C. Before Wednesday evening.",
+              "D. Before Monday afternoon."
+            ],
+            "points": 1,
+            "answer": "C",
+            "explanation": "Paragraph 4 says: 'please swap your shift in the staff app before Wednesday evening.'"
+          },
+          {
+            "id": "a2_erk06_r_q5",
+            "type": "fill_blank",
+            "prompt": "Staff must wear their dark blue ______ shirt and their name badge during their shift.",
+            "points": 1,
+            "answer": "polo",
+            "explanation": "Paragraph 2 states: 'Please arrive on time wearing your dark blue polo shirt and your name badge.'"
+          }
+        ]
+      },
+      "listening": {
+        "audio_track_id": "a2_erk_06_audio",
+        "instructions": "Listen to a supervisor welcoming Maya on her first Saturday shift at Oakwood Garden Centre. Read questions 1 to 5 first. (NL: Luister naar een leidinggevende die Maya uitleg geeft tijdens haar eerste zaterdagdienst bij een tuincentrum. Lees eerst de vragen.)",
+        "questions": [
+          {
+            "id": "a2_erk06_l_q1",
+            "type": "mcq",
+            "audio_track_id": "a2_erk_06_audio",
+            "prompt": "Which locker number can Maya use in the staff room today?",
+            "options": [
+              "A. Locker nine",
+              "B. Locker eleven",
+              "C. Locker twenty-five",
+              "D. Locker twelve"
+            ],
+            "points": 1,
+            "answer": "D",
+            "explanation": "The supervisor says: 'You can use locker twelve today, and here is your green staff apron.'"
+          },
+          {
+            "id": "a2_erk06_l_q2",
+            "type": "mcq",
+            "audio_track_id": "a2_erk_06_audio",
+            "prompt": "What are Maya's two tasks in the morning?",
+            "options": [
+              "A. Cleaning the car park and serving coffee.",
+              "B. Watering outdoor herbs and putting price stickers on flower pots.",
+              "C. Carrying soil bags and unpacking vegetables.",
+              "D. Washing aprons and locking the front gate."
+            ],
+            "points": 1,
+            "answer": "B",
+            "explanation": "The supervisor instructs: 'First, please water the outdoor herbs on the front tables. After that, put new price stickers on the ceramic flower pots near the checkout.'"
+          },
+          {
+            "id": "a2_erk06_l_q3",
+            "type": "true_false",
+            "audio_track_id": "a2_erk_06_audio",
+            "prompt": "True or False: Maya's lunch break lasts forty-five minutes and starts at half past twelve.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "True",
+            "explanation": "True. The supervisor says: 'You get a forty-five-minute lunch break at half past twelve'."
+          },
+          {
+            "id": "a2_erk06_l_q4",
+            "type": "mcq",
+            "audio_track_id": "a2_erk_06_audio",
+            "prompt": "How much do part-time student staff earn per hour at the garden centre?",
+            "options": [
+              "A. Eleven euros an hour.",
+              "B. Twelve euros an hour.",
+              "C. Nine euros an hour.",
+              "D. Fifteen euros an hour."
+            ],
+            "points": 1,
+            "answer": "A",
+            "explanation": "The supervisor says: 'Part-time student staff earn eleven euros an hour, plus extra holiday pay.'"
+          },
+          {
+            "id": "a2_erk06_l_q5",
+            "type": "short_answer",
+            "audio_track_id": "a2_erk_06_audio",
+            "prompt": "How will Maya help older customers in the car park after lunch?",
+            "points": 1,
+            "answer": "She will help them carry heavy soil bags to their cars.",
+            "explanation": "The supervisor explains: 'you will help older customers carry heavy soil bags to their cars.'"
+          }
+        ]
+      },
+      "speaking": {
+        "task_format": "Workplace handover roleplay (3 min)",
+        "prompt_md": "**Situation / Situatie:** It is Saturday morning on a student's first shift at a part-time workplace (for example: a supermarket, bakery, garden centre, or bicycle shop). *(Het is de eerste zaterdagdienst op een bijbaan.)*\n\n- **Role A (Supervisor / Leidinggevende):** Welcome the new colleague, tell them their shift times and lunch break, explain two simple morning tasks, and show them where to keep their coat and phone.\n- **Role B (New Worker / Nieuwe medewerker):** Thank your supervisor, repeat the two tasks to make sure you understood, and ask two practical questions (for example about uniform, break time, or who to ask for help).\n\n**Swap roles / Wissel van rol:** Swap roles and choose a different part-time job!",
+        "useful_phrases": [
+          "Welcome to the team! Are you ready for your first shift?",
+          "Your shift runs from nine o'clock until three o'clock.",
+          "You can leave your coat and phone in locker...",
+          "First, please..., and after that...",
+          "Could I just check what time my lunch break is?",
+          "Who should I ask if a customer needs help?",
+          "Got it—everything is very clear, thank you!"
+        ]
+      },
+      "writing": {
+        "prompt_md": "**Task / Opdracht:** You have a part-time job on Saturdays, but next Saturday is your grandmother's 70th birthday. Write a polite message or short email to your manager, **Ben**, asking to swap your shift. *(Je hebt een bijbaan op zaterdag, maar volgende zaterdag wordt je oma 70 jaar. Schrijf een beleefd bericht naar je manager Ben om je dienst te ruilen.)*\n\nInclude all four points *(verwerk alle vier de punten)*:\n- State clearly which date/day you cannot work and briefly explain the reason.\n- Say you have already checked with a colleague OR offer another day/evening you can work instead.\n- Apologise politely for any inconvenience.\n- Ask Ben to confirm if the change is okay and sign off politely.",
+        "word_range": "60–80 words",
+        "model_checklist": [
+          "Opens politely (e.g. Hi Ben, / Dear Ben,) and states the request clearly.",
+          "Explains the reason briefly without sounding unprofessional.",
+          "Offers a helpful solution (another shift you can work or a colleague swap).",
+          "Uses polite workplace phrases (e.g. Would it be possible to...? / Thank you for understanding.).",
+          "Stays within 60–80 words with accurate British English spelling."
+        ]
+      }
+    },
+    {
+      "id": "a2_erk_07",
+      "unit_number": 7,
+      "title": "Feeling Unwell & Practical Appointments",
+      "theme": "Health, Calling in Sick & Booking Appointments",
+      "can_do_goal": "I can read a health clinic patient leaflet, understand a phone call booking a dentist appointment, explain simple symptoms by phone, and write a clear sick-leave message. (NL: Ik kan een folder van een huisartsenpraktijk lezen, een telefoongesprek voor een tandartsafspraak verstaan, eenvoudige klachten uitleggen en een duidelijke ziekmelding schrijven.)",
+      "reading": {
+        "title": "Westside Health Clinic — Patient Guide",
+        "source_type": "Health clinic information leaflet",
+        "text": "Welcome to Westside Health Clinic. Our friendly doctors and nurses are open Monday to Friday from 08:00 to 17:00, and we are closed at weekends. If you have an urgent medical problem in the evening, please call the regional out-of-hours doctor line.\n\nTo book a same-day appointment with a doctor, please phone reception between 08:00 and 10:00. When you visit the clinic, always bring your valid ID card and your Dutch health insurance card.\n\nDo you only need a repeat prescription for regular medicine? You do not need to phone us—simply order it through the clinic website at least two working days in advance. You can collect your medicine at the pharmacy next door, which stays open until 18:30.\n\nIf you feel better and cannot attend your appointment, please cancel at least twenty-four hours before your visit. This helps us offer the time slot to another patient who needs care.",
+        "questions": [
+          {
+            "id": "a2_erk07_r_q1",
+            "type": "mcq",
+            "prompt": "Between which times should patients phone reception for a same-day appointment?",
+            "options": [
+              "A. Between 13:00 and 15:00.",
+              "B. Between 17:00 and 18:30.",
+              "C. Between 08:00 and 10:00.",
+              "D. Between 10:00 and 12:00."
+            ],
+            "points": 1,
+            "answer": "C",
+            "explanation": "Paragraph 2 says: 'To book a same-day appointment with a doctor, please phone reception between 08:00 and 10:00.'"
+          },
+          {
+            "id": "a2_erk07_r_q2",
+            "type": "mcq",
+            "prompt": "How should patients order a simple repeat prescription?",
+            "options": [
+              "A. By visiting reception at the weekend.",
+              "B. Through the clinic website at least two working days in advance.",
+              "C. By phoning the pharmacy after 18:30.",
+              "D. By booking an urgent same-day appointment."
+            ],
+            "points": 1,
+            "answer": "B",
+            "explanation": "Paragraph 3 states: 'simply order it through the clinic website at least two working days in advance.'"
+          },
+          {
+            "id": "a2_erk07_r_q3",
+            "type": "true_false",
+            "prompt": "True or False: Patients should cancel an appointment they cannot attend at least twenty-four hours in advance.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "True",
+            "explanation": "True. Paragraph 4 states: 'please cancel at least twenty-four hours before your visit.'"
+          },
+          {
+            "id": "a2_erk07_r_q4",
+            "type": "mcq",
+            "prompt": "What time does the pharmacy next door close?",
+            "options": [
+              "A. At 17:00",
+              "B. At 16:00",
+              "C. At 19:00",
+              "D. At 18:30"
+            ],
+            "points": 1,
+            "answer": "D",
+            "explanation": "Paragraph 3 says: 'You can collect your medicine at the pharmacy next door, which stays open until 18:30.'"
+          },
+          {
+            "id": "a2_erk07_r_q5",
+            "type": "short_answer",
+            "prompt": "Which two cards must patients always bring when they visit Westside Health Clinic?",
+            "points": 1,
+            "answer": "Their valid ID card and their Dutch health insurance card.",
+            "explanation": "Paragraph 2 states: 'always bring your valid ID card and your Dutch health insurance card.'"
+          }
+        ]
+      },
+      "listening": {
+        "audio_track_id": "a2_erk_07_audio",
+        "instructions": "Listen to Ruben phoning Parkview Dental Clinic to book an appointment. Read questions 1 to 5 before you listen. (NL: Luister naar Ruben die de tandartspraktijk belt om een afspraak te maken. Lees eerst vraag 1 t/m 5.)",
+        "questions": [
+          {
+            "id": "a2_erk07_l_q1",
+            "type": "mcq",
+            "audio_track_id": "a2_erk_07_audio",
+            "prompt": "Why is Ruben phoning the dental clinic?",
+            "options": [
+              "A. He has had a toothache on his left side since Monday morning.",
+              "B. He wants to cancel his yearly check-up.",
+              "C. He lost his health insurance card at reception.",
+              "D. He wants to ask for the clinic's opening hours."
+            ],
+            "points": 1,
+            "answer": "A",
+            "explanation": "Ruben explains: 'I have had a toothache on my left side since Monday morning. It hurts most when I drink cold water.'"
+          },
+          {
+            "id": "a2_erk07_l_q2",
+            "type": "mcq",
+            "audio_track_id": "a2_erk_07_audio",
+            "prompt": "Why can Ruben NOT come to the clinic on Wednesday morning?",
+            "options": [
+              "A. He is working at the garden centre.",
+              "B. He is visiting his grandmother.",
+              "C. He has college classes all day.",
+              "D. Doctor Hendriks is not working on Wednesday."
+            ],
+            "points": 1,
+            "answer": "C",
+            "explanation": "Ruben says: 'I am afraid I cannot come on Wednesday because I have college classes all day.'"
+          },
+          {
+            "id": "a2_erk07_l_q3",
+            "type": "true_false",
+            "audio_track_id": "a2_erk_07_audio",
+            "prompt": "True or False: Ruben's appointment with Doctor Hendriks is on Thursday morning at ten o'clock.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "False",
+            "explanation": "False. The assistant books Ruben for 'Thursday at quarter past three' in the afternoon."
+          },
+          {
+            "id": "a2_erk07_l_q4",
+            "type": "mcq",
+            "audio_track_id": "a2_erk_07_audio",
+            "prompt": "Why should Ruben arrive ten minutes early before his appointment?",
+            "options": [
+              "A. To collect medicine from the pharmacy.",
+              "B. To fill in a short health form at reception.",
+              "C. To meet a new nurse in the waiting room.",
+              "D. To pay for his dental check-up in advance."
+            ],
+            "points": 1,
+            "answer": "B",
+            "explanation": "The assistant says: 'try to arrive ten minutes early to fill in a short health form at reception.'"
+          },
+          {
+            "id": "a2_erk07_l_q5",
+            "type": "fill_blank",
+            "audio_track_id": "a2_erk_07_audio",
+            "prompt": "Until Thursday, the assistant advises Ruben to avoid eating very ______ or very hard food on his left side.",
+            "points": 1,
+            "answer": "cold",
+            "explanation": "The assistant advises: 'Avoid eating very cold or very hard food on your left side, and take a simple painkiller if needed.'"
+          }
+        ]
+      },
+      "speaking": {
+        "task_format": "Phone call roleplay — clinic appointment (3 min)",
+        "prompt_md": "**Situation / Situatie:** You are feeling unwell (for example, a bad sore throat, earache, or toothache) and you phone a local clinic to book an appointment. *(Je voelt je niet lekker en belt de huisarts of tandarts voor een afspraak.)*\n\n- **Role A (Patient / Patiënt):** Greet the receptionist, give your full name, explain your simple symptom and since when you have had it, say which day you are busy at college, and confirm the final appointment time.\n- **Role B (Clinic Assistant / Assistent):** Answer the phone politely, ask what the problem is, offer one time that does not work and a second time that does work, and remind the patient what to bring (ID and insurance card).\n\n**Swap roles / Wissel van rol:** Try a second call where a student calls in sick to their workplace supervisor!",
+        "useful_phrases": [
+          "Good morning, I would like to make an appointment, please.",
+          "I have had a toothache / sore throat / headache since yesterday.",
+          "I am afraid I cannot come on Wednesday because I have college.",
+          "Do you have a free slot on Thursday afternoon?",
+          "Quarter past three is perfect—thank you!",
+          "Do I need to bring my ID and health insurance card?",
+          "Thank you very much for your help. Goodbye!"
+        ]
+      },
+      "writing": {
+        "prompt_md": "**Task / Opdracht:** You woke up today with a high temperature and a bad headache, so you cannot attend college (or your work placement). Write a short polite email to your study coach, **Ms Brouwer**, to report your illness. *(Je bent vandaag ziek met koorts en hoofdpijn. Schrijf een korte, beleefde ziekmelding per e-mail aan je studiecoach mevrouw Brouwer.)*\n\nInclude all four points *(verwerk alle vier de punten)*:\n- State clearly that you are unwell today and briefly mention your symptoms.\n- Mention which lessons or shift you will miss today.\n- Say when you hope to return and promise to send an update tomorrow morning.\n- Ask politely how you can catch up on any missed classwork.",
+        "word_range": "60–80 words",
+        "model_checklist": [
+          "Includes a clear subject line (e.g. Sick leave today — [Your Name]) and polite greeting.",
+          "States clearly that you cannot attend today and names simple symptoms.",
+          "Explains when you expect to update your coach or return.",
+          "Asks politely about catching up on missed tasks.",
+          "Stays within 60–80 words with polite sign-off and accurate spelling."
+        ]
+      }
+    },
+    {
+      "id": "a2_erk_08",
+      "unit_number": 8,
+      "title": "Day Trips, Weather & Holiday Plans",
+      "theme": "Travel Plans, Packing & Forecasts",
+      "can_do_goal": "I can read a student travel blog, understand friends planning a day trip and checking the weather, discuss travel plans in pairs, and write a short message about a recent trip. (NL: Ik kan een reisblog lezen, vrienden verstaan die een dagtrip plannen met het weerbericht, samen een uitstapje plannen en een kort bericht schrijven over een dagje weg.)",
+      "reading": {
+        "title": "A Cheap Autumn Day Trip to Bruges by Train",
+        "source_type": "Student travel blog post",
+        "text": "Last Saturday, two classmates and I took a budget autumn day trip to Bruges in Belgium. We caught the 07:50 direct train from Rotterdam Central. Because we booked our return tickets two weeks in advance, each ticket cost only €24!\n\nThe morning started cool and foggy at 11°C, so wearing warm layered jackets and comfortable walking shoes was a smart choice. Luckily, the sun came out by midday. We walked from the station to the old Market Square, climbed the tall belfry tower for amazing city views, and took plenty of photos beside the quiet canals.\n\nTo save money, we packed our own sandwiches and reusable water bottles for lunch, and then treated ourselves to fresh warm waffles in the afternoon. Our 18:15 train home was crowded, but we arrived back tired and smiling. You really do not need a big budget for a memorable weekend adventure!",
+        "questions": [
+          {
+            "id": "a2_erk08_r_q1",
+            "type": "mcq",
+            "prompt": "How did the writer and her classmates get cheap €24 return train tickets?",
+            "options": [
+              "A. They took a slow local bus instead of a train.",
+              "B. They travelled on a Wednesday morning.",
+              "C. They used a free museum travel pass.",
+              "D. They booked their tickets two weeks in advance."
+            ],
+            "points": 1,
+            "answer": "D",
+            "explanation": "Paragraph 1 says: 'Because we booked our return tickets two weeks in advance, each ticket cost only €24!'"
+          },
+          {
+            "id": "a2_erk08_r_q2",
+            "type": "mcq",
+            "prompt": "What was the weather like in Bruges when they arrived in the morning?",
+            "options": [
+              "A. Hot and sunny.",
+              "B. Heavy rain and thunder.",
+              "C. Cool and foggy.",
+              "D. Snowy and freezing."
+            ],
+            "points": 1,
+            "answer": "C",
+            "explanation": "Paragraph 2 says: 'The morning started cool and foggy at 11°C'."
+          },
+          {
+            "id": "a2_erk08_r_q3",
+            "type": "true_false",
+            "prompt": "True or False: The friends ate lunch at an expensive restaurant on the Market Square.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "False",
+            "explanation": "False. Paragraph 3 explains: 'To save money, we packed our own sandwiches and reusable water bottles for lunch'."
+          },
+          {
+            "id": "a2_erk08_r_q4",
+            "type": "mcq",
+            "prompt": "What time did their train back to Rotterdam leave?",
+            "options": [
+              "A. 18:15",
+              "B. 07:50",
+              "C. 11:00",
+              "D. 15:30"
+            ],
+            "points": 1,
+            "answer": "A",
+            "explanation": "Paragraph 3 states: 'Our 18:15 train home was crowded, but we arrived back tired and smiling.'"
+          },
+          {
+            "id": "a2_erk08_r_q5",
+            "type": "fill_blank",
+            "prompt": "In the afternoon, the friends treated themselves to fresh warm ______.",
+            "points": 1,
+            "answer": "waffles",
+            "explanation": "Paragraph 3 says they 'treated ourselves to fresh warm waffles in the afternoon'."
+          }
+        ]
+      },
+      "listening": {
+        "audio_track_id": "a2_erk_08_audio",
+        "instructions": "Listen to Naomi and Lucas planning a Sunday day trip to Texel island. Read questions 1 to 5 first. (NL: Luister naar Naomi en Lucas die een dagtrip naar Texel plannen. Lees eerst vraag 1 t/m 5.)",
+        "questions": [
+          {
+            "id": "a2_erk08_l_q1",
+            "type": "mcq",
+            "audio_track_id": "a2_erk_08_audio",
+            "prompt": "What time will Naomi and Lucas meet at the train station?",
+            "options": [
+              "A. At ten o'clock.",
+              "B. At half past eight.",
+              "C. At three o'clock.",
+              "D. At five o'clock."
+            ],
+            "points": 1,
+            "answer": "B",
+            "explanation": "Naomi says: 'Let us meet at half past eight outside the ticket machines. That gives us plenty of time to catch the ten o'clock ferry from Den Helder.'"
+          },
+          {
+            "id": "a2_erk08_l_q2",
+            "type": "mcq",
+            "audio_track_id": "a2_erk_08_audio",
+            "prompt": "What weather is predicted for Sunday afternoon after three o'clock?",
+            "options": [
+              "A. Warm sunshine and clear blue skies.",
+              "B. Thick fog and snow.",
+              "C. Dry and calm weather all day.",
+              "D. Strong wind and light rain."
+            ],
+            "points": 1,
+            "answer": "D",
+            "explanation": "Naomi reports: 'expect strong wind and light rain after three o'clock.'"
+          },
+          {
+            "id": "a2_erk08_l_q3",
+            "type": "true_false",
+            "audio_track_id": "a2_erk_08_audio",
+            "prompt": "True or False: Renting a normal bicycle near the harbour costs twelve euros for the whole day.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "points": 1,
+            "answer": "True",
+            "explanation": "True. Lucas says: 'I checked online and a normal bike costs twelve euros for the whole day.'"
+          },
+          {
+            "id": "a2_erk08_l_q4",
+            "type": "mcq",
+            "audio_track_id": "a2_erk_08_audio",
+            "prompt": "What do Naomi and Lucas plan to do in the morning while it is sunny?",
+            "options": [
+              "A. Eat warm apple pancakes in the village.",
+              "B. Take the local bus to the lighthouse.",
+              "C. Cycle along the dunes and visit the seal rescue centre.",
+              "D. Go swimming in the sea near the harbour."
+            ],
+            "points": 1,
+            "answer": "C",
+            "explanation": "Naomi says: 'In the morning, while the sun is out, we can cycle along the dunes and visit the seal rescue centre.'"
+          },
+          {
+            "id": "a2_erk08_l_q5",
+            "type": "short_answer",
+            "audio_track_id": "a2_erk_08_audio",
+            "prompt": "Name two things Naomi says she will bring for the train journey.",
+            "points": 1,
+            "answer": "Snacks and two bottles of water.",
+            "explanation": "Naomi says: 'I will bring snacks and two bottles of water for the train.'"
+          }
+        ]
+      },
+      "speaking": {
+        "task_format": "Paired travel planning dialogue (3 min)",
+        "prompt_md": "**Situation / Situatie:** You and your classmate are planning a fun Sunday day trip together (for example to the beach, a Dutch island, a theme park, or a historic city). *(Jij en een klasgenoot plannen samen een leuk dagje uit op zondag.)*\n\n- **Plan together / Plan samen:**\n  1. Choose a destination and decide how you will travel (train, bus, ferry, or bicycle).\n  2. Agree on a meeting time and place in the morning.\n  3. Mention the weather forecast and decide what clothes or snacks to pack.\n  4. Name one morning activity and one afternoon activity.\n\n**Tip (NL):** Gebruik *We can...*, *Let us...* en *It will be sunny/windy* om je plan duidelijk te bespreken.",
+        "useful_phrases": [
+          "Where shall we go for our day trip on Sunday?",
+          "Let us meet at the train station at half past eight.",
+          "Did you check the weather forecast for Sunday?",
+          "It will be sunny in the morning, but rainy in the afternoon.",
+          "We should definitely pack waterproof coats and snacks.",
+          "How about renting bicycles near the station / harbour?",
+          "In the afternoon, we can eat something warm before taking the train home."
+        ]
+      },
+      "writing": {
+        "prompt_md": "**Task / Opdracht:** Write a short informal email or postcard message to an English-speaking friend telling them about a fun day trip you went on recently. *(Schrijf een korte, informele e-mail of ansichtkaart aan een Engelssprekende vriend over een leuk dagje uit dat je onlangs hebt gedaan.)*\n\nInclude all four points *(verwerk alle vier de punten)*:\n- Say where you went, when you went, and who you travelled with.\n- Describe the weather and what you wore or packed.\n- Mention two activities you did and say what your favourite moment was.\n- Ask your friend about their next holiday or weekend plan.",
+        "word_range": "60–80 words",
+        "model_checklist": [
+          "Uses a friendly opening and closing appropriate for a friend.",
+          "Uses simple past tenses accurately (e.g. went, took, saw, ate, visited).",
+          "Mentions place, companions, weather, two activities, and a favourite moment.",
+          "Links ideas naturally with simple words (first, then, because, after that).",
+          "Stays within 60–80 words with consistent British English spelling (e.g. favourite, travelled)."
+        ]
+      }
+    }
+  ],
+  "erk_subtests": []
+}

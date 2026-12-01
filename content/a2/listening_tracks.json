@@ -1,0 +1,911 @@
+{
+  "listening_tracks": [
+    {
+      "id": "a2_spelling_dictation",
+      "purpose": "practice_dictation",
+      "track_type": "dictation",
+      "student_self_study": false,
+      "title": "A2 Spelling Dictation — Alphabet, Names & Everyday Words",
+      "audio_filename": "a2_spelling_dictation.mp3",
+      "play_twice": true,
+      "speech_rate": "-10%",
+      "intro_pause_ms": 3000,
+      "intro_text": "Welcome to the A two spelling dictation. Listen carefully and write down each answer on your sheet. In Part A, items one to four, write the letters you hear. In Part B, items five to eight, write the names with capital letters. In Part C, items nine to twelve, write the everyday words. Let us begin with Part A.",
+      "speakers": {
+        "Narrator": "en-GB-LibbyNeural",
+        "Dictator": "en-GB-ThomasNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Dictator",
+          "text": "Item one. Write these two letters: G, J.",
+          "pause_after_ms": 4000,
+          "repeat_pause_after_ms": 2000
+        },
+        {
+          "speaker": "Dictator",
+          "text": "Item two. Write these three letters: E, I, A.",
+          "pause_after_ms": 4000,
+          "repeat_pause_after_ms": 2000
+        },
+        {
+          "speaker": "Dictator",
+          "text": "Item three. Write these three letters: K, Q, W.",
+          "pause_after_ms": 4000,
+          "repeat_pause_after_ms": 2000
+        },
+        {
+          "speaker": "Dictator",
+          "text": "Item four. Write these three letters: H, R, Y.",
+          "pause_after_ms": 4000,
+          "repeat_pause_after_ms": 2000
+        },
+        {
+          "speaker": "Narrator",
+          "text": "Now listen to Part B, everyday names. Write both the first name and the surname carefully.",
+          "pause_after_ms": 2500,
+          "repeat_pause_after_ms": 1500
+        },
+        {
+          "speaker": "Dictator",
+          "text": "Item five. A student's name: Bram Vermeer. B, R, A, M. Space. V, E, R, M, E, E, R.",
+          "pause_after_ms": 4000,
+          "repeat_pause_after_ms": 2000
+        },
+        {
+          "speaker": "Dictator",
+          "text": "Item six. A colleague's name: Nadia Bakker. N, A, D, I, A. Space. B, A, K, K, E, R.",
+          "pause_after_ms": 4000,
+          "repeat_pause_after_ms": 2000
+        },
+        {
+          "speaker": "Dictator",
+          "text": "Item seven. A visitor's name: Owen Davies. O, W, E, N. Space. D, A, V, I, E, S.",
+          "pause_after_ms": 4000,
+          "repeat_pause_after_ms": 2000
+        },
+        {
+          "speaker": "Dictator",
+          "text": "Item eight. A customer's name: Clara Jansen. C, L, A, R, A. Space. J, A, N, S, E, N.",
+          "pause_after_ms": 4000,
+          "repeat_pause_after_ms": 2000
+        },
+        {
+          "speaker": "Narrator",
+          "text": "Now listen to Part C, everyday words. Listen to each word in a short sentence and write down the spelling.",
+          "pause_after_ms": 2500,
+          "repeat_pause_after_ms": 1500
+        },
+        {
+          "speaker": "Dictator",
+          "text": "Item nine. Station. Meet me outside the train station. S, T, A, T, I, O, N.",
+          "pause_after_ms": 4000,
+          "repeat_pause_after_ms": 2000
+        },
+        {
+          "speaker": "Dictator",
+          "text": "Item ten. Kitchen. Please clean the shared kitchen after lunch. K, I, T, C, H, E, N.",
+          "pause_after_ms": 4000,
+          "repeat_pause_after_ms": 2000
+        },
+        {
+          "speaker": "Dictator",
+          "text": "Item eleven. Bicycle. I ride my bicycle to college every morning. B, I, C, Y, C, L, E.",
+          "pause_after_ms": 4000,
+          "repeat_pause_after_ms": 2000
+        },
+        {
+          "speaker": "Dictator",
+          "text": "Item twelve. Manager. Ask the shop manager for your new badge. M, A, N, A, G, E, R.",
+          "pause_after_ms": 4000,
+          "repeat_pause_after_ms": 2000
+        }
+      ]
+    },
+    {
+      "id": "a2_erk_01_audio",
+      "purpose": "practice_erk",
+      "track_type": "practice_listening",
+      "student_self_study": true,
+      "title": "Unit 1 Listening: Meeting a New Classmate at Break Time",
+      "audio_filename": "a2_erk_01.mp3",
+      "play_twice": false,
+      "speech_rate": "-10%",
+      "intro_pause_ms": 2500,
+      "intro_text": "Unit one listening practice. You will hear two new college students, Lotte and Omar, meeting during their morning break. Read questions one to five before you listen.",
+      "speakers": {
+        "Narrator": "en-GB-LibbyNeural",
+        "Lotte": "en-GB-MaisieNeural",
+        "Omar": "en-GB-ThomasNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Lotte",
+          "text": "Hi! Is this seat free? The canteen is really busy today.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Omar",
+          "text": "Yes, please sit down. I am Omar. Are you in the first-year English group?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Lotte",
+          "text": "Nice to meet you, Omar. I am Lotte. Yes! What programme are you studying?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Omar",
+          "text": "I am studying I T Support. I really enjoy fixing laptops and helping people with computers. And you?",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Lotte",
+          "text": "Business Administration. Where do you live, Omar?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Omar",
+          "text": "I live in Haarlem and come by train. It takes twenty-five minutes.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Lotte",
+          "text": "That is fast! I live in Utrecht and take the bus, which takes forty minutes when the roads are busy.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Omar",
+          "text": "Do you have any hobbies after college?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Lotte",
+          "text": "Yes, I love photography. I take photos of old buildings at the weekend. How about you?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Omar",
+          "text": "I play indoor football with my friends every Wednesday evening. Where is our next English class?",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Lotte",
+          "text": "It starts at eleven o'clock in room twenty-two, on the second floor, with Mister Green.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Omar",
+          "text": "Great! Shall we walk upstairs together at five to eleven?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Lotte",
+          "text": "Yes, good idea!",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "a2_erk_02_audio",
+      "purpose": "practice_erk",
+      "track_type": "practice_listening",
+      "student_self_study": true,
+      "title": "Unit 2 Listening: Talking About Family and Weekend Plans",
+      "audio_filename": "a2_erk_02.mp3",
+      "play_twice": false,
+      "speech_rate": "-10%",
+      "intro_pause_ms": 2500,
+      "intro_text": "Unit two listening practice. You will hear two friends, Tessa and Liam, talking about their homes, families, and weekend routines. Read questions one to five before you listen.",
+      "speakers": {
+        "Narrator": "en-GB-LibbyNeural",
+        "Tessa": "en-IE-EmilyNeural",
+        "Liam": "en-GB-RyanNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Liam",
+          "text": "Hey Tessa, it is Friday at last! What do you usually do at the weekend?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Tessa",
+          "text": "Hi Liam! I live in Tilburg with my parents and my two younger brothers, so weekends are busy.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Liam",
+          "text": "What do your parents do for work?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Tessa",
+          "text": "My mum is a nurse at the local hospital, and my dad works in a bakery. He wakes up at five o'clock to bake fresh bread.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Liam",
+          "text": "Wow, five o'clock! What do you do on Saturday mornings?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Tessa",
+          "text": "At ten o'clock, I always help my grandmother with her weekly food shopping because the supermarket bags are heavy.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Liam",
+          "text": "That is kind of you. And on Saturday evening?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Tessa",
+          "text": "I usually cook vegetable pasta for the whole family, and then we watch a comedy film together. Do you live with your parents, Liam?",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Liam",
+          "text": "No, I share a small flat near the canal with my older sister. We tidy the flat on Saturdays.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Tessa",
+          "text": "Nice! Are you free on Sunday afternoon? I am walking my dog Max in South Park at two o'clock.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Liam",
+          "text": "I would love to join you! See you by the park entrance.",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "a2_erk_03_audio",
+      "purpose": "practice_erk",
+      "track_type": "practice_listening",
+      "student_self_study": true,
+      "title": "Unit 3 Listening: Ordering Lunch at Market Square Bakery",
+      "audio_filename": "a2_erk_03.mp3",
+      "play_twice": false,
+      "speech_rate": "-10%",
+      "intro_pause_ms": 2500,
+      "intro_text": "Unit three listening practice. You will hear a student, Yusuf, ordering lunch at Market Square Bakery. Read questions one to five before you listen.",
+      "speakers": {
+        "Narrator": "en-GB-LibbyNeural",
+        "Barista": "en-GB-SoniaNeural",
+        "Yusuf": "en-CA-LiamNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Barista",
+          "text": "Hello! Welcome to Market Square Bakery. What can I get for you?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Yusuf",
+          "text": "Hi! Could I have a warm tuna sandwich on brown bread, please?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Barista",
+          "text": "Of course, that is four euros fifty. Eat here or take away?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Yusuf",
+          "text": "I will eat inside, please. There is a nice quiet table by the window.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Barista",
+          "text": "Lovely. Anything to drink with that?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Yusuf",
+          "text": "A large cup of fresh mint tea, please.",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Barista",
+          "text": "That is two euros fifty. Would you like a slice of our homemade carrot cake?",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Yusuf",
+          "text": "Does the carrot cake have nuts? I am allergic to nuts.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Barista",
+          "text": "Good thing you asked! Yes, there are walnuts in the carrot cake. Our fresh apple muffin has no nuts and costs two euros.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Yusuf",
+          "text": "An apple muffin sounds perfect, thank you. How much is that altogether?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Barista",
+          "text": "Four fifty, two fifty, and two euros. That comes to nine euros in total.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Yusuf",
+          "text": "Can I pay by bank card and get a receipt, please?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Barista",
+          "text": "Sure, tap here. Here is your receipt—your food will be ready in five minutes!",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "a2_erk_04_audio",
+      "purpose": "practice_erk",
+      "track_type": "practice_listening",
+      "student_self_study": true,
+      "title": "Unit 4 Listening: Asking for Directions to the Town Library",
+      "audio_filename": "a2_erk_04.mp3",
+      "play_twice": false,
+      "speech_rate": "-10%",
+      "intro_pause_ms": 2500,
+      "intro_text": "Unit four listening practice. You will hear a visitor asking a local student, Daan, for directions to the Town Library. Read questions one to five before you listen.",
+      "speakers": {
+        "Narrator": "en-GB-LibbyNeural",
+        "Visitor": "en-US-JennyNeural",
+        "Daan": "en-GB-ThomasNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Visitor",
+          "text": "Excuse me! Do you speak English? I am looking for the Town Library.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Daan",
+          "text": "Yes, of course! It is easy to walk from this bus station. It takes about eight minutes on foot.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Visitor",
+          "text": "Oh, great! Could you tell me the way, please?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Daan",
+          "text": "Sure. Walk straight down this street and go past the post office. When you reach the big bakery on the corner, turn left.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Visitor",
+          "text": "Straight past the post office, then left at the bakery. What next?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Daan",
+          "text": "Cross the small bridge over the canal. Right after the bridge, you will see the Town Library on your right, next to a chemist.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Visitor",
+          "text": "On the right, next to a chemist. Do you know what time it closes today?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Daan",
+          "text": "Today is Thursday, so it stays open late until six o'clock. On other weekdays it closes at five o'clock.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Visitor",
+          "text": "Lovely! Look at those grey clouds, though—is there a bus if it rains?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Daan",
+          "text": "Yes! Bus number seven leaves from stop C over there and stops right outside the library entrance.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Visitor",
+          "text": "You have been so helpful. Thanks very much!",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "a2_erk_05_audio",
+      "purpose": "practice_erk",
+      "track_type": "practice_listening",
+      "student_self_study": true,
+      "title": "Unit 5 Listening: Signing Up for a Volleyball Club",
+      "audio_filename": "a2_erk_05.mp3",
+      "play_twice": false,
+      "speech_rate": "-10%",
+      "intro_pause_ms": 2500,
+      "intro_text": "Unit five listening practice. You will hear a student, Fleur, phoning a sports coach to ask about joining a beginner volleyball group. Read questions one to five before you listen.",
+      "speakers": {
+        "Narrator": "en-GB-LibbyNeural",
+        "Coach": "en-AU-NatashaNeural",
+        "Fleur": "en-GB-MaisieNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Coach",
+          "text": "Good afternoon, Riverside Sports Hall. How can I help you?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Fleur",
+          "text": "Hello! I am Fleur. I saw your poster and I want to join the beginner volleyball group.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Coach",
+          "text": "Fantastic, Fleur! We welcome complete beginners. Have you played before?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Fleur",
+          "text": "Only a little at school. Which evening do you train?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Coach",
+          "text": "Our beginner group trains every Tuesday evening from seven o'clock until half past eight in Hall Three.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Fleur",
+          "text": "Tuesday works well! What equipment should I bring?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Coach",
+          "text": "Wear clean indoor trainers and bring a water bottle. You do not need to buy knee pads yet because the club lends them for your first month.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Fleur",
+          "text": "How much does it cost for students?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Coach",
+          "text": "Your first trial session is free. After that, a ten-week student pass costs thirty euros.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Fleur",
+          "text": "Great price! Can I book a free trial lesson for next Tuesday?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Coach",
+          "text": "Of course! Please arrive ten minutes early so I can show you the changing rooms.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Fleur",
+          "text": "I will be there at ten to seven. Thank you, see you Tuesday!",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "a2_erk_06_audio",
+      "purpose": "practice_erk",
+      "track_type": "practice_listening",
+      "student_self_study": true,
+      "title": "Unit 6 Listening: First Shift at Oakwood Garden Centre",
+      "audio_filename": "a2_erk_06.mp3",
+      "play_twice": false,
+      "speech_rate": "-10%",
+      "intro_pause_ms": 2500,
+      "intro_text": "Unit six listening practice. You will hear a supervisor welcoming Maya on her first Saturday shift at Oakwood Garden Centre. Read questions one to five before you listen.",
+      "speakers": {
+        "Narrator": "en-GB-LibbyNeural",
+        "Supervisor": "en-GB-RyanNeural",
+        "Maya": "en-NZ-MollyNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Supervisor",
+          "text": "Good morning, Maya! Welcome to Oakwood Garden Centre. Ready for your first Saturday shift?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Maya",
+          "text": "Morning! Yes, I am excited to start. Where should I leave my coat and phone?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Supervisor",
+          "text": "In the staff room. You can use locker twelve today, and here is your green staff apron.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Maya",
+          "text": "Thanks! What time does my shift finish, and when is lunch?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Supervisor",
+          "text": "You work from nine o'clock until half past three. You get a forty-five-minute lunch break at half past twelve, plus free tea.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Maya",
+          "text": "Great. What are my tasks this morning?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Supervisor",
+          "text": "First, please water the outdoor herbs on the front tables. After that, put new price stickers on the ceramic flower pots near the checkout.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Maya",
+          "text": "Got it. And what will I do after lunch?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Supervisor",
+          "text": "In the car park, you will help older customers carry heavy soil bags to their cars.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Maya",
+          "text": "No problem! When do we get paid, and what is the hourly rate?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Supervisor",
+          "text": "On the twenty-fifth of each month. Part-time student staff earn eleven euros an hour, plus extra holiday pay.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Maya",
+          "text": "Brilliant, everything is clear. Let me start with the herbs!",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "a2_erk_07_audio",
+      "purpose": "practice_erk",
+      "track_type": "practice_listening",
+      "student_self_study": true,
+      "title": "Unit 7 Listening: Booking a Dentist Appointment by Phone",
+      "audio_filename": "a2_erk_07.mp3",
+      "play_twice": false,
+      "speech_rate": "-10%",
+      "intro_pause_ms": 2500,
+      "intro_text": "Unit seven listening practice. You will hear a student, Ruben, phoning a dental clinic to book an appointment. Read questions one to five before you listen.",
+      "speakers": {
+        "Narrator": "en-GB-LibbyNeural",
+        "Assistant": "en-CA-ClaraNeural",
+        "Ruben": "en-US-BrianNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Assistant",
+          "text": "Good morning, Parkview Dental Clinic. How can I help you?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Ruben",
+          "text": "Morning. I am Ruben Verhoeven. I would like to book a dentist appointment, please.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Assistant",
+          "text": "Certainly, Ruben. Is it a check-up or do you have pain?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Ruben",
+          "text": "I have had a toothache on my left side since Monday morning. It hurts most when I drink cold water.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Assistant",
+          "text": "I am sorry to hear that. Could you see Doctor Hendriks on Wednesday morning at ten o'clock?",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Ruben",
+          "text": "I am afraid I cannot come on Wednesday because I have college classes all day. How about Thursday afternoon?",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Assistant",
+          "text": "Yes, Doctor Hendriks is free on Thursday at quarter past three. Does that suit you?",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Ruben",
+          "text": "Thursday at quarter past three is perfect! What should I bring?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Assistant",
+          "text": "Bring your health insurance card and I D. Also, try to arrive ten minutes early to fill in a short health form at reception.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Ruben",
+          "text": "Okay, I will. Should I avoid anything before Thursday?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Assistant",
+          "text": "Avoid eating very cold or very hard food on your left side, and take a simple painkiller if needed. See you Thursday!",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Ruben",
+          "text": "Thank you very much. Goodbye!",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "a2_erk_08_audio",
+      "purpose": "practice_erk",
+      "track_type": "practice_listening",
+      "student_self_study": true,
+      "title": "Unit 8 Listening: Planning a Weekend Day Trip to the Coast",
+      "audio_filename": "a2_erk_08.mp3",
+      "play_twice": false,
+      "speech_rate": "-10%",
+      "intro_pause_ms": 2500,
+      "intro_text": "Unit eight listening practice. You will hear two friends, Naomi and Lucas, planning a Sunday day trip to Texel island. Read questions one to five before you listen.",
+      "speakers": {
+        "Narrator": "en-GB-LibbyNeural",
+        "Naomi": "en-GB-SoniaNeural",
+        "Lucas": "en-IE-ConnorNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Naomi",
+          "text": "Hi Lucas! Are you ready for our Sunday trip to Texel island?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Lucas",
+          "text": "Definitely, Naomi! What time should we meet at the station?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Naomi",
+          "text": "Let us meet at half past eight outside the ticket machines. That gives us plenty of time to catch the ten o'clock ferry from Den Helder.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Lucas",
+          "text": "Sounds good. Did you check the weather forecast for Sunday?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Naomi",
+          "text": "Yes. It will be sunny in the morning, around sixteen degrees, but expect strong wind and light rain after three o'clock.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Lucas",
+          "text": "Okay, let us pack waterproof coats and good shoes.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Naomi",
+          "text": "Should we take the island bus or rent bicycles?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Lucas",
+          "text": "Let us rent bicycles near the harbour! I checked online and a normal bike costs twelve euros for the whole day.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Naomi",
+          "text": "Great price! In the morning, while the sun is out, we can cycle along the dunes and visit the seal rescue centre.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Lucas",
+          "text": "Love it! Then when it rains, we can eat warm apple pancakes before taking the five o'clock ferry home.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Naomi",
+          "text": "Perfect! I will bring snacks and two bottles of water for the train.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Lucas",
+          "text": "Awesome, see you Sunday morning!",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "a2_final_l1",
+      "purpose": "final_exam",
+      "track_type": "exam_listening",
+      "student_self_study": false,
+      "title": "Final Listening Exam A2 — Part 1: Checking In at the Eindhoven Bike Rental Shop",
+      "audio_filename": "a2_final_l1.mp3",
+      "play_twice": true,
+      "speech_rate": "-10%",
+      "intro_pause_ms": 3500,
+      "intro_text": "Final Listening Exam A two, Part One. You will hear a visitor, Claire, renting a bicycle from a shop assistant, Pieter, at a bike rental shop in Eindhoven. First, read questions one to five carefully.",
+      "speakers": {
+        "Narrator": "en-GB-LibbyNeural",
+        "Pieter": "en-GB-ThomasNeural",
+        "Claire": "en-AU-NatashaNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Pieter",
+          "text": "Good morning! Welcome to Eindhoven Bike Rental. How can I help?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Claire",
+          "text": "Morning! I am visiting for the day and want to rent a bike, please.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Pieter",
+          "text": "Sure! Would you like a normal city bike or an electric bike?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Claire",
+          "text": "A normal city bike, please. An electric bike feels too fast for me.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Pieter",
+          "text": "No problem. Let us try this blue medium frame—we also have small and large.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Claire",
+          "text": "The medium blue bike fits well! How much is it for one day?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Pieter",
+          "text": "Fourteen euros per day, while an electric bike is twenty-six euros. You can pay by bank card and just show your passport or I D.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Claire",
+          "text": "Great. Are a lock and helmet included?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Pieter",
+          "text": "A strong chain lock and a free town map are included. A helmet costs an extra three euros.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Claire",
+          "text": "I will take a helmet too, so seventeen euros altogether. When must I bring it back?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Pieter",
+          "text": "We close at six o'clock, so please return the bicycle by quarter to six.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Claire",
+          "text": "Okay, I will return around half past five. Any nice quiet route you suggest?",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Pieter",
+          "text": "Follow the green river path on the map past the park to the Design Museum. It is a flat twenty-minute ride away from traffic.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Claire",
+          "text": "Wonderful! Here is my card and passport. Thank you!",
+          "pause_after_ms": 500
+        }
+      ]
+    },
+    {
+      "id": "a2_final_l2",
+      "purpose": "final_exam",
+      "track_type": "exam_listening",
+      "student_self_study": false,
+      "title": "Final Listening Exam A2 — Part 2: College Radio — Autumn Open Morning",
+      "audio_filename": "a2_final_l2.mp3",
+      "play_twice": true,
+      "speech_rate": "-10%",
+      "intro_pause_ms": 3500,
+      "intro_text": "Final Listening Exam A two, Part Two. You will hear a campus radio interview in which presenter Hannah talks to a student helper, Noah, about the college Autumn Open Morning. First, read questions six to ten carefully.",
+      "speakers": {
+        "Narrator": "en-GB-LibbyNeural",
+        "Hannah": "en-GB-SoniaNeural",
+        "Noah": "en-US-SteffanNeural"
+      },
+      "dialogue": [
+        {
+          "speaker": "Hannah",
+          "text": "Welcome to Campus Sound Radio! Today I am speaking with Noah, a student helper for next Saturday's Autumn Open Morning. Hi Noah!",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Noah",
+          "text": "Hi Hannah! We are excited to welcome future students and parents.",
+          "pause_after_ms": 400
+        },
+        {
+          "speaker": "Hannah",
+          "text": "First, what time do the doors open for visitors?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Noah",
+          "text": "Helpers arrive at half past eight, and doors open to visitors at half past nine until one o'clock.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Hannah",
+          "text": "What sample workshops can visitors join?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Noah",
+          "text": "Two thirty-minute workshops: Cooking and Hospitality is on the ground floor in room eight, and I T and Digital Media is upstairs in room twenty-four.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Hannah",
+          "text": "Sounds fun! Is lunch available?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Noah",
+          "text": "Yes! At twelve o'clock, every registered visitor gets a free warm cheese sandwich and fresh fruit in the main canteen. Tea and apple juice are free, while espresso coffees cost two euros.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Hannah",
+          "text": "Nice! Which bus goes from the central train station?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Noah",
+          "text": "Take bus number six from platform B outside the central station. It runs every ten minutes and stops right outside our north entrance.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Hannah",
+          "text": "And how should people register?",
+          "pause_after_ms": 350
+        },
+        {
+          "speaker": "Noah",
+          "text": "Sign up online on the college website before Thursday evening for a ready welcome pack, or register on Saturday at the orange tent by the front doors.",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "Hannah",
+          "text": "Brilliant advice, Noah. Good luck on Saturday!",
+          "pause_after_ms": 500
+        }
+      ]
+    }
+  ]
+}
