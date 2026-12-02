@@ -1,0 +1,43 @@
+# =============================================================================
+# Engels op Niveau (MBO) — Offline Windows Desktop Applicatie
+# Python 3.11 / 3.12 (64-bit Windows) afhankelijkheden
+#
+# Installatie op Windows (in een virtuele omgeving `.venv`):
+#   py -3.12 -m venv .venv
+#   .venv\Scripts\activate
+#   python -m pip install --upgrade pip
+#   pip install -r requirements-windows.txt
+# =============================================================================
+
+# --- 1. Lokale API-backend & Desktop-schil (aanbevolen: pywebview + FastAPI) ---
+fastapi==0.115.12
+uvicorn[standard]==0.34.0
+pydantic==2.11.3
+pywebview==5.4                 # Gebruikt ingebouwde Windows Edge WebView2 (geen 150 MB Chromium-bundel)
+
+# Alternatief als je liever een 100% native Python-GUI kiest zonder HTML/JS:
+# PySide6==6.8.3
+# customtkinter==5.2.2
+
+# --- 2. Kleine Lokale LLM-modellen (100% offline GGUF, CPU- of GPU-wheel) ---
+# Tip Windows zonder C++-compiler: installeer een voorgecompileerde CPU-wheel via:
+#   pip install llama-cpp-python --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
+# Of met NVIDIA CUDA 12.4:
+#   pip install llama-cpp-python --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cu124
+llama-cpp-python==0.3.8
+
+# --- 3. Offline Spraakherkenning (Nulmeting & Spreken via microfoon) ---
+faster-whisper==1.1.1          # CTranslate2-versie van Whisper (small/base ~150-500 MB, werkt op CPU)
+sounddevice==0.5.1             # Microfoonopname op Windows via PortAudio (WASAPI)
+soundfile==0.13.1              # WAV-bestanden wegschrijven zonder losse ffmpeg-eis
+numpy==2.2.4
+
+# --- 4. Lokale PDF-certificaten & Docentrapportages (100% offline) ---
+reportlab==4.3.1               # Pure Python PDF-generator (geen GTK/Pango DLL's op Windows nodig)
+python-docx==1.1.2             # Export van docentoverzichten en nulmeting-adviezen naar Word
+
+# --- 5. Beveiliging & Wachtwoordhashing (optionele docent-pincode) ---
+argon2-cffi==23.1.0
+
+# --- 6. Verpakken tot Windows .exe (alleen op ontwikkelmachine) ---
+pyinstaller==6.13.0

@@ -1,0 +1,235 @@
+{
+  "version": "1.0.0",
+  "engine": "engels-op-niveau-ifttt",
+  "description": "Declaratieve IFTTT-regels (If-This-Then-That) voor automatische niveautoewijzing, herstelpaden, drempelbewaking en doorstroom in Engels op Niveau (MBO).",
+  "rules": [
+    {
+      "id": "R01_PLACEMENT_REGULIER_DEMOTE_A2",
+      "name": "Nulmeting Regulier (B1) < 50% -> Plaatsing in A2",
+      "description": "Student op reguliere B1-nulmeting met gemiddelde onder 50% start in niveau A2 (Starters).",
+      "trigger_event": "placement.completed",
+      "priority": 10,
+      "enabled": true,
+      "conditions": {
+        "all": [
+          {"field": "track_id", "op": "eq", "value": "regulier_b1"},
+          {"field": "average_pct", "op": "lt", "value": 50}
+        ]
+      },
+      "actions": [
+        {"type": "assign_level", "params": {"level_id": "a2", "reason": "Gemiddelde score < 50% op B1-nulmeting"}},
+        {"type": "create_enrollment", "params": {"level_id": "a2"}},
+        {"type": "notify_student", "params": {"message": "Je start op niveau A2 (Starters). Hier bouw je een stevige basis richting B1!"}}
+      ]
+    },
+    {
+      "id": "R02_PLACEMENT_REGULIER_KEEP_B1",
+      "name": "Nulmeting Regulier (B1) 50-69% -> Plaatsing in B1",
+      "description": "Student op reguliere B1-nulmeting met gemiddelde 50 t/m 69% start in niveau B1 (Apprentice).",
+      "trigger_event": "placement.completed",
+      "priority": 11,
+      "enabled": true,
+      "conditions": {
+        "all": [
+          {"field": "track_id", "op": "eq", "value": "regulier_b1"},
+          {"field": "average_pct", "op": "gte", "value": 50},
+          {"field": "average_pct", "op": "lt", "value": 70}
+        ]
+      },
+      "actions": [
+        {"type": "assign_level", "params": {"level_id": "b1", "reason": "Gemiddelde score 50–69% op B1-nulmeting"}},
+        {"type": "create_enrollment", "params": {"level_id": "b1"}},
+        {"type": "notify_student", "params": {"message": "Je start op niveau B1 (Apprentice). Je bent direct op weg naar B2!"}}
+      ]
+    },
+    {
+      "id": "R03_PLACEMENT_REGULIER_PROMOTE_B2",
+      "name": "Nulmeting Regulier (B1) >= 70% -> Plaatsing in B2",
+      "description": "Student op reguliere B1-nulmeting met gemiddelde >= 70% stroomt direct in op niveau B2 (Mastery).",
+      "trigger_event": "placement.completed",
+      "priority": 12,
+      "enabled": true,
+      "conditions": {
+        "all": [
+          {"field": "track_id", "op": "eq", "value": "regulier_b1"},
+          {"field": "average_pct", "op": "gte", "value": 70}
+        ]
+      },
+      "actions": [
+        {"type": "assign_level", "params": {"level_id": "b2", "reason": "Gemiddelde score >= 70% op B1-nulmeting"}},
+        {"type": "create_enrollment", "params": {"level_id": "b2"}},
+        {"type": "notify_student", "params": {"message": "Uitstekend gedaan! Je start direct op niveau B2 (Mastery)."}}
+      ]
+    },
+    {
+      "id": "R04_PLACEMENT_HOOG_DEMOTE_B1",
+      "name": "Nulmeting Hoog/Tweetalig (B2) < 50% -> Plaatsing in B1",
+      "description": "Student op B2-nulmeting met gemiddelde < 50% start op niveau B1.",
+      "trigger_event": "placement.completed",
+      "priority": 13,
+      "enabled": true,
+      "conditions": {
+        "all": [
+          {"field": "track_id", "op": "eq", "value": "hoog_b2"},
+          {"field": "average_pct", "op": "lt", "value": 50}
+        ]
+      },
+      "actions": [
+        {"type": "assign_level", "params": {"level_id": "b1", "reason": "Gemiddelde score < 50% op B2-nulmeting"}},
+        {"type": "create_enrollment", "params": {"level_id": "b1"}},
+        {"type": "notify_student", "params": {"message": "Je start op niveau B1 (Apprentice) om stevig door te groeien naar B2."}}
+      ]
+    },
+    {
+      "id": "R05_PLACEMENT_HOOG_KEEP_B2",
+      "name": "Nulmeting Hoog/Tweetalig (B2) 50-69% -> Plaatsing in B2",
+      "description": "Student op B2-nulmeting met gemiddelde 50 t/m 69% start in niveau B2.",
+      "trigger_event": "placement.completed",
+      "priority": 14,
+      "enabled": true,
+      "conditions": {
+        "all": [
+          {"field": "track_id", "op": "eq", "value": "hoog_b2"},
+          {"field": "average_pct", "op": "gte", "value": 50},
+          {"field": "average_pct", "op": "lt", "value": 70}
+        ]
+      },
+      "actions": [
+        {"type": "assign_level", "params": {"level_id": "b2", "reason": "Gemiddelde score 50–69% op B2-nulmeting"}},
+        {"type": "create_enrollment", "params": {"level_id": "b2"}},
+        {"type": "notify_student", "params": {"message": "Je start op niveau B2 (Mastery)."}}
+      ]
+    },
+    {
+      "id": "R06_PLACEMENT_HOOG_PROMOTE_C1",
+      "name": "Nulmeting Hoog/Tweetalig (B2) >= 70% -> Plaatsing in C1",
+      "description": "Student op B2-nulmeting met gemiddelde >= 70% stroomt direct in op niveau C1 (Perfectionist).",
+      "trigger_event": "placement.completed",
+      "priority": 15,
+      "enabled": true,
+      "conditions": {
+        "all": [
+          {"field": "track_id", "op": "eq", "value": "hoog_b2"},
+          {"field": "average_pct", "op": "gte", "value": 70}
+        ]
+      },
+      "actions": [
+        {"type": "assign_level", "params": {"level_id": "c1", "reason": "Gemiddelde score >= 70% op B2-nulmeting"}},
+        {"type": "create_enrollment", "params": {"level_id": "c1"}},
+        {"type": "notify_student", "params": {"message": "Sterk resultaat! Je start op niveau C1 (Perfectionist)."}}
+      ]
+    },
+    {
+      "id": "R07_PLACEMENT_SKEWED_PROFILE_ALERT",
+      "name": "Scheef vaardigheidsprofiel (>= 30% spreiding) -> Docent-review & extra oefenfocus",
+      "description": "Detecteert groot verschil tussen sterkste en zwakste vaardigheid tijdens de nulmeting (bijv. Lezen 85%, Schrijven 35%).",
+      "trigger_event": "placement.completed",
+      "priority": 20,
+      "enabled": true,
+      "conditions": {
+        "all": [
+          {"field": "skill_spread_pct", "op": "gte", "value": 30}
+        ]
+      },
+      "actions": [
+        {"type": "flag_teacher_review", "params": {"flag": "skewed_profile", "note": "Groot verschil tussen deelvaardigheden (>= 30%): bespreek maatwerkfocus."}},
+        {"type": "recommend_weakest_skill_practice", "params": {"auto_pin": true}}
+      ]
+    },
+    {
+      "id": "R08_MODULE_FAIL_REMEDIATION",
+      "name": "Moduletoets < 70% (poging 1-3) -> Wijs herstelpad toe",
+      "description": "Bij onvoldoende (< 70%) en nog herkansingen over opent het systeem automatisch een gerichte zelfstudie-herhaling.",
+      "trigger_event": "attempt.recorded",
+      "priority": 30,
+      "enabled": true,
+      "conditions": {
+        "all": [
+          {"field": "is_final_exam", "op": "eq", "value": false},
+          {"field": "score_pct", "op": "lt", "value": 70},
+          {"field": "attempt_number", "op": "lt", "value": 4}
+        ]
+      },
+      "actions": [
+        {"type": "assign_remediation", "params": {"source": "self_study_flashcards_and_quiz"}},
+        {"type": "trigger_llm_study_tip", "params": {"language_by_level": true}},
+        {"type": "notify_student", "params": {"message": "Nog niet behaald (< 70%). Oefen eerst de gerichte herhalingsopdracht en vraag daarna een herkansing aan."}}
+      ]
+    },
+    {
+      "id": "R09_MAX_ATTEMPTS_TEACHER_ESCALATION",
+      "name": "Poging 4 onvoldoende (< 70%) -> Blokkade & Docent/SLB-melding",
+      "description": "Na 4 mislukte pogingen mag de student niet zelfstandig herkansen zonder gesprek met docent en SLB'er.",
+      "trigger_event": "attempt.recorded",
+      "priority": 31,
+      "enabled": true,
+      "conditions": {
+        "all": [
+          {"field": "score_pct", "op": "lt", "value": 70},
+          {"field": "attempt_number", "op": "gte", "value": 4}
+        ]
+      },
+      "actions": [
+        {"type": "lock_self_resit", "params": {"reason": "Maximaal 4 pogingen bereikt"}},
+        {"type": "flag_teacher_review", "params": {"flag": "max_attempts_reached", "notify_slb": true}}
+      ]
+    },
+    {
+      "id": "R10_C1_BOOK1_ORAL_DEFENCE_GATE",
+      "name": "C1 Book Assignment 1 zonder mondelinge verdediging -> Blijf geblokkeerd",
+      "description": "AI-proof waarborg: schriftelijk verslag >= 70% op C1 Book 1 telt pas na behaalde mondelinge verdediging (5 min).",
+      "trigger_event": "attempt.recorded",
+      "priority": 35,
+      "enabled": true,
+      "conditions": {
+        "all": [
+          {"field": "module_id", "op": "eq", "value": "c1_book1"},
+          {"field": "score_pct", "op": "gte", "value": 70},
+          {"field": "oral_defence_passed", "op": "eq", "value": false}
+        ]
+      },
+      "actions": [
+        {"type": "set_module_status", "params": {"status": "awaiting_oral_defence"}},
+        {"type": "notify_student", "params": {"message": "Verslag >= 70%, maar nog niet afgerond: plan eerst je verplichte mondelinge verdediging (5 min) met de docent."}}
+      ]
+    },
+    {
+      "id": "R11_UNLOCK_FINAL_EXAM",
+      "name": "Portfolio compleet & >= 10 weken op niveau -> Ontgrendel Afsluitende Toets",
+      "description": "Zodra aan alle voorwaarden is voldaan (of in Simpel Curriculum zodra blokken 1-3 >= 70% zijn), wordt de Afsluitende Toets vrijgegeven.",
+      "trigger_event": "portfolio.evaluated",
+      "priority": 40,
+      "enabled": true,
+      "conditions": {
+        "all": [
+          {"field": "all_required_modules_passed", "op": "eq", "value": true},
+          {"field": "weeks_requirement_met", "op": "eq", "value": true}
+        ]
+      },
+      "actions": [
+        {"type": "unlock_final_exam", "params": {"unlocked": true}},
+        {"type": "notify_student", "params": {"message": "Gefeliciteerd! Je portfolio is compleet. Je kunt nu de Afsluitende Toets aanvragen."}}
+      ]
+    },
+    {
+      "id": "R12_FINAL_EXAM_PROMOTE_AND_CERTIFY",
+      "name": "Afsluitende Toets >= 70% gem. & geen vaardigheid < 40% -> Promotie & PDF-Certificaat",
+      "description": "Officiële doorstroomregel: gemiddelde >= 70% over Lezen/Luisteren/Schrijven/Spreken met inclusieve ondergrens >= 40%.",
+      "trigger_event": "final_exam.completed",
+      "priority": 50,
+      "enabled": true,
+      "conditions": {
+        "all": [
+          {"field": "average_pct", "op": "gte", "value": 70},
+          {"field": "lowest_skill_pct", "op": "gte", "value": 40},
+          {"field": "teacher_approved", "op": "eq", "value": true}
+        ]
+      },
+      "actions": [
+        {"type": "generate_certificate_pdf", "params": {"template": "niveau_certificaat"}},
+        {"type": "promote_to_next_level", "params": {"auto_enroll": true}},
+        {"type": "notify_student", "params": {"message": "Geslaagd voor het niveau! Je niveaucertificaat is aangemaakt en je stroomt door naar de volgende niveaugroep."}}
+      ]
+    }
+  ]
+}
