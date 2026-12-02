@@ -1799,7 +1799,7 @@
           "id": "c1_voc_ta_q07",
           "section_label": "Unit 3 — Governance, Law & Institutional Integrity",
           "type": "mcq",
-          "prompt": "Choose the adjective that accurately completes the sentence: 'Following the bridge collapse, parliament enacted far more ________ load-testing regulations for heavy freight operators.'",
+          "prompt": "'Following the bridge collapse, parliament enacted far more ________ load-testing regulations for heavy freight operators.' Select the accurate adjective.",
           "options": [
             "A. provisional",
             "B. arbitrary",
@@ -1986,7 +1986,7 @@
           "prompt": "Complete the sentence with ONE adverb from Unit 7: 'Poorly worded questionnaire items can ________ nudge interviewees towards socially desirable answers.'",
           "points": 1,
           "answer": "inadvertently",
-          "explanation": "'Inadvertently' means unintentionally or accidentally through oversight."
+          "explanation": "To describe accidentally nudging interviewees through poor wording, use the adverb 'inadvertently' (unintentionally through oversight)."
         },
         {
           "id": "c1_voc_tb_q07",
@@ -2675,7 +2675,7 @@
             "id": "c1_col_tb2_q02",
             "section_label": "Lesson 1 — Adjectives + Prepositions",
             "type": "fill_blank",
-            "prompt": "Complete the collocation with ONE preposition: 'Coastal municipalities remain heavily dependent ________ national flood-defence grants for major dyke upgrades.'",
+            "prompt": "'Coastal municipalities remain heavily dependent ________ national flood-defence grants for major dyke upgrades.' Fill in ONE preposition.",
             "points": 1,
             "answer": "on",
             "accepted_answers": [
@@ -2687,7 +2687,7 @@
             "id": "c1_col_tb2_q03",
             "section_label": "Lesson 1 — Adjectives + Prepositions",
             "type": "mcq",
-            "prompt": "Choose the accurate adjective-preposition collocation: 'Several senior nurses were ________ adopt the voice-transcription tool until privacy safeguards were proven.'",
+            "prompt": "'Several senior nurses were ________ adopt the voice-transcription tool until privacy safeguards were proven.' Select the accurate adjective-preposition collocation.",
             "options": [
               "A. capable of",
               "B. reluctant to",
@@ -2702,7 +2702,7 @@
             "id": "c1_col_tb2_q04",
             "section_label": "Lesson 1 — Adjectives + Prepositions",
             "type": "fill_blank",
-            "prompt": "Complete the collocation with ONE preposition: 'Before operating the diagnostic lathe, trainees must prove they are familiar ________ emergency cut-off switches.'",
+            "prompt": "'Before operating the diagnostic lathe, trainees must prove they are familiar ________ emergency cut-off switches.' Fill in ONE preposition.",
             "points": 1,
             "answer": "with",
             "explanation": "'Familiar with' denotes practical working knowledge of equipment or rules."
@@ -2726,7 +2726,7 @@
             "id": "c1_col_tb2_q06",
             "section_label": "Lesson 2 — Verbs + Prepositions",
             "type": "fill_blank",
-            "prompt": "Complete the collocation with ONE preposition: 'The hospitality consultancy chose to specialise ________ zero-waste catering systems for conference venues.'",
+            "prompt": "'The hospitality consultancy chose to specialise ________ zero-waste catering systems for conference venues.' Fill in ONE preposition.",
             "points": 1,
             "answer": "in",
             "explanation": "'Specialise in' (British English '-ise') denotes focusing expertise in a specific sub-field."
@@ -2735,7 +2735,7 @@
             "id": "c1_col_tb2_q07",
             "section_label": "Lesson 2 — Verbs + Prepositions",
             "type": "mcq",
-            "prompt": "Choose the accurate verb-preposition pair: 'Early mentoring sessions demonstrably ________ higher completion rates among first-year apprentices.'",
+            "prompt": "'Early mentoring sessions demonstrably ________ higher completion rates among first-year apprentices.' Select the accurate verb-preposition pair.",
             "options": [
               "A. apologise for",
               "B. refrain from",
@@ -2750,7 +2750,7 @@
             "id": "c1_col_tb2_q08",
             "section_label": "Lesson 2 — Verbs + Prepositions",
             "type": "fill_blank",
-            "prompt": "Complete the collocation with ONE preposition: 'Small rural pharmacies stand to benefit ________ shared overnight logistics hubs.'",
+            "prompt": "'Small rural pharmacies stand to benefit ________ shared overnight logistics hubs.' Fill in ONE preposition.",
             "points": 1,
             "answer": "from",
             "explanation": "'Benefit from' denotes gaining a tangible advantage through a measure."
@@ -2759,7 +2759,7 @@
             "id": "c1_col_tb2_q09",
             "section_label": "Lesson 3 — Verb + Noun & Noun + Verb Collocations",
             "type": "mcq",
-            "prompt": "Choose the accurate verb to complete the collocation: 'After six weeks of mediation, municipal planners and heritage groups finally ________ a compromise on facade glazing.'",
+            "prompt": "'After six weeks of mediation, municipal planners and heritage groups finally ________ a compromise on facade glazing.' Select the accurate verb.",
             "options": [
               "A. drew",
               "B. reached",
@@ -2774,7 +2774,7 @@
             "id": "c1_col_tb2_q10",
             "section_label": "Lesson 3 — Verb + Noun & Noun + Verb Collocations",
             "type": "fill_blank",
-            "prompt": "Complete the verb-noun collocation with ONE verb: 'The charity partnered with technical colleges to ________ awareness of hearing protection in workshops.'",
+            "prompt": "'The charity partnered with technical colleges to ________ awareness of hearing protection in workshops.' Supply ONE verb.",
             "points": 1,
             "answer": "raise",
             "explanation": "'Raise awareness' is the idiomatic formal collocation."
@@ -2783,7 +2783,7 @@
             "id": "c1_col_tb2_q11",
             "section_label": "Lesson 3 — Verb + Noun & Noun + Verb Collocations",
             "type": "mcq",
-            "prompt": "Choose the accurate verb to complete the noun-verb collocation: 'Independent audits demonstrated that hygiene ________ whenever outsourcing firms reduce inspection hours.'",
+            "prompt": "'Independent audits demonstrated that hygiene ________ whenever outsourcing firms reduce inspection hours.' Select the accurate noun-verb collocation.",
             "options": [
               "A. standards emerge",
               "B. standards arise",
@@ -2798,7 +2798,7 @@
             "id": "c1_col_tb2_q12",
             "section_label": "Lesson 3 — Verb + Noun & Noun + Verb Collocations",
             "type": "fill_blank",
-            "prompt": "Complete the verb-noun collocation with ONE verb: 'To qualify for certification, every solar installer must ________ a strict electrical safety requirement.'",
+            "prompt": "'To qualify for certification, every solar installer must ________ a strict electrical safety requirement.' Supply ONE verb.",
             "points": 1,
             "answer": "meet",
             "explanation": "'Meet a requirement' is the natural verb-noun collocation."
@@ -2822,7 +2822,7 @@
             "id": "c1_col_tb2_q14",
             "section_label": "Lesson 4 — Fixed & Prepositional Phrases",
             "type": "fill_blank",
-            "prompt": "Complete the formal prepositional phrase with ONE word: '________ to signing the final tenancy contract, the cooperative commissioned a full structural survey.'",
+            "prompt": "'________ to signing the final tenancy contract, the cooperative commissioned a full structural survey.' Supply ONE word for the formal prepositional phrase.",
             "points": 1,
             "answer": "Prior",
             "explanation": "'Prior to' means occurring before a specified event or statutory milestone."
@@ -3432,7 +3432,7 @@
             "id": "c1_col_tc1_q03",
             "section_label": "Lesson 1 — Reporting Verbs & Academic Argumentation",
             "type": "mcq",
-            "prompt": "Select the verb-preposition pair meaning 'to deal with a persistent complexity or constraint': 'Public broadcasters must ________ shrinking licence revenue alongside rapid platform fragmentation.'",
+            "prompt": "'Public broadcasters must ________ shrinking licence revenue alongside rapid platform fragmentation.' Choose the verb-preposition pair meaning 'to deal with a persistent complexity or constraint'.",
             "options": [
               "A. attribute to",
               "B. diverge from",
@@ -3447,7 +3447,7 @@
             "id": "c1_col_tc1_q04",
             "section_label": "Lesson 1 — Reporting Verbs & Academic Argumentation",
             "type": "fill_blank",
-            "prompt": "Complete the academic collocation with ONE verb: 'In her keynote paper, Dr Osei managed to ________ an original argument linking urban tree canopies with retail footfall.'",
+            "prompt": "'In her keynote paper, Dr Osei managed to ________ an original argument linking urban tree canopies with retail footfall.' Supply ONE academic verb.",
             "points": 1,
             "answer": "advance",
             "explanation": "'Advance an argument' is the standard formal collocation for putting forward and developing a reasoned claim."
@@ -3480,7 +3480,7 @@
             "id": "c1_col_tc1_q07",
             "section_label": "Lesson 2 — Hedging, Stance & Evaluative Collocations",
             "type": "mcq",
-            "prompt": "Select the adjective-noun collocation indicating a clear, unmistakable change in institutional direction:",
+            "prompt": "Which formal adjective-noun collocation expresses a clear, unmistakable change in institutional direction?",
             "options": [
               "A. negligible impact",
               "B. pronounced shift",
@@ -3519,7 +3519,7 @@
             "id": "c1_col_tc1_q10",
             "section_label": "Lesson 3 — Academic Nominalisations & Abstract Nouns",
             "type": "fill_blank",
-            "prompt": "Complete the verb-noun collocation with ONE verb: 'Joint workplace apprenticeships are specifically designed to ________ the gap between classroom instruction and industrial practice.'",
+            "prompt": "'Joint workplace apprenticeships are specifically designed to ________ the gap between classroom instruction and industrial practice.' Supply ONE verb.",
             "points": 1,
             "answer": "bridge",
             "explanation": "'Bridge the gap' is the idiomatic collocation for linking two distinct domains productively."
@@ -3543,7 +3543,7 @@
             "id": "c1_col_tc1_q12",
             "section_label": "Lesson 3 — Academic Nominalisations & Abstract Nouns",
             "type": "fill_blank",
-            "prompt": "Complete the academic collocation with ONE adjective: 'Unbalanced sample selection severely compromised the ________ validity of the regional travel survey.'",
+            "prompt": "'Unbalanced sample selection severely compromised the ________ validity of the regional travel survey.' Supply ONE academic adjective.",
             "points": 1,
             "answer": "empirical",
             "explanation": "'Empirical validity' refers to how faithfully findings capture verifiable real-world evidence."
@@ -3552,7 +3552,7 @@
             "id": "c1_col_tc1_q13",
             "section_label": "Lesson 4 — Academic Discourse Frames & Prepositional Phrases",
             "type": "mcq",
-            "prompt": "Select the formal prepositional phrase meaning 'as a direct consequence of a specific qualification or legal status': 'The chair holds voting authority ________ her appointment under Article Nine.'",
+            "prompt": "'The chair holds voting authority ________ her appointment under Article Nine.' Choose the formal prepositional phrase meaning 'as a direct consequence of a specific qualification or legal status'.",
             "options": [
               "A. in the wake of",
               "B. by virtue of",

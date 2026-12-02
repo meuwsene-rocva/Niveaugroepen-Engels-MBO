@@ -24,9 +24,17 @@ from playwright.sync_api import Page, sync_playwright
 
 APP_DIR = Path(__file__).resolve().parent.parent
 DIST_DIR = APP_DIR / "dist"
-MANIFEST_PATH = APP_DIR / "src" / "data" / "generated" / "self_study_manifest.json"
-SELF_STUDY_B1_PATH = APP_DIR / "src" / "data" / "generated" / "self_study_b1.json"
+GENERATED_DIR = APP_DIR / "src" / "data" / "generated"
+MANIFEST_PATH = GENERATED_DIR / "self_study_manifest.json"
 VITE_BIN = APP_DIR / "node_modules" / ".bin" / "vite"
+
+EXPECTED_LEVEL_AUDIO_COUNTS: dict[str, int] = {
+    "a2": 8,
+    "b1": 10,
+    "b2": 10,
+    "c1": 14,
+}
+EXPECTED_TOTAL_WHITELISTED_MP3S = sum(EXPECTED_LEVEL_AUDIO_COUNTS.values())
 
 
 def find_free_port() -> int:
@@ -96,58 +104,145 @@ def verify_bundle_confidentiality_and_audio_whitelist() -> None:
 
     forbidden_tokens = [
         "VERTROUWELIJK",
+        "a2_final_l1.mp3",
+        "a2_final_l2.mp3",
+        "a2_spelling_dictation.mp3",
         "b1_final_l1.mp3",
         "b1_final_l2.mp3",
         "b1_spelling_dictation.mp3",
+        "b2_final_l1.mp3",
+        "b2_final_l2.mp3",
+        "b2_subtest1_listening.mp3",
+        "b2_subtest2_listening.mp3",
+        "c1_final_l1.mp3",
+        "c1_final_l2.mp3",
+        "c1_subtest_1.mp3",
+        "c1_subtest_2.mp3",
+        "c1_subtest_3.mp3",
         "niveaumeting_b1_track1.mp3",
+        "niveaumeting_b1_track2.mp3",
+        "niveaumeting_b2_track1.mp3",
+        "niveaumeting_b2_track2.mp3",
+        "niveaumeting_regulier_b1_l1.mp3",
     ]
+    all_js_text_parts: list[str] = []
     for js_file in js_files:
         text = js_file.read_text(encoding="utf-8", errors="replace")
+        all_js_text_parts.append(text)
         for token in forbidden_tokens:
             assert token not in text, (
                 f"Confidential token '{token}' leaked into built bundle {js_file.name}"
             )
 
-    manifest = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
-    expected_b1 = sorted(manifest["allowed_audio"]["b1"])
-    assert len(expected_b1) == 10, f"Expected 10 whitelisted B1 MP3s, found {len(expected_b1)}"
+    combined_js = "\n".join(all_js_text_parts)
+    for lvl in EXPECTED_LEVEL_AUDIO_COUNTS:
+        expected_practice_marker = f"{lvl}_erk_01.mp3"
+        assert expected_practice_marker in combined_js, (
+            f"Expected live practice marker '{expected_practice_marker}' missing from built JS bundle"
+        )
 
-    dist_b1_audio_dir = DIST_DIR / "audio" / "b1"
-    assert dist_b1_audio_dir.is_dir(), f"Missing built audio directory: {dist_b1_audio_dir}"
-    actual_b1 = sorted(p.name for p in dist_b1_audio_dir.iterdir() if p.is_file())
-    assert actual_b1 == expected_b1, (
-        f"Built audio whitelist mismatch.\nExpected: {expected_b1}\nActual:   {actual_b1}"
+    manifest = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
+    expected_levels = list(EXPECTED_LEVEL_AUDIO_COUNTS.keys())
+    assert manifest.get("levels_available") == expected_levels, (
+        f"Expected levels_available={expected_levels}, got {manifest.get('levels_available')}"
+    )
+    allowed_audio = manifest.get("allowed_audio", {})
+    assert sorted(allowed_audio.keys()) == sorted(expected_levels), (
+        f"Unexpected allowed_audio level keys: {sorted(allowed_audio.keys())}"
     )
 
-    niveaumeting_dir = DIST_DIR / "audio" / "niveaumeting"
-    assert not niveaumeting_dir.exists(), "Confidential niveaumeting audio leaked into app/dist/audio"
-    print(f"[PASS] Bundle confidentiality & audio whitelist ({len(actual_b1)} B1 MP3s verified)")
+    dist_audio_root = DIST_DIR / "audio"
+    assert dist_audio_root.is_dir(), f"Missing built audio directory: {dist_audio_root}"
+    niveaumeting_dir = dist_audio_root / "niveaumeting"
+    assert not niveaumeting_dir.exists(), (
+        "Confidential niveaumeting audio leaked into app/dist/audio"
+    )
+
+    top_entries = sorted(dist_audio_root.iterdir(), key=lambda p: p.name)
+    assert all(p.is_dir() for p in top_entries), (
+        f"Unexpected non-directory entries in {dist_audio_root}: {[p.name for p in top_entries]}"
+    )
+    assert [p.name for p in top_entries] == sorted(expected_levels), (
+        f"Unexpected subdirectories in {dist_audio_root}: {[p.name for p in top_entries]}"
+    )
+
+    confidential_filename_markers = ("final", "dictation", "subtest", "exam", "niveaumeting")
+    per_level_counts: dict[str, int] = {}
+    total_actual = 0
+
+    for lvl, expected_count in EXPECTED_LEVEL_AUDIO_COUNTS.items():
+        expected_files = sorted(allowed_audio[lvl])
+        assert len(expected_files) == expected_count, (
+            f"Expected {expected_count} whitelisted {lvl.upper()} MP3s in manifest, "
+            f"found {len(expected_files)}"
+        )
+        level_dir = dist_audio_root / lvl
+        assert level_dir.is_dir(), f"Missing built audio directory: {level_dir}"
+        entries = list(level_dir.iterdir())
+        assert all(p.is_file() for p in entries), (
+            f"Unexpected non-file entries in {level_dir}: {[p.name for p in entries]}"
+        )
+        actual_files = sorted(p.name for p in entries)
+        assert actual_files == expected_files, (
+            f"Built audio whitelist mismatch for {lvl.upper()}.\n"
+            f"Expected: {expected_files}\nActual:   {actual_files}"
+        )
+        for fname in actual_files:
+            lower_name = fname.lower()
+            for marker in confidential_filename_markers:
+                assert marker not in lower_name, (
+                    f"Confidential audio filename '{fname}' found in {level_dir}"
+                )
+        per_level_counts[lvl] = len(actual_files)
+        total_actual += len(actual_files)
+
+    assert total_actual == EXPECTED_TOTAL_WHITELISTED_MP3S, (
+        f"Expected {EXPECTED_TOTAL_WHITELISTED_MP3S} total whitelisted MP3s, got {total_actual}"
+    )
+    counts_summary = ", ".join(f"{lvl}={per_level_counts[lvl]}" for lvl in expected_levels)
+    print(
+        f"[PASS] Bundle confidentiality & 4-level audio whitelist "
+        f"({total_actual} MP3s verified: {counts_summary}; 0 confidential leaks)"
+    )
 
 
 def verify_http_security_probes(host: str, port: int) -> None:
-    # Allowed practice audio -> 200 audio/mpeg
-    status, headers, body = raw_http_request(host, port, "GET", "/audio/b1/b1_erk_01.mp3")
-    assert status == 200, f"Expected 200 for allowed MP3, got {status}"
-    assert "audio/mpeg" in headers.get("content-type", ""), f"Unexpected Content-Type: {headers}"
-    assert len(body) > 10_000, f"Expected full MP3 payload, got {len(body)} bytes"
+    # Allowed practice audio across all 4 levels -> 200 audio/mpeg + 206 Partial Content
+    allowed_probe_paths = [f"/audio/{lvl}/{lvl}_erk_01.mp3" for lvl in EXPECTED_LEVEL_AUDIO_COUNTS]
+    for path in allowed_probe_paths:
+        status, headers, body = raw_http_request(host, port, "GET", path)
+        assert status == 200, f"Expected 200 for allowed MP3 {path}, got {status}"
+        assert "audio/mpeg" in headers.get("content-type", ""), (
+            f"Unexpected Content-Type for {path}: {headers}"
+        )
+        assert len(body) > 10_000, f"Expected full MP3 payload for {path}, got {len(body)} bytes"
 
-    # Byte-range request -> 206 Partial Content
-    status, headers, body = raw_http_request(
-        host, port, "GET", "/audio/b1/b1_erk_01.mp3", headers={"Range": "bytes=0-1023"}
-    )
-    assert status == 206, f"Expected 206 for Range probe, got {status}"
-    assert len(body) == 1024, f"Expected 1024 ranged bytes, got {len(body)}"
-    assert headers.get("content-range", "").startswith("bytes 0-1023/"), (
-        f"Unexpected Content-Range: {headers.get('content-range')}"
-    )
+        status, headers, body = raw_http_request(
+            host, port, "GET", path, headers={"Range": "bytes=0-1023"}
+        )
+        assert status == 206, f"Expected 206 for Range probe on {path}, got {status}"
+        assert len(body) == 1024, f"Expected 1024 ranged bytes for {path}, got {len(body)}"
+        assert headers.get("content-range", "").startswith("bytes 0-1023/"), (
+            f"Unexpected Content-Range for {path}: {headers.get('content-range')}"
+        )
 
-    # Confidential & traversal probes -> strictly HTTP 404 (NEVER SPA 200 HTML)
+    # Confidential (A2, B1, B2, C1, niveaumeting) & traversal probes -> strictly HTTP 404 (NEVER SPA 200 HTML)
     blocked_paths = [
+        "/audio/a2/a2_spelling_dictation.mp3",
+        "/audio/a2/a2_final_l1.mp3",
         "/audio/b1/b1_final_l1.mp3",
         "/audio/b1/b1_final_l2.mp3",
         "/audio/b1/b1_spelling_dictation.mp3",
+        "/audio/b2/b2_subtest1_listening.mp3",
+        "/audio/b2/b2_subtest_1.mp3",
+        "/audio/b2/b2_final_l1.mp3",
+        "/audio/c1/c1_subtest_1.mp3",
+        "/audio/c1/c1_final_l1.mp3",
         "/audio/niveaumeting/niveaumeting_b1_track1.mp3",
+        "/audio/niveaumeting/niveaumeting_b2_track1.mp3",
+        "/audio/niveaumeting/niveaumeting_regulier_b1_l1.mp3",
         "/audio/b1/..%2fb1_final_l1.mp3",
+        "/audio/c1/..%2fc1_final_l1.mp3",
     ]
     for path in blocked_paths:
         status, headers, _ = raw_http_request(host, port, "GET", path)
@@ -155,7 +250,10 @@ def verify_http_security_probes(host: str, port: int) -> None:
             f"Security probe failed for {path}: expected HTTP 404, got {status} ({headers})"
         )
 
-    print(f"[PASS] Practice-audio HTTP security & 206 Range probes ({len(blocked_paths)} blocked -> 404)")
+    print(
+        f"[PASS] Practice-audio HTTP security & 206 Range probes "
+        f"({len(allowed_probe_paths)} levels 200/206 OK, {len(blocked_paths)} blocked -> 404)"
+    )
 
 
 def answer_first_visible_question(page: Page) -> None:
@@ -169,8 +267,11 @@ def answer_first_visible_question(page: Page) -> None:
 
 
 def verify_browser_e2e(base_url: str) -> None:
-    self_study_b1 = json.loads(SELF_STUDY_B1_PATH.read_text(encoding="utf-8"))
-    first_track = self_study_b1["listening_tracks"][0]
+    self_study_by_level = {
+        lvl: json.loads((GENERATED_DIR / f"self_study_{lvl}.json").read_text(encoding="utf-8"))
+        for lvl in EXPECTED_LEVEL_AUDIO_COUNTS
+    }
+    first_track = self_study_by_level["b1"]["listening_tracks"][0]
     first_dialogue_snippet = first_track["dialogue"][0]["text"][:40]
 
     console_errors: list[str] = []
@@ -327,7 +428,7 @@ def verify_browser_e2e(base_url: str) -> None:
             assert c1_book1.get_attribute("data-passed") == "true"
             print("[PASS] View 2 Portfolio (weeks gate, 100p rubric, 40% floor, C1 defence, A4 print)")
 
-            # --- View 3: Self-Study (8 contract hooks + persistence + audio + strict transcript gate) ---
+            # --- View 3: Self-Study (4 live levels A2-C1 + persistence + audio + strict transcript gate) ---
             page.get_by_test_id("nav-selfstudy").click()
             for lvl in ("a2", "b1", "b2", "c1"):
                 mark_testid(page, f"selfstudy-level-{lvl}")
@@ -336,14 +437,79 @@ def verify_browser_e2e(base_url: str) -> None:
             mark_testid(page, "selfstudy-tab-listening")
             mark_testid(page, "flashcard-flip-btn")
 
-            assert page.get_by_test_id("selfstudy-level-b1").get_attribute("aria-pressed") == "true"
+            # All 4 levels are live: A2 is active by default and zero levels show pending fallback
+            assert page.get_by_test_id("selfstudy-level-a2").get_attribute("aria-pressed") == "true"
+            assert "Binnenkort beschikbaar" not in page.locator("main").inner_text()
 
-            # Pending level A2 renders clean fallback with zero errors
-            page.get_by_test_id("selfstudy-level-a2").click()
-            assert "Binnenkort beschikbaar" in page.locator("main").inner_text()
+            # Switch cleanly across all 4 live levels (a2 -> b1 -> b2 -> c1) verifying vocab, grammar, & MP3 audio
+            level_audio_durations: dict[str, float] = {}
+            for lvl in ("a2", "b1", "b2", "c1"):
+                level_data = self_study_by_level[lvl]
+                level_btn = page.get_by_test_id(f"selfstudy-level-{lvl}")
+                level_btn.click()
+                assert level_btn.get_attribute("aria-pressed") == "true"
 
-            # Switch back to B1, flip flashcard, mark mastered & verify reload persistence
+                # Vocab / Flashcards tab
+                page.get_by_test_id("selfstudy-tab-flashcards").click()
+                main_text = page.locator("main").inner_text()
+                assert "Binnenkort beschikbaar" not in main_text, (
+                    f"Unexpected pending fallback shown for live level {lvl.upper()}"
+                )
+                assert level_data["title"] in main_text, (
+                    f"Missing level title '{level_data['title']}' for {lvl.upper()}"
+                )
+                first_word = level_data["vocabulary_units"][0]["words"][0]["word"]
+                assert first_word in main_text, (
+                    f"Missing first vocab flashcard '{first_word}' for {lvl.upper()}"
+                )
+
+                # Grammar / Quizzes tab
+                page.get_by_test_id("selfstudy-tab-quizzes").click()
+                first_grammar_topic = level_data["grammar_units"][0]["topic"]
+                assert first_grammar_topic in page.locator("main").inner_text(), (
+                    f"Missing first grammar topic '{first_grammar_topic}' for {lvl.upper()}"
+                )
+
+                # Listening tab: real MP3 src, Chromium audio metadata & pre-submit transcript gate
+                page.get_by_test_id("selfstudy-tab-listening").click()
+                expected_audio_url = level_data["listening_tracks"][0]["audio_url"]
+                page.wait_for_function(
+                    """(expectedSrc) => {
+                        const el = document.querySelector('[data-testid="listening-audio-player"]');
+                        return Boolean(
+                            el &&
+                            el.getAttribute('src') === expectedSrc &&
+                            el.readyState >= 1 &&
+                            Number.isFinite(el.duration) &&
+                            el.duration > 10
+                        );
+                    }""",
+                    arg=expected_audio_url,
+                    timeout=12_000,
+                )
+                lvl_metrics = page.evaluate(
+                    """() => {
+                        const el = document.querySelector('[data-testid="listening-audio-player"]');
+                        return { src: el.getAttribute('src'), readyState: el.readyState, duration: el.duration };
+                    }"""
+                )
+                assert lvl_metrics["src"] == expected_audio_url
+                assert lvl_metrics["readyState"] >= 1 and lvl_metrics["duration"] > 10
+                level_audio_durations[lvl] = float(lvl_metrics["duration"])
+
+                lvl_toggle = page.get_by_test_id("listening-transcript-toggle")
+                assert lvl_toggle.is_disabled(), (
+                    f"Transcript toggle MUST be disabled pre-submit on {lvl.upper()}"
+                )
+                lvl_snippet = level_data["listening_tracks"][0]["dialogue"][0]["text"][:40]
+                assert lvl_snippet not in page.content(), (
+                    f"Transcript dialogue text leaked into DOM pre-submit on {lvl.upper()}"
+                )
+
+            # Explicitly select B1, flip flashcard, mark mastered & verify reload persistence
             page.get_by_test_id("selfstudy-level-b1").click()
+            assert page.get_by_test_id("selfstudy-level-b1").get_attribute("aria-pressed") == "true"
+            page.get_by_test_id("selfstudy-tab-flashcards").click()
             page.get_by_test_id("flashcard-flip-btn").click()
             assert page.get_by_test_id("flashcard-flip-btn").get_attribute("aria-pressed") == "true"
             page.get_by_role("button", name="Beheerst", exact=True).click()
@@ -352,12 +518,18 @@ def verify_browser_e2e(base_url: str) -> None:
             persisted_raw = page.evaluate("() => window.localStorage.getItem('engels_op_niveau_state_v1')")
             assert persisted_raw is not None, "Expected localStorage['engels_op_niveau_state_v1'] after reload"
             persisted = json.loads(persisted_raw)
-            assert len(persisted["selfStudyProgress"]["flashcardMastery"]) >= 1, (
-                "Flashcard mastery did not persist across page reload"
+            mastery_keys = list(persisted["selfStudyProgress"]["flashcardMastery"].keys())
+            assert len(mastery_keys) >= 1 and any(k.startswith("b1:") for k in mastery_keys), (
+                f"B1 flashcard mastery did not persist across page reload: {mastery_keys}"
             )
 
-            # Quizzes tab submit + rationale
+            # Re-open Self-Study after reload -> default resets cleanly to A2, then explicitly select B1
             page.get_by_test_id("nav-selfstudy").click()
+            assert page.get_by_test_id("selfstudy-level-a2").get_attribute("aria-pressed") == "true"
+            page.get_by_test_id("selfstudy-level-b1").click()
+            assert page.get_by_test_id("selfstudy-level-b1").get_attribute("aria-pressed") == "true"
+
+            # Quizzes tab submit + rationale on B1
             page.get_by_test_id("selfstudy-tab-quizzes").click()
             mark_testid(page, "quiz-submit-btn")
             answer_first_visible_question(page)
@@ -366,7 +538,7 @@ def verify_browser_e2e(base_url: str) -> None:
             assert "quizresultaat" in quiz_text.lower(), "Expected Quizresultaat summary post-submit"
             assert "uitleg:" in quiz_text.lower(), "Expected post-submit rationale (Uitleg:) to appear"
 
-            # Listening tab: real MP3 audio metadata + strict pre-submit DOM absence + post-submit reveal
+            # Listening tab on B1: real MP3 audio metadata + strict pre-submit DOM absence + post-submit reveal
             page.get_by_test_id("selfstudy-tab-listening").click()
             mark_testid(page, "listening-audio-player")
             mark_testid(page, "listening-transcript-toggle")
@@ -375,7 +547,13 @@ def verify_browser_e2e(base_url: str) -> None:
             page.wait_for_function(
                 """() => {
                     const el = document.querySelector('[data-testid="listening-audio-player"]');
-                    return Boolean(el && el.readyState >= 1 && Number.isFinite(el.duration) && el.duration > 10);
+                    return Boolean(
+                        el &&
+                        el.getAttribute('src') === '/audio/b1/b1_erk_01.mp3' &&
+                        el.readyState >= 1 &&
+                        Number.isFinite(el.duration) &&
+                        el.duration > 10
+                    );
                 }""",
                 timeout=12_000,
             )
@@ -384,6 +562,9 @@ def verify_browser_e2e(base_url: str) -> None:
                     const el = document.querySelector('[data-testid="listening-audio-player"]');
                     return { src: el.getAttribute('src'), readyState: el.readyState, duration: el.duration };
                 }"""
+            )
+            assert audio_metrics["src"] == "/audio/b1/b1_erk_01.mp3", (
+                f"Expected B1 audio src, got: {audio_metrics}"
             )
             assert audio_metrics["readyState"] >= 1 and audio_metrics["duration"] > 10, (
                 f"Unexpected audio metrics: {audio_metrics}"
@@ -397,19 +578,23 @@ def verify_browser_e2e(base_url: str) -> None:
                 "Transcript dialogue text was present in DOM prior to quiz submission!"
             )
 
-            # Answer listening question and submit -> unlock & reveal transcript
+            # Answer listening question and submit -> unlock & reveal transcript only on explicit click
             answer_first_visible_question(page)
             page.get_by_test_id("quiz-submit-btn").click()
             assert toggle_btn.is_enabled(), "Transcript toggle did not unlock post-submit"
+            assert first_dialogue_snippet not in page.content(), (
+                "Transcript dialogue appeared before clicking the transcript toggle!"
+            )
             toggle_btn.click()
             assert toggle_btn.get_attribute("aria-expanded") == "true"
             assert first_dialogue_snippet in page.locator("main").inner_text(), (
                 "Transcript dialogue did not appear after toggling post-submit"
             )
 
+            durations_str = ", ".join(f"{lvl}={dur:.1f}s" for lvl, dur in level_audio_durations.items())
             print(
-                f"[PASS] View 3 Self-Study (A2 fallback, flashcard reload persistence, quiz grading, "
-                f"MP3 duration={audio_metrics['duration']:.1f}s, strict transcript gate)"
+                f"[PASS] View 3 Self-Study (A2 default, 4 live levels A2-C1 verified [{durations_str}], "
+                f"B1 flashcard reload persistence, quiz grading, strict transcript gate)"
             )
 
             # Assert zero console errors & zero page errors across the ENTIRE browser session

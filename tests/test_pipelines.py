@@ -4843,20 +4843,26 @@ class TestBuildAllAndM1Regression(unittest.TestCase):
 
     def test_m1_docs_and_canvas_regeneration_in_tmp(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
+            cdir = Path(tmp) / "content"
+            cdir.mkdir()
+            for subdir in ("algemeen", "niveaumeting", "schema"):
+                shutil.copytree(REPO_CONTENT / subdir, cdir / subdir)
+            shutil.copy2(REPO_CONTENT / "curriculum_meta.json", cdir / "curriculum_meta.json")
+
             ddir = Path(tmp) / "dist"
             with redirect_stdout(io.StringIO()):
-                build_docs.build_general_docs(out_dir=ddir / "docs" / "algemeen", content_dir=REPO_CONTENT)
-                build_docs.build_placement_docs(out_dir=ddir / "docs" / "niveaumeting", content_dir=REPO_CONTENT)
+                build_docs.build_general_docs(out_dir=ddir / "docs" / "algemeen", content_dir=cdir)
+                build_docs.build_placement_docs(out_dir=ddir / "docs" / "niveaumeting", content_dir=cdir)
                 imscc_path = build_canvas.build_placement_imscc(
-                    content_dir=REPO_CONTENT,
+                    content_dir=cdir,
                     audio_dir=REPO_DIST / "audio",
                     canvas_out=ddir / "canvas",
                 )
             shutil.copytree(REPO_DIST / "audio" / "niveaumeting", ddir / "audio" / "niveaumeting")
 
-            # 1. Full verify_outputs passes with 0 errors
+            # 1. Full verify_outputs passes with 0 errors against isolated M1-only content_dir
             with redirect_stdout(io.StringIO()):
-                ver_errs = verify_outputs.verify_all(content_dir=REPO_CONTENT, dist_dir=ddir)
+                ver_errs = verify_outputs.verify_all(content_dir=cdir, dist_dir=ddir)
             self.assertEqual(ver_errs, [], f"Regenerated M1 verify_all errors: {ver_errs}")
 
             # 2. Regenerated placement DOCX now has real <w:br w:type="page"/> page breaks

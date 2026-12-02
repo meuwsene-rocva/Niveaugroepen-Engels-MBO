@@ -1,8 +1,9 @@
 import { fireEvent, render, screen, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
 import App from '../App';
-import { selfStudyByLevel } from '../data/loader';
+import { SelfStudyView } from '../components/selfstudy/SelfStudyView';
+import { LEVEL_ORDER, curriculumMeta, selfStudyByLevel } from '../data/loader';
 import { STORAGE_KEY } from '../domain/storage';
 
 describe('Engels op Niveau — Full Interactive <App /> Integration Tests', () => {
@@ -141,6 +142,20 @@ describe('Engels op Niveau — Full Interactive <App /> Integration Tests', () =
       expect(studentSelect.selectedOptions[0].textContent).toContain('B2');
       expect(screen.getByTestId('portfolio-item-b2_pechakucha')).toBeInTheDocument();
     });
+
+    it('renders descriptive track subtitle without polluting row text with unplaced CEFR levels', async () => {
+      const user = userEvent.setup();
+      render(<App />);
+
+      const sanneRow = screen.getByTestId('placement-row-plc_demo_sanne');
+      expect(within(sanneRow).getByText('Regulier traject')).toBeInTheDocument();
+      expect(within(sanneRow).queryByText('A2 / B1 / B2')).not.toBeInTheDocument();
+
+      const trackSelect = within(sanneRow).getByLabelText(/niveaumeting track voor/i);
+      await user.selectOptions(trackSelect, 'hoog_b2');
+      expect(within(sanneRow).getByText('Hoog / tweetalig')).toBeInTheDocument();
+      expect(within(sanneRow).queryByText('B1 / B2 / C1')).not.toBeInTheDocument();
+    });
   });
 
   describe('View 2 — Taalportfolio Weeks Gate, Rubric Modal, Final Exam Floor & C1 Oral Defence', () => {
@@ -272,22 +287,193 @@ describe('Engels op Niveau — Full Interactive <App /> Integration Tests', () =
         within(c1Book1Card).getByText(/Max\. 4 pogingen bereikt — overleg docent\/SLB'er/i),
       ).toBeInTheDocument();
     });
+
+    it('live-saves subtests (Mode A) while keeping typed values visible and renders formal MBO progression labels with inline blockers', async () => {
+      const user = userEvent.setup();
+      render(<App />);
+
+      await user.click(screen.getByTestId('nav-portfolio'));
+
+      await user.click(screen.getByRole('button', { name: /\+ nieuwe student/i }));
+      fireEvent.change(screen.getByLabelText(/naam student/i), {
+        target: { value: 'LiveSave B1' },
+      });
+      await user.selectOptions(screen.getByLabelText(/erk-niveau/i), 'b1');
+      await user.click(screen.getByRole('button', { name: /student toevoegen/i }));
+
+      fireEvent.change(screen.getByTestId('portfolio-weeks-input'), { target: { value: '8' } });
+
+      const badge = screen.getByTestId('progression-status-badge');
+      expect(badge).toHaveTextContent(
+        'Geblokkeerd — nog niet toelaatbaar (minimaal 10 weken)',
+      );
+      expect(badge.parentElement).toHaveTextContent(/Blokkade:/i);
+      expect(badge.parentElement).toHaveTextContent(/10 weken/i);
+
+      // Mode A: b1_vocab 2-of-3 rule live-save keeps typed value visible in input
+      const vocabCard = screen.getByTestId('portfolio-item-b1_vocab');
+      const vocabInputs = Array.from(
+        vocabCard.querySelectorAll('input[type="number"]'),
+      ) as HTMLInputElement[];
+      expect(vocabInputs).toHaveLength(3);
+
+      fireEvent.change(vocabInputs[0], { target: { value: '78' } });
+      fireEvent.change(vocabInputs[1], { target: { value: '62' } });
+      fireEvent.change(vocabInputs[2], { target: { value: '69' } });
+      expect(vocabInputs[0].value).toBe('78');
+      expect(vocabCard).toHaveAttribute('data-passed', 'false');
+
+      // Updating active slot 3 from 69 -> 78 flips item to passed immediately without button click
+      fireEvent.change(vocabInputs[2], { target: { value: '78' } });
+      expect(vocabCard).toHaveAttribute('data-passed', 'true');
+
+      // Clicking 'Poging toevoegen' on subtest 1 opens blank P2 slot while keeping P1 pill intact
+      const addBtns = within(vocabCard).getAllByRole('button', { name: /poging toevoegen/i });
+      await user.click(addBtns[0]);
+      expect(vocabInputs[0].value).toBe('');
+      fireEvent.change(vocabInputs[0], { target: { value: '85' } });
+      expect(within(vocabCard).getAllByText(/P1: 78%/i)).toHaveLength(2);
+      expect(within(vocabCard).getByText(/P2: 85%/i)).toBeInTheDocument();
+
+      // Verify formal MBO labels on Gate 1 portfolio-incomplete & Final Exam failures (no informal 'Gezakt')
+      fireEvent.change(screen.getByTestId('portfolio-weeks-input'), { target: { value: '10' } });
+      expect(badge).toHaveTextContent(
+        'Geblokkeerd — nog niet toelaatbaar (portfolio onvolledig)',
+      );
+
+      fireEvent.change(screen.getByTestId('final-exam-skill-reading'), { target: { value: '90' } });
+      fireEvent.change(screen.getByTestId('final-exam-skill-listening'), { target: { value: '90' } });
+      fireEvent.change(screen.getByTestId('final-exam-skill-speaking'), { target: { value: '90' } });
+      fireEvent.change(screen.getByTestId('final-exam-skill-writing'), { target: { value: '35' } });
+      expect(badge).toHaveTextContent(
+        'Afsluitende Toets niet behaald — ondergrens 40% geschonden',
+      );
+      expect(screen.queryByText('Gezakt')).not.toBeInTheDocument();
+      expect(screen.getByText('Niet behaald')).toBeInTheDocument();
+
+      fireEvent.change(screen.getByTestId('final-exam-skill-reading'), { target: { value: '70' } });
+      fireEvent.change(screen.getByTestId('final-exam-skill-listening'), { target: { value: '70' } });
+      fireEvent.change(screen.getByTestId('final-exam-skill-speaking'), { target: { value: '70' } });
+      fireEvent.change(screen.getByTestId('final-exam-skill-writing'), { target: { value: '69' } });
+      expect(badge).toHaveTextContent(
+        'Afsluitende Toets niet behaald — gemiddelde onder 70%',
+      );
+    });
+
+    it('live-saves weighted rubrics (Mode B) and single-score/oral-defence (Mode C) and hides numeric inputs in read-only modes', async () => {
+      const user = userEvent.setup();
+      render(<App />);
+
+      await user.click(screen.getByTestId('nav-portfolio'));
+
+      // Mode B (Weighted Rubrics) live-save on fresh B2 student
+      await user.click(screen.getByRole('button', { name: /\+ nieuwe student/i }));
+      fireEvent.change(screen.getByLabelText(/naam student/i), {
+        target: { value: 'LiveSave B2' },
+      });
+      await user.selectOptions(screen.getByLabelText(/erk-niveau/i), 'b2');
+      await user.click(screen.getByRole('button', { name: /student toevoegen/i }));
+
+      const pkCard = screen.getByTestId('portfolio-item-b2_pechakucha');
+      const pkInputs = Array.from(
+        pkCard.querySelectorAll('input[type="number"]'),
+      ) as HTMLInputElement[];
+      expect(pkInputs).toHaveLength(2);
+
+      // Script 100% (20%) + Live 60% (80%) = 68% -> FAIL immediately on live-save
+      fireEvent.change(pkInputs[0], { target: { value: '100' } });
+      fireEvent.change(pkInputs[1], { target: { value: '60' } });
+      expect(pkCard).toHaveAttribute('data-passed', 'false');
+      expect(pkCard).toHaveTextContent('68%');
+
+      // Overwrite to Script 70% + Live 70% = 70% -> PASS immediately on live-save
+      fireEvent.change(pkInputs[0], { target: { value: '70' } });
+      fireEvent.change(pkInputs[1], { target: { value: '70' } });
+      expect(pkCard).toHaveAttribute('data-passed', 'true');
+
+      // Mode C (Single-score + Oral Defence) live-save on fresh C1 student
+      await user.click(screen.getByRole('button', { name: /\+ nieuwe student/i }));
+      fireEvent.change(screen.getByLabelText(/naam student/i), {
+        target: { value: 'LiveSave C1' },
+      });
+      await user.selectOptions(screen.getByLabelText(/erk-niveau/i), 'c1');
+      await user.click(screen.getByRole('button', { name: /student toevoegen/i }));
+
+      const c1Book1Card = screen.getByTestId('portfolio-item-c1_book1');
+      const c1ScoreInput = within(c1Book1Card).getByLabelText(/nieuwe score voor/i);
+      fireEvent.change(c1ScoreInput, { target: { value: '82' } });
+      expect(c1Book1Card).toHaveAttribute('data-passed', 'false');
+      expect(within(c1Book1Card).getByText('Wacht op verdediging')).toBeInTheDocument();
+
+      await user.click(screen.getByTestId('c1-book1-oral-defence-checkbox'));
+      expect(c1Book1Card).toHaveAttribute('data-passed', 'true');
+
+      // Read-only Student & SLB modes render 0 editable numeric inputs in portfolio item cards
+      const roleSwitcher = screen.getByTestId('role-switcher');
+      await user.selectOptions(roleSwitcher, 'student');
+      expect(c1Book1Card.querySelectorAll('input[type="number"]')).toHaveLength(0);
+      await user.selectOptions(roleSwitcher, 'slb');
+      expect(c1Book1Card.querySelectorAll('input[type="number"]')).toHaveLength(0);
+    });
   });
 
   describe('View 3 — Zelfstudie Level Switching, Flashcards, Quizzes & Strict Transcript Gate', () => {
-    it('switches levels cleanly, persists flashcard mastery, grades quizzes, and gates listening transcript until post-submit', async () => {
+    it('defaults to A2, switches cleanly across all 4 live levels (A2–C1), persists flashcard mastery, grades quizzes, and gates listening transcript until post-submit', async () => {
       const user = userEvent.setup();
       render(<App />);
 
       await user.click(screen.getByTestId('nav-selfstudy'));
 
-      // B1 is active by default; A2 renders pending fallback with zero errors
-      expect(screen.getByTestId('selfstudy-level-b1')).toHaveAttribute('aria-pressed', 'true');
-      await user.click(screen.getByTestId('selfstudy-level-a2'));
-      expect(screen.getByText(/Binnenkort beschikbaar/i)).toBeInTheDocument();
+      // All 4 levels are live: A2 is active by default and zero levels show pending fallback
+      expect(screen.getByTestId('selfstudy-level-a2')).toHaveAttribute('aria-pressed', 'true');
+      expect(screen.queryByText(/Binnenkort beschikbaar/i)).not.toBeInTheDocument();
 
-      // Switch back to B1
+      for (const lvl of LEVEL_ORDER) {
+        const levelBtn = screen.getByTestId(`selfstudy-level-${lvl}`);
+        expect(within(levelBtn).getByText('Actief')).toBeInTheDocument();
+      }
+
+      // Switch cleanly across all 4 live levels (A2 -> B1 -> B2 -> C1) and verify real vocab, grammar, and listening content
+      for (const lvl of LEVEL_ORDER) {
+        const levelData = selfStudyByLevel[lvl];
+        expect(levelData).not.toBeNull();
+
+        const levelBtn = screen.getByTestId(`selfstudy-level-${lvl}`);
+        await user.click(levelBtn);
+        expect(levelBtn).toHaveAttribute('aria-pressed', 'true');
+        expect(screen.queryByText(/Binnenkort beschikbaar/i)).not.toBeInTheDocument();
+        expect(screen.getByText(levelData!.title)).toBeInTheDocument();
+
+        // Vocab / Flashcards tab renders real first vocabulary term for this level
+        await user.click(screen.getByTestId('selfstudy-tab-flashcards'));
+        const flashcardRegion = screen.getByRole('region', { name: 'Interactieve flashcard' });
+        const firstWord = levelData!.vocabulary_units[0].words[0].word;
+        expect(within(flashcardRegion).getByText(firstWord)).toBeInTheDocument();
+
+        // Grammar / Quizzes tab renders real first grammar topic for this level
+        await user.click(screen.getByTestId('selfstudy-tab-quizzes'));
+        expect(screen.getByTestId('quiz-submit-btn')).toBeInTheDocument();
+        const firstGrammarTopic = levelData!.grammar_units[0].topic;
+        expect(screen.getAllByText(firstGrammarTopic).length).toBeGreaterThan(0);
+
+        // Listening tab renders real practice MP3 src and enforces pre-submit transcript gate
+        await user.click(screen.getByTestId('selfstudy-tab-listening'));
+        const levelAudioEl = screen.getByTestId('listening-audio-player');
+        expect(levelAudioEl.tagName.toLowerCase()).toBe('audio');
+        expect(levelAudioEl).toHaveAttribute(
+          'src',
+          levelData!.listening_tracks[0].audio_url,
+        );
+        expect(screen.getByTestId('listening-transcript-toggle')).toBeDisabled();
+        const levelSnippet = levelData!.listening_tracks[0].dialogue[0].text.slice(0, 35);
+        expect(screen.queryByText(levelSnippet, { exact: false })).not.toBeInTheDocument();
+      }
+
+      // Explicitly switch to B1 and verify flashcard mastery persistence, quiz grading, and listening post-submit transcript reveal
       await user.click(screen.getByTestId('selfstudy-level-b1'));
+      expect(screen.getByTestId('selfstudy-level-b1')).toHaveAttribute('aria-pressed', 'true');
+      await user.click(screen.getByTestId('selfstudy-tab-flashcards'));
+
       const flipBtn = screen.getByTestId('flashcard-flip-btn');
       expect(flipBtn).toHaveAttribute('aria-pressed', 'false');
       await user.click(flipBtn);
@@ -296,7 +482,9 @@ describe('Engels op Niveau — Full Interactive <App /> Integration Tests', () =
       // Mark flashcard mastered -> persisted immediately under engels_op_niveau_state_v1
       await user.click(screen.getByRole('button', { name: /^Beheerst$/i }));
       const persistedAfterCard = JSON.parse(window.localStorage.getItem(STORAGE_KEY) ?? '{}');
-      expect(Object.keys(persistedAfterCard.selfStudyProgress.flashcardMastery).length).toBeGreaterThan(0);
+      const masteryKeys = Object.keys(persistedAfterCard.selfStudyProgress.flashcardMastery);
+      expect(masteryKeys.length).toBeGreaterThan(0);
+      expect(masteryKeys.some((key) => key.startsWith('b1:'))).toBe(true);
 
       // Quizzes tab: empty submit shows alert, answering + submit shows score
       await user.click(screen.getByTestId('selfstudy-tab-quizzes'));
@@ -345,6 +533,49 @@ describe('Engels op Niveau — Full Interactive <App /> Integration Tests', () =
       await user.click(transcriptToggle);
       expect(transcriptToggle).toHaveAttribute('aria-expanded', 'true');
       expect(screen.getByText(realDialogueSnippet, { exact: false })).toBeInTheDocument();
+    });
+
+    it('renders the pending "Binnenkort beschikbaar" fallback cleanly with zero errors when a level is null', async () => {
+      const user = userEvent.setup();
+      render(
+        <SelfStudyView
+          roleMode="docent"
+          curriculum={curriculumMeta}
+          progress={{ flashcardMastery: {}, quizResults: {}, listeningCompleted: {} }}
+          selfStudyByLevel={{
+            a2: null,
+            b1: selfStudyByLevel.b1,
+            b2: selfStudyByLevel.b2,
+            c1: selfStudyByLevel.c1,
+          }}
+          availableLevels={['b1', 'b2', 'c1']}
+          onUpdateFlashcardMastery={vi.fn()}
+          onRecordQuizResult={vi.fn()}
+          onMarkListeningCompleted={vi.fn()}
+        />,
+      );
+
+      // Defaults to first available level (B1); A2 button shows Binnenkort badge
+      const a2Btn = screen.getByTestId('selfstudy-level-a2');
+      const b1Btn = screen.getByTestId('selfstudy-level-b1');
+      expect(b1Btn).toHaveAttribute('aria-pressed', 'true');
+      expect(within(a2Btn).getByText('Binnenkort')).toBeInTheDocument();
+      expect(within(b1Btn).getByText('Actief')).toBeInTheDocument();
+
+      // Selecting null level A2 renders clean pending fallback with curriculum preview & CTA back to first available level
+      await user.click(a2Btn);
+      expect(a2Btn).toHaveAttribute('aria-pressed', 'true');
+      expect(screen.getByText(/Binnenkort beschikbaar/i)).toBeInTheDocument();
+      expect(
+        screen.getByText(/Zelfstudiemateriaal voor A2 \(Starters\) is in voorbereiding/i),
+      ).toBeInTheDocument();
+      expect(screen.queryByTestId('flashcard-flip-btn')).not.toBeInTheDocument();
+
+      // Clicking CTA switches cleanly back to B1 live self-study content
+      await user.click(screen.getByRole('button', { name: /Oefen op B1 — Apprentice/i }));
+      expect(b1Btn).toHaveAttribute('aria-pressed', 'true');
+      expect(screen.queryByText(/Binnenkort beschikbaar/i)).not.toBeInTheDocument();
+      expect(screen.getByTestId('flashcard-flip-btn')).toBeInTheDocument();
     });
   });
 });

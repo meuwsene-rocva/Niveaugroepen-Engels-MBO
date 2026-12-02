@@ -66,7 +66,7 @@ export function createDemoState(curriculum: CurriculumMeta): AppPersistedState {
     },
     {
       id: 'plc_demo_daan',
-      name: 'Daan Bakker',
+      name: 'Thijs Vermeulen',
       studentNumber: 'S202602',
       group: 'MBO4-A',
       trackId: 'regulier_b1',

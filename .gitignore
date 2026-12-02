@@ -28,3 +28,7 @@ dist/canvas/
 
 # Agent coordination metadata (never commit)
 .agents/
+PROJECT.md
+TEST_INFRA.md
+TEST_READY.md
+

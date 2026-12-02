@@ -346,8 +346,8 @@ td {{
     padding: 4px 5px;
     border: 1px solid #CBD5E1;
     vertical-align: top;
-    overflow-wrap: anywhere;
-    word-break: break-word;
+    overflow-wrap: break-word;
+    word-break: normal;
 }}
 tbody tr:nth-child(even) td {{
     background: #F8FAFC;
@@ -2477,18 +2477,21 @@ def level_student_workbook_markdown(
                 pd_eu = bool(bk.get("public_domain_eu"))
                 pd_global = bool(bk.get("public_domain_global"))
                 if pd_global:
-                    pd_tag = " `[Public Domain]`" if labels["is_en_student"] else " `[Publiek domein]`"
+                    pd_tag = "<br/>*[Public Domain]*" if labels["is_en_student"] else "<br/>*[Publiek domein]*"
                 elif pd_eu:
                     has_eu_only_pd = True
                     pd_tag = (
-                        " `[Public Domain EU]`"
+                        "<br/>*[Public Domain EU]*"
                         if labels["is_en_student"]
-                        else " `[Publiek domein EU]`"
+                        else "<br/>*[Publiek domein EU]*"
                     )
                 else:
                     pd_tag = ""
+                title_cell = _escape_table_cell(bk.get("title", ""))
+                if len(title_cell) <= 22:
+                    title_cell = title_cell.replace(" ", "\u00a0")
                 out.append(
-                    f"| **{_escape_table_cell(bk.get('title', ''))}**{pd_tag} | "
+                    f"| **{title_cell}**{pd_tag} | "
                     f"{_escape_table_cell(bk.get('author', ''))} | "
                     f"{_escape_table_cell(bk.get('approx_pages', ''))} | "
                     f"{_escape_table_cell(bk.get('genre', ''))} | "

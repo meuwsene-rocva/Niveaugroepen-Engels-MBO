@@ -2124,7 +2124,7 @@
           "prompt": "Sentence transformation: Complete the second sentence with ONE word so it matches the formal meaning of the first — First sentence: 'If the home exam board does not receive a signed weekly log, practical hours abroad cannot be recognised.' — Second sentence: '______ the home exam board receives a signed weekly log, practical hours abroad cannot be recognised.'",
           "points": 1,
           "answer": "Unless",
-          "explanation": "'Unless' replaces 'If ... not' cleanly in formal B2 conditional statements."
+          "explanation": "To express 'If the home exam board does not receive ...' concisely in formal B2 style, 'Unless' replaces 'If ... not'."
         }
       ]
     },

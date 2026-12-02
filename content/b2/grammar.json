@@ -1860,7 +1860,7 @@
           "id": "b2_gt_p1_q01",
           "type": "mcq",
           "section_label": "Present Perfect Simple",
-          "prompt": "Choose the correct Present Perfect Simple form: 'So far this year, our sustainability committee ________ four regional recycling grants.'",
+          "prompt": "'So far this year, our sustainability committee ________ four regional recycling grants.' Select the correct Present Perfect Simple form.",
           "options": [
             "A. have securing",
             "B. is securing",
@@ -1875,7 +1875,7 @@
           "id": "b2_gt_p1_q02",
           "type": "fill_blank",
           "section_label": "Present Perfect Simple",
-          "prompt": "Complete with the Present Perfect Simple of the irregular verb in brackets: 'The museum conservators ________ (choose) twelve historic ceramics for the autumn showcase.'",
+          "prompt": "'The museum conservators ________ (choose) twelve historic ceramics for the autumn showcase.' Write the Present Perfect Simple of the irregular verb in brackets.",
           "points": 1,
           "answer": "have chosen",
           "explanation": "Plural subject 'conservators' takes 'have' plus the irregular past participle 'chosen'."
@@ -1899,7 +1899,7 @@
           "id": "b2_gt_p1_q04",
           "type": "fill_blank",
           "section_label": "Present Perfect Simple",
-          "prompt": "Complete with the negative Present Perfect Simple: 'Although the deadline is tomorrow, two regional suppliers ________ (not / send) their revised safety certificates yet.'",
+          "prompt": "'Although the deadline is tomorrow, two regional suppliers ________ (not / send) their revised safety certificates yet.' Use the negative Present Perfect Simple.",
           "points": 1,
           "answer": "haven't sent",
           "accepted_answers": [
@@ -1939,7 +1939,7 @@
           "id": "b2_gt_p1_q07",
           "type": "fill_blank",
           "section_label": "Present Perfect Continuous",
-          "prompt": "Complete with the Present Perfect Continuous: 'How long ________ (your municipality / test) electric refuse lorries on inner-city routes?'",
+          "prompt": "'How long ________ (your municipality / test) electric refuse lorries on inner-city routes?' Use the Present Perfect Continuous.",
           "points": 1,
           "answer": "has your municipality been testing",
           "explanation": "Form the question with 'has + singular subject + been + verb-ing' ('has your municipality been testing')."
@@ -1963,7 +1963,7 @@
           "id": "b2_gt_p1_q09",
           "type": "true_false",
           "section_label": "Present Perfect Continuous",
-          "prompt": "True or False: In British English, 'has been cancelling' is spelled correctly with a double 'l'.",
+          "prompt": "Under British English spelling rules, 'has been cancelling' is spelled correctly with a double 'l' — True or False?",
           "options": [
             "True",
             "False"
@@ -2009,7 +2009,7 @@
           "prompt": "Complete with Present Perfect Simple or Past Simple: 'Ever since the library extended evening access in autumn, student attendance ________ (rise) by nearly a third.'",
           "points": 1,
           "answer": "has risen",
-          "explanation": "'Ever since' + Past Simple marks a starting point continuing to the present, requiring Present Perfect Simple ('has risen')."
+          "explanation": "In 'Ever since the library extended...', the continuing period up to now calls for Present Perfect Simple ('has risen')."
         },
         {
           "id": "b2_gt_p1_q13",
@@ -2039,7 +2039,7 @@
           "id": "b2_gt_p1_q15",
           "type": "true_false",
           "section_label": "Present Perfect vs. Past Simple",
-          "prompt": "True or False: In British English, 'Have you checked the customs declaration yesterday morning?' is grammatically correct.",
+          "prompt": "'Have you checked the customs declaration yesterday morning?' is grammatically correct in British English — True or False?",
           "options": [
             "True",
             "False"
@@ -2067,7 +2067,7 @@
           "id": "b2_gt_p1_q17",
           "type": "fill_blank",
           "section_label": "Past Perfect Simple",
-          "prompt": "Complete with the Past Perfect Simple of the verb in brackets: 'Before joining the international placement in Ghent, Clara ________ (never / negotiate) supplier discounts in English.'",
+          "prompt": "'Before joining the international placement in Ghent, Clara ________ (never / negotiate) supplier discounts in English.' Use the Past Perfect Simple.",
           "points": 1,
           "answer": "had never negotiated",
           "explanation": "Lack of experience prior to a past turning point takes Past Perfect Simple ('had never negotiated')."
@@ -2104,7 +2104,7 @@
           "id": "b2_gt_p1_q20",
           "type": "mcq",
           "section_label": "Past Perfect Simple",
-          "prompt": "Choose the accurate tense pair: 'Once the inspector ________ the scaffolding joints, construction crews ________ the upper platform.'",
+          "prompt": "'Once the inspector ________ the scaffolding joints, construction crews ________ the upper platform.' Select the accurate tense pair.",
           "options": [
             "A. has verified / entered",
             "B. had verified / entered",
@@ -2134,7 +2134,7 @@
           "id": "b2_gt_p1_q22",
           "type": "fill_blank",
           "section_label": "Past Perfect Continuous",
-          "prompt": "Complete with the Past Perfect Continuous: 'When the supervisor walked into the design studio at five o'clock, both students looked worn out because they ________ (rehearse) their slides all afternoon.'",
+          "prompt": "'When the supervisor walked into the design studio at five o'clock, both students looked worn out because they ________ (rehearse) their slides all afternoon.' Use the Past Perfect Continuous.",
           "points": 1,
           "answer": "had been rehearsing",
           "explanation": "'Had been rehearsing' explains the visible past state ('looked worn out') caused by prolonged prior activity."
@@ -2233,7 +2233,7 @@
           "id": "b2_gt_p2_m1_q04",
           "type": "fill_blank",
           "section_label": "Prefixes and Suffixes (Affixes)",
-          "prompt": "Form the correct negative adjective from the word in brackets: 'Building a ten-lane motorway through a protected wetland would cause ________ (reversible) ecological harm.'",
+          "prompt": "'Building a ten-lane motorway through a protected wetland would cause ________ (reversible) ecological harm.' Form the correct negative adjective.",
           "points": 1,
           "answer": "irreversible",
           "explanation": "Adjectives starting with 'r' take the negative prefix 'ir-' ('irreversible')."
@@ -2260,7 +2260,7 @@
           "prompt": "Form a verb using a British English suffix from the noun in brackets: 'The hospital logistics team hopes to ________ (standard) medical supply trays across all six wards.'",
           "points": 1,
           "answer": "standardise",
-          "explanation": "Adding the British English verb suffix '-ise' to 'standard' creates 'standardise'."
+          "explanation": "To turn the noun 'standard' into a British English verb, add the suffix '-ise' to form 'standardise'."
         },
         {
           "id": "b2_gt_p2_m1_q07",
@@ -2308,7 +2308,7 @@
           "id": "b2_gt_p2_m2_q01",
           "type": "mcq",
           "section_label": "Will and Going to (for Predictions)",
-          "prompt": "Choose the most natural prediction based on direct visible evidence right now: 'Step back from that overheated pressure gauge—the safety valve ________!'",
+          "prompt": "'Step back from that overheated pressure gauge—the safety valve ________!' Select the most natural evidence-based prediction.",
           "options": [
             "A. goes to release steam",
             "B. is going to release steam",
@@ -2443,16 +2443,16 @@
           "id": "b2_gt_p2_m3_q02",
           "type": "fill_blank",
           "section_label": "1st, 2nd & 3rd Conditionals",
-          "prompt": "Complete the 2nd Conditional sentence using the verb in brackets: 'If our hospitality school ________ (have) a larger rooftop garden, culinary trainees would harvest fresh herbs daily.'",
+          "prompt": "'If our hospitality school ________ (have) a larger rooftop garden, culinary trainees would harvest fresh herbs daily.' Write the 2nd Conditional verb form.",
           "points": 1,
           "answer": "had",
-          "explanation": "A 2nd Conditional uses the Past Simple ('had') inside the 'if'-clause for an unreal present situation."
+          "explanation": "For this unreal present scenario about a rooftop garden, the 2nd Conditional 'if'-clause uses Past Simple ('had')."
         },
         {
           "id": "b2_gt_p2_m3_q03",
           "type": "mcq",
           "section_label": "1st, 2nd & 3rd Conditionals",
-          "prompt": "Choose the accurate 3rd Conditional sentence about a missed past precaution:",
+          "prompt": "Regarding the technician's backup fuse check, which 3rd Conditional sentence accurately expresses a missed past precaution?",
           "options": [
             "A. If the technician had tested the backup fuse, the alarm hadn't failed.",
             "B. If the technician would have tested the backup fuse, the alarm wouldn't have failed.",
@@ -2461,20 +2461,20 @@
           ],
           "points": 1,
           "answer": "C",
-          "explanation": "A 3rd Conditional pairs Past Perfect ('had tested') with 'wouldn't have + past participle' ('wouldn't have failed')."
+          "explanation": "In this 3rd Conditional about the backup fuse, pair Past Perfect ('had tested') with 'wouldn't have + past participle' ('wouldn't have failed')."
         },
         {
           "id": "b2_gt_p2_m3_q04",
           "type": "fill_blank",
           "section_label": "1st, 2nd & 3rd Conditionals",
-          "prompt": "Complete the 3rd Conditional main clause: 'If both negotiators had offered a small concession on Friday, the dispute ________ (end) without a week-long deadlock.'",
+          "prompt": "'If both negotiators had offered a small concession on Friday, the dispute ________ (end) without a week-long deadlock.' Complete the 3rd Conditional main clause.",
           "points": 1,
           "answer": "would have ended",
           "accepted_answers": [
             "could have ended",
             "might have ended"
           ],
-          "explanation": "The 3rd Conditional main clause requires 'would/could/might + have + past participle' ('would have ended')."
+          "explanation": "To complete the 3rd Conditional result about Friday's negotiation, use 'would/could/might + have + past participle' ('would have ended')."
         },
         {
           "id": "b2_gt_p2_m3_q05",
@@ -2495,7 +2495,7 @@
           "id": "b2_gt_p2_m3_q06",
           "type": "fill_blank",
           "section_label": "1st, 2nd & 3rd Conditionals",
-          "prompt": "Complete the 2nd Conditional sentence using the formal verb form: 'If I ________ (be) the safety coordinator, I would schedule monthly evacuation drills.'",
+          "prompt": "'If I ________ (be) the safety coordinator, I would schedule monthly evacuation drills.' Supply the formal 2nd Conditional verb form.",
           "points": 1,
           "answer": "were",
           "explanation": "Formal and standard British English 2nd Conditional advice uses 'If I were...'."
@@ -2504,7 +2504,7 @@
           "id": "b2_gt_p2_m3_q07",
           "type": "mcq",
           "section_label": "1st, 2nd & 3rd Conditionals",
-          "prompt": "Choose the accurate 3rd Conditional verb pair expressing a missed past opportunity: 'If the apprentices ________ their measurements before cutting the oak beam, they ________ two hours of rework.'",
+          "prompt": "'If the apprentices ________ their measurements before cutting the oak beam, they ________ two hours of rework.' Select the accurate 3rd Conditional pair.",
           "options": [
             "A. would have double-checked / had avoided",
             "B. had double-checked / could have avoided",
@@ -2546,7 +2546,7 @@
           "id": "b2_gt_p2_m4_q01",
           "type": "mcq",
           "section_label": "Direct and Reported Speech",
-          "prompt": "Choose the accurate reported version of: 'We have completed all twelve drainage inspections,' the surveyor said.",
+          "prompt": "'We have completed all twelve drainage inspections,' the surveyor said. Which option reports this statement accurately?",
           "options": [
             "A. The surveyor told that they had completed all twelve drainage inspections.",
             "B. The surveyor said that they had completed all twelve drainage inspections.",
@@ -2570,7 +2570,7 @@
           "id": "b2_gt_p2_m4_q03",
           "type": "mcq",
           "section_label": "Direct and Reported Speech",
-          "prompt": "Choose the accurate reported yes/no question for: 'Will the ferry depart on schedule tonight?'",
+          "prompt": "'Will the ferry depart on schedule tonight?' Which option reports this yes/no question accurately?",
           "options": [
             "A. A passenger asked if did the ferry depart on schedule that night.",
             "B. A passenger asked would the ferry depart on schedule that night.",
@@ -2609,7 +2609,7 @@
           "id": "b2_gt_p2_m4_q06",
           "type": "fill_blank",
           "section_label": "Direct and Reported Speech",
-          "prompt": "Report the obligation statement accurately: 'Every intern must attend Monday's cybersecurity briefing,' the manager reminded me. → The manager reminded me that every intern ________ Monday's cybersecurity briefing.",
+          "prompt": "'Every intern must attend Monday's cybersecurity briefing,' the manager reminded me. → The manager reminded me that every intern ________ Monday's cybersecurity briefing.",
           "points": 1,
           "answer": "had to attend",
           "explanation": "Obligation 'must' backshifts to 'had to' ('had to attend') after a past reporting verb."
@@ -2618,7 +2618,7 @@
           "id": "b2_gt_p2_m4_q07",
           "type": "mcq",
           "section_label": "Direct and Reported Speech",
-          "prompt": "Choose the accurate reported version using a precise reporting verb: 'I never fabricated those survey figures!' the analyst insisted.",
+          "prompt": "'I never fabricated those survey figures!' the analyst insisted. Which option uses a precise reporting verb accurately?",
           "options": [
             "A. The analyst refused fabricating those survey figures.",
             "B. The analyst suggested not fabricating those survey figures.",
@@ -2684,7 +2684,7 @@
           "id": "b2_gt_p2_m5_q03",
           "type": "mcq",
           "section_label": "Passive vs. Active Sentences",
-          "prompt": "Which sentence is grammatically INCORRECT because it puts an intransitive verb into the passive voice?",
+          "prompt": "Identify the faulty option below that misuses an intransitive verb (such as 'occur') inside a passive voice construction:",
           "options": [
             "A. The historic canal bridge is being repainted this autumn.",
             "B. An unexpected voltage spike was occurred during the final stress test.",

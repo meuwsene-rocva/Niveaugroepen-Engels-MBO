@@ -11,7 +11,7 @@ import {
   ShieldCheck,
   Trash2,
 } from 'lucide-react';
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { formatPct } from '../../domain/placement';
 import {
   canRecordAttempt,
@@ -120,6 +120,56 @@ function todayIsoDate(): string {
   return new Date().toISOString().slice(0, 10);
 }
 
+function buildInitialSubtestIndices(
+  item: PortfolioItemMeta,
+  stateItem: PortfolioItemState,
+): Record<string, number> {
+  if (!isSubtestItem(item)) {
+    return {};
+  }
+  const indices: Record<string, number> = {};
+  for (const bp of getSubtestDefinitions(item)) {
+    const len = stateItem.subtests?.[bp.id]?.attempts?.length ?? 0;
+    indices[bp.id] = Math.max(0, len - 1);
+  }
+  return indices;
+}
+
+function buildInitialSubtestDrafts(
+  item: PortfolioItemMeta,
+  stateItem: PortfolioItemState,
+  indices: Record<string, number>,
+): Record<string, string> {
+  if (!isSubtestItem(item)) {
+    return {};
+  }
+  const drafts: Record<string, string> = {};
+  for (const bp of getSubtestDefinitions(item)) {
+    const subAttempts = stateItem.subtests?.[bp.id]?.attempts ?? [];
+    const idx = indices[bp.id] ?? 0;
+    const active = idx < subAttempts.length ? subAttempts[idx] : undefined;
+    drafts[bp.id] = active ? String(active.scorePct) : '';
+  }
+  return drafts;
+}
+
+function buildComponentDraftsFromAttempt(
+  weightEntries: [string, number][],
+  attempt?: ScoreAttempt,
+): Record<string, string> {
+  if (!attempt?.componentScores) {
+    return {};
+  }
+  const drafts: Record<string, string> = {};
+  for (const [key] of weightEntries) {
+    const val = attempt.componentScores[key];
+    if (typeof val === 'number' && Number.isFinite(val)) {
+      drafts[key] = String(val);
+    }
+  }
+  return drafts;
+}
+
 export function PortfolioItemCard({
   item,
   stateItem,
@@ -130,15 +180,6 @@ export function PortfolioItemCard({
   onOpenRubric,
   onInspectRubricSnapshot,
 }: PortfolioItemCardProps) {
-  const [scoreDraft, setScoreDraft] = useState('');
-  const [scoreError, setScoreError] = useState<string | null>(null);
-
-  const [componentDrafts, setComponentDrafts] = useState<Record<string, string>>({});
-  const [weightedError, setWeightedError] = useState<string | null>(null);
-
-  const [subtestDrafts, setSubtestDrafts] = useState<Record<string, string>>({});
-  const [subtestErrors, setSubtestErrors] = useState<Record<string, string | null>>({});
-
   const statusBadge = getStatusBadge(evaluation.status);
   const hasRubric = isRubricItem(item);
   const hasSubtests = isSubtestItem(item);
@@ -149,6 +190,80 @@ export function PortfolioItemCard({
   const attempts = stateItem.attempts ?? [];
   const mainAllowance = canRecordAttempt(attempts, stateItem.exceptionAllowed, maxAttempts);
   const mainCapBlocked = evaluation.maxAttemptsReached;
+
+  // Mode C — Single-score / Checklist / Unit Completion / Oral Defence active-slot live-save
+  const [activeMainIdx, setActiveMainIdx] = useState<number>(() =>
+    Math.max(0, attempts.length - 1),
+  );
+  const [scoreDraft, setScoreDraft] = useState<string>(() => {
+    if (hasSubtests || isWeighted) {
+      return '';
+    }
+    const idx = Math.max(0, attempts.length - 1);
+    const active = idx < attempts.length ? attempts[idx] : undefined;
+    return active ? String(active.scorePct) : '';
+  });
+  const [scoreError, setScoreError] = useState<string | null>(null);
+
+  // Mode B — Weighted Rubric active-slot live-save
+  const [activeWeightedIdx, setActiveWeightedIdx] = useState<number>(() =>
+    Math.max(0, attempts.length - 1),
+  );
+  const [componentDrafts, setComponentDrafts] = useState<Record<string, string>>(() => {
+    if (!isWeighted) {
+      return {};
+    }
+    const idx = Math.max(0, attempts.length - 1);
+    const active = idx < attempts.length ? attempts[idx] : undefined;
+    return buildComponentDraftsFromAttempt(weightEntries, active);
+  });
+  const [weightedError, setWeightedError] = useState<string | null>(null);
+
+  // Mode A — Subtests active-slot live-save
+  const [activeSubtestIndices, setActiveSubtestIndices] = useState<Record<string, number>>(() =>
+    buildInitialSubtestIndices(item, stateItem),
+  );
+  const [subtestDrafts, setSubtestDrafts] = useState<Record<string, string>>(() =>
+    buildInitialSubtestDrafts(item, stateItem, buildInitialSubtestIndices(item, stateItem)),
+  );
+  const [subtestErrors, setSubtestErrors] = useState<Record<string, string | null>>({});
+
+  // Sync external RubricModal saves (and full attempt resets) into active slot & drafts
+  const prevAttemptsLenRef = useRef<number>(attempts.length);
+  useEffect(() => {
+    const prevLen = prevAttemptsLenRef.current;
+    prevAttemptsLenRef.current = attempts.length;
+
+    if (hasSubtests) {
+      return;
+    }
+
+    if (attempts.length > prevLen) {
+      const newest = attempts[attempts.length - 1];
+      if (newest?.rubricBreakdown) {
+        if (isWeighted) {
+          setActiveWeightedIdx(attempts.length - 1);
+          setComponentDrafts(buildComponentDraftsFromAttempt(weightEntries, newest));
+          setWeightedError(null);
+        } else {
+          setActiveMainIdx(attempts.length - 1);
+          setScoreDraft(String(newest.scorePct));
+          setScoreError(null);
+        }
+      }
+    } else if (attempts.length === 0 && prevLen > 0) {
+      if (isWeighted) {
+        setActiveWeightedIdx(0);
+        setComponentDrafts({});
+        setWeightedError(null);
+      } else {
+        setActiveMainIdx(0);
+        setScoreDraft('');
+        setScoreError(null);
+      }
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [attempts]);
 
   const completedUnits = stateItem.completedUnits ?? [];
   const completedLessons = stateItem.completedLessons ?? [];
@@ -174,6 +289,88 @@ export function PortfolioItemCard({
     return computeWeightedScore(item.weights, parsedMap);
   })();
 
+  const handleSelectMainAttempt = (idx: number) => {
+    if (readOnly) {
+      return;
+    }
+    const target = idx < attempts.length ? attempts[idx] : undefined;
+    if (isWeighted) {
+      setActiveWeightedIdx(idx);
+      setComponentDrafts(buildComponentDraftsFromAttempt(weightEntries, target));
+      setWeightedError(null);
+    } else {
+      setActiveMainIdx(idx);
+      setScoreDraft(target ? String(target.scorePct) : '');
+      setScoreError(null);
+    }
+  };
+
+  const handleSingleScoreChange = (rawValue: string) => {
+    if (readOnly) {
+      return;
+    }
+    setScoreDraft(rawValue);
+    const effectiveIdx = Math.min(activeMainIdx, attempts.length);
+    const trimmed = rawValue.trim();
+
+    if (trimmed === '') {
+      setScoreError(null);
+      if (effectiveIdx < attempts.length) {
+        const remainingLen = Math.max(0, attempts.length - 1);
+        setActiveMainIdx(remainingLen);
+        onUpdateItem((prev) => {
+          if (effectiveIdx >= prev.attempts.length) {
+            return prev;
+          }
+          const remaining = prev.attempts
+            .filter((_, idx) => idx !== effectiveIdx)
+            .map((attempt, idx) => ({ ...attempt, attemptNumber: idx + 1 }));
+          return {
+            ...prev,
+            attempts: remaining,
+          };
+        });
+      }
+      return;
+    }
+
+    const { value, error } = parseScoreInput(rawValue);
+    if (error || value === null) {
+      setScoreError(error);
+      return;
+    }
+
+    if (effectiveIdx >= attempts.length && !mainAllowance.allowed) {
+      return;
+    }
+
+    setScoreError(null);
+    onUpdateItem((prev) => {
+      const nextAttempts = [...prev.attempts];
+      const idx = Math.min(effectiveIdx, nextAttempts.length);
+      const existing = idx < nextAttempts.length ? nextAttempts[idx] : undefined;
+      const nextEntry: ScoreAttempt = {
+        attemptNumber: idx + 1,
+        scorePct: value,
+        date: todayIsoDate(),
+        notes: existing?.notes,
+        rubricBreakdown:
+          existing && Math.abs(existing.scorePct - value) < 1e-6
+            ? existing.rubricBreakdown
+            : undefined,
+      };
+      if (idx < nextAttempts.length) {
+        nextAttempts[idx] = nextEntry;
+      } else {
+        nextAttempts.push(nextEntry);
+      }
+      return {
+        ...prev,
+        attempts: nextAttempts,
+      };
+    });
+  };
+
   const handleAddSingleAttempt = () => {
     if (readOnly || !mainAllowance.allowed) {
       return;
@@ -183,8 +380,15 @@ export function PortfolioItemCard({
       setScoreError(error);
       return;
     }
+    const effectiveIdx = Math.min(activeMainIdx, attempts.length);
     setScoreError(null);
-    setScoreDraft('');
+
+    if (effectiveIdx < attempts.length) {
+      setActiveMainIdx(attempts.length);
+      setScoreDraft('');
+      return;
+    }
+
     onUpdateItem((prev) => {
       const nextAttempt: ScoreAttempt = {
         attemptNumber: prev.attempts.length + 1,
@@ -194,6 +398,99 @@ export function PortfolioItemCard({
       return {
         ...prev,
         attempts: [...prev.attempts, nextAttempt],
+      };
+    });
+    setActiveMainIdx(attempts.length + 1);
+    setScoreDraft('');
+  };
+
+  const handleWeightedComponentChange = (key: string, rawValue: string) => {
+    if (readOnly || !item.weights) {
+      return;
+    }
+    const nextDrafts = { ...componentDrafts, [key]: rawValue };
+    setComponentDrafts(nextDrafts);
+
+    const effectiveIdx = Math.min(activeWeightedIdx, attempts.length);
+    const allEmpty = weightEntries.every(([k]) => (nextDrafts[k] ?? '').trim() === '');
+
+    if (allEmpty) {
+      setWeightedError(null);
+      if (effectiveIdx < attempts.length) {
+        const remainingLen = Math.max(0, attempts.length - 1);
+        setActiveWeightedIdx(remainingLen);
+        onUpdateItem((prev) => {
+          if (effectiveIdx >= prev.attempts.length) {
+            return prev;
+          }
+          const remaining = prev.attempts
+            .filter((_, idx) => idx !== effectiveIdx)
+            .map((attempt, idx) => ({ ...attempt, attemptNumber: idx + 1 }));
+          return {
+            ...prev,
+            attempts: remaining,
+          };
+        });
+      }
+      return;
+    }
+
+    const allFilled = weightEntries.every(([k]) => (nextDrafts[k] ?? '').trim() !== '');
+    if (!allFilled) {
+      if (rawValue.trim() !== '') {
+        const { error } = parseScoreInput(rawValue);
+        const pct = item.weights[key];
+        setWeightedError(error ? `${getWeightComponentLabel(key, pct)}: ${error}` : null);
+      } else {
+        setWeightedError(null);
+      }
+      return;
+    }
+
+    const parsedScores: Record<string, number> = {};
+    for (const [k, pct] of weightEntries) {
+      const { value, error } = parseScoreInput(nextDrafts[k] ?? '');
+      if (error || value === null) {
+        setWeightedError(`${getWeightComponentLabel(k, pct)}: ${error ?? 'ongeldige invoer.'}`);
+        return;
+      }
+      parsedScores[k] = value;
+    }
+
+    const totalWeighted = computeWeightedScore(item.weights, parsedScores);
+    if (totalWeighted === null) {
+      setWeightedError('Kon gewogen score niet berekenen. Controleer alle invoervelden (0–100).');
+      return;
+    }
+
+    if (effectiveIdx >= attempts.length && !mainAllowance.allowed) {
+      return;
+    }
+
+    setWeightedError(null);
+    onUpdateItem((prev) => {
+      const nextAttempts = [...prev.attempts];
+      const idx = Math.min(effectiveIdx, nextAttempts.length);
+      const existing = idx < nextAttempts.length ? nextAttempts[idx] : undefined;
+      const nextEntry: ScoreAttempt = {
+        attemptNumber: idx + 1,
+        scorePct: totalWeighted,
+        date: todayIsoDate(),
+        notes: existing?.notes,
+        componentScores: parsedScores,
+        rubricBreakdown:
+          existing && Math.abs(existing.scorePct - totalWeighted) < 1e-6
+            ? existing.rubricBreakdown
+            : undefined,
+      };
+      if (idx < nextAttempts.length) {
+        nextAttempts[idx] = nextEntry;
+      } else {
+        nextAttempts.push(nextEntry);
+      }
+      return {
+        ...prev,
+        attempts: nextAttempts,
       };
     });
   };
@@ -218,8 +515,15 @@ export function PortfolioItemCard({
       return;
     }
 
+    const effectiveIdx = Math.min(activeWeightedIdx, attempts.length);
     setWeightedError(null);
-    setComponentDrafts({});
+
+    if (effectiveIdx < attempts.length) {
+      setActiveWeightedIdx(attempts.length);
+      setComponentDrafts({});
+      return;
+    }
+
     onUpdateItem((prev) => {
       const nextAttempt: ScoreAttempt = {
         attemptNumber: prev.attempts.length + 1,
@@ -232,12 +536,41 @@ export function PortfolioItemCard({
         attempts: [...prev.attempts, nextAttempt],
       };
     });
+    setActiveWeightedIdx(attempts.length + 1);
+    setComponentDrafts({});
   };
 
   const handleRemoveMainAttempt = (indexToRemove: number) => {
     if (readOnly) {
       return;
     }
+    const remainingLen = Math.max(0, attempts.length - 1);
+    if (isWeighted) {
+      if (indexToRemove === activeWeightedIdx) {
+        setActiveWeightedIdx(remainingLen);
+        setComponentDrafts({});
+        setWeightedError(null);
+      } else if (indexToRemove < activeWeightedIdx) {
+        setActiveWeightedIdx(activeWeightedIdx - 1);
+      } else if (activeWeightedIdx > remainingLen) {
+        setActiveWeightedIdx(remainingLen);
+        setComponentDrafts({});
+        setWeightedError(null);
+      }
+    } else {
+      if (indexToRemove === activeMainIdx) {
+        setActiveMainIdx(remainingLen);
+        setScoreDraft('');
+        setScoreError(null);
+      } else if (indexToRemove < activeMainIdx) {
+        setActiveMainIdx(activeMainIdx - 1);
+      } else if (activeMainIdx > remainingLen) {
+        setActiveMainIdx(remainingLen);
+        setScoreDraft('');
+        setScoreError(null);
+      }
+    }
+
     onUpdateItem((prev) => {
       const remaining = prev.attempts
         .filter((_, idx) => idx !== indexToRemove)
@@ -259,6 +592,109 @@ export function PortfolioItemCard({
     }));
   };
 
+  const handleSelectSubtestAttempt = (subtestId: string, idx: number) => {
+    if (readOnly) {
+      return;
+    }
+    const subAttempts = stateItem.subtests?.[subtestId]?.attempts ?? [];
+    const target = idx < subAttempts.length ? subAttempts[idx] : undefined;
+    setActiveSubtestIndices((prev) => ({ ...prev, [subtestId]: idx }));
+    setSubtestDrafts((prev) => ({
+      ...prev,
+      [subtestId]: target ? String(target.scorePct) : '',
+    }));
+    setSubtestErrors((prev) => ({ ...prev, [subtestId]: null }));
+  };
+
+  const handleSubtestInputChange = (
+    subtestId: string,
+    subtestLabel: string,
+    rawValue: string,
+  ) => {
+    if (readOnly) {
+      return;
+    }
+    setSubtestDrafts((prev) => ({ ...prev, [subtestId]: rawValue }));
+
+    const subState = stateItem.subtests?.[subtestId];
+    const subAttempts = subState?.attempts ?? [];
+    const effectiveIdx = Math.min(activeSubtestIndices[subtestId] ?? 0, subAttempts.length);
+    const trimmed = rawValue.trim();
+
+    if (trimmed === '') {
+      setSubtestErrors((prev) => ({ ...prev, [subtestId]: null }));
+      if (effectiveIdx < subAttempts.length) {
+        const remainingLen = Math.max(0, subAttempts.length - 1);
+        setActiveSubtestIndices((prev) => ({ ...prev, [subtestId]: remainingLen }));
+        onUpdateItem((prev) => {
+          const prevSubtests = prev.subtests ?? {};
+          const existing = prevSubtests[subtestId];
+          if (!existing || effectiveIdx >= existing.attempts.length) {
+            return prev;
+          }
+          const remaining = existing.attempts
+            .filter((_, idx) => idx !== effectiveIdx)
+            .map((attempt, idx) => ({ ...attempt, attemptNumber: idx + 1 }));
+          return {
+            ...prev,
+            subtests: {
+              ...prevSubtests,
+              [subtestId]: {
+                ...existing,
+                attempts: remaining,
+              },
+            },
+          };
+        });
+      }
+      return;
+    }
+
+    const { value, error } = parseScoreInput(rawValue);
+    if (error || value === null) {
+      setSubtestErrors((prev) => ({ ...prev, [subtestId]: error }));
+      return;
+    }
+
+    const subAllowance = canRecordAttempt(subAttempts, subState?.exceptionAllowed, maxAttempts);
+    if (effectiveIdx >= subAttempts.length && !subAllowance.allowed) {
+      return;
+    }
+
+    setSubtestErrors((prev) => ({ ...prev, [subtestId]: null }));
+    onUpdateItem((prev) => {
+      const prevSubtests = prev.subtests ?? {};
+      const existing = prevSubtests[subtestId] ?? {
+        id: subtestId,
+        label: subtestLabel,
+        attempts: [],
+      };
+      const nextAttempts = [...existing.attempts];
+      const idx = Math.min(effectiveIdx, nextAttempts.length);
+      const nextEntry: ScoreAttempt = {
+        attemptNumber: idx + 1,
+        scorePct: value,
+        date: todayIsoDate(),
+      };
+      if (idx < nextAttempts.length) {
+        nextAttempts[idx] = { ...nextAttempts[idx], ...nextEntry };
+      } else {
+        nextAttempts.push(nextEntry);
+      }
+      return {
+        ...prev,
+        subtests: {
+          ...prevSubtests,
+          [subtestId]: {
+            ...existing,
+            label: existing.label || subtestLabel,
+            attempts: nextAttempts,
+          },
+        },
+      };
+    });
+  };
+
   const handleAddSubtestAttempt = (subtestId: string, subtestLabel: string) => {
     if (readOnly) {
       return;
@@ -270,6 +706,7 @@ export function PortfolioItemCard({
       return;
     }
 
+    const effectiveIdx = Math.min(activeSubtestIndices[subtestId] ?? 0, subAttempts.length);
     const { value, error } = parseScoreInput(subtestDrafts[subtestId] ?? '');
     if (error || value === null) {
       setSubtestErrors((prev) => ({ ...prev, [subtestId]: error }));
@@ -277,7 +714,12 @@ export function PortfolioItemCard({
     }
 
     setSubtestErrors((prev) => ({ ...prev, [subtestId]: null }));
-    setSubtestDrafts((prev) => ({ ...prev, [subtestId]: '' }));
+
+    if (effectiveIdx < subAttempts.length) {
+      setActiveSubtestIndices((prev) => ({ ...prev, [subtestId]: subAttempts.length }));
+      setSubtestDrafts((prev) => ({ ...prev, [subtestId]: '' }));
+      return;
+    }
 
     onUpdateItem((prev) => {
       const prevSubtests = prev.subtests ?? {};
@@ -303,12 +745,30 @@ export function PortfolioItemCard({
         },
       };
     });
+    setActiveSubtestIndices((prev) => ({ ...prev, [subtestId]: subAttempts.length + 1 }));
+    setSubtestDrafts((prev) => ({ ...prev, [subtestId]: '' }));
   };
 
   const handleRemoveSubtestAttempt = (subtestId: string, indexToRemove: number) => {
     if (readOnly) {
       return;
     }
+    const subAttempts = stateItem.subtests?.[subtestId]?.attempts ?? [];
+    const remainingLen = Math.max(0, subAttempts.length - 1);
+    const activeIdx = activeSubtestIndices[subtestId] ?? 0;
+
+    if (indexToRemove === activeIdx) {
+      setActiveSubtestIndices((prev) => ({ ...prev, [subtestId]: remainingLen }));
+      setSubtestDrafts((prev) => ({ ...prev, [subtestId]: '' }));
+      setSubtestErrors((prev) => ({ ...prev, [subtestId]: null }));
+    } else if (indexToRemove < activeIdx) {
+      setActiveSubtestIndices((prev) => ({ ...prev, [subtestId]: activeIdx - 1 }));
+    } else if (activeIdx > remainingLen) {
+      setActiveSubtestIndices((prev) => ({ ...prev, [subtestId]: remainingLen }));
+      setSubtestDrafts((prev) => ({ ...prev, [subtestId]: '' }));
+      setSubtestErrors((prev) => ({ ...prev, [subtestId]: null }));
+    }
+
     onUpdateItem((prev) => {
       const prevSubtests = prev.subtests ?? {};
       const existing = prevSubtests[subtestId];
@@ -716,6 +1176,7 @@ export function PortfolioItemCard({
               const subCapBlocked =
                 !subEval?.passed && subAllowance.maxReached && !subState?.exceptionAllowed;
               const subError = subtestErrors[bp.id];
+              const activeSubIdx = Math.min(activeSubtestIndices[bp.id] ?? 0, subAttempts.length);
 
               return (
                 <div
@@ -753,6 +1214,7 @@ export function PortfolioItemCard({
                     <div className="mt-2 flex flex-wrap gap-1.5">
                       {subAttempts.map((attempt, idx) => {
                         const passedAttempt = attempt.scorePct >= item.pass_pct;
+                        const isSelected = !readOnly && activeSubIdx === idx;
                         return (
                           <span
                             key={`${bp.id}-att-${attempt.attemptNumber}-${idx}`}
@@ -760,11 +1222,22 @@ export function PortfolioItemCard({
                               passedAttempt
                                 ? 'border-emerald-200 bg-emerald-50 text-emerald-800'
                                 : 'border-red-200 bg-white text-red-800'
-                            }`}
+                            } ${isSelected ? 'ring-2 ring-indigo-400' : ''}`}
                           >
-                            <span>
-                              P{idx + 1}: {formatPct(attempt.scorePct)}
-                            </span>
+                            {!readOnly ? (
+                              <button
+                                type="button"
+                                onClick={() => handleSelectSubtestAttempt(bp.id, idx)}
+                                title={`Selecteer P${idx + 1} om te bewerken`}
+                                className="cursor-pointer font-semibold hover:underline focus:outline-none"
+                              >
+                                P{idx + 1}: {formatPct(attempt.scorePct)}
+                              </button>
+                            ) : (
+                              <span>
+                                P{idx + 1}: {formatPct(attempt.scorePct)}
+                              </span>
+                            )}
                             <span className="text-[10px] font-normal opacity-75">
                               ({attempt.date})
                             </span>
@@ -785,7 +1258,7 @@ export function PortfolioItemCard({
                     </div>
                   ) : null}
 
-                  {/* Add Attempt Form */}
+                  {/* Add / Edit Active Attempt Form */}
                   {!readOnly ? (
                     <div className="mt-2.5 flex flex-wrap items-center gap-2">
                       <input
@@ -796,17 +1269,16 @@ export function PortfolioItemCard({
                         disabled={!subAllowance.allowed}
                         aria-label={`Score voor ${bp.label}`}
                         value={subtestDrafts[bp.id] ?? ''}
-                        onChange={(event) => {
-                          setSubtestDrafts((prev) => ({ ...prev, [bp.id]: event.target.value }));
-                          setSubtestErrors((prev) => ({ ...prev, [bp.id]: null }));
-                        }}
+                        onChange={(event) =>
+                          handleSubtestInputChange(bp.id, bp.label, event.target.value)
+                        }
                         onKeyDown={(event) => {
                           if (event.key === 'Enter') {
                             event.preventDefault();
                             handleAddSubtestAttempt(bp.id, bp.label);
                           }
                         }}
-                        placeholder={`Poging ${subAllowance.nextAttemptNumber} (0–100%)`}
+                        placeholder={`Poging ${activeSubIdx + 1} (0–100%)`}
                         className="w-40 rounded-lg border border-slate-300 bg-white px-2.5 py-1 text-xs font-medium text-slate-900 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/20 focus:outline-none disabled:cursor-not-allowed disabled:bg-slate-100"
                       />
                       <button
@@ -898,6 +1370,10 @@ export function PortfolioItemCard({
                 {attempts.map((attempt, idx) => {
                   const effScore = getEffectiveAttemptScore(attempt, item.weights);
                   const passedAttempt = effScore >= item.pass_pct;
+                  const activeSlotIdx = isWeighted
+                    ? Math.min(activeWeightedIdx, attempts.length)
+                    : Math.min(activeMainIdx, attempts.length);
+                  const isSelected = !readOnly && activeSlotIdx === idx;
                   return (
                     <div
                       key={`${item.id}-att-${attempt.attemptNumber}-${idx}`}
@@ -905,11 +1381,22 @@ export function PortfolioItemCard({
                         passedAttempt
                           ? 'border-emerald-200 bg-emerald-50 text-emerald-900'
                           : 'border-red-200 bg-red-50/60 text-red-900'
-                      }`}
+                      } ${isSelected ? 'ring-2 ring-indigo-400' : ''}`}
                     >
-                      <span className="font-bold">
-                        P{idx + 1}: {formatPct(effScore)}
-                      </span>
+                      {!readOnly ? (
+                        <button
+                          type="button"
+                          onClick={() => handleSelectMainAttempt(idx)}
+                          title={`Selecteer P${idx + 1} om te bewerken`}
+                          className="cursor-pointer font-bold hover:underline focus:outline-none"
+                        >
+                          P{idx + 1}: {formatPct(effScore)}
+                        </button>
+                      ) : (
+                        <span className="font-bold">
+                          P{idx + 1}: {formatPct(effScore)}
+                        </span>
+                      )}
                       {attempt.componentScores && item.weights ? (
                         <span className="text-[11px] opacity-80">
                           (
@@ -972,9 +1459,14 @@ export function PortfolioItemCard({
                         step={0.5}
                         disabled={!mainAllowance.allowed}
                         value={componentDrafts[key] ?? ''}
-                        onChange={(event) => {
-                          setComponentDrafts((prev) => ({ ...prev, [key]: event.target.value }));
-                          setWeightedError(null);
+                        onChange={(event) =>
+                          handleWeightedComponentChange(key, event.target.value)
+                        }
+                        onKeyDown={(event) => {
+                          if (event.key === 'Enter') {
+                            event.preventDefault();
+                            handleAddWeightedAttempt();
+                          }
                         }}
                         placeholder="0–100%"
                         className="w-full rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-sm text-slate-900 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/20 focus:outline-none disabled:cursor-not-allowed disabled:bg-slate-100"
@@ -1034,17 +1526,14 @@ export function PortfolioItemCard({
                     disabled={!mainAllowance.allowed}
                     aria-label={`Nieuwe score voor ${item.title}`}
                     value={scoreDraft}
-                    onChange={(event) => {
-                      setScoreDraft(event.target.value);
-                      setScoreError(null);
-                    }}
+                    onChange={(event) => handleSingleScoreChange(event.target.value)}
                     onKeyDown={(event) => {
                       if (event.key === 'Enter') {
                         event.preventDefault();
                         handleAddSingleAttempt();
                       }
                     }}
-                    placeholder={`Poging ${mainAllowance.nextAttemptNumber} (0–100%)`}
+                    placeholder={`Poging ${Math.min(activeMainIdx, attempts.length) + 1} (0–100%)`}
                     className="w-44 rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-sm text-slate-900 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/20 focus:outline-none disabled:cursor-not-allowed disabled:bg-slate-100"
                   />
                   <button

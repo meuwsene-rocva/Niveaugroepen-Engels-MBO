@@ -330,7 +330,7 @@ export function PlacementRow({
           <option value="hoog_b2">Hoog (B2)</option>
         </select>
         <p className="mt-1 text-[11px] text-slate-500">
-          {student.trackId === 'regulier_b1' ? 'A2 / B1 / B2' : 'B1 / B2 / C1'}
+          {student.trackId === 'regulier_b1' ? 'Regulier traject' : 'Hoog / tweetalig'}
         </p>
       </td>
 

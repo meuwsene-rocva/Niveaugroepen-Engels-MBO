@@ -1654,7 +1654,7 @@
             ],
             "points": 1,
             "answer": "False",
-            "explanation": "Paragraph 2 explicitly states the opposite: 'compacted topsoil stripped of organic matter struggles to absorb rainwater regardless of how accurately drip sensors schedule irrigation'."
+            "explanation": "In fact, the second paragraph states the opposite: 'compacted topsoil stripped of organic matter struggles to absorb rainwater regardless of how accurately drip sensors schedule irrigation'."
           },
           {
             "id": "c1_erk_u10_r5",
@@ -2062,7 +2062,7 @@
             "audio_track_id": "c1_erk_12_audio",
             "prompt": "How did clients experience the communication redesign at the European software consultancy Dr Lindholm tracked?",
             "options": [
-              "A. Clients noticed zero slowdown on urgent faults, while complex project delivery accelerated.",
+              "A. Urgent fault response stayed just as fast while complex project delivery grew quicker.",
               "B. Clients initially complained about slower phone support during morning quiet blocks.",
               "C. Clients demanded access to engineers' internal asynchronous documents.",
               "D. Clients preferred rapid two-word chat updates over formal written milestones."
@@ -2238,7 +2238,7 @@
               "A. Sceptical councillors voted unanimously to replace municipal assemblies with online polls.",
               "B. Several opponents resigned from the city chamber over diminished statutory voting powers.",
               "C. Dissident members refused to honour the ninety-day open-debate response charter beforehand.",
-              "D. Several sceptics became its loudest backers, saying it freed them from lobby shouting matches."
+              "D. Former critics turned into vocal supporters once the format ended noisy lobby arguments."
             ],
             "points": 1,
             "answer": "D",
@@ -2812,7 +2812,7 @@
                 "id": "c1_erk_st2_r4",
                 "section_label": "Part 1: Reading",
                 "type": "true_false",
-                "prompt": "True or False: Paragraph 2 suggests that expanding consumer cardiac-tracking apps to all low-risk adults is an effective way to relieve pressure on local health surgeries.",
+                "prompt": "In paragraph 2, expanding consumer cardiac-tracking apps to all low-risk adults is presented as an effective way to relieve pressure on local health surgeries — True or False?",
                 "options": [
                   "True",
                   "False"
@@ -3084,7 +3084,7 @@
                 "id": "c1_erk_st3_r4",
                 "section_label": "Part 1: Reading",
                 "type": "true_false",
-                "prompt": "True or False: Paragraph 2 suggests that relocating final factory assembly into Europe can still leave firms exposed if upstream mineral concentration is left unaddressed.",
+                "prompt": "In paragraph 2, relocating final factory assembly into Europe can still leave firms exposed when upstream mineral concentration goes unaddressed — True or False?",
                 "options": [
                   "True",
                   "False"

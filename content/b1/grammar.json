@@ -979,7 +979,7 @@
           "id": "b1_gt_q01",
           "type": "mcq",
           "section_label": "Part 1 — Present Simple",
-          "prompt": "Choose the correct Present Simple form: 'The regional ferry to Texel ________ on the hour every morning.'",
+          "prompt": "'The regional ferry to Texel ________ on the hour every morning.' Select the correct Present Simple form.",
           "options": [
             "A. depart",
             "B. departs",
@@ -994,7 +994,7 @@
           "id": "b1_gt_q02",
           "type": "fill_blank",
           "section_label": "Part 1 — Present Simple",
-          "prompt": "Complete the negative Present Simple sentence using the verb in brackets: 'Our weekend courier ________ (not / deliver) parcels on public holidays.'",
+          "prompt": "'Our weekend courier ________ (not / deliver) parcels on public holidays.' Write the negative Present Simple form.",
           "points": 1,
           "answer": "doesn't deliver",
           "accepted_answers": [
@@ -1006,7 +1006,7 @@
           "id": "b1_gt_q03",
           "type": "true_false",
           "section_label": "Part 1 — Present Simple",
-          "prompt": "True or False: The question 'Does your placement mentor checks your logbook every week?' is grammatically correct.",
+          "prompt": "'Does your placement mentor checks your logbook every week?' is a grammatically correct question — True or False?",
           "options": [
             "True",
             "False"
@@ -1019,7 +1019,7 @@
           "id": "b1_gt_q04",
           "type": "mcq",
           "section_label": "Part 1 — Present Continuous",
-          "prompt": "Choose the correct Present Continuous form: 'Please use the side door today; electricians ________ new lighting in the main lobby.'",
+          "prompt": "'Please use the side door today; electricians ________ new lighting in the main lobby.' Select the correct Present Continuous form.",
           "options": [
             "A. is installing",
             "B. installing",
@@ -1070,7 +1070,7 @@
           "id": "b1_gt_q08",
           "type": "fill_blank",
           "section_label": "Part 1 — Present Simple vs. Present Continuous",
-          "prompt": "Complete with Present Simple or Present Continuous: 'Right now I ________ (remember) the customer's exact postcode, so let me write it down.'",
+          "prompt": "'Right now I ________ (remember) the customer's exact postcode, so let me write it down.' Use Present Simple or Present Continuous.",
           "points": 1,
           "answer": "remember",
           "explanation": "'Remember' is a stative verb and stays in the Present Simple even with 'Right now'."
@@ -1171,7 +1171,7 @@
           "id": "b1_gt_q16",
           "type": "mcq",
           "section_label": "Part 2 — Past Continuous",
-          "prompt": "Choose the correct Past Continuous form: 'At quarter to nine yesterday morning, the volunteers ________ fresh fruit into crates.'",
+          "prompt": "'At quarter to nine yesterday morning, the volunteers ________ fresh fruit into crates.' Select the correct Past Continuous form.",
           "options": [
             "A. was packing",
             "B. are packing",
@@ -1180,13 +1180,13 @@
           ],
           "points": 1,
           "answer": "D",
-          "explanation": "An action in progress at a specific past time with plural subject 'the volunteers' takes 'were packing'."
+          "explanation": "With plural subject 'the volunteers' and an ongoing past activity at quarter to nine, use 'were packing'."
         },
         {
           "id": "b1_gt_q17",
           "type": "fill_blank",
           "section_label": "Part 2 — Past Continuous",
-          "prompt": "Complete with the Past Continuous form of the verb in brackets: 'At seven o'clock last night, why ________ (you / sit) in the library by yourself?'",
+          "prompt": "'At seven o'clock last night, why ________ (you / sit) in the library by yourself?' Use the Past Continuous form.",
           "points": 1,
           "answer": "were you sitting",
           "explanation": "'You' always takes 'were', and one-syllable CVC verb 'sit' doubles its final 't' ('sitting')."
@@ -1247,7 +1247,7 @@
           "id": "b1_gt_q22",
           "type": "mcq",
           "section_label": "Part 2 — Adverbs",
-          "prompt": "Choose the grammatically correct sentence:",
+          "prompt": "Which sentence about Yasmin's study notes places both adverbs ('always' and 'neatly') correctly?",
           "options": [
             "A. Yasmin organises always her study notes very neat.",
             "B. Yasmin organises her study notes always very neatly.",

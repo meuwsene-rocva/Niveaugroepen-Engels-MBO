@@ -736,7 +736,7 @@
           "id": "c1_gram_ft_q04",
           "section_label": "Section 1 — Future Tenses (Revision & Nuance)",
           "type": "fill_blank",
-          "prompt": "Complete the sentence using the Future Perfect Continuous of the verb in brackets: 'Come October, Dr Vermeulen ________ (direct) the regional maritime archive for fifteen years.'",
+          "prompt": "'Come October, Dr Vermeulen ________ (direct) the regional maritime archive for fifteen years.' Supply the Future Perfect Continuous form.",
           "points": 1,
           "answer": "will have been directing",
           "explanation": "Continuous duration ('for fifteen years') measured up to a future time reference ('Come October') requires 'will have been directing'."
@@ -757,7 +757,7 @@
           "prompt": "Rewrite this sentence in formal C1 British English using 'bound to': 'It is practically certain that abrupt subsidy cuts will trigger public debate.'",
           "points": 2,
           "answer": "Abrupt subsidy cuts are bound to trigger public debate.",
-          "explanation": "'Be bound to + infinitive' conveys logical certainty cleanly without wordy introductory clauses."
+          "explanation": "Using 'are bound to trigger' expresses near certainty concisely without wordy introductory clauses."
         },
         {
           "id": "c1_gram_ft_q07",
@@ -808,10 +808,10 @@
           "id": "c1_gram_ft_q10",
           "section_label": "Section 2 — Conditional Sentences (0–3 & Inversion)",
           "type": "fill_blank",
-          "prompt": "Complete the formal First Conditional inversion with ONE word: '________ any applicant wish to appeal the assessment decision, a written submission must arrive within ten working days.'",
+          "prompt": "'________ any applicant wish to appeal the assessment decision, a written submission must arrive within ten working days.' Insert ONE word for formal First Conditional inversion.",
           "points": 1,
           "answer": "Should",
-          "explanation": "'Should + subject + bare infinitive' ('Should any applicant wish...') is the formal inverted equivalent of 'If any applicant wishes/should wish...'."
+          "explanation": "In 'Should any applicant wish...', fronting 'Should' before subject + bare infinitive forms a formal inverted First Conditional equivalent to 'If any applicant wishes/should wish...'."
         },
         {
           "id": "c1_gram_ft_q11",
@@ -874,13 +874,13 @@
           ],
           "points": 1,
           "answer": "A",
-          "explanation": "'Had + subject + past participle' ('Had the institute diversified') expresses the counterfactual past condition linked to the present result ('would enjoy ... now')."
+          "explanation": "In 'Had the institute diversified...', fronting 'Had' + subject + past participle links a counterfactual past condition to the present result ('would enjoy ... now')."
         },
         {
           "id": "c1_gram_ft_q16",
           "section_label": "Section 3 — Mixed Conditionals",
           "type": "fill_blank",
-          "prompt": "Complete the Mixed Type A main clause using the verb in brackets (3 words): 'Had the municipality not sold its district heating network in 2012, households ________ (currently / benefit) from stable public tariffs.'",
+          "prompt": "'Had the municipality not sold its district heating network in 2012, households ________ (currently / benefit) from stable public tariffs.' Complete the Mixed Type A main clause (3 words).",
           "points": 1,
           "answer": "would currently benefit",
           "accepted_answers": [
@@ -893,7 +893,7 @@
           "id": "c1_gram_ft_q17",
           "section_label": "Section 3 — Mixed Conditionals",
           "type": "fill_blank",
-          "prompt": "Complete the Mixed Type B main clause using the verb in brackets: 'If the director were fluent in Dutch legal terminology, she ________ (not / need) an interpreter at yesterday's tribunal.'",
+          "prompt": "'If the director were fluent in Dutch legal terminology, she ________ (not / need) an interpreter at yesterday's tribunal.' Complete the Mixed Type B main clause.",
           "points": 1,
           "answer": "would not have needed",
           "accepted_answers": [
@@ -905,7 +905,7 @@
           "id": "c1_gram_ft_q18",
           "section_label": "Section 3 — Mixed Conditionals",
           "type": "short_answer",
-          "prompt": "Combine these two factual statements into ONE Mixed Type A conditional using formal inversion: 'The archive did not digitise its nitrate film reels in the 1990s. As a result, historians cannot examine those recordings today.'",
+          "prompt": "'The archive did not digitise its nitrate film reels in the 1990s. As a result, historians cannot examine those recordings today.' Combine into ONE formally inverted Mixed Type A conditional.",
           "points": 2,
           "answer": "Had the archive digitised its nitrate film reels in the 1990s, historians could examine those recordings today.",
           "accepted_answers": [
@@ -917,7 +917,7 @@
           "id": "c1_gram_ft_q19",
           "section_label": "Section 4 — Passive vs. Active & Impersonal Passive",
           "type": "mcq",
-          "prompt": "Choose the accurate personal passive raising structure for a completed past action: 'Auditors suspect that several procurement records were altered prior to the merger.' → 'Several procurement records are suspected ________ prior to the merger.'",
+          "prompt": "'Auditors suspect that several procurement records were altered prior to the merger.' → 'Several procurement records are suspected ________ prior to the merger.' Select the accurate raised passive infinitive.",
           "options": [
             "A. to be altered",
             "B. to have been altered",
@@ -962,7 +962,7 @@
           "id": "c1_gram_ft_q22",
           "section_label": "Section 4 — Passive vs. Active & Impersonal Passive",
           "type": "fill_blank",
-          "prompt": "Complete the personal passive raising sentence for a current ongoing trend (3 words): 'Economists report that cross-border freelance contracts are expanding rapidly.' → 'Cross-border freelance contracts are reported ________ rapidly.'",
+          "prompt": "'Economists report that cross-border freelance contracts are expanding rapidly.' → 'Cross-border freelance contracts are reported ________ rapidly.' Complete the raised passive for an ongoing trend (3 words).",
           "points": 1,
           "answer": "to be expanding",
           "explanation": "Present ongoing trends reported passively take the continuous infinitive ('to be expanding')."

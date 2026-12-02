@@ -32,13 +32,13 @@ interface StatusPresentation {
 function getStatusPresentation(
   student: PortfolioStudentRecord,
   progression: ProgressionStatus,
+  rules: CurriculumRules,
 ): StatusPresentation {
   if (progression.canProgress) {
     if (student.levelId === 'c1') {
       return {
         label: 'Niveau C1 → C2 volledig afgerond!',
-        subtitle:
-          'Alle portfolio-onderdelen, de 10-wekeneis en de afsluitende C1-toets zijn succesvol behaald.',
+        subtitle: `Alle portfolio-onderdelen, de ${rules.min_weeks_on_level}-wekeneis en de afsluitende C1-toets zijn succesvol behaald.`,
         badgeClass: 'bg-emerald-100 text-emerald-900 border-emerald-300',
         borderClass: 'border-emerald-300 bg-emerald-50/60',
         icon: 'ready',
@@ -56,9 +56,8 @@ function getStatusPresentation(
 
   if (progression.finalExam.belowFloorSkills.length > 0) {
     return {
-      label: 'Afsluitende Toets gezakt — ondergrens 40% geschonden',
-      subtitle:
-        'Eén of meer vaardigheden op de afsluitende toets liggen onder het minimum van 40%. Herkansing op dat onderdeel is vereist.',
+      label: `Afsluitende Toets niet behaald — ondergrens ${rules.final_test_min_skill_pct}% geschonden`,
+      subtitle: `Eén of meer vaardigheden op de afsluitende toets liggen onder het minimum van ${rules.final_test_min_skill_pct}%. Herkansing op dat onderdeel is vereist.`,
       badgeClass: 'bg-red-100 text-red-900 border-red-300',
       borderClass: 'border-red-300 bg-red-50/60',
       icon: 'floor',
@@ -67,9 +66,8 @@ function getStatusPresentation(
 
   if (progression.finalExam.complete && !progression.finalExam.passed) {
     return {
-      label: 'Afsluitende Toets gezakt — gemiddelde onder 70%',
-      subtitle:
-        'Alle vier vaardigheden zijn ingevuld, maar het onafgeronde gemiddelde haalt de cesuur van 70% nog niet.',
+      label: `Afsluitende Toets niet behaald — gemiddelde onder ${rules.final_test_avg_pass_pct}%`,
+      subtitle: `Alle vier vaardigheden zijn ingevuld, maar het onafgeronde gemiddelde haalt de cesuur van ${rules.final_test_avg_pass_pct}% nog niet.`,
       badgeClass: 'bg-red-100 text-red-900 border-red-300',
       borderClass: 'border-red-200 bg-red-50/40',
       icon: 'failed',
@@ -86,10 +84,19 @@ function getStatusPresentation(
     };
   }
 
+  if (!progression.weeksRequirementMet) {
+    return {
+      label: `Geblokkeerd — nog niet toelaatbaar (minimaal ${rules.min_weeks_on_level} weken)`,
+      subtitle: `Voldoe eerst aan Gate 1 (minimaal ${rules.min_weeks_on_level} weken op huidig niveau — huidig: ${progression.weeksOnLevel}/${rules.min_weeks_on_level} weken — én alle portfolio-onderdelen ≥${rules.portfolio_pass_pct}%) voordat de afsluitende toets recht geeft op doorstroom.`,
+      badgeClass: 'bg-amber-100 text-amber-900 border-amber-300',
+      borderClass: 'border-slate-200 bg-white',
+      icon: 'blocked',
+    };
+  }
+
   return {
-    label: 'Nog niet toelaatbaar',
-    subtitle:
-      'Voldoe eerst aan Gate 1 (minimaal 10 weken op huidig niveau én alle portfolio-onderdelen ≥70%) voordat de afsluitende toets recht geeft op doorstroom.',
+    label: 'Geblokkeerd — nog niet toelaatbaar (portfolio onvolledig)',
+    subtitle: `Voldoe eerst aan Gate 1 (minimaal ${rules.min_weeks_on_level} weken op huidig niveau én alle portfolio-onderdelen ≥${rules.portfolio_pass_pct}%) voordat de afsluitende toets recht geeft op doorstroom.`,
     badgeClass: 'bg-amber-100 text-amber-900 border-amber-300',
     borderClass: 'border-slate-200 bg-white',
     icon: 'blocked',
@@ -104,7 +111,7 @@ export function ProgressionBanner({
   readOnly,
   onPromoteStudent,
 }: ProgressionBannerProps) {
-  const presentation = getStatusPresentation(student, progression);
+  const presentation = getStatusPresentation(student, progression, rules);
   const canClickPromote = progression.canProgress && !readOnly && student.levelId !== 'c1';
 
   return (
@@ -114,35 +121,40 @@ export function ProgressionBanner({
     >
       {/* Top Status Row */}
       <div className="flex flex-wrap items-start justify-between gap-4">
-        <div className="space-y-2">
-          <div className="flex flex-wrap items-center gap-2.5">
-            <div
-              data-testid="progression-status-badge"
-              role="status"
-              data-can-promote={progression.canProgress ? 'true' : 'false'}
-              data-eligible={progression.finalExamEligible ? 'true' : 'false'}
-              className={`inline-flex items-center gap-2 rounded-full border px-3.5 py-1.5 text-sm font-bold ${presentation.badgeClass}`}
-            >
-              {presentation.icon === 'ready' ? (
-                <Award className="h-4 w-4 shrink-0" />
-              ) : presentation.icon === 'eligible' ? (
-                <Sparkles className="h-4 w-4 shrink-0" />
-              ) : presentation.icon === 'floor' || presentation.icon === 'failed' ? (
-                <ShieldAlert className="h-4 w-4 shrink-0" />
-              ) : (
-                <Clock className="h-4 w-4 shrink-0" />
-              )}
-              <span>{presentation.label}</span>
-            </div>
-
-            <span className="inline-flex items-center gap-1.5 text-xs font-medium text-slate-600">
-              <span>Traject:</span>
-              <LevelBadge level={levelMeta.code} size="sm" />
-              <ArrowRight className="h-3.5 w-3.5 text-slate-400" />
-              <LevelBadge level={progression.nextLevel} size="sm" />
-            </span>
+        <div className="flex flex-1 flex-wrap items-center gap-x-2.5 gap-y-2">
+          <div
+            data-testid="progression-status-badge"
+            role="status"
+            data-can-promote={progression.canProgress ? 'true' : 'false'}
+            data-eligible={progression.finalExamEligible ? 'true' : 'false'}
+            className={`inline-flex items-center gap-2 rounded-full border px-3.5 py-1.5 text-sm font-bold ${presentation.badgeClass}`}
+          >
+            {presentation.icon === 'ready' ? (
+              <Award className="h-4 w-4 shrink-0" />
+            ) : presentation.icon === 'eligible' ? (
+              <Sparkles className="h-4 w-4 shrink-0" />
+            ) : presentation.icon === 'floor' || presentation.icon === 'failed' ? (
+              <ShieldAlert className="h-4 w-4 shrink-0" />
+            ) : (
+              <Clock className="h-4 w-4 shrink-0" />
+            )}
+            <span>{presentation.label}</span>
           </div>
-          <p className="max-w-3xl text-sm text-slate-700">{presentation.subtitle}</p>
+
+          <span className="inline-flex items-center gap-1.5 text-xs font-medium text-slate-600">
+            <span>Traject:</span>
+            <LevelBadge level={levelMeta.code} size="sm" />
+            <ArrowRight className="h-3.5 w-3.5 text-slate-400" />
+            <LevelBadge level={progression.nextLevel} size="sm" />
+          </span>
+
+          <p className="basis-full max-w-3xl text-sm text-slate-700">{presentation.subtitle}</p>
+
+          {!progression.canProgress && progression.blockingReasons.length > 0 ? (
+            <p className="basis-full max-w-3xl text-xs font-medium text-amber-900">
+              Blokkade: {progression.blockingReasons[0]}
+            </p>
+          ) : null}
         </div>
 
         {/* Doorstroom CTA / C1 Completion Badge */}
@@ -241,7 +253,7 @@ export function ProgressionBanner({
               progression.finalExam.complete ? (
               <span className="inline-flex items-center gap-1 rounded-full bg-red-100 px-2 py-0.5 text-[11px] font-semibold text-red-800">
                 <AlertTriangle className="h-3 w-3" />
-                Gezakt
+                Niet behaald
               </span>
             ) : (
               <span className="inline-flex items-center gap-1 rounded-full bg-slate-100 px-2 py-0.5 text-[11px] font-semibold text-slate-700">
