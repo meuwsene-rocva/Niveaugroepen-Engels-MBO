@@ -488,7 +488,7 @@ export function ListeningTab({
                   data-testid="listening-audio-player"
                   controls
                   preload="metadata"
-                  src={activeItem.track.audio_url}
+                  src={`${import.meta.env.BASE_URL}${activeItem.track.audio_url.replace(/^\/+/, '')}`}
                   onError={() => setAudioError(true)}
                   onLoadedMetadata={applyPlaybackRate}
                   onPlay={applyPlaybackRate}

@@ -402,6 +402,7 @@ function practiceAudioSecurityBridge(): Plugin {
 const testSetupPath = path.resolve(__dirname, 'src/__tests__/setup.ts');
 
 export default defineConfig({
+  base: process.env.VITE_BASE_PATH || '/',
   plugins: [react(), tailwindcss(), practiceAudioSecurityBridge()],
   test: {
     environment: 'jsdom',
